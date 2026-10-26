@@ -1,0 +1,13 @@
+{
+  "checked_on": "2026-10-20",
+  "unique_records": 55,
+  "recent_2024_2026": 45,
+  "survey_records": 2,
+  "primary_metadata_records": 50,
+  "bib_entries": 55,
+  "local_links_valid": true,
+  "arxiv_conference_versions_deduplicated": true,
+  "model_training_performed": false,
+  "corpus_exhaustive": false,
+  "remote_urls": "Metadata fetched; paper/code/checkpoint links reviewed as described per record; not every link or artifact downloaded."
+}
