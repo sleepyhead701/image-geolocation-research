@@ -1,0 +1,1224 @@
+{
+  "root": "F:\\geoguessr\\compressed_dataset",
+  "num_labels": 124,
+  "num_files": 49997,
+  "total_bytes": 7177028437,
+  "extensions": {
+    ".jpg": 49997
+  },
+  "median_class_size": 81.0,
+  "classes_under_20": 37,
+  "classes_at_least_500": 23,
+  "top10_share": 0.6267576054563274,
+  "countries": [
+    {
+      "label": "Aland",
+      "count": 9,
+      "bytes": 1094769,
+      "examples": [
+        "Aland\\canvas_1629480180.jpg",
+        "Aland\\canvas_1629586212.jpg",
+        "Aland\\canvas_1629777324.jpg"
+      ]
+    },
+    {
+      "label": "Albania",
+      "count": 41,
+      "bytes": 5596783,
+      "examples": [
+        "Albania\\canvas_1629319286.jpg",
+        "Albania\\canvas_1629396895.jpg",
+        "Albania\\canvas_1629410084.jpg"
+      ]
+    },
+    {
+      "label": "American Samoa",
+      "count": 16,
+      "bytes": 2286192,
+      "examples": [
+        "American Samoa\\canvas_1629271395.jpg",
+        "American Samoa\\canvas_1629274653.jpg",
+        "American Samoa\\canvas_1629306405.jpg"
+      ]
+    },
+    {
+      "label": "Andorra",
+      "count": 13,
+      "bytes": 2003497,
+      "examples": [
+        "Andorra\\canvas_1629277172.jpg",
+        "Andorra\\canvas_1629312152.jpg",
+        "Andorra\\canvas_1629408265.jpg"
+      ]
+    },
+    {
+      "label": "Antarctica",
+      "count": 1,
+      "bytes": 102242,
+      "examples": [
+        "Antarctica\\canvas_1629620842.jpg"
+      ]
+    },
+    {
+      "label": "Argentina",
+      "count": 689,
+      "bytes": 85830686,
+      "examples": [
+        "Argentina\\canvas_1629257860.jpg",
+        "Argentina\\canvas_1629257971.jpg",
+        "Argentina\\canvas_1629258227.jpg"
+      ]
+    },
+    {
+      "label": "Armenia",
+      "count": 1,
+      "bytes": 112729,
+      "examples": [
+        "Armenia\\canvas_1629782851.jpg"
+      ]
+    },
+    {
+      "label": "Australia",
+      "count": 1704,
+      "bytes": 242303796,
+      "examples": [
+        "Australia\\canvas_1629257606.jpg",
+        "Australia\\canvas_1629257902.jpg",
+        "Australia\\canvas_1629258412.jpg"
+      ]
+    },
+    {
+      "label": "Austria",
+      "count": 347,
+      "bytes": 55922907,
+      "examples": [
+        "Austria\\canvas_1629257686.jpg",
+        "Austria\\canvas_1629258906.jpg",
+        "Austria\\canvas_1629260816.jpg"
+      ]
+    },
+    {
+      "label": "Bangladesh",
+      "count": 106,
+      "bytes": 16408744,
+      "examples": [
+        "Bangladesh\\canvas_1629261424.jpg",
+        "Bangladesh\\canvas_1629273181.jpg",
+        "Bangladesh\\canvas_1629275529.jpg"
+      ]
+    },
+    {
+      "label": "Belarus",
+      "count": 1,
+      "bytes": 117716,
+      "examples": [
+        "Belarus\\canvas_1629851649.jpg"
+      ]
+    },
+    {
+      "label": "Belgium",
+      "count": 219,
+      "bytes": 31692481,
+      "examples": [
+        "Belgium\\canvas_1629257964.jpg",
+        "Belgium\\canvas_1629260343.jpg",
+        "Belgium\\canvas_1629260455.jpg"
+      ]
+    },
+    {
+      "label": "Bermuda",
+      "count": 3,
+      "bytes": 474195,
+      "examples": [
+        "Bermuda\\canvas_1629444986.jpg",
+        "Bermuda\\canvas_1629939285.jpg",
+        "Bermuda\\canvas_1630302375.jpg"
+      ]
+    },
+    {
+      "label": "Bhutan",
+      "count": 20,
+      "bytes": 3087880,
+      "examples": [
+        "Bhutan\\canvas_1629262074.jpg",
+        "Bhutan\\canvas_1629527767.jpg",
+        "Bhutan\\canvas_1629551780.jpg"
+      ]
+    },
+    {
+      "label": "Bolivia",
+      "count": 116,
+      "bytes": 14812574,
+      "examples": [
+        "Bolivia\\canvas_1629257680.jpg",
+        "Bolivia\\canvas_1629269573.jpg",
+        "Bolivia\\canvas_1629301840.jpg"
+      ]
+    },
+    {
+      "label": "Botswana",
+      "count": 144,
+      "bytes": 16438094,
+      "examples": [
+        "Botswana\\canvas_1629266888.jpg",
+        "Botswana\\canvas_1629279058.jpg",
+        "Botswana\\canvas_1629309141.jpg"
+      ]
+    },
+    {
+      "label": "Brazil",
+      "count": 2320,
+      "bytes": 320759368,
+      "examples": [
+        "Brazil\\canvas_1629257872.jpg",
+        "Brazil\\canvas_1629258007.jpg",
+        "Brazil\\canvas_1629258080.jpg"
+      ]
+    },
+    {
+      "label": "Bulgaria",
+      "count": 217,
+      "bytes": 31539531,
+      "examples": [
+        "Bulgaria\\canvas_1629259233.jpg",
+        "Bulgaria\\canvas_1629267041.jpg",
+        "Bulgaria\\canvas_1629268080.jpg"
+      ]
+    },
+    {
+      "label": "Cambodia",
+      "count": 118,
+      "bytes": 16855196,
+      "examples": [
+        "Cambodia\\canvas_1629271670.jpg",
+        "Cambodia\\canvas_1629272396.jpg",
+        "Cambodia\\canvas_1629282592.jpg"
+      ]
+    },
+    {
+      "label": "Canada",
+      "count": 1382,
+      "bytes": 189019957,
+      "examples": [
+        "Canada\\canvas_1629258870.jpg",
+        "Canada\\canvas_1629259039.jpg",
+        "Canada\\canvas_1629259088.jpg"
+      ]
+    },
+    {
+      "label": "Chile",
+      "count": 326,
+      "bytes": 42318205,
+      "examples": [
+        "Chile\\canvas_1629258934.jpg",
+        "Chile\\canvas_1629261559.jpg",
+        "Chile\\canvas_1629261664.jpg"
+      ]
+    },
+    {
+      "label": "China",
+      "count": 13,
+      "bytes": 1542861,
+      "examples": [
+        "China\\canvas_1629391011.jpg",
+        "China\\canvas_1629477592.jpg",
+        "China\\canvas_1629482473.jpg"
+      ]
+    },
+    {
+      "label": "Colombia",
+      "count": 251,
+      "bytes": 34993238,
+      "examples": [
+        "Colombia\\canvas_1629257612.jpg",
+        "Colombia\\canvas_1629257853.jpg",
+        "Colombia\\canvas_1629259947.jpg"
+      ]
+    },
+    {
+      "label": "Costa Rica",
+      "count": 27,
+      "bytes": 4762392,
+      "examples": [
+        "Costa Rica\\canvas_1629272464.jpg",
+        "Costa Rica\\canvas_1629274595.jpg",
+        "Costa Rica\\canvas_1629314872.jpg"
+      ]
+    },
+    {
+      "label": "Croatia",
+      "count": 129,
+      "bytes": 18056607,
+      "examples": [
+        "Croatia\\canvas_1629258852.jpg",
+        "Croatia\\canvas_1629260859.jpg",
+        "Croatia\\canvas_1629269007.jpg"
+      ]
+    },
+    {
+      "label": "Curacao",
+      "count": 9,
+      "bytes": 1114658,
+      "examples": [
+        "Curacao\\canvas_1629283902.jpg",
+        "Curacao\\canvas_1629411494.jpg",
+        "Curacao\\canvas_1629502307.jpg"
+      ]
+    },
+    {
+      "label": "Czechia",
+      "count": 257,
+      "bytes": 40504333,
+      "examples": [
+        "Czechia\\canvas_1629260078.jpg",
+        "Czechia\\canvas_1629265415.jpg",
+        "Czechia\\canvas_1629265581.jpg"
+      ]
+    },
+    {
+      "label": "Denmark",
+      "count": 198,
+      "bytes": 28120837,
+      "examples": [
+        "Denmark\\canvas_1629258393.jpg",
+        "Denmark\\canvas_1629265334.jpg",
+        "Denmark\\canvas_1629268758.jpg"
+      ]
+    },
+    {
+      "label": "Dominican Republic",
+      "count": 22,
+      "bytes": 3499645,
+      "examples": [
+        "Dominican Republic\\canvas_1629268216.jpg",
+        "Dominican Republic\\canvas_1629425790.jpg",
+        "Dominican Republic\\canvas_1629476868.jpg"
+      ]
+    },
+    {
+      "label": "Ecuador",
+      "count": 93,
+      "bytes": 12191446,
+      "examples": [
+        "Ecuador\\canvas_1629258995.jpg",
+        "Ecuador\\canvas_1629263024.jpg",
+        "Ecuador\\canvas_1629263981.jpg"
+      ]
+    },
+    {
+      "label": "Egypt",
+      "count": 27,
+      "bytes": 2942380,
+      "examples": [
+        "Egypt\\canvas_1629266023.jpg",
+        "Egypt\\canvas_1629270580.jpg",
+        "Egypt\\canvas_1629275592.jpg"
+      ]
+    },
+    {
+      "label": "Estonia",
+      "count": 99,
+      "bytes": 14366591,
+      "examples": [
+        "Estonia\\canvas_1629263191.jpg",
+        "Estonia\\canvas_1629273470.jpg",
+        "Estonia\\canvas_1629274540.jpg"
+      ]
+    },
+    {
+      "label": "Eswatini",
+      "count": 62,
+      "bytes": 7613205,
+      "examples": [
+        "Eswatini\\canvas_1629259033.jpg",
+        "Eswatini\\canvas_1629261838.jpg",
+        "Eswatini\\canvas_1629267801.jpg"
+      ]
+    },
+    {
+      "label": "Faroe Islands",
+      "count": 9,
+      "bytes": 979961,
+      "examples": [
+        "Faroe Islands\\canvas_1629435290.jpg",
+        "Faroe Islands\\canvas_1629783036.jpg",
+        "Faroe Islands\\canvas_1629913625.jpg"
+      ]
+    },
+    {
+      "label": "Finland",
+      "count": 1049,
+      "bytes": 154582592,
+      "examples": [
+        "Finland\\canvas_1629259165.jpg",
+        "Finland\\canvas_1629259371.jpg",
+        "Finland\\canvas_1629259848.jpg"
+      ]
+    },
+    {
+      "label": "France",
+      "count": 3573,
+      "bytes": 543294997,
+      "examples": [
+        "France\\canvas_1629257785.jpg",
+        "France\\canvas_1629257792.jpg",
+        "France\\canvas_1629258013.jpg"
+      ]
+    },
+    {
+      "label": "Germany",
+      "count": 698,
+      "bytes": 96932900,
+      "examples": [
+        "Germany\\canvas_1629257977.jpg",
+        "Germany\\canvas_1629258623.jpg",
+        "Germany\\canvas_1629259352.jpg"
+      ]
+    },
+    {
+      "label": "Ghana",
+      "count": 107,
+      "bytes": 12731250,
+      "examples": [
+        "Ghana\\canvas_1629259773.jpg",
+        "Ghana\\canvas_1629260232.jpg",
+        "Ghana\\canvas_1629261354.jpg"
+      ]
+    },
+    {
+      "label": "Gibraltar",
+      "count": 1,
+      "bytes": 79419,
+      "examples": [
+        "Gibraltar\\canvas_1630269350.jpg"
+      ]
+    },
+    {
+      "label": "Greece",
+      "count": 248,
+      "bytes": 35523714,
+      "examples": [
+        "Greece\\canvas_1629257914.jpg",
+        "Greece\\canvas_1629258105.jpg",
+        "Greece\\canvas_1629261956.jpg"
+      ]
+    },
+    {
+      "label": "Greenland",
+      "count": 11,
+      "bytes": 1265521,
+      "examples": [
+        "Greenland\\canvas_1629262635.jpg",
+        "Greenland\\canvas_1629389511.jpg",
+        "Greenland\\canvas_1629691785.jpg"
+      ]
+    },
+    {
+      "label": "Guam",
+      "count": 8,
+      "bytes": 1078411,
+      "examples": [
+        "Guam\\canvas_1629307996.jpg",
+        "Guam\\canvas_1629355636.jpg",
+        "Guam\\canvas_1629827414.jpg"
+      ]
+    },
+    {
+      "label": "Guatemala",
+      "count": 79,
+      "bytes": 12035543,
+      "examples": [
+        "Guatemala\\canvas_1629261367.jpg",
+        "Guatemala\\canvas_1629262053.jpg",
+        "Guatemala\\canvas_1629263137.jpg"
+      ]
+    },
+    {
+      "label": "Hong Kong",
+      "count": 66,
+      "bytes": 10537948,
+      "examples": [
+        "Hong Kong\\canvas_1629271163.jpg",
+        "Hong Kong\\canvas_1629276333.jpg",
+        "Hong Kong\\canvas_1629277184.jpg"
+      ]
+    },
+    {
+      "label": "Hungary",
+      "count": 168,
+      "bytes": 24438386,
+      "examples": [
+        "Hungary\\canvas_1629261361.jpg",
+        "Hungary\\canvas_1629269865.jpg",
+        "Hungary\\canvas_1629272506.jpg"
+      ]
+    },
+    {
+      "label": "Iceland",
+      "count": 54,
+      "bytes": 6007977,
+      "examples": [
+        "Iceland\\canvas_1629275282.jpg",
+        "Iceland\\canvas_1629282253.jpg",
+        "Iceland\\canvas_1629283826.jpg"
+      ]
+    },
+    {
+      "label": "India",
+      "count": 160,
+      "bytes": 22810617,
+      "examples": [
+        "India\\canvas_1629257722.jpg",
+        "India\\canvas_1629261533.jpg",
+        "India\\canvas_1629265706.jpg"
+      ]
+    },
+    {
+      "label": "Indonesia",
+      "count": 288,
+      "bytes": 46476374,
+      "examples": [
+        "Indonesia\\canvas_1629259779.jpg",
+        "Indonesia\\canvas_1629260598.jpg",
+        "Indonesia\\canvas_1629261045.jpg"
+      ]
+    },
+    {
+      "label": "Iraq",
+      "count": 2,
+      "bytes": 232006,
+      "examples": [
+        "Iraq\\canvas_1629523298.jpg",
+        "Iraq\\canvas_1629846796.jpg"
+      ]
+    },
+    {
+      "label": "Ireland",
+      "count": 290,
+      "bytes": 43713406,
+      "examples": [
+        "Ireland\\canvas_1629258969.jpg",
+        "Ireland\\canvas_1629259253.jpg",
+        "Ireland\\canvas_1629259358.jpg"
+      ]
+    },
+    {
+      "label": "Isle of Man",
+      "count": 11,
+      "bytes": 1384694,
+      "examples": [
+        "Isle of Man\\canvas_1629350961.jpg",
+        "Isle of Man\\canvas_1629395310.jpg",
+        "Isle of Man\\canvas_1629445830.jpg"
+      ]
+    },
+    {
+      "label": "Israel",
+      "count": 326,
+      "bytes": 43474494,
+      "examples": [
+        "Israel\\canvas_1629259094.jpg",
+        "Israel\\canvas_1629259493.jpg",
+        "Israel\\canvas_1629262455.jpg"
+      ]
+    },
+    {
+      "label": "Italy",
+      "count": 789,
+      "bytes": 113992954,
+      "examples": [
+        "Italy\\canvas_1629258511.jpg",
+        "Italy\\canvas_1629258648.jpg",
+        "Italy\\canvas_1629258976.jpg"
+      ]
+    },
+    {
+      "label": "Japan",
+      "count": 3840,
+      "bytes": 539383720,
+      "examples": [
+        "Japan\\canvas_1629257866.jpg",
+        "Japan\\canvas_1629258463.jpg",
+        "Japan\\canvas_1629258574.jpg"
+      ]
+    },
+    {
+      "label": "Jersey",
+      "count": 12,
+      "bytes": 1714871,
+      "examples": [
+        "Jersey\\canvas_1629282585.jpg",
+        "Jersey\\canvas_1629433771.jpg",
+        "Jersey\\canvas_1629537189.jpg"
+      ]
+    },
+    {
+      "label": "Jordan",
+      "count": 85,
+      "bytes": 10440035,
+      "examples": [
+        "Jordan\\canvas_1629262011.jpg",
+        "Jordan\\canvas_1629264760.jpg",
+        "Jordan\\canvas_1629266091.jpg"
+      ]
+    },
+    {
+      "label": "Kenya",
+      "count": 130,
+      "bytes": 17031512,
+      "examples": [
+        "Kenya\\canvas_1629261670.jpg",
+        "Kenya\\canvas_1629274559.jpg",
+        "Kenya\\canvas_1629276092.jpg"
+      ]
+    },
+    {
+      "label": "Kyrgyzstan",
+      "count": 72,
+      "bytes": 9627284,
+      "examples": [
+        "Kyrgyzstan\\canvas_1629270864.jpg",
+        "Kyrgyzstan\\canvas_1629277400.jpg",
+        "Kyrgyzstan\\canvas_1629278020.jpg"
+      ]
+    },
+    {
+      "label": "Laos",
+      "count": 61,
+      "bytes": 8621335,
+      "examples": [
+        "Laos\\canvas_1629274547.jpg",
+        "Laos\\canvas_1629280135.jpg",
+        "Laos\\canvas_1629317574.jpg"
+      ]
+    },
+    {
+      "label": "Latvia",
+      "count": 117,
+      "bytes": 16727786,
+      "examples": [
+        "Latvia\\canvas_1629258263.jpg",
+        "Latvia\\canvas_1629262443.jpg",
+        "Latvia\\canvas_1629270236.jpg"
+      ]
+    },
+    {
+      "label": "Lebanon",
+      "count": 8,
+      "bytes": 1066524,
+      "examples": [
+        "Lebanon\\canvas_1629474915.jpg",
+        "Lebanon\\canvas_1629481913.jpg",
+        "Lebanon\\canvas_1629620767.jpg"
+      ]
+    },
+    {
+      "label": "Lesotho",
+      "count": 65,
+      "bytes": 7758515,
+      "examples": [
+        "Lesotho\\canvas_1629266758.jpg",
+        "Lesotho\\canvas_1629268204.jpg",
+        "Lesotho\\canvas_1629275424.jpg"
+      ]
+    },
+    {
+      "label": "Lithuania",
+      "count": 140,
+      "bytes": 17736622,
+      "examples": [
+        "Lithuania\\canvas_1629272146.jpg",
+        "Lithuania\\canvas_1629274293.jpg",
+        "Lithuania\\canvas_1629274771.jpg"
+      ]
+    },
+    {
+      "label": "Luxembourg",
+      "count": 25,
+      "bytes": 3434798,
+      "examples": [
+        "Luxembourg\\canvas_1629265879.jpg",
+        "Luxembourg\\canvas_1629355398.jpg",
+        "Luxembourg\\canvas_1629394359.jpg"
+      ]
+    },
+    {
+      "label": "Macao",
+      "count": 13,
+      "bytes": 1600998,
+      "examples": [
+        "Macao\\canvas_1629541913.jpg",
+        "Macao\\canvas_1629666899.jpg",
+        "Macao\\canvas_1629687234.jpg"
+      ]
+    },
+    {
+      "label": "Madagascar",
+      "count": 13,
+      "bytes": 1890508,
+      "examples": [
+        "Madagascar\\canvas_1629400520.jpg",
+        "Madagascar\\canvas_1629421630.jpg",
+        "Madagascar\\canvas_1629428163.jpg"
+      ]
+    },
+    {
+      "label": "Malaysia",
+      "count": 423,
+      "bytes": 64054536,
+      "examples": [
+        "Malaysia\\canvas_1629257618.jpg",
+        "Malaysia\\canvas_1629258284.jpg",
+        "Malaysia\\canvas_1629258405.jpg"
+      ]
+    },
+    {
+      "label": "Malta",
+      "count": 55,
+      "bytes": 6732241,
+      "examples": [
+        "Malta\\canvas_1629259314.jpg",
+        "Malta\\canvas_1629261373.jpg",
+        "Malta\\canvas_1629262864.jpg"
+      ]
+    },
+    {
+      "label": "Martinique",
+      "count": 2,
+      "bytes": 391729,
+      "examples": [
+        "Martinique\\canvas_1629328768.jpg",
+        "Martinique\\canvas_1630014096.jpg"
+      ]
+    },
+    {
+      "label": "Mexico",
+      "count": 901,
+      "bytes": 126426486,
+      "examples": [
+        "Mexico\\canvas_1629257811.jpg",
+        "Mexico\\canvas_1629258019.jpg",
+        "Mexico\\canvas_1629259241.jpg"
+      ]
+    },
+    {
+      "label": "Monaco",
+      "count": 2,
+      "bytes": 386856,
+      "examples": [
+        "Monaco\\canvas_1629925370.jpg",
+        "Monaco\\canvas_1630063975.jpg"
+      ]
+    },
+    {
+      "label": "Mongolia",
+      "count": 83,
+      "bytes": 9016002,
+      "examples": [
+        "Mongolia\\canvas_1629262498.jpg",
+        "Mongolia\\canvas_1629275487.jpg",
+        "Mongolia\\canvas_1629276160.jpg"
+      ]
+    },
+    {
+      "label": "Montenegro",
+      "count": 32,
+      "bytes": 5038147,
+      "examples": [
+        "Montenegro\\canvas_1629264505.jpg",
+        "Montenegro\\canvas_1629275641.jpg",
+        "Montenegro\\canvas_1629442672.jpg"
+      ]
+    },
+    {
+      "label": "Mozambique",
+      "count": 1,
+      "bytes": 135832,
+      "examples": [
+        "Mozambique\\canvas_1629929152.jpg"
+      ]
+    },
+    {
+      "label": "Myanmar",
+      "count": 2,
+      "bytes": 350114,
+      "examples": [
+        "Myanmar\\canvas_1629852883.jpg",
+        "Myanmar\\canvas_1629929772.jpg"
+      ]
+    },
+    {
+      "label": "Nepal",
+      "count": 1,
+      "bytes": 127649,
+      "examples": [
+        "Nepal\\canvas_1630276271.jpg"
+      ]
+    },
+    {
+      "label": "Netherlands",
+      "count": 579,
+      "bytes": 88760777,
+      "examples": [
+        "Netherlands\\canvas_1629257895.jpg",
+        "Netherlands\\canvas_1629259612.jpg",
+        "Netherlands\\canvas_1629260187.jpg"
+      ]
+    },
+    {
+      "label": "New Zealand",
+      "count": 557,
+      "bytes": 77318005,
+      "examples": [
+        "New Zealand\\canvas_1629262504.jpg",
+        "New Zealand\\canvas_1629263314.jpg",
+        "New Zealand\\canvas_1629263459.jpg"
+      ]
+    },
+    {
+      "label": "Nigeria",
+      "count": 123,
+      "bytes": 13694484,
+      "examples": [
+        "Nigeria\\canvas_1629265063.jpg",
+        "Nigeria\\canvas_1629266219.jpg",
+        "Nigeria\\canvas_1629266584.jpg"
+      ]
+    },
+    {
+      "label": "North Macedonia",
+      "count": 35,
+      "bytes": 4710141,
+      "examples": [
+        "North Macedonia\\canvas_1629258141.jpg",
+        "North Macedonia\\canvas_1629284646.jpg",
+        "North Macedonia\\canvas_1629308307.jpg"
+      ]
+    },
+    {
+      "label": "Northern Mariana Islands",
+      "count": 10,
+      "bytes": 1394708,
+      "examples": [
+        "Northern Mariana Islands\\canvas_1629278601.jpg",
+        "Northern Mariana Islands\\canvas_1629312854.jpg",
+        "Northern Mariana Islands\\canvas_1629318488.jpg"
+      ]
+    },
+    {
+      "label": "Norway",
+      "count": 675,
+      "bytes": 106528929,
+      "examples": [
+        "Norway\\canvas_1629258086.jpg",
+        "Norway\\canvas_1629258636.jpg",
+        "Norway\\canvas_1629259823.jpg"
+      ]
+    },
+    {
+      "label": "Pakistan",
+      "count": 19,
+      "bytes": 2616370,
+      "examples": [
+        "Pakistan\\canvas_1629280414.jpg",
+        "Pakistan\\canvas_1629304250.jpg",
+        "Pakistan\\canvas_1629526701.jpg"
+      ]
+    },
+    {
+      "label": "Palestine",
+      "count": 46,
+      "bytes": 5452701,
+      "examples": [
+        "Palestine\\canvas_1629258809.jpg",
+        "Palestine\\canvas_1629260927.jpg",
+        "Palestine\\canvas_1629264051.jpg"
+      ]
+    },
+    {
+      "label": "Paraguay",
+      "count": 2,
+      "bytes": 340677,
+      "examples": [
+        "Paraguay\\canvas_1629908268.jpg",
+        "Paraguay\\canvas_1630216530.jpg"
+      ]
+    },
+    {
+      "label": "Peru",
+      "count": 270,
+      "bytes": 32737814,
+      "examples": [
+        "Peru\\canvas_1629260404.jpg",
+        "Peru\\canvas_1629263581.jpg",
+        "Peru\\canvas_1629263818.jpg"
+      ]
+    },
+    {
+      "label": "Philippines",
+      "count": 219,
+      "bytes": 33522355,
+      "examples": [
+        "Philippines\\canvas_1629257747.jpg",
+        "Philippines\\canvas_1629258208.jpg",
+        "Philippines\\canvas_1629261318.jpg"
+      ]
+    },
+    {
+      "label": "Pitcairn Islands",
+      "count": 1,
+      "bytes": 111539,
+      "examples": [
+        "Pitcairn Islands\\canvas_1629572931.jpg"
+      ]
+    },
+    {
+      "label": "Poland",
+      "count": 863,
+      "bytes": 122208396,
+      "examples": [
+        "Poland\\canvas_1629257847.jpg",
+        "Poland\\canvas_1629259081.jpg",
+        "Poland\\canvas_1629259475.jpg"
+      ]
+    },
+    {
+      "label": "Portugal",
+      "count": 242,
+      "bytes": 33487310,
+      "examples": [
+        "Portugal\\canvas_1629260065.jpg",
+        "Portugal\\canvas_1629263383.jpg",
+        "Portugal\\canvas_1629264784.jpg"
+      ]
+    },
+    {
+      "label": "Puerto Rico",
+      "count": 46,
+      "bytes": 6367682,
+      "examples": [
+        "Puerto Rico\\canvas_1629262017.jpg",
+        "Puerto Rico\\canvas_1629274164.jpg",
+        "Puerto Rico\\canvas_1629284921.jpg"
+      ]
+    },
+    {
+      "label": "Qatar",
+      "count": 1,
+      "bytes": 104921,
+      "examples": [
+        "Qatar\\canvas_1630079605.jpg"
+      ]
+    },
+    {
+      "label": "Reunion",
+      "count": 29,
+      "bytes": 3881567,
+      "examples": [
+        "Reunion\\canvas_1629258326.jpg",
+        "Reunion\\canvas_1629259439.jpg",
+        "Reunion\\canvas_1629274300.jpg"
+      ]
+    },
+    {
+      "label": "Romania",
+      "count": 346,
+      "bytes": 48977827,
+      "examples": [
+        "Romania\\canvas_1629257735.jpg",
+        "Romania\\canvas_1629259703.jpg",
+        "Romania\\canvas_1629259886.jpg"
+      ]
+    },
+    {
+      "label": "Russia",
+      "count": 1761,
+      "bytes": 235345037,
+      "examples": [
+        "Russia\\canvas_1629257661.jpg",
+        "Russia\\canvas_1629257673.jpg",
+        "Russia\\canvas_1629258524.jpg"
+      ]
+    },
+    {
+      "label": "San Marino",
+      "count": 4,
+      "bytes": 570421,
+      "examples": [
+        "San Marino\\canvas_1629355746.jpg",
+        "San Marino\\canvas_1629431594.jpg",
+        "San Marino\\canvas_1630045689.jpg"
+      ]
+    },
+    {
+      "label": "Senegal",
+      "count": 75,
+      "bytes": 7987585,
+      "examples": [
+        "Senegal\\canvas_1629259227.jpg",
+        "Senegal\\canvas_1629301401.jpg",
+        "Senegal\\canvas_1629315697.jpg"
+      ]
+    },
+    {
+      "label": "Serbia",
+      "count": 62,
+      "bytes": 8749899,
+      "examples": [
+        "Serbia\\canvas_1629261108.jpg",
+        "Serbia\\canvas_1629266411.jpg",
+        "Serbia\\canvas_1629269987.jpg"
+      ]
+    },
+    {
+      "label": "Singapore",
+      "count": 707,
+      "bytes": 123568108,
+      "examples": [
+        "Singapore\\canvas_1629259296.jpg",
+        "Singapore\\canvas_1629259718.jpg",
+        "Singapore\\canvas_1629260145.jpg"
+      ]
+    },
+    {
+      "label": "Slovakia",
+      "count": 108,
+      "bytes": 15273985,
+      "examples": [
+        "Slovakia\\canvas_1629264269.jpg",
+        "Slovakia\\canvas_1629266516.jpg",
+        "Slovakia\\canvas_1629267423.jpg"
+      ]
+    },
+    {
+      "label": "Slovenia",
+      "count": 66,
+      "bytes": 10148892,
+      "examples": [
+        "Slovenia\\canvas_1629281612.jpg",
+        "Slovenia\\canvas_1629306224.jpg",
+        "Slovenia\\canvas_1629314798.jpg"
+      ]
+    },
+    {
+      "label": "South Africa",
+      "count": 1183,
+      "bytes": 134620989,
+      "examples": [
+        "South Africa\\canvas_1629257667.jpg",
+        "South Africa\\canvas_1629258099.jpg",
+        "South Africa\\canvas_1629259487.jpg"
+      ]
+    },
+    {
+      "label": "South Georgia and South Sandwich Islands",
+      "count": 1,
+      "bytes": 122484,
+      "examples": [
+        "South Georgia and South Sandwich Islands\\canvas_1629684166.jpg"
+      ]
+    },
+    {
+      "label": "South Korea",
+      "count": 243,
+      "bytes": 34744491,
+      "examples": [
+        "South Korea\\canvas_1629258026.jpg",
+        "South Korea\\canvas_1629258988.jpg",
+        "South Korea\\canvas_1629259171.jpg"
+      ]
+    },
+    {
+      "label": "South Sudan",
+      "count": 1,
+      "bytes": 207047,
+      "examples": [
+        "South Sudan\\canvas_1629508853.jpg"
+      ]
+    },
+    {
+      "label": "Spain",
+      "count": 1075,
+      "bytes": 148952605,
+      "examples": [
+        "Spain\\canvas_1629257983.jpg",
+        "Spain\\canvas_1629258803.jpg",
+        "Spain\\canvas_1629259377.jpg"
+      ]
+    },
+    {
+      "label": "Sri Lanka",
+      "count": 85,
+      "bytes": 14255585,
+      "examples": [
+        "Sri Lanka\\canvas_1629259500.jpg",
+        "Sri Lanka\\canvas_1629263748.jpg",
+        "Sri Lanka\\canvas_1629265242.jpg"
+      ]
+    },
+    {
+      "label": "Svalbard and Jan Mayen",
+      "count": 1,
+      "bytes": 98208,
+      "examples": [
+        "Svalbard and Jan Mayen\\canvas_1629930585.jpg"
+      ]
+    },
+    {
+      "label": "Sweden",
+      "count": 726,
+      "bytes": 109290497,
+      "examples": [
+        "Sweden\\canvas_1629258684.jpg",
+        "Sweden\\canvas_1629259954.jpg",
+        "Sweden\\canvas_1629260299.jpg"
+      ]
+    },
+    {
+      "label": "Switzerland",
+      "count": 173,
+      "bytes": 23426451,
+      "examples": [
+        "Switzerland\\canvas_1629258562.jpg",
+        "Switzerland\\canvas_1629262616.jpg",
+        "Switzerland\\canvas_1629268803.jpg"
+      ]
+    },
+    {
+      "label": "Taiwan",
+      "count": 547,
+      "bytes": 78046659,
+      "examples": [
+        "Taiwan\\canvas_1629257804.jpg",
+        "Taiwan\\canvas_1629258153.jpg",
+        "Taiwan\\canvas_1629258436.jpg"
+      ]
+    },
+    {
+      "label": "Tanzania",
+      "count": 1,
+      "bytes": 239667,
+      "examples": [
+        "Tanzania\\canvas_1629391391.jpg"
+      ]
+    },
+    {
+      "label": "Thailand",
+      "count": 944,
+      "bytes": 151002857,
+      "examples": [
+        "Thailand\\canvas_1629258921.jpg",
+        "Thailand\\canvas_1629259027.jpg",
+        "Thailand\\canvas_1629259599.jpg"
+      ]
+    },
+    {
+      "label": "Tunisia",
+      "count": 87,
+      "bytes": 9680438,
+      "examples": [
+        "Tunisia\\canvas_1629264409.jpg",
+        "Tunisia\\canvas_1629264463.jpg",
+        "Tunisia\\canvas_1629276474.jpg"
+      ]
+    },
+    {
+      "label": "Turkey",
+      "count": 268,
+      "bytes": 35642544,
+      "examples": [
+        "Turkey\\canvas_1629259247.jpg",
+        "Turkey\\canvas_1629260132.jpg",
+        "Turkey\\canvas_1629260238.jpg"
+      ]
+    },
+    {
+      "label": "US Virgin Islands",
+      "count": 6,
+      "bytes": 928609,
+      "examples": [
+        "US Virgin Islands\\canvas_1629515990.jpg",
+        "US Virgin Islands\\canvas_1629752382.jpg",
+        "US Virgin Islands\\canvas_1629858003.jpg"
+      ]
+    },
+    {
+      "label": "Uganda",
+      "count": 55,
+      "bytes": 7416383,
+      "examples": [
+        "Uganda\\canvas_1629269512.jpg",
+        "Uganda\\canvas_1629388851.jpg",
+        "Uganda\\canvas_1629425459.jpg"
+      ]
+    },
+    {
+      "label": "Ukraine",
+      "count": 114,
+      "bytes": 15944177,
+      "examples": [
+        "Ukraine\\canvas_1629270433.jpg",
+        "Ukraine\\canvas_1629276105.jpg",
+        "Ukraine\\canvas_1629281883.jpg"
+      ]
+    },
+    {
+      "label": "United Arab Emirates",
+      "count": 70,
+      "bytes": 7154872,
+      "examples": [
+        "United Arab Emirates\\canvas_1629258709.jpg",
+        "United Arab Emirates\\canvas_1629277122.jpg",
+        "United Arab Emirates\\canvas_1629300921.jpg"
+      ]
+    },
+    {
+      "label": "United Kingdom",
+      "count": 2484,
+      "bytes": 361029648,
+      "examples": [
+        "United Kingdom\\canvas_1629257599.jpg",
+        "United Kingdom\\canvas_1629258165.jpg",
+        "United Kingdom\\canvas_1629258221.jpg"
+      ]
+    },
+    {
+      "label": "United States",
+      "count": 12014,
+      "bytes": 1781024796,
+      "examples": [
+        "United States\\canvas_1629257624.jpg",
+        "United States\\canvas_1629257729.jpg",
+        "United States\\canvas_1629257741.jpg"
+      ]
+    },
+    {
+      "label": "Uruguay",
+      "count": 57,
+      "bytes": 7263060,
+      "examples": [
+        "Uruguay\\canvas_1629273476.jpg",
+        "Uruguay\\canvas_1629275097.jpg",
+        "Uruguay\\canvas_1629277128.jpg"
+      ]
+    },
+    {
+      "label": "Venezuela",
+      "count": 1,
+      "bytes": 141633,
+      "examples": [
+        "Venezuela\\canvas_1629523615.jpg"
+      ]
+    },
+    {
+      "label": "Vietnam",
+      "count": 15,
+      "bytes": 2181608,
+      "examples": [
+        "Vietnam\\canvas_1629282260.jpg",
+        "Vietnam\\canvas_1629303414.jpg",
+        "Vietnam\\canvas_1629314432.jpg"
+      ]
+    }
+  ]
+}

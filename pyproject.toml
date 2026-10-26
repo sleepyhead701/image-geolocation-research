@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cs406-geoguessr-baseline"
+version = "0.1.0"
+description = "Reproducible 124-label street-view classification baseline"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.3,<3",
+  "torchvision>=0.18,<1",
+  "numpy>=1.26,<3",
+  "Pillow>=10.1,<13",
+  "matplotlib>=3.8,<4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["geobaseline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

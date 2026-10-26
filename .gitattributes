@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pdf binary
+
+# Prepared metadata is fingerprinted by byte content. Preserve its exact bytes.
+artifacts/baseline124/** -text -eol

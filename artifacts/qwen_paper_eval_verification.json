@@ -1,0 +1,54 @@
+{
+  "client_date": "2026-10-21",
+  "notebook": "notebooks/kaggle_qwen3vl_paper_eval.ipynb",
+  "author_repository_checked_revision": "a9c3dbfd822eb929dcf94c6d4d97fb6aeab371de",
+  "author_repository_evaluation_code_available": false,
+  "exact_reproduction": false,
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "tests": {
+    "command": ".venv-vlm-check/Scripts/python.exe -m pytest -q tests/test_vlm_protocol.py tests/test_vlm_benchmark.py tests/test_vlm_worker.py",
+    "passed": 17,
+    "failed": 0,
+    "transformers": "4.57.6",
+    "accelerate": "1.12.0"
+  },
+  "real_processor_tiny_model_probe": {
+    "transformers": "4.57.6",
+    "torch": "2.9.1+cu128",
+    "python": "3.12.5",
+    "real_pinned_processor": true,
+    "random_tiny_qwen3vl_model": true,
+    "batch_size": 2,
+    "greedy_generation_succeeded": true,
+    "accuracy_benchmark": false
+  },
+  "dataset_inventory": {
+    "raw_images": 49997,
+    "labels": 124,
+    "full_raw_hash_preflight_completed": false,
+    "note": "Count checks passed before hashing; the optional all-image local hash pass was stopped after more than 15000 images. Full hashing is performed by the notebook before model inference."
+  },
+  "notebook_validation": {
+    "nbformat_valid": true,
+    "code_cells": 6,
+    "all_code_cells_parse": true,
+    "no_saved_outputs": true,
+    "embedded_sources_match_workspace": true
+  },
+  "verified_behaviors": [
+    "Original duplicate images are retained for paper_all_raw",
+    "Malformed JSON and invalid country names do not disappear from the sample denominator",
+    "No alias expansion or JSON repair",
+    "Partial reports and sample-limited runs cannot be mistaken for a full dataset score",
+    "Resume rejects changed model, prompt, image bytes or source implementation",
+    "Two shard control-flow test resumes after interruption without duplicate predictions",
+    "Image decode errors are counted and reported",
+    "Paired profile loads the original test manifest and masked baseline geometry"
+  ],
+  "limitations": [
+    "No full pretrained 4B inference benchmark on Kaggle T4 x2 was run here",
+    "Full model peak VRAM and throughput on T4 x2 are unmeasured",
+    "Paper prompt and execution settings were not fully published; results need not equal 74.79 percent"
+  ]
+}
