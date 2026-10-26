@@ -1,0 +1,3314 @@
+{
+  "sample_count": 550,
+  "sizes": {
+    "1536x662": 549,
+    "1030x703": 1
+  },
+  "modes": {
+    "RGB": 550
+  },
+  "exif_tag_counts": {},
+  "errors": [],
+  "samples": [
+    {
+      "path": "Aland\\canvas_1630052504.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Aland\\canvas_1630266998.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Aland\\canvas_1630056267.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Aland\\canvas_1629786076.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Aland\\canvas_1629874819.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Albania\\canvas_1629924870.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Albania\\canvas_1629923304.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Albania\\canvas_1630143451.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Albania\\canvas_1629751664.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Albania\\canvas_1630276101.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "American Samoa\\canvas_1630125422.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "American Samoa\\canvas_1630141990.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "American Samoa\\canvas_1629564242.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "American Samoa\\canvas_1629959240.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "American Samoa\\canvas_1630276016.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Andorra\\canvas_1629768327.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Andorra\\canvas_1630142667.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Andorra\\canvas_1630104102.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Andorra\\canvas_1630022733.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Andorra\\canvas_1629667693.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Antarctica\\canvas_1629620842.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Argentina\\canvas_1629916705.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Argentina\\canvas_1629907666.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Argentina\\canvas_1629856835.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Argentina\\canvas_1630089472.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Argentina\\canvas_1629732037.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Armenia\\canvas_1629782851.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Australia\\canvas_1629779827.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Australia\\canvas_1629776625.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Australia\\canvas_1630221693.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Australia\\canvas_1629761017.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Australia\\canvas_1629967621.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Austria\\canvas_1629856769.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Austria\\canvas_1629855537.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Austria\\canvas_1629827159.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Austria\\canvas_1630081824.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Austria\\canvas_1629705330.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bangladesh\\canvas_1629773897.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bangladesh\\canvas_1630137711.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bangladesh\\canvas_1629771835.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bangladesh\\canvas_1629926310.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bangladesh\\canvas_1629615161.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Belarus\\canvas_1629851649.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Belgium\\canvas_1629764036.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Belgium\\canvas_1629763786.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Belgium\\canvas_1630211411.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Belgium\\canvas_1629751166.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Belgium\\canvas_1629967642.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bermuda\\canvas_1629939285.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bermuda\\canvas_1630302375.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bermuda\\canvas_1629444986.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bhutan\\canvas_1629917248.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bhutan\\canvas_1630279578.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bhutan\\canvas_1629900366.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bhutan\\canvas_1629840063.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bhutan\\canvas_1629590602.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bolivia\\canvas_1629749932.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bolivia\\canvas_1630119454.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bolivia\\canvas_1629720437.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bolivia\\canvas_1629927429.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bolivia\\canvas_1629588422.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Botswana\\canvas_1630009949.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Botswana\\canvas_1629993122.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Botswana\\canvas_1629954620.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Botswana\\canvas_1629782685.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Botswana\\canvas_1629508212.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Brazil\\canvas_1630009604.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Brazil\\canvas_1630003572.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Brazil\\canvas_1629955393.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Brazil\\canvas_1629822302.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Brazil\\canvas_1629474320.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bulgaria\\canvas_1629735110.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bulgaria\\canvas_1629733860.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bulgaria\\canvas_1630141807.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bulgaria\\canvas_1629702893.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Bulgaria\\canvas_1629924794.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Cambodia\\canvas_1629721111.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Cambodia\\canvas_1630101417.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Cambodia\\canvas_1629703326.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Cambodia\\canvas_1629912908.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Cambodia\\canvas_1629617780.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Canada\\canvas_1629911491.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Canada\\canvas_1629906791.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Canada\\canvas_1629864609.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Canada\\canvas_1630090716.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Canada\\canvas_1629746045.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Chile\\canvas_1629918825.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Chile\\canvas_1629917472.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Chile\\canvas_1629903915.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Chile\\canvas_1630108375.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Chile\\canvas_1629767748.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "China\\canvas_1629590478.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "China\\canvas_1630269738.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "China\\canvas_1629935413.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "China\\canvas_1629737736.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "China\\canvas_1629510110.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Colombia\\canvas_1629746009.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Colombia\\canvas_1630217742.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Colombia\\canvas_1629739063.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Colombia\\canvas_1630063605.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Colombia\\canvas_1629719010.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Costa Rica\\canvas_1629765979.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Costa Rica\\canvas_1630281378.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Costa Rica\\canvas_1629735074.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Costa Rica\\canvas_1629956532.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Costa Rica\\canvas_1629513288.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Croatia\\canvas_1630095599.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Croatia\\canvas_1630090606.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Croatia\\canvas_1630056303.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Croatia\\canvas_1629909366.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Croatia\\canvas_1629536384.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Curacao\\canvas_1629860095.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Curacao\\canvas_1630120063.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Curacao\\canvas_1629860137.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Curacao\\canvas_1629565739.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Curacao\\canvas_1629698474.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Czechia\\canvas_1630095230.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Czechia\\canvas_1630093733.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Czechia\\canvas_1630077866.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Czechia\\canvas_1629931898.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Czechia\\canvas_1629525430.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Denmark\\canvas_1629714937.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Denmark\\canvas_1629714874.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Denmark\\canvas_1629703066.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Denmark\\canvas_1629926397.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Denmark\\canvas_1629544124.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Dominican Republic\\canvas_1629874287.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Dominican Republic\\canvas_1629862390.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Dominican Republic\\canvas_1630046248.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Dominican Republic\\canvas_1629769605.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Dominican Republic\\canvas_1630110872.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ecuador\\canvas_1629871275.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ecuador\\canvas_1629859415.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ecuador\\canvas_1630055280.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ecuador\\canvas_1629791443.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ecuador\\canvas_1630105727.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Egypt\\canvas_1629671312.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Egypt\\canvas_1630277939.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Egypt\\canvas_1629564896.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Egypt\\canvas_1629899580.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Egypt\\canvas_1629430107.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Estonia\\canvas_1629779821.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Estonia\\canvas_1629751610.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Estonia\\canvas_1630015919.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Estonia\\canvas_1629614797.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Estonia\\canvas_1630064342.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Eswatini\\canvas_1629762367.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Eswatini\\canvas_1630272393.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Eswatini\\canvas_1630089373.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Eswatini\\canvas_1629718477.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Eswatini\\canvas_1629930238.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Faroe Islands\\canvas_1630082307.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Faroe Islands\\canvas_1630286378.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Faroe Islands\\canvas_1630252494.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Faroe Islands\\canvas_1630013777.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Faroe Islands\\canvas_1630048866.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Finland\\canvas_1630081003.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Finland\\canvas_1630075648.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Finland\\canvas_1630045657.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Finland\\canvas_1629872955.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Finland\\canvas_1629501986.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "France\\canvas_1629760824.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "France\\canvas_1629757399.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "France\\canvas_1630134235.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "France\\canvas_1629739711.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "France\\canvas_1629932232.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Germany\\canvas_1629898548.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Germany\\canvas_1629874097.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Germany\\canvas_1629854708.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Germany\\canvas_1630087049.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Germany\\canvas_1629731258.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ghana\\canvas_1629763049.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ghana\\canvas_1630265483.jpg",
+      "width": 1030,
+      "height": 703,
+      "exif_keys": []
+    },
+    {
+      "path": "Ghana\\canvas_1629749238.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ghana\\canvas_1629972448.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ghana\\canvas_1629668851.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Gibraltar\\canvas_1630269350.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greece\\canvas_1629694098.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greece\\canvas_1630273187.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greece\\canvas_1629693375.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greece\\canvas_1630055212.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greece\\canvas_1629685100.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greenland\\canvas_1629872325.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greenland\\canvas_1630278169.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greenland\\canvas_1630054739.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greenland\\canvas_1629776868.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Greenland\\canvas_1629822633.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guam\\canvas_1630271965.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guam\\canvas_1629905483.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guam\\canvas_1630286240.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guam\\canvas_1629936404.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guam\\canvas_1629827414.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guatemala\\canvas_1629970894.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guatemala\\canvas_1629931143.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guatemala\\canvas_1630139741.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guatemala\\canvas_1629828848.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Guatemala\\canvas_1629425562.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hong Kong\\canvas_1630075529.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hong Kong\\canvas_1630043435.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hong Kong\\canvas_1629918112.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hong Kong\\canvas_1629525062.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hong Kong\\canvas_1629614397.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hungary\\canvas_1629862853.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hungary\\canvas_1629860373.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hungary\\canvas_1629846848.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hungary\\canvas_1630104133.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Hungary\\canvas_1629713445.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Iceland\\canvas_1629704065.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Iceland\\canvas_1630122909.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Iceland\\canvas_1629680601.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Iceland\\canvas_1629927648.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Iceland\\canvas_1629546125.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "India\\canvas_1629932113.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "India\\canvas_1629929380.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "India\\canvas_1629907069.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "India\\canvas_1630107878.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "India\\canvas_1629758194.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Indonesia\\canvas_1629970368.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Indonesia\\canvas_1629968996.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Indonesia\\canvas_1629959559.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Indonesia\\canvas_1629783349.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Indonesia\\canvas_1629474017.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Iraq\\canvas_1629846796.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Iraq\\canvas_1629523298.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ireland\\canvas_1630024431.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ireland\\canvas_1630021345.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ireland\\canvas_1629995593.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ireland\\canvas_1629837960.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ireland\\canvas_1629433578.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Isle of Man\\canvas_1629711970.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Isle of Man\\canvas_1630118302.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Isle of Man\\canvas_1630082224.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Isle of Man\\canvas_1629536948.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Isle of Man\\canvas_1629578677.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Israel\\canvas_1629937272.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Israel\\canvas_1629923787.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Israel\\canvas_1629865486.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Israel\\canvas_1630142470.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Israel\\canvas_1629752800.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Italy\\canvas_1629837050.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Italy\\canvas_1629831512.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Italy\\canvas_1629779382.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Italy\\canvas_1630021665.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Italy\\canvas_1629708524.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Japan\\canvas_1629732098.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Japan\\canvas_1630285413.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Japan\\canvas_1629729586.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Japan\\canvas_1630075642.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Japan\\canvas_1629712018.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jersey\\canvas_1629737742.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jersey\\canvas_1630283808.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jersey\\canvas_1630077173.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jersey\\canvas_1629689398.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jersey\\canvas_1629433771.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jordan\\canvas_1629834535.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jordan\\canvas_1629829453.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jordan\\canvas_1630093795.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jordan\\canvas_1629719601.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Jordan\\canvas_1630279002.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kenya\\canvas_1630080169.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kenya\\canvas_1630077939.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kenya\\canvas_1630052168.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kenya\\canvas_1629857997.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kenya\\canvas_1629544285.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kyrgyzstan\\canvas_1630018491.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kyrgyzstan\\canvas_1629994428.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kyrgyzstan\\canvas_1629846467.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kyrgyzstan\\canvas_1629476749.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Kyrgyzstan\\canvas_1629535278.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Laos\\canvas_1629714000.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Laos\\canvas_1630282213.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Laos\\canvas_1630031230.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Laos\\canvas_1629713937.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Laos\\canvas_1629848966.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Latvia\\canvas_1629747411.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Latvia\\canvas_1630069156.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Latvia\\canvas_1629735291.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Latvia\\canvas_1629906668.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Latvia\\canvas_1629671172.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lebanon\\canvas_1629827531.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lebanon\\canvas_1629701265.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lebanon\\canvas_1629929475.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lebanon\\canvas_1629718414.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lebanon\\canvas_1629620767.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lesotho\\canvas_1630076712.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lesotho\\canvas_1630038888.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lesotho\\canvas_1629934385.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lesotho\\canvas_1629502114.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lesotho\\canvas_1629531027.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lithuania\\canvas_1630022557.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lithuania\\canvas_1630020565.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lithuania\\canvas_1629939768.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lithuania\\canvas_1629780616.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Lithuania\\canvas_1629474482.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Luxembourg\\canvas_1629756455.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Luxembourg\\canvas_1629720930.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Luxembourg\\canvas_1629898670.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Luxembourg\\canvas_1629545687.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Luxembourg\\canvas_1629994171.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Macao\\canvas_1629966880.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Macao\\canvas_1630277697.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Macao\\canvas_1630219211.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Macao\\canvas_1630102447.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Macao\\canvas_1629911872.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Madagascar\\canvas_1629669765.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Madagascar\\canvas_1630215297.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Madagascar\\canvas_1630017983.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Madagascar\\canvas_1629786738.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Madagascar\\canvas_1629451904.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malaysia\\canvas_1629762819.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malaysia\\canvas_1629759942.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malaysia\\canvas_1630221870.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malaysia\\canvas_1629745831.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malaysia\\canvas_1629974056.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malta\\canvas_1629740005.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malta\\canvas_1630121645.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malta\\canvas_1629739620.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malta\\canvas_1629873134.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Malta\\canvas_1629616504.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Martinique\\canvas_1630014096.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Martinique\\canvas_1629328768.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mexico\\canvas_1629758380.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mexico\\canvas_1629755965.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mexico\\canvas_1630134242.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mexico\\canvas_1629744945.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mexico\\canvas_1629918610.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Monaco\\canvas_1630063975.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Monaco\\canvas_1629925370.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mongolia\\canvas_1629907828.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mongolia\\canvas_1629899282.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mongolia\\canvas_1630119739.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mongolia\\canvas_1629734110.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mongolia\\canvas_1630270139.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Montenegro\\canvas_1630047744.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Montenegro\\canvas_1630019705.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Montenegro\\canvas_1629902125.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Montenegro\\canvas_1629510773.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Montenegro\\canvas_1629543443.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Mozambique\\canvas_1629929152.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Myanmar\\canvas_1629929772.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Myanmar\\canvas_1629852883.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Nepal\\canvas_1630276271.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Netherlands\\canvas_1630023266.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Netherlands\\canvas_1630019954.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Netherlands\\canvas_1629967677.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Netherlands\\canvas_1629824752.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Netherlands\\canvas_1629480625.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "New Zealand\\canvas_1630024096.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "New Zealand\\canvas_1630019979.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "New Zealand\\canvas_1629991322.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "New Zealand\\canvas_1629787677.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "New Zealand\\canvas_1629445315.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Nigeria\\canvas_1629733940.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Nigeria\\canvas_1630270732.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Nigeria\\canvas_1630063202.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Nigeria\\canvas_1629727988.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Nigeria\\canvas_1629858563.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "North Macedonia\\canvas_1630015436.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "North Macedonia\\canvas_1630004284.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "North Macedonia\\canvas_1629861041.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "North Macedonia\\canvas_1629447399.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "North Macedonia\\canvas_1629578211.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Northern Mariana Islands\\canvas_1629734585.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Northern Mariana Islands\\canvas_1630274880.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Northern Mariana Islands\\canvas_1630107034.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Northern Mariana Islands\\canvas_1629697491.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Northern Mariana Islands\\canvas_1629318488.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Norway\\canvas_1629913000.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Norway\\canvas_1629908112.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Norway\\canvas_1629865956.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Norway\\canvas_1630094786.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Norway\\canvas_1629753153.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Pakistan\\canvas_1630025468.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Pakistan\\canvas_1630278119.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Pakistan\\canvas_1630000993.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Pakistan\\canvas_1629859754.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Pakistan\\canvas_1629862092.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Palestine\\canvas_1629765972.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Palestine\\canvas_1629756564.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Palestine\\canvas_1630026870.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Palestine\\canvas_1629567585.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Palestine\\canvas_1630080518.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Paraguay\\canvas_1630216530.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Paraguay\\canvas_1629908268.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Peru\\canvas_1630069925.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Peru\\canvas_1630069042.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Peru\\canvas_1630046067.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Peru\\canvas_1629850804.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Peru\\canvas_1629511799.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Philippines\\canvas_1629767502.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Philippines\\canvas_1629758359.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Philippines\\canvas_1630172296.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Philippines\\canvas_1629751862.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Philippines\\canvas_1629925141.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Pitcairn Islands\\canvas_1629572931.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Poland\\canvas_1629785199.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Poland\\canvas_1629784193.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Poland\\canvas_1630217071.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Poland\\canvas_1629771909.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Poland\\canvas_1629967114.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Portugal\\canvas_1629732092.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Portugal\\canvas_1630282536.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Portugal\\canvas_1629731839.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Portugal\\canvas_1630053369.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Portugal\\canvas_1629716375.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Puerto Rico\\canvas_1629787573.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Puerto Rico\\canvas_1629773249.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Puerto Rico\\canvas_1630030164.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Puerto Rico\\canvas_1629696696.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Puerto Rico\\canvas_1630122729.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Qatar\\canvas_1630079605.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Reunion\\canvas_1629588646.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Reunion\\canvas_1630061489.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Reunion\\canvas_1629535435.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Reunion\\canvas_1629859227.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Reunion\\canvas_1629507648.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Romania\\canvas_1629920805.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Romania\\canvas_1629917279.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Romania\\canvas_1629868080.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Romania\\canvas_1630090376.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Romania\\canvas_1629736517.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Russia\\canvas_1629770329.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Russia\\canvas_1629767998.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Russia\\canvas_1630136894.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Russia\\canvas_1629754689.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Russia\\canvas_1629930202.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "San Marino\\canvas_1630085552.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "San Marino\\canvas_1629431594.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "San Marino\\canvas_1630045689.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "San Marino\\canvas_1629355746.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Senegal\\canvas_1629992229.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Senegal\\canvas_1629962548.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Senegal\\canvas_1630335663.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Senegal\\canvas_1629835783.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Senegal\\canvas_1629434157.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Serbia\\canvas_1629779574.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Serbia\\canvas_1630222836.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Serbia\\canvas_1630031019.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Serbia\\canvas_1629778789.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Serbia\\canvas_1629899269.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Singapore\\canvas_1629912083.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Singapore\\canvas_1629906043.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Singapore\\canvas_1629855690.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Singapore\\canvas_1630088126.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Singapore\\canvas_1629751303.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovakia\\canvas_1629762975.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovakia\\canvas_1630212216.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovakia\\canvas_1629753814.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovakia\\canvas_1629874452.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovakia\\canvas_1629691074.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovenia\\canvas_1630083750.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovenia\\canvas_1630019441.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovenia\\canvas_1629833367.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovenia\\canvas_1629533402.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Slovenia\\canvas_1629668839.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Africa\\canvas_1630010760.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Africa\\canvas_1630001290.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Africa\\canvas_1629955750.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Africa\\canvas_1630335888.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Africa\\canvas_1629790722.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Georgia and South Sandwich Islands\\canvas_1629684166.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Korea\\canvas_1629735490.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Korea\\canvas_1630285806.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Korea\\canvas_1629735255.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Korea\\canvas_1630074903.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Korea\\canvas_1629720120.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "South Sudan\\canvas_1629508853.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Spain\\canvas_1630054931.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Spain\\canvas_1630048545.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Spain\\canvas_1630003208.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Spain\\canvas_1629824345.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Spain\\canvas_1629449918.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sri Lanka\\canvas_1629930788.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sri Lanka\\canvas_1629916811.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sri Lanka\\canvas_1630093383.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sri Lanka\\canvas_1629753703.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sri Lanka\\canvas_1630273511.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Svalbard and Jan Mayen\\canvas_1629930585.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sweden\\canvas_1629853483.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sweden\\canvas_1629847099.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sweden\\canvas_1629832182.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sweden\\canvas_1630074591.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Sweden\\canvas_1629711419.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Switzerland\\canvas_1629913222.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Switzerland\\canvas_1629909001.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Switzerland\\canvas_1629869311.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Switzerland\\canvas_1630084469.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Switzerland\\canvas_1629740690.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Taiwan\\canvas_1630045596.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Taiwan\\canvas_1630041962.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Taiwan\\canvas_1630015450.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Taiwan\\canvas_1629848860.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Taiwan\\canvas_1629478727.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Tanzania\\canvas_1629391391.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Thailand\\canvas_1629750219.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Thailand\\canvas_1629741373.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Thailand\\canvas_1630086280.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Thailand\\canvas_1629727757.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Thailand\\canvas_1629905361.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Tunisia\\canvas_1629912018.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Tunisia\\canvas_1629846986.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Tunisia\\canvas_1630094569.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Tunisia\\canvas_1629702387.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Tunisia\\canvas_1630133374.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Turkey\\canvas_1630054441.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Turkey\\canvas_1630052735.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Turkey\\canvas_1630040942.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Turkey\\canvas_1629861936.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Turkey\\canvas_1629473857.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "US Virgin Islands\\canvas_1630045134.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "US Virgin Islands\\canvas_1630336322.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "US Virgin Islands\\canvas_1630222670.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "US Virgin Islands\\canvas_1629858003.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "US Virgin Islands\\canvas_1629752382.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uganda\\canvas_1629825239.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uganda\\canvas_1630110574.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uganda\\canvas_1629787344.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uganda\\canvas_1629926062.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uganda\\canvas_1629749749.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ukraine\\canvas_1629738155.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ukraine\\canvas_1630087159.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ukraine\\canvas_1629731430.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ukraine\\canvas_1629918419.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Ukraine\\canvas_1629621054.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Arab Emirates\\canvas_1630055912.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Arab Emirates\\canvas_1630047584.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Arab Emirates\\canvas_1629918220.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Arab Emirates\\canvas_1629451214.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Arab Emirates\\canvas_1629532778.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Kingdom\\canvas_1629970720.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Kingdom\\canvas_1629964230.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Kingdom\\canvas_1629928431.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Kingdom\\canvas_1630221851.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United Kingdom\\canvas_1629779581.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United States\\canvas_1629847989.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United States\\canvas_1629843519.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United States\\canvas_1629825467.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United States\\canvas_1630044256.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "United States\\canvas_1629710451.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uruguay\\canvas_1629766133.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uruguay\\canvas_1630216833.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uruguay\\canvas_1629746801.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uruguay\\canvas_1629874103.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Uruguay\\canvas_1629686386.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Venezuela\\canvas_1629523615.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Vietnam\\canvas_1629512178.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Vietnam\\canvas_1630220332.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Vietnam\\canvas_1630054113.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Vietnam\\canvas_1630069875.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    },
+    {
+      "path": "Vietnam\\canvas_1629956710.jpg",
+      "width": 1536,
+      "height": 662,
+      "exif_keys": []
+    }
+  ]
+}
