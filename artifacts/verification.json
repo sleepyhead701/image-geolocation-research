@@ -1,0 +1,52 @@
+{
+  "unit_tests_passed": 20,
+  "full_dataset_prepare": {
+    "raw_images": 49997,
+    "valid_images": 49997,
+    "unique_images": 49996,
+    "num_labels": 124,
+    "split_counts": {
+      "train": 34997,
+      "val": 7497,
+      "test": 7502
+    },
+    "class_coverage": {
+      "train": 124,
+      "val": 106,
+      "test": 111
+    },
+    "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040"
+  },
+  "gpu_smoke": {
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "epochs": 2,
+    "train_batches_per_epoch": 3,
+    "val_batches_per_epoch": 2,
+    "fp16_amp": true,
+    "gradient_accumulation": 2,
+    "head_and_backbone_phases_passed": true,
+    "optimizer_steps_per_epoch": [
+      2,
+      2
+    ],
+    "resume_from_epoch_boundary_passed": true,
+    "finite_checkpoint_weights": true
+  },
+  "evaluation_cli": {
+    "passed": true,
+    "split": "val",
+    "partial": true,
+    "samples": 4,
+    "per_class_rows": 124,
+    "csv_and_png_export_passed": true
+  },
+  "single_image_prediction_cli_passed": true,
+  "distributed_evaluation_sampler_unit_test_passed": true,
+  "distributed_runtime_verified": false,
+  "distributed_runtime_limitation": "Host Windows PyTorch failed to initialize libuv TCPStore / Gloo. NCCL T4x2 run requires Linux/Kaggle and has not been executed here.",
+  "full_20_epoch_training_completed": false,
+  "primary_test_used_for_model_evaluation": false,
+  "note": "Smoke checks validate program behavior, not classification accuracy. Geographic split independence has not been verified.",
+  "kaggle_bundle_staging_tests_passed": true,
+  "notebook_schema_and_6_code_cells_valid": true
+}
