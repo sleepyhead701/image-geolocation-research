@@ -1,5 +1,3 @@
 * text=auto eol=lf
-*.pdf binary
-
-# Prepared metadata is fingerprinted by byte content. Preserve its exact bytes.
-artifacts/baseline124/** -text -eol
+# Preserve exact prepared-metadata bytes: their SHA256 values bind the split.
+metadata/split/** -text

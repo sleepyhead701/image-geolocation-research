@@ -1,8 +1,3 @@
-# Keep torch and torchvision as a compatible pair supplied by Kaggle/Colab.
-# For another machine, install their CUDA builds using pytorch.org first.
-torch>=2.3,<3
-torchvision>=0.18,<1
-numpy>=1.26,<3
-Pillow>=10.1,<13
-matplotlib>=3.8,<4
-
+# Install a CUDA-enabled torch/torchvision pair for the server first.
+# The project's dependency metadata pins the HF APIs used by this method.
+-e .[test]
