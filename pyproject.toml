@@ -3,24 +3,29 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cs406-geoguessr-baseline"
-version = "0.1.0"
-description = "Reproducible 124-label street-view classification baseline"
-requires-python = ">=3.10"
+name = "streetclip-geoguessr"
+version = "1.0.0"
+description = "StreetCLIP LoRA 672 with candidate-specific crop reranking for 124 countries"
+requires-python = ">=3.11"
 dependencies = [
-  "torch>=2.3,<3",
-  "torchvision>=0.18,<1",
+  "torch>=2.6,<3",
+  "torchvision>=0.21,<1",
+  "transformers==4.57.1",
+  "huggingface-hub==0.36.0",
+  "tokenizers==0.22.1",
+  "safetensors==0.6.2",
   "numpy>=1.26,<3",
   "Pillow>=10.1,<13",
-  "matplotlib>=3.8,<4",
+  "filelock>=3.16,<4",
 ]
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10"]
+data-audit = ["opencv-python-headless>=4.10,<5"]
+plots = ["matplotlib>=3.8,<4"]
 
 [tool.setuptools.packages.find]
-include = ["geobaseline*"]
+include = ["geofusion*", "geobaseline*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-
