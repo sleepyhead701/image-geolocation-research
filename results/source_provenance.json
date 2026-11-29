@@ -1,0 +1,538 @@
+{
+  "distribution": "Curated from the verified best-method implementation; unrelated experiments removed.",
+  "numeric_recipe": "Unchanged selected warm-up, LoRA, crop pooling and reranker definitions.",
+  "packaging_changes": [
+    "Imports made self-contained",
+    "OSV image subclass replaced by identical raw GeoGuessr image reader",
+    "Log stage names cleaned",
+    "Source fingerprints refer to the distributed files",
+    "CLI allows an explicit image data root inside the work root",
+    "Train/predict/evaluate interfaces and portable packaging documentation",
+    "LF normalization of code/docs; exact split-metadata bytes preserved"
+  ],
+  "definitions": [
+    {
+      "source": "geobaseline/io.py",
+      "destination": "geobaseline/io.py",
+      "kind": "byte_identical",
+      "original_source_sha256": "a5da3a2a3ce13fd5e0b98430e4d23c5349eb76b2c00d5903876a7556579696ba",
+      "published_file_sha256": "a5da3a2a3ce13fd5e0b98430e4d23c5349eb76b2c00d5903876a7556579696ba"
+    },
+    {
+      "source": "geobaseline/metrics.py",
+      "destination": "geobaseline/metrics.py",
+      "kind": "byte_identical",
+      "original_source_sha256": "a0b686b5050439dafd68590ffd86f5025106e42bedb8e06c7394635dcea1c4cf",
+      "published_file_sha256": "a0b686b5050439dafd68590ffd86f5025106e42bedb8e06c7394635dcea1c4cf"
+    },
+    {
+      "source": "geobaseline/preprocessing.py",
+      "destination": "geobaseline/preprocessing.py",
+      "kind": "byte_identical",
+      "original_source_sha256": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b",
+      "published_file_sha256": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b"
+    },
+    {
+      "source": "geobaseline/prepare.py",
+      "destination": "geobaseline/prepare.py",
+      "kind": "byte_identical",
+      "original_source_sha256": "6b8fd3b1673e723fa920adbf086030819ab12a5d868c520b3f30cb047c4feb84",
+      "published_file_sha256": "6b8fd3b1673e723fa920adbf086030819ab12a5d868c520b3f30cb047c4feb84"
+    },
+    {
+      "source": "geobaseline/runtime.py",
+      "destination": "geobaseline/runtime.py",
+      "symbol": "seed_everything",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "b9c6d2bdff476d9af114f28120db947cc830b7c1f36412c7dc84aa54b13719c6",
+      "published_definition_sha256": "b9c6d2bdff476d9af114f28120db947cc830b7c1f36412c7dc84aa54b13719c6"
+    },
+    {
+      "source": "geobaseline/train.py",
+      "destination": "geobaseline/train.py",
+      "symbol": "save_checkpoint",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "00cb7ff2f080fdea6385ed6a8774568876243a24681f9c2e7e460e8d55d51136",
+      "published_definition_sha256": "00cb7ff2f080fdea6385ed6a8774568876243a24681f9c2e7e460e8d55d51136"
+    },
+    {
+      "source": "geobaseline/data.py",
+      "destination": "geobaseline/data.py",
+      "symbol": "class_weights",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "7054c09c6ec94f9373a7ebe7bbbd54af92ae2a5ce3837b3e4d2168f33e915489",
+      "published_definition_sha256": "7054c09c6ec94f9373a7ebe7bbbd54af92ae2a5ce3837b3e4d2168f33e915489"
+    },
+    {
+      "source": "geobaseline/evaluation.py",
+      "destination": "geobaseline/evaluation.py",
+      "symbol": "export_report",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "0e09a0eb389c4170a07cfaa15cadae1433bf9c25ee1394beb47f6f7d4f4b44ca",
+      "published_definition_sha256": "0e09a0eb389c4170a07cfaa15cadae1433bf9c25ee1394beb47f6f7d4f4b44ca"
+    },
+    {
+      "source": "geofusion/cache.py",
+      "destination": "geofusion/cache.py",
+      "symbol": "canonical_hash",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "cb8dc4b30b4567b236b5624c77c1f05e66544b3a5fc9cafdbc4d9d9d62166cc7",
+      "published_definition_sha256": "cb8dc4b30b4567b236b5624c77c1f05e66544b3a5fc9cafdbc4d9d9d62166cc7"
+    },
+    {
+      "source": "geofusion/residual_cache.py",
+      "destination": "geofusion/residual_cache.py",
+      "symbol": "atomic_json",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "704495d4b04e52b913b4aa78e808c954d7f88ca58207651fd537413dc4f24073",
+      "published_definition_sha256": "704495d4b04e52b913b4aa78e808c954d7f88ca58207651fd537413dc4f24073"
+    },
+    {
+      "source": "geofusion/foundation_backbones.py",
+      "destination": "geofusion/foundation_backbones.py",
+      "symbol": "download_model",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "35756c984a859d551e75744ee56c0035f4e047f992284478bc0fc7a7a5f7aa00",
+      "published_definition_sha256": "35756c984a859d551e75744ee56c0035f4e047f992284478bc0fc7a7a5f7aa00"
+    },
+    {
+      "source": "geofusion/foundation_cache.py",
+      "destination": "geofusion/foundation_cache.py",
+      "kind": "byte_identical",
+      "original_source_sha256": "43f181c3de1378e5ccb181a60b7b4c7cebda4f4c2243f616f464c10377bb017b",
+      "published_file_sha256": "43f181c3de1378e5ccb181a60b7b4c7cebda4f4c2243f616f464c10377bb017b"
+    },
+    {
+      "source": "geofusion/streetclip_views.py",
+      "destination": "geofusion/streetclip_views.py",
+      "symbol": "NATIVE_SIZE",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "b27b3e58e5fa5a671675da11bb9ea25589b763cb294f888011c2bd7f4e967e60",
+      "published_definition_sha256": "b27b3e58e5fa5a671675da11bb9ea25589b763cb294f888011c2bd7f4e967e60"
+    },
+    {
+      "source": "geofusion/streetclip_views.py",
+      "destination": "geofusion/streetclip_views.py",
+      "symbol": "image_canvas",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "6e75757c4bde0d6dc843678c00c34eda10a272cca3cee6ac78e1732bddf98110",
+      "published_definition_sha256": "6e75757c4bde0d6dc843678c00c34eda10a272cca3cee6ac78e1732bddf98110"
+    },
+    {
+      "source": "geofusion/streetclip_views.py",
+      "destination": "geofusion/streetclip_views.py",
+      "symbol": "overlapping_tiles",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "5d4686f522b18e27d21f4899a79cdf7a6746af0c200b80de68fa8965491d9fbd",
+      "published_definition_sha256": "5d4686f522b18e27d21f4899a79cdf7a6746af0c200b80de68fa8965491d9fbd"
+    },
+    {
+      "source": "geofusion/streetclip_views.py",
+      "destination": "geofusion/streetclip_views.py",
+      "symbol": "clip_views",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "68c5a07e558cc3216422b0fab2937ae34c8198a056ccea5ce3093eef8f5cb482",
+      "published_definition_sha256": "68c5a07e558cc3216422b0fab2937ae34c8198a056ccea5ce3093eef8f5cb482"
+    },
+    {
+      "source": "geofusion/streetclip_views.py",
+      "destination": "geofusion/streetclip_views.py",
+      "symbol": "encode_e2_tiles",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "a2f96329f7354afcc40cb3ba40728f489245f34fcd3aeac9bcc39a4843e84105",
+      "published_definition_sha256": "a2f96329f7354afcc40cb3ba40728f489245f34fcd3aeac9bcc39a4843e84105"
+    },
+    {
+      "source": "geofusion/streetclip_adapt.py",
+      "destination": "geofusion/streetclip_adapt.py",
+      "symbol": "LoRALinear",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "f4b2d99bcc67ba1dcdb061a97a359e7cf04ec799ca48bf83d7843319887528c1",
+      "published_definition_sha256": "f4b2d99bcc67ba1dcdb061a97a359e7cf04ec799ca48bf83d7843319887528c1"
+    },
+    {
+      "source": "geofusion/streetclip_adapt.py",
+      "destination": "geofusion/streetclip_adapt.py",
+      "symbol": "attach_lora",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "aea3fd6df40162b633546388df53ae14dd937babb02673972f92bfdf5c926339",
+      "published_definition_sha256": "aea3fd6df40162b633546388df53ae14dd937babb02673972f92bfdf5c926339"
+    },
+    {
+      "source": "geofusion/streetclip_adapt.py",
+      "destination": "geofusion/streetclip_adapt.py",
+      "symbol": "adapted_state",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "e0694dbb661ac32c1fc5d1ce83a3fe351836898bc3cdbf46e95b31db5ab6866b",
+      "published_definition_sha256": "e0694dbb661ac32c1fc5d1ce83a3fe351836898bc3cdbf46e95b31db5ab6866b"
+    },
+    {
+      "source": "geofusion/streetclip_adapt.py",
+      "destination": "geofusion/streetclip_adapt.py",
+      "symbol": "restore_adapters",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "9850ddddef77134bde3ef6fc956d6c4993e9a84dd452949686437257e853d74a",
+      "published_definition_sha256": "9850ddddef77134bde3ef6fc956d6c4993e9a84dd452949686437257e853d74a"
+    },
+    {
+      "source": "geofusion/streetclip_adapt.py",
+      "destination": "geofusion/streetclip_adapt.py",
+      "symbol": "encode_train",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "094bffc4fac04dace5c026909ea8fb7a637f844ac9d3844a572282e3c879d658",
+      "published_definition_sha256": "094bffc4fac04dace5c026909ea8fb7a637f844ac9d3844a572282e3c879d658"
+    },
+    {
+      "source": "geofusion/foundation_train.py",
+      "destination": "geofusion/foundation_train.py",
+      "symbol": "CountryHead",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "cf42db7b0f1e0a5d7b759ea41e0db4e51ffda7bc529172da6e871f941379c832",
+      "published_definition_sha256": "cf42db7b0f1e0a5d7b759ea41e0db4e51ffda7bc529172da6e871f941379c832"
+    },
+    {
+      "source": "geofusion/foundation_train.py",
+      "destination": "geofusion/foundation_train.py",
+      "symbol": "classifier_loss",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "ba327b61e8058240b426fa29380bdf696cd18d9ba5631f18b593d039819b3813",
+      "published_definition_sha256": "ba327b61e8058240b426fa29380bdf696cd18d9ba5631f18b593d039819b3813"
+    },
+    {
+      "source": "geofusion/foundation_train.py",
+      "destination": "geofusion/foundation_train.py",
+      "symbol": "draw_train_indices",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "7b82ea112c56b27fceeee99e470fc27514c64aa501592e414e655089f3fdc1de",
+      "published_definition_sha256": "7b82ea112c56b27fceeee99e470fc27514c64aa501592e414e655089f3fdc1de"
+    },
+    {
+      "source": "geofusion/foundation_train.py",
+      "destination": "geofusion/foundation_train.py",
+      "symbol": "split_tensors",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "7e20f49af724c915f9b3d2302fd66b24caceac0f236b5a4ce763a21541c9ff5b",
+      "published_definition_sha256": "7e20f49af724c915f9b3d2302fd66b24caceac0f236b5a4ce763a21541c9ff5b"
+    },
+    {
+      "source": "geofusion/foundation_train.py",
+      "destination": "geofusion/foundation_train.py",
+      "symbol": "evaluate_head",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "c9ff51bc0dc4fa764de63777f20faf5d3800a8db6634633fe53164f539ae77ca",
+      "published_definition_sha256": "c9ff51bc0dc4fa764de63777f20faf5d3800a8db6634633fe53164f539ae77ca"
+    },
+    {
+      "source": "geofusion/foundation_train.py",
+      "destination": "geofusion/foundation_train.py",
+      "symbol": "train_head",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "2035b725e2cd70858c7f45d7183ce4f48e73ce6c581197f43abaeff60e062821",
+      "published_definition_sha256": "2035b725e2cd70858c7f45d7183ce4f48e73ce6c581197f43abaeff60e062821"
+    },
+    {
+      "source": "geofusion/foundation_train.py",
+      "destination": "geofusion/foundation_train.py",
+      "symbol": "test_head",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "6b1c384384a9714d5d2cf45110e264b813f65daa09e9242b9c04bfacdb8a6035",
+      "published_definition_sha256": "6b1c384384a9714d5d2cf45110e264b813f65daa09e9242b9c04bfacdb8a6035"
+    },
+    {
+      "source": "geofusion/osv_adapt.py",
+      "destination": "geofusion/global_train.py",
+      "symbol": "global_features",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "6c266addf6319e77335a63ae3f1ddeb37cfe87b196aeb3035b64d305df48d1a8",
+      "published_definition_sha256": "6c266addf6319e77335a63ae3f1ddeb37cfe87b196aeb3035b64d305df48d1a8"
+    },
+    {
+      "source": "geofusion/osv_adapt.py",
+      "destination": "geofusion/global_train.py",
+      "symbol": "train_global",
+      "kind": "selected_original_definition",
+      "definition_unchanged": false,
+      "original_definition_sha256": "7d6e3ded7f020200bc33a15b52bc93898cc713f6275e04b334da9f74e49761fa",
+      "published_definition_sha256": "5335902623328fffe8e710577f236eca509efdee304cb59b3699fb08b32ab739"
+    },
+    {
+      "source": "geofusion/streetclip_rerank.py",
+      "destination": "geofusion/streetclip_rerank.py",
+      "symbol": "WEIGHTS",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "f5ec18d2fa7e177ac49df5f9e178f813df0c34d89975a4b0be76069ac2312769",
+      "published_definition_sha256": "f5ec18d2fa7e177ac49df5f9e178f813df0c34d89975a4b0be76069ac2312769"
+    },
+    {
+      "source": "geofusion/streetclip_rerank.py",
+      "destination": "geofusion/streetclip_rerank.py",
+      "symbol": "local_scores",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "81ae00c61b5ced5f5641fe0e18aeb89dc4cee6f727b84f88352f41c2aa4e0a5a",
+      "published_definition_sha256": "81ae00c61b5ced5f5641fe0e18aeb89dc4cee6f727b84f88352f41c2aa4e0a5a"
+    },
+    {
+      "source": "geofusion/streetclip_rerank.py",
+      "destination": "geofusion/streetclip_rerank.py",
+      "symbol": "rerank",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "b75748cd414727f64c87a75f971c8f8c641b848c384d656ce2535193c2f8f4cb",
+      "published_definition_sha256": "b75748cd414727f64c87a75f971c8f8c641b848c384d656ce2535193c2f8f4cb"
+    },
+    {
+      "source": "geofusion/streetclip_rerank.py",
+      "destination": "geofusion/streetclip_rerank.py",
+      "symbol": "rank_report",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "5fc96d4a439d8f9070035ad1539c3f426a6703647e3ee577ba6238be5ae9328f",
+      "published_definition_sha256": "5fc96d4a439d8f9070035ad1539c3f426a6703647e3ee577ba6238be5ae9328f"
+    },
+    {
+      "source": "geofusion/streetclip_rerank.py",
+      "destination": "geofusion/streetclip_rerank.py",
+      "symbol": "select_weight",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "84cd1633a4974db6d6df584b9823d6d90ab19a9562186005ba4b101927ec503b",
+      "published_definition_sha256": "84cd1633a4974db6d6df584b9823d6d90ab19a9562186005ba4b101927ec503b"
+    },
+    {
+      "source": "geofusion/streetclip_rerank.py",
+      "destination": "geofusion/streetclip_rerank.py",
+      "symbol": "evaluate",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "9b3acf42e6750463ba17c8d9fd1bc69f36ca3a97d52cfdf54a2d82a2e980a4fa",
+      "published_definition_sha256": "9b3acf42e6750463ba17c8d9fd1bc69f36ca3a97d52cfdf54a2d82a2e980a4fa"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "GLOBAL_SIZE",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "1e8661c87e864cdc2448cb5d10b47b5a64c81c7f5b2986a3b39c53b1c7e90994",
+      "published_definition_sha256": "1e8661c87e864cdc2448cb5d10b47b5a64c81c7f5b2986a3b39c53b1c7e90994"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "CONFIG",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "28be952c2909c196aaead2ec66ee626c7d5bf7c2eeb1e15cbdd446af6fdee691",
+      "published_definition_sha256": "28be952c2909c196aaead2ec66ee626c7d5bf7c2eeb1e15cbdd446af6fdee691"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "cache_fingerprint",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "94dc59604889ad834bb7693962c381388643679652378aad3134feeb2016dbf5",
+      "published_definition_sha256": "94dc59604889ad834bb7693962c381388643679652378aad3134feeb2016dbf5"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "build_cache",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "bae28874cd45a8c245a0594ab373186b4bdd9b6791c7e82cdca083f43cff4727",
+      "published_definition_sha256": "bae28874cd45a8c245a0594ab373186b4bdd9b6791c7e82cdca083f43cff4727"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "split_cache",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "916ac0f9d09e8f66c8fa9ce81b2c2eb0beef352acdec7068b4298fd97eda929a",
+      "published_definition_sha256": "916ac0f9d09e8f66c8fa9ce81b2c2eb0beef352acdec7068b4298fd97eda929a"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "encoder_preflight",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "ad8f8edbd84d1ce76f645e4b7fbca8ec91a5f6f7b63233d4115794b7b6421a1d",
+      "published_definition_sha256": "ad8f8edbd84d1ce76f645e4b7fbca8ec91a5f6f7b63233d4115794b7b6421a1d"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "verify_replay",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "6440d967b98bfb893d354718d68a617b19ef7d939cc206b40200cf948592f1b2",
+      "published_definition_sha256": "6440d967b98bfb893d354718d68a617b19ef7d939cc206b40200cf948592f1b2"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "fit_reranker",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "7dfd0c536ee21ab6ae13b8d096f25592718b665f1913b7692604fc3fe4e4b979",
+      "published_definition_sha256": "7dfd0c536ee21ab6ae13b8d096f25592718b665f1913b7692604fc3fe4e4b979"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "paired_changes",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "9b6717c65e230f8d7c82111e2cf753cc8d979fcfb1680013e49454d269b7f8a1",
+      "published_definition_sha256": "9b6717c65e230f8d7c82111e2cf753cc8d979fcfb1680013e49454d269b7f8a1"
+    },
+    {
+      "source": "geofusion/streetclip_lora_rerank.py",
+      "destination": "geofusion/streetclip_lora_rerank.py",
+      "symbol": "five_deltas",
+      "kind": "selected_original_definition",
+      "definition_unchanged": true,
+      "original_definition_sha256": "238dc7f39fcdca05958d52114d2a2603d8e7841b474c3b84aa6dbf2f73ce2835",
+      "published_definition_sha256": "238dc7f39fcdca05958d52114d2a2603d8e7841b474c3b84aa6dbf2f73ce2835"
+    },
+    {
+      "source": "geofusion/geobench_train.py",
+      "destination": "geofusion/train.py",
+      "kind": "adapted_interface",
+      "original_source_sha256": "214cc876340d4df5586f8b309420707eac0b21ab23871babf7fce5aad270fcaf",
+      "published_file_sha256": "a3c4c6a8f564dc5d65b6136bd2d2aec498dcf2f335ffec685488b6f27fb8175e"
+    },
+    {
+      "source": "geofusion/geobench_predict.py",
+      "destination": "geofusion/predict.py",
+      "kind": "byte_identical",
+      "original_source_sha256": "03e7b30d5b9a67b24c4355439700292a57f8c8860ab04a987d77d5661c5af17f",
+      "published_file_sha256": "03e7b30d5b9a67b24c4355439700292a57f8c8860ab04a987d77d5661c5af17f"
+    },
+    {
+      "source": "scripts/audit_near_duplicates.py",
+      "destination": "scripts/audit_near_duplicates.py",
+      "kind": "byte_identical",
+      "original_source_sha256": "634106ab7f890ec09da90f5c402b802629f1abcf987494f31e74dab6d954fce0",
+      "published_file_sha256": "634106ab7f890ec09da90f5c402b802629f1abcf987494f31e74dab6d954fce0"
+    },
+    {
+      "source": "scripts/prepare_visual_groups.py",
+      "destination": "scripts/prepare_visual_groups.py",
+      "kind": "byte_identical",
+      "original_source_sha256": "93c5e09c9299e41d916ce9ca2e96912d65efc20426b80a55aaffe8d762965dd1",
+      "published_file_sha256": "93c5e09c9299e41d916ce9ca2e96912d65efc20426b80a55aaffe8d762965dd1"
+    },
+    {
+      "source": "tests/test_streetclip_lora_rerank.py",
+      "destination": "tests/test_streetclip_lora_rerank.py",
+      "kind": "adapted_interface",
+      "original_source_sha256": "51d45f4909b3160f34c2ee78e32f80ea53ad618082452140be7f885b0c4c8999",
+      "published_file_sha256": "fa4c0828a1a53dc229cb2b049f945077b911e7eaf7537c89b2b3488e5c781272"
+    },
+    {
+      "source": "artifacts/streetclip_visual_split_20261110/manifest.csv",
+      "destination": "metadata/split/manifest.csv",
+      "kind": "byte_identical",
+      "original_source_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "published_file_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68"
+    },
+    {
+      "source": "artifacts/streetclip_visual_split_20261110/labels.json",
+      "destination": "metadata/split/labels.json",
+      "kind": "byte_identical",
+      "original_source_sha256": "5f7e8f5810e9ac8c43c1c22b2e4febe2e7a6174629b9031d3e943fce511832aa",
+      "published_file_sha256": "5f7e8f5810e9ac8c43c1c22b2e4febe2e7a6174629b9031d3e943fce511832aa"
+    },
+    {
+      "source": "artifacts/streetclip_visual_split_20261110/class_support.csv",
+      "destination": "metadata/split/class_support.csv",
+      "kind": "byte_identical",
+      "original_source_sha256": "13cd2906356a796178c45c2188a994195c8578d4c9fc0162df9d947b9edce946",
+      "published_file_sha256": "13cd2906356a796178c45c2188a994195c8578d4c9fc0162df9d947b9edce946"
+    },
+    {
+      "source": "artifacts/streetclip_visual_split_20261110/summary.json",
+      "destination": "metadata/split/summary.json",
+      "kind": "byte_identical",
+      "original_source_sha256": "527deebf4c77c3b29513e774d72000e347225b0b443342aa3f7889bbf5b6133d",
+      "published_file_sha256": "527deebf4c77c3b29513e774d72000e347225b0b443342aa3f7889bbf5b6133d"
+    }
+  ],
+  "file_sha256": {
+    ".gitattributes": "e613a5bc166990522853f7a38b7779c9b105b7ec95320b2e97acb4deb5cf4433",
+    ".gitignore": "87d71549756a60d41c4a2656e4998e71491656169040583e7d778f19004f7fb5",
+    "pyproject.toml": "7b94eda745acaa6d07f67f03ec3ff82d2d487eb7c253ceaa3f2c1f736a57063a",
+    "README.md": "7a5d87f4a3baa6941fac436adef0eb1e2155d0b660518db8ab743e96edf99cb3",
+    "requirements.txt": "8d9caf007f7c30c24e47152b502dd4adc96191090ced6774a73f345f871caee5",
+    "docs/HPC.md": "ce0458f27e7e64267f1334060b021a269f0131d0a577c18b0f301c460f5446e2",
+    "docs/METHOD.md": "b1bf48237ffb7384b4b48d4c49698c71582c01769c5f75f93e947a44cd20182c",
+    "geobaseline/data.py": "b22e9b00aebf56550610a661d7f87b5302da944b8ea33e6993322b03928a64c4",
+    "geobaseline/evaluation.py": "6e2ac0d5dfaa91f26d5b78c0d76b04091e9534c08e567c17aeb70f984fce2b52",
+    "geobaseline/io.py": "a5da3a2a3ce13fd5e0b98430e4d23c5349eb76b2c00d5903876a7556579696ba",
+    "geobaseline/metrics.py": "a0b686b5050439dafd68590ffd86f5025106e42bedb8e06c7394635dcea1c4cf",
+    "geobaseline/prepare.py": "6b8fd3b1673e723fa920adbf086030819ab12a5d868c520b3f30cb047c4feb84",
+    "geobaseline/preprocessing.py": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b",
+    "geobaseline/runtime.py": "c0fedef61de40759c84c614ff5c014674e5816d8d42c67a08fcdb9cfb274a8e1",
+    "geobaseline/train.py": "a38c0d35824b81512072462e10a8cb611acb0c8e8cc35e5b046dabd3b5d4af49",
+    "geobaseline/__init__.py": "676a14dc7726faca9e6da41131ea02be9947b23523a0902ee26fe973a5128ae2",
+    "geofusion/cache.py": "01f3062de3f244fa2f4e8dc838a7e28b1cbbe25639c1d50c868f6d22436b148e",
+    "geofusion/evaluate.py": "bbba9f0d8746c7c2a17bc292d18b4180d2af7ad20bc060f31d732de01816a07c",
+    "geofusion/foundation_backbones.py": "33ab778abff4c63d2d78d1a8ff04207bc94a9722e2e927643cc36bdb928c8026",
+    "geofusion/foundation_cache.py": "43f181c3de1378e5ccb181a60b7b4c7cebda4f4c2243f616f464c10377bb017b",
+    "geofusion/foundation_train.py": "5a9741e71721d481428b4dc5a8a224e64ec947c939784bb0c7254ef053e88d36",
+    "geofusion/global_train.py": "e5fb2edbaef18b83c4342f57a87657d79cfb1a0098e8975bf9b6b12acf2d8f79",
+    "geofusion/predict.py": "03e7b30d5b9a67b24c4355439700292a57f8c8860ab04a987d77d5661c5af17f",
+    "geofusion/prepare_features.py": "121cc850ecb72b2f479ebf2ed67ce30dfce941fe21545fd19cad0803fafb1b11",
+    "geofusion/rectangular.py": "1e89de28e5180d2ee248c07aae3c907f9643f632492ebba40bdce31966c5618c",
+    "geofusion/residual_cache.py": "dbec97892f919020b3d1c52741781f163eba497cd790cae169cde7c85230d4bf",
+    "geofusion/streetclip_adapt.py": "92a2743a079ea92494932f2eb4c2d898e78bf088e2f6890c6f24749252943afb",
+    "geofusion/streetclip_lora_rerank.py": "5de1fef862ff9cce9eae301675e3e7df314471b8c532427ea8cb52a443715961",
+    "geofusion/streetclip_rerank.py": "a750206d06fd4697016aebf2f69215d3044856ccebfcd50a1b3ada1eab2a3571",
+    "geofusion/streetclip_views.py": "771e0941b7b8046a4e3b023471f1196bdba9111e27aa20da0fb68b5a2cfb3075",
+    "geofusion/train.py": "a3c4c6a8f564dc5d65b6136bd2d2aec498dcf2f335ffec685488b6f27fb8175e",
+    "geofusion/__init__.py": "e9139a7055b1adb518c37c3a554d8ca418ee7945a6c4444cc2a9c3e5715178b4",
+    "hpc/train_mig35.sbatch": "b0d45489aea3644d14fa5f95d59d23814fc63956d29af7fcdbaaac8889e263b3",
+    "results/reference_metrics.json": "945f861cdd0aaea018e1897df8103069f4bce69bf62b110392b19b2f1edc99b4",
+    "scripts/audit_near_duplicates.py": "634106ab7f890ec09da90f5c402b802629f1abcf987494f31e74dab6d954fce0",
+    "scripts/prepare_visual_groups.py": "93c5e09c9299e41d916ce9ca2e96912d65efc20426b80a55aaffe8d762965dd1",
+    "scripts/summarize_results.py": "147444c0a8769c052b53954afcc08bf04371b06869e65df216fc991cf650484c",
+    "tests/test_core.py": "664e528f05d4635b61cb0776d6d17599dc7c8765e11c1927c1d3c9307c0320b1",
+    "tests/test_encoder_api.py": "6e9140e566f6d34f0d577a6462fb4ca5b38c7d7c7ea7dc965c83603d0146d7f5",
+    "tests/test_result_summary.py": "556f4043a288bf49aa594dd9eceaabcb8ed5e7d7cb5e1ee7a75efb1ea7071534",
+    "tests/test_streetclip_lora_rerank.py": "fa4c0828a1a53dc229cb2b049f945077b911e7eaf7537c89b2b3488e5c781272",
+    "metadata/split/class_support.csv": "13cd2906356a796178c45c2188a994195c8578d4c9fc0162df9d947b9edce946",
+    "metadata/split/labels.json": "5f7e8f5810e9ac8c43c1c22b2e4febe2e7a6174629b9031d3e943fce511832aa",
+    "metadata/split/manifest.csv": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "metadata/split/summary.json": "527deebf4c77c3b29513e774d72000e347225b0b443342aa3f7889bbf5b6133d"
+  }
+}
