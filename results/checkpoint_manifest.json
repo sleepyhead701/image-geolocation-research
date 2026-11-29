@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "release_tag": "streetclip-lora672-rerank-v1",
+  "method": "StreetCLIP LoRA 672 x 294 + cosine LA tau=0.5 + candidate-specific Top-5 rerank",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "output_labels": 124,
+  "native_weights": {
+    "spec": {
+      "repo": "geolocal/StreetCLIP",
+      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+      "weights": "pytorch_model.bin",
+      "pooling": "image_embeds",
+      "canvas_size": 336
+    },
+    "sha256": {
+      "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+      "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+      "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+    }
+  },
+  "selection": "Epoch and rerank lambda selected by validation Macro-F1",
+  "reference_statistics": {
+    "top1_accuracy": {
+      "mean": 0.8708244491826581,
+      "std": 0.0006297728713022746
+    },
+    "top5_accuracy": {
+      "mean": 0.9787668798862829,
+      "std": 0.0004071229295447328
+    },
+    "macro_f1_supported": {
+      "mean": 0.643275799622609,
+      "std": 0.003884116669020988
+    },
+    "macro_f1_1-19": {
+      "mean": 0.4121031746031746,
+      "std": 0.01601744804815387
+    },
+    "macro_f1_20-99": {
+      "mean": 0.6132664286384134,
+      "std": 0.010544557839818803
+    }
+  },
+  "statistics_definition": "Mean and sample standard deviation of three independent seeds; not an ensemble",
+  "validation": "Each exact HPC bundle matches its completed-run SHA256; CPU weights_only load, strict classifier loading, and adapter names/shapes/finiteness verified",
+  "checkpoints": [
+    {
+      "seed": 406,
+      "filename": "streetclip_lora672_seed_406.pt",
+      "sha256": "13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700",
+      "bytes": 1031381,
+      "lambda": 0.75,
+      "metrics": {
+        "seed": 406,
+        "top1_accuracy": 0.8715351812366737,
+        "top5_accuracy": 0.978411513859275,
+        "macro_f1_supported": 0.6418336125276314,
+        "macro_f1_1-19": 0.41765873015873006,
+        "macro_f1_20-99": 0.601091576216938
+      }
+    },
+    {
+      "seed": 407,
+      "filename": "streetclip_lora672_seed_407.pt",
+      "sha256": "ec7ea65a00cec7528db1d2df9236a493f52ab109fd1ca7f1be788987cd804e15",
+      "bytes": 1031381,
+      "lambda": 0.5,
+      "metrics": {
+        "seed": 407,
+        "top1_accuracy": 0.8706023454157783,
+        "top5_accuracy": 0.9786780383795309,
+        "macro_f1_supported": 0.6476747233165124,
+        "macro_f1_1-19": 0.4246031746031746,
+        "macro_f1_20-99": 0.6192218456685841
+      }
+    },
+    {
+      "seed": 408,
+      "filename": "streetclip_lora672_seed_408.pt",
+      "sha256": "c519a711aee85a776a0da0dfdeb16ced8c6eedbc0e9b779bdf43d9367ed96487",
+      "bytes": 1031381,
+      "lambda": 0.5,
+      "metrics": {
+        "seed": 408,
+        "top1_accuracy": 0.8703358208955224,
+        "top5_accuracy": 0.9792110874200426,
+        "macro_f1_supported": 0.640319063023683,
+        "macro_f1_1-19": 0.39404761904761904,
+        "macro_f1_20-99": 0.6194858640297183
+      }
+    }
+  ]
+}

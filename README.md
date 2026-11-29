@@ -81,6 +81,49 @@ Trên Windows, kích hoạt bằng `.venv\Scripts\Activate.ps1`.
 Các lệnh nhiều dòng bên dưới dùng Bash (Ubuntu / WSL / HPC).
 Các API Hugging Face được pin trong [pyproject.toml](pyproject.toml).
 
+## Chạy ngay với checkpoint đã train
+
+Không cần train lại hoặc tải dataset để dự đoán ảnh mới. Ba checkpoint được đính kèm tại
+**[GitHub Release: StreetCLIP LoRA 672 + rerank](https://github.com/sleepyhead701/cs406-geoguessr/releases/tag/streetclip-lora672-rerank-v1)**.
+Repo và Release đều private: đăng nhập GitHub bằng tài khoản đã được cấp quyền truy cập repo.
+
+Clone repo bằng tài khoản GitHub có quyền truy cập:
+
+```bash
+git clone https://github.com/sleepyhead701/cs406-geoguessr.git
+cd cs406-geoguessr
+```
+
+Tạo/kích hoạt môi trường theo phần cài đặt và chạy `python -m pip install -e ".[test]"`.
+Mở Release, tải ba file `streetclip_lora672_seed_406.pt`, `streetclip_lora672_seed_407.pt`,
+`streetclip_lora672_seed_408.pt`, cùng `checkpoint_manifest.json` và `SHA256SUMS` vào thư mục `checkpoints/`.
+Sau đó kiểm tra file và dự đoán:
+
+```bash
+python scripts/verify_checkpoints.py --directory checkpoints
+python -m geofusion.predict --checkpoint checkpoints/streetclip_lora672_seed_406.pt --models-root models --image /path/to/image.jpg
+```
+
+Thay `/path/to/image.jpg` bằng đường dẫn ảnh của bạn. Nếu dùng Windows, ví dụ `--image "D:\Pictures\street.jpg"`.
+CUDA được dùng khi có; thêm `--device cpu` để chạy trên CPU, chậm hơn GPU.
+Lần đầu cần Internet để tải backbone StreetCLIP chính thức vào `models/`; các lần sau dùng cache.
+Bundle Release chứa LoRA, hai classifier, 124 nhãn và λ đã chọn bằng validation; không chứa backbone hoặc ảnh dataset.
+Output là Top‑5 quốc gia và điểm xếp hạng, không phải xác suất đã hiệu chỉnh.
+
+Nếu đã cài GitHub CLI, có thể tải đủ năm file bằng lệnh sau (Bash hoặc PowerShell):
+
+```bash
+gh auth login
+gh release download streetclip-lora672-rerank-v1 --repo sleepyhead701/cs406-geoguessr --dir checkpoints --pattern "streetclip_lora672_seed_*.pt" --pattern "checkpoint_manifest.json" --pattern "SHA256SUMS"
+```
+
+Muốn chỉ tải một seed, tải checkpoint seed đó cùng hai file kiểm tra rồi dùng
+`python scripts/verify_checkpoints.py --directory checkpoints --seed 406`.
+Ví dụ chọn seed 406 để chạy, hoặc thay bằng 407/408. Mỗi file là một mô hình chạy độc lập;
+bảng kết quả ở đầu README là trung bình ba seed, không phải ensemble.
+Checksum, kích thước file và kết quả từng seed được ghi trong `checkpoint_manifest.json` của Release,
+đồng thời lưu tại [results/checkpoint_manifest.json](results/checkpoint_manifest.json).
+
 ## Huấn luyện từ StreetCLIP pretrained gốc
 
 Ví dụ đặt `ROOT` là thư mục chứa code và dữ liệu của riêng bạn. Chạy trong repo đã clone:
