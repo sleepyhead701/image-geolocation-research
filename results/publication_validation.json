@@ -1,5 +1,5 @@
 {
-  "validated_at": "2026-11-29T19:35:08.619813+07:00",
+  "validated_at": "2026-11-29T23:25:14.361413+07:00",
   "scope": "Source publication validation; no new full-dataset GPU training performed",
   "python": "3.12.5",
   "packages": {
@@ -16,15 +16,27 @@
   },
   "checks": {
     "pytest": {
-      "passed": 12,
+      "passed": 14,
       "failed": 0,
       "device": "CPU",
-      "includes": "Actual pinned transformers CLIP rectangular forward/backward, LoRA, optimizer resume, feature-cache resume, metrics and fixed split"
+      "includes": "Actual pinned transformers CLIP rectangular forward/backward, LoRA, optimizer resume, feature-cache resume, metrics and fixed split; Release manifest and same-length checkpoint corruption checks"
     },
     "pyflakes": "passed",
     "bash_syntax": "passed",
-    "split_metadata": "byte-preserved and staged Git blob SHA256 verified"
+    "split_metadata": "byte-preserved and staged Git blob SHA256 verified",
+    "release_checkpoints": {
+      "seeds": [
+        406,
+        407,
+        408
+      ],
+      "hpc_complete_sha256_matches": true,
+      "cpu_weights_only_load": "passed",
+      "strict_classifier_load": "passed",
+      "adapter_names_shapes_finiteness": "passed",
+      "sha256_verification_cli": "passed"
+    }
   },
   "historical_gpu_results": "results/reference_metrics.json",
-  "large_artifacts": "Dataset images, model checkpoints and model cache are excluded from Git"
+  "large_artifacts": "Images and backbone are excluded. Three trained LoRA bundles are distributed as GitHub Release assets, outside Git history."
 }
