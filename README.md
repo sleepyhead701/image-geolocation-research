@@ -1,4 +1,6 @@
-# StreetCLIP LoRA 672 + rerank quốc gia
+# Image Geolocation Research
+
+Nghiên cứu nhận diện quốc gia và vùng lãnh thổ từ ảnh đường phố, sử dụng biểu diễn pretrained, xử lý dữ liệu lệch lớp và kết hợp thông tin toàn cảnh–cục bộ.
 
 Mã nguồn của cấu hình **StreetCLIP + LoRA 672 × 294 + cosine classifier + logit adjustment τ = 0,5 + rerank Top‑5 theo ứng viên**.
 Đầu vào là ảnh đường phố; đầu ra là danh sách quốc gia trong **124 nhãn**.
@@ -84,14 +86,14 @@ Các API Hugging Face được pin trong [pyproject.toml](pyproject.toml).
 ## Chạy ngay với checkpoint đã train
 
 Không cần train lại hoặc tải dataset để dự đoán ảnh mới. Ba checkpoint được đính kèm tại
-**[GitHub Release: StreetCLIP LoRA 672 + rerank](https://github.com/sleepyhead701/cs406-geoguessr/releases/tag/streetclip-lora672-rerank-v1)**.
+**[GitHub Release: StreetCLIP LoRA 672 + rerank](https://github.com/sleepyhead701/image-geolocation-research/releases/tag/streetclip-lora672-rerank-v1)**.
 Repo và Release đều private: đăng nhập GitHub bằng tài khoản đã được cấp quyền truy cập repo.
 
 Clone repo bằng tài khoản GitHub có quyền truy cập:
 
 ```bash
-git clone https://github.com/sleepyhead701/cs406-geoguessr.git
-cd cs406-geoguessr
+git clone https://github.com/sleepyhead701/image-geolocation-research.git
+cd image-geolocation-research
 ```
 
 Tạo/kích hoạt môi trường theo phần cài đặt và chạy `python -m pip install -e ".[test]"`.
@@ -114,7 +116,7 @@ Nếu đã cài GitHub CLI, có thể tải đủ năm file bằng lệnh sau (B
 
 ```bash
 gh auth login
-gh release download streetclip-lora672-rerank-v1 --repo sleepyhead701/cs406-geoguessr --dir checkpoints --pattern "streetclip_lora672_seed_*.pt" --pattern "checkpoint_manifest.json" --pattern "SHA256SUMS"
+gh release download streetclip-lora672-rerank-v1 --repo sleepyhead701/image-geolocation-research --dir checkpoints --pattern "streetclip_lora672_seed_*.pt" --pattern "checkpoint_manifest.json" --pattern "SHA256SUMS"
 ```
 
 Muốn chỉ tải một seed, tải checkpoint seed đó cùng hai file kiểm tra rồi dùng

@@ -6,7 +6,7 @@ Code không chứa thông tin đăng nhập server.
 
 ```bash
 export GEO_ROOT=/path/to/your/authorized-directory
-export GEO_CODE_DIR="$GEO_ROOT/projects/cs406-geoguessr"
+export GEO_CODE_DIR="$GEO_ROOT/projects/image-geolocation-research"
 export GEO_PYTHON="$GEO_CODE_DIR/.venv/bin/python"
 export GEO_SEED=406
 mkdir -p "$GEO_ROOT/logs" "$GEO_ROOT/data"
