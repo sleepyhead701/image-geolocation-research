@@ -1,75 +1,49 @@
-# Image Geolocation Research
+# Street-Level Image Geolocation with StreetCLIP and LoRA
 
-Nghiên cứu nhận diện quốc gia và vùng lãnh thổ từ ảnh đường phố, sử dụng biểu diễn pretrained, xử lý dữ liệu lệch lớp và kết hợp thông tin toàn cảnh–cục bộ.
+**65.73% Macro-F1 · 87.82% Top-1 · 98.20% Top-5** on 7,504 GeoGuessr test images, averaged over three independent training runs.
 
-Mã nguồn của cấu hình **StreetCLIP + LoRA 672 × 294 + cosine classifier + logit adjustment τ = 0,5 + rerank Top‑5 theo ứng viên**.
-Đầu vào là ảnh đường phố; đầu ra là danh sách quốc gia trong **124 nhãn**.
+Mô hình dự đoán quốc gia hoặc vùng lãnh thổ từ một ảnh đường phố. StreetCLIP kết hợp LoRA học cách phân biệt **124 nhãn** trên dữ liệu lệch lớp. Mô hình dùng toàn ảnh để chọn 10 ứng viên, kết hợp thêm thông tin từ bốn vùng ảnh chồng lấn và các patch trên toàn ảnh, rồi trả về năm nhãn có điểm cao nhất.
 
-## Kết quả tham chiếu
+[Phương pháp](docs/METHOD.md) · [Cấu hình](configs/full_train.json) · [Huấn luyện](geofusion/full_train.py) · [Xếp hạng](geofusion/top10.py) · [Kết quả](results/reference_metrics.json)
 
-Trung bình **3 seed 406 / 407 / 408**, trên cùng **7.504 ảnh test đã che giao diện**:
+## Kết quả trên GeoGuessr
 
-| Chỉ số | Kết quả |
-|---|---:|
-| Top‑1 | **87,08%** |
-| Top‑5 | **97,88%** |
-| Macro‑F1 | **64,33%** |
-| Macro‑F1 nhóm 1–19 ảnh | **41,21%** |
-| Macro‑F1 nhóm 20–99 ảnh | **61,33%** |
+| Chỉ số (%) | Seed 406 | Seed 407 | Seed 408 | Trung bình ± độ lệch chuẩn mẫu |
+|---|---:|---:|---:|---:|
+| **Macro-F1** | 65,39 | 65,90 | 65,90 | **65,73 ± 0,29** |
+| Top-1 accuracy | 87,77 | 87,98 | 87,73 | 87,82 ± 0,14 |
+| Top-3 accuracy | 96,39 | 96,46 | 96,36 | 96,40 ± 0,05 |
+| Top-5 accuracy | 98,27 | 98,21 | 98,11 | 98,20 ± 0,08 |
+| Weighted-F1 | 87,82 | 87,88 | 87,74 | 87,81 ± 0,07 |
 
-Chi tiết từng seed, độ lệch chuẩn mẫu và hash split: [reference_metrics.json](results/reference_metrics.json).
-Đây là kết quả GPU đã chạy và được kiểm chứng, được lưu làm mốc tham chiếu; không phải số đo mới từ các kiểm thử CPU khi đóng gói repo.
-Ba seed là ba lần huấn luyện riêng; bảng lấy trung bình chỉ số, không ghép thành một ensemble.
+Ba seed được huấn luyện và đánh giá riêng trên cùng split. Bảng lấy trung bình chỉ số từ các giá trị chưa làm tròn. Macro-F1 tính trên **111 nhãn có ảnh test**. Top-5 đo tỷ lệ nhãn đúng trong **năm kết quả cuối** sau khi xếp hạng lại.
+
+### Kiểm tra kết quả trong một lệnh
+
+Chạy từ thư mục gốc của repo với Python 3.11 trở lên. Bước này chỉ cần thư viện chuẩn của Python.
+
+```bash
+python scripts/verify_results.py
+```
+
+Script kiểm tra mã SHA-256 của manifest và [bảng số đếm theo lớp](results/class_counts.csv), sau đó tính lại năm chỉ số chính và Macro-F1 của hai nhóm ít ảnh. Nhóm 1–19 ảnh nguồn đạt 42,60% trên 24 nhãn có tổng cộng 36 ảnh test. Nhóm 20–99 đạt 63,09% trên 31 nhãn với 269 ảnh test.
+
+Các số liệu đến từ thí nghiệm GPU đã thực hiện. Khi đóng gói mã nguồn, bước xếp hạng đã được kiểm tra lại trên điểm số lưu sẵn. Cả năm nhãn trả về đều khớp ở 22.512 lượt dự đoán. Việc kiểm tra số đếm và chạy lại bước xếp hạng không bao gồm huấn luyện lại trên GPU.
 
 ## Phương pháp
 
-1. Che các vùng giao diện GeoGuessr trên ảnh gốc; resize giữ tỷ lệ và letterbox thành **672 × 294** (rộng × cao).
-2. Encoder StreetCLIP chính thức, cố định revision. Train warm-up cosine head trên embedding frozen trong **100 epoch**.
-3. Gắn **LoRA rank 8, alpha 16** vào `q_proj` / `v_proj` của **2 block vision cuối**. Fine-tune LoRA và global head tối đa **6 epoch**.
-4. Dùng chính encoder đã thích nghi đó để lấy global embedding và **4 crop E2**, mỗi crop rộng/cao 65% ảnh gốc, chồng lấn 30% kích thước ảnh gốc theo mỗi trục; crop được letterbox về **336 × 336**.
-5. Train cosine head cục bộ tối đa **60 epoch**. Gộp điểm crop theo ứng viên bằng **log-mean-exp** và rerank đúng **5 quốc gia do global head chọn**.
+1. **Tiền xử lý.** Che giao diện GeoGuessr, giữ tỷ lệ ảnh và đệm viền thành 672 × 294 pixel. Tạo bốn crop chồng lấn, mỗi crop được đưa về 336 × 336 pixel.
+2. **Huấn luyện.** Khởi tạo cosine classifier trên đặc trưng cố định. Fine-tune LoRA trên các phép chiếu Q/V của hai block cuối, gộp LoRA vào encoder, đóng băng encoder rồi học lại classifier. Dùng EMA khi fine-tune và học lại classifier. Logit adjustment dựa trên tần suất lớp trong tập train.
+3. **Kết hợp đặc trưng.** Điểm toàn ảnh `G` chọn 10 ứng viên. Nhánh crop gộp điểm riêng cho từng quốc gia bằng log-mean-exp để tạo `L`. Nhánh [uniform dense](geofusion/uniform_dense.py) lấy trung bình đặc trưng các patch hợp lệ, bỏ vùng đệm và giao diện, để tính `D`.
+4. **Xếp hạng.** Tính `S = G + λL + βD` cho 10 ứng viên và giữ năm nhãn đứng đầu. Các hệ số được chọn theo từng seed trên validation. [Bảng so sánh số ứng viên](results/validation_selection.json) ghi lại lý do chọn Top-10.
 
-Loss classifier là cross-entropy với logit adjustment theo tần suất **train**, τ = 0,5.
-Khi suy luận, dùng logit thô. Epoch và hệ số rerank λ được chọn bằng Macro‑F1 validation.
-Rerank giữ nguyên tập ứng viên Top‑5 nên Top‑5 accuracy của global head và bản rerank bằng nhau.
+## Dữ liệu và cài đặt
 
-Thông số đầy đủ: [docs/METHOD.md](docs/METHOD.md).
+[Metadata của split](metadata/split) gồm **49.996 ảnh duy nhất** sau khi loại một ảnh trùng byte. Tập train có 34.997 ảnh, validation có 7.495 ảnh và test có 7.504 ảnh. Các ảnh tương đồng về thị giác được xếp nhóm trước khi chia. Tính độc lập theo vị trí GPS hoặc panorama chưa được xác minh.
 
-## Dữ liệu và split
+Repo không chứa ảnh gốc. Để huấn luyện hoặc đánh giá từ ảnh, đặt dữ liệu dưới `data/compressed_dataset/` theo cột `relative_path` của [manifest](metadata/split/manifest.csv). Khi đọc dữ liệu, mã nguồn đối chiếu ảnh với SHA-256 đã lưu.
 
-Repo chứa **metadata chia dữ liệu**, tại [metadata/split](metadata/split), và kiểm tra SHA256 từng ảnh:
-
-| Phần | Số ảnh |
-|---|---:|
-| Train | 34.997 |
-| Validation | 7.495 |
-| Test | 7.504 |
-| Tổng duy nhất | **49.996** |
-
-Dataset ban đầu có 49.997 ảnh; một ảnh trùng byte đã được loại.
-Đơn vị chia là nhóm tương đồng thị giác; tính độc lập theo GPS/panorama chưa được xác minh.
-124 nhãn đều có train; 111 nhãn có test. 13 nhãn chỉ có một ảnh được giữ ở train.
-Macro‑F1 lấy trung bình F1 trên **111 nhãn có test**, mỗi nhãn trọng số ngang nhau.
-Nhóm 1–19 / 20–99 được xác định bằng tổng số ảnh duy nhất của lớp trong dataset.
-F1 của mỗi lớp được tính từ toàn bộ confusion matrix, rồi mới lấy trung bình theo nhóm.
-
-Ảnh và checkpoint được lưu ngoài Git. Đặt ảnh theo đúng tên/đường dẫn tương đối trong manifest, ví dụ:
-
-```text
-<work-root>/
-  data/compressed_dataset/<country>/<image>
-  models/
-  cache/
-  runs/
-  project/                   # Repo này
-    metadata/split/
-    geofusion/
-```
-
-## Cài môi trường
-
-Python **3.11+**. Huấn luyện cần PyTorch có CUDA; cấu hình tham chiếu dùng một GPU MIG 35GB.
-Cài cặp PyTorch/torchvision phù hợp theo [hướng dẫn PyTorch](https://pytorch.org/get-started/locally/), sau đó:
+Dùng Python 3.11+ và bản PyTorch phù hợp với CUDA để huấn luyện. Các lệnh sau chạy từ thư mục gốc của bản clone.
 
 ```bash
 python -m venv .venv
@@ -79,141 +53,41 @@ python -m geofusion.prepare_features --validate-only
 python -m pytest -q
 ```
 
-Trên Windows, kích hoạt bằng `.venv\Scripts\Activate.ps1`.
-Các lệnh nhiều dòng bên dưới dùng Bash (Ubuntu / WSL / HPC).
-Các API Hugging Face được pin trong [pyproject.toml](pyproject.toml).
+Trên PowerShell, kích hoạt môi trường bằng `.venv\Scripts\Activate.ps1`. Lệnh `--validate-only` kiểm tra metadata. Các kiểm thử chạy được trên CPU với mô hình nhỏ và dữ liệu thử nghiệm.
 
-## Chạy ngay với checkpoint đã train
+## Huấn luyện và đánh giá
 
-Không cần train lại hoặc tải dataset để dự đoán ảnh mới. Ba checkpoint được đính kèm tại
-**[GitHub Release: StreetCLIP LoRA 672 + rerank](https://github.com/sleepyhead701/image-geolocation-research/releases/tag/streetclip-lora672-rerank-v1)**.
-Repo và Release đều private: đăng nhập GitHub bằng tài khoản đã được cấp quyền truy cập repo.
-
-Clone repo bằng tài khoản GitHub có quyền truy cập:
+Tải StreetCLIP theo revision đã cố định và tạo cache dùng chung một lần. Sau đó chạy lần lượt ba seed trong Bash hoặc xem [hướng dẫn Slurm](docs/HPC.md).
 
 ```bash
-git clone https://github.com/sleepyhead701/image-geolocation-research.git
-cd image-geolocation-research
-```
-
-Tạo/kích hoạt môi trường theo phần cài đặt và chạy `python -m pip install -e ".[test]"`.
-Mở Release, tải ba file `streetclip_lora672_seed_406.pt`, `streetclip_lora672_seed_407.pt`,
-`streetclip_lora672_seed_408.pt`, cùng `checkpoint_manifest.json` và `SHA256SUMS` vào thư mục `checkpoints/`.
-Sau đó kiểm tra file và dự đoán:
-
-```bash
-python scripts/verify_checkpoints.py --directory checkpoints
-python -m geofusion.predict --checkpoint checkpoints/streetclip_lora672_seed_406.pt --models-root models --image /path/to/image.jpg
-```
-
-Thay `/path/to/image.jpg` bằng đường dẫn ảnh của bạn. Nếu dùng Windows, ví dụ `--image "D:\Pictures\street.jpg"`.
-CUDA được dùng khi có; thêm `--device cpu` để chạy trên CPU, chậm hơn GPU.
-Lần đầu cần Internet để tải backbone StreetCLIP chính thức vào `models/`; các lần sau dùng cache.
-Bundle Release chứa LoRA, hai classifier, 124 nhãn và λ đã chọn bằng validation; không chứa backbone hoặc ảnh dataset.
-Output là Top‑5 quốc gia và điểm xếp hạng, không phải xác suất đã hiệu chỉnh.
-
-Nếu đã cài GitHub CLI, có thể tải đủ năm file bằng lệnh sau (Bash hoặc PowerShell):
-
-```bash
-gh auth login
-gh release download streetclip-lora672-rerank-v1 --repo sleepyhead701/image-geolocation-research --dir checkpoints --pattern "streetclip_lora672_seed_*.pt" --pattern "checkpoint_manifest.json" --pattern "SHA256SUMS"
-```
-
-Muốn chỉ tải một seed, tải checkpoint seed đó cùng hai file kiểm tra rồi dùng
-`python scripts/verify_checkpoints.py --directory checkpoints --seed 406`.
-Ví dụ chọn seed 406 để chạy, hoặc thay bằng 407/408. Mỗi file là một mô hình chạy độc lập;
-bảng kết quả ở đầu README là trung bình ba seed, không phải ensemble.
-Checksum, kích thước file và kết quả từng seed được ghi trong `checkpoint_manifest.json` của Release,
-đồng thời lưu tại [results/checkpoint_manifest.json](results/checkpoint_manifest.json).
-
-## Huấn luyện từ StreetCLIP pretrained gốc
-
-Ví dụ đặt `ROOT` là thư mục chứa code và dữ liệu của riêng bạn. Chạy trong repo đã clone:
-
-```bash
-ROOT=/path/to/your/work-root
-export HF_HOME="$ROOT/cache/huggingface"
-
-# Bước 1: trích embedding frozen 672 × 294; dùng chung cho ba seed.
-python -m geofusion.prepare_features \
-  --root "$ROOT" --prepared metadata/split \
-  --data-root "$ROOT/data/compressed_dataset" \
-  --models-root "$ROOT/models" --output "$ROOT/cache/streetclip672"
-
-# Bước 2: warm-up -> fine-tune LoRA -> train reranker -> test cho một seed.
-python -m geofusion.train \
-  --root "$ROOT" --prepared metadata/split \
-  --data-root "$ROOT/data/compressed_dataset" \
-  --models-root "$ROOT/models" --frozen-cache "$ROOT/cache/streetclip672" \
-  --seed 406 --output "$ROOT/runs/streetclip672/seed_406"
-```
-
-Lặp lại bước 2 với seed 407 và 408, dùng thư mục output riêng.
-Mỗi seed chỉ khởi tạo từ StreetCLIP pretrained chính thức và warm-up head mới.
-Checkpoint và λ được chốt bằng validation trước khi chấm test.
-Tải backbone lần đầu cần Internet; các lần sau dùng cache đã kiểm tra hash.
-
-Nếu phiên bị ngắt, chạy lại đúng lệnh và giữ nguyên code/config/output để tiếp tục feature cache, warm-up head, LoRA và local head.
-Đổi code/config thì dùng output/cache mới.
-
-## Dự đoán ảnh mới
-
-Sau train, mỗi seed xuất một bundle nhỏ `inference.pt` chứa LoRA, hai head, danh sách nhãn và λ đã chọn.
-Backbone StreetCLIP được tham chiếu bằng revision/hash và tải riêng.
-Bạn cũng có thể dùng bundle `inference.pt` đã xuất từ lần chạy trước của chính cấu hình này.
-
-```bash
-python -m geofusion.predict \
-  --checkpoint "$ROOT/runs/streetclip672/seed_406/inference.pt" \
-  --models-root "$ROOT/models" --image /path/to/image.jpg
-```
-
-Output gồm 5 quốc gia theo thứ tự và điểm logit kết hợp.
-Các điểm này là **điểm xếp hạng chưa hiệu chỉnh xác suất**.
-
-## Đánh giá lại checkpoint đã chốt
-
-```bash
-python -m geofusion.evaluate \
-  --checkpoint "$ROOT/runs/streetclip672/seed_406/inference.pt" \
-  --prepared metadata/split --data-root "$ROOT/data/compressed_dataset" \
-  --models-root "$ROOT/models" --output "$ROOT/runs/replay_seed_406" --split test
-
+set -e
+python -m geofusion.prepare_features
+for seed in 406 407 408; do
+  python -m geofusion.full_train --seed "$seed"
+  python -m geofusion.full_eval verify --seed "$seed"
+  python -m geofusion.full_eval evaluate --seed "$seed"
+done
 python scripts/summarize_results.py \
-  --runs "$ROOT/runs/streetclip672/seed_406" \
-         "$ROOT/runs/streetclip672/seed_407" \
-         "$ROOT/runs/streetclip672/seed_408" \
-  --output "$ROOT/runs/streetclip672/summary"
+  --runs runs/full_train/seed_406 runs/full_train/seed_407 runs/full_train/seed_408 \
+  --output runs/full_train/summary
 ```
 
-Mỗi seed có metric, per-class F1, confusion matrix và dự đoán theo ảnh.
-Script tổng hợp yêu cầu đủ ba seed khác nhau và cùng toàn bộ test; kết quả là `mean_std.json`.
+Mỗi seed lưu `base.pt`, `uniform.pt` và `validation.json` tại `runs/full_train/seed_<seed>/`. Bước đánh giá ghi báo cáo vào `test/` của seed đó và từ chối ghi đè thư mục đã có dữ liệu. Có thể chỉ định một thư mục mới bằng `--output`. Kết quả tổng hợp nằm trong `runs/full_train/summary/mean_std.json`.
 
-## Chạy Slurm MIG 35GB
+### Dự đoán một ảnh
 
-Có sẵn [hpc/train_mig35.sbatch](hpc/train_mig35.sbatch).
-Hướng dẫn nộp và xem log: [docs/HPC.md](docs/HPC.md).
-Script dùng các biến `GEO_ROOT`, `GEO_CODE_DIR`, `GEO_PYTHON` và `GEO_SEED`; không chứa địa chỉ SSH hay khóa truy cập cá nhân.
+Khi đã có cặp trọng số cùng seed, dùng [lệnh dự đoán](geofusion/full_eval.py) với đường dẫn ảnh của bạn.
 
-## Cấu trúc source
+```bash
+python -m geofusion.full_eval predict --seed 406 --image example.jpg
+```
 
-- `geofusion/train.py`: pipeline ba giai đoạn và xuất model bundle.
-- `geofusion/streetclip_adapt.py`: LoRA và preprocessing global.
-- `geofusion/streetclip_views.py`: letterbox và bốn crop.
-- `geofusion/streetclip_lora_rerank.py`: cache có resume và train local head.
-- `geofusion/streetclip_rerank.py`: pooling, rerank, validation selection.
-- `geofusion/predict.py` / `evaluate.py`: inference và đánh giá checkpoint.
-- `geobaseline/`: tiện ích I/O, split, che UI, metric và ghi checkpoint dùng chung.
-- `scripts/`: audit ảnh gần trùng, chuẩn bị visual groups và tổng hợp ba seed.
-- `tests/`: kiểm tra metric, split, Top‑5, resume và API encoder trên mô hình nhỏ.
+Nếu lưu cặp trọng số ở nơi khác, thêm `--run /path/to/seed_406`. Lệnh `verify` kiểm tra seed, thứ tự nhãn và liên kết SHA-256 giữa hai tệp. Chỉ thêm `--reference` khi cần đối chiếu đúng từng byte với [sáu checkpoint của thí nghiệm gốc](results/full_train_checkpoints.json).
 
-Nguồn gốc các hàm và thay đổi đóng gói được ghi trong [source_provenance.json](results/source_provenance.json).
-Source phát hành đã được tách khỏi các công cụ thí nghiệm cũ; khi tái lập, dùng cache/output mới để fingerprint khớp source hiện tại.
+**Trọng số và phiên bản.** Repo cung cấp mã nguồn, cấu hình, số đếm và mã kiểm tra của bản 65,73%. Sáu tệp trọng số này chưa được phát hành trên GitHub. [Release v1](https://github.com/sleepyhead701/image-geolocation-research/releases/tag/streetclip-lora672-rerank-v1) dành cho [baseline cũ 64,33%](results/v1/reference_metrics.json), chỉ xếp lại năm ứng viên. Checkpoint v1 không tương thích với lệnh `full_eval`. Xem [mã nguồn và hướng dẫn v1](https://github.com/sleepyhead701/image-geolocation-research/tree/b1d55f448c1f18e9efdbf35a8d0e7b2670330ca0) để sử dụng bản đó.
 
-## Model upstream
+## Mô hình gốc
 
-- [StreetCLIP model card](https://huggingface.co/geolocal/StreetCLIP) — license pretrained **CC‑BY‑NC‑4.0**.
-- Revision: `e3561ba2ad9bf14c9efd6b0092607b8497efbfea`.
-- Haas, Alberti, Skreta: [Learning Generalized Zero-Shot Learners for Open-Domain Image Geolocalization](https://arxiv.org/abs/2302.00275).
+[StreetCLIP](https://huggingface.co/geolocal/StreetCLIP) · revision `e3561ba2ad9bf14c9efd6b0092607b8497efbfea` · [Learning Generalized Zero-Shot Learners for Open-Domain Image Geolocalization](https://arxiv.org/abs/2302.00275).
 
-Trọng số backbone và ảnh dataset tuân theo điều kiện của nguồn cung cấp tương ứng.
+Trọng số pretrained StreetCLIP sử dụng giấy phép CC-BY-NC-4.0. Dữ liệu ảnh tuân theo điều kiện của nguồn cung cấp.
