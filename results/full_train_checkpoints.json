@@ -1,0 +1,38 @@
+{
+  "baseline_id": "streetclip_fulltrain_ema_uniform_top10_20261213",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "pretrained": {
+    "spec": {
+      "repo": "geolocal/StreetCLIP",
+      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+      "weights": "pytorch_model.bin",
+      "pooling": "image_embeds",
+      "canvas_size": 336
+    },
+    "sha256": {
+      "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+      "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+      "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+    }
+  },
+  "seeds": {
+    "406": {
+      "base_sha256": "31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52",
+      "uniform_sha256": "b9734e38b64f07e6ea8d9d87c0bf20fe4b4156248a5a1d9346572eef6e8b1635",
+      "lambda": 0.5,
+      "beta": 0.75
+    },
+    "407": {
+      "base_sha256": "b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a",
+      "uniform_sha256": "15d920a2a1f43b1fdfa550bbef66a990e02433cb1efd06a4c7ef5f3ff86608fe",
+      "lambda": 0.75,
+      "beta": 1.0
+    },
+    "408": {
+      "base_sha256": "31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae",
+      "uniform_sha256": "60ce44805e36d90383e52bf59a2ebb0658663d497343e6ce1dd50a6f28c594ae",
+      "lambda": 0.5,
+      "beta": 0.125
+    }
+  }
+}
