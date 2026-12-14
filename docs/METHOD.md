@@ -1,83 +1,81 @@
-# Cấu hình tham chiếu
+# StreetCLIP trên toàn bộ tập train và xếp hạng lại Top-10
 
-## Encoder và đầu vào
+Cấu hình `B1_top10` nhận một ảnh đường phố, xét 124 quốc gia và vùng lãnh thổ, sau đó trả về năm nhãn. Mỗi seed tạo ra một mô hình riêng. [Cấu hình huấn luyện](../configs/full_train.json) và [mã điều phối](../geofusion/full_train.py) xác định các bước dưới đây.
 
-StreetCLIP vision tower CLIP ViT-L/14, embedding 768 chiều, pretrained revision cố định.
-Mask giao diện được định nghĩa trong `geobaseline/preprocessing.py`.
-Global: resize giữ tỷ lệ, Bicubic, letterbox **672 × 294**.
-Processor tắt resize và center crop mặc định; positional embedding được nội suy cho global hình chữ nhật.
-Global và local embedding đều chuẩn hóa L2.
+## 1. Ảnh và encoder
 
-Crop: các gốc tọa độ chuẩn hóa (x,y) trong {(0,0),(0.35,0),(0,0.35),(0.35,0.35)}.
-Mỗi crop rộng/cao 0.65 kích thước ảnh gốc. Mask được áp dụng trên ảnh gốc trước khi cắt.
-Mỗi crop letterbox thành 336 × 336.
+- [Che giao diện](../geobaseline/preprocessing.py) trên ảnh gốc trước khi tạo bất kỳ khung nhìn nào.
+- **Toàn ảnh** được giữ tỷ lệ, nội suy bicubic và đệm viền thành 672 × 294 pixel. StreetCLIP nội suy positional embedding cho lưới chữ nhật. Tắt resize và center crop mặc định của processor.
+- **Bốn crop** có gốc tại các cặp tọa độ chuẩn hóa trong `{0, 0.35} × {0, 0.35}`. Mỗi crop chiếm 65% chiều rộng và 65% chiều cao ảnh gốc, sau đó được đệm thành 336 × 336 pixel. [Mã tạo crop](../geofusion/streetclip_views.py) chỉ che giao diện một lần.
+- Dùng cùng vision encoder StreetCLIP ViT-L/14 của từng seed cho mọi khung nhìn. Các vector sau phép chiếu có 768 chiều và được chuẩn hóa L2. Revision và SHA-256 của mô hình gốc nằm trong cấu hình.
 
-## Warm-up head
+## 2. Các giai đoạn học
 
-Cosine classifier, scale 25, 124 đầu ra.
-CE với logit adjustment τ=0.5:
+| Giai đoạn | Tham số được học | Epoch tối đa | Batch | τ | EMA |
+|---|---|---:|---:|---:|---:|
+| Khởi tạo classifier | Cosine head trên đặc trưng StreetCLIP cố định | 100 | 512 | 1,0 | Tắt |
+| Thích nghi encoder | LoRA Q/V và global head | 6 | 8 × 4 | 1,0 | 0,99 |
+| Học lại classifier | Global head trên encoder đã gộp LoRA | 100 | 512 | 0,5 | 0,99 |
+| Đặc trưng cục bộ | Local head dùng chung cho bốn crop | 60 | 512 | 0,5 | Tắt |
+| Đặc trưng dense | Head phụ trên vector trung bình các patch hợp lệ | 60 | 512 | 0,5 | Tắt |
+
+Mỗi seed dùng toàn bộ 34.997 ảnh train. Cấu hình này giữ EMA và bước học lại classifier từ nhánh thí nghiệm LT-Soups. Mỗi seed chỉ có một mô hình, không lấy mẫu con hay trung bình nhiều backbone. Để giữ lịch khởi tạo của thí nghiệm, hai bước đầu dùng seed nội bộ `seed + 142919` sau khi khởi tạo global head bằng seed gốc. Các bước sau khi gộp dùng seed gốc.
+
+Mọi head đều dùng cosine scale 25 và logit adjustment trong hàm mất mát. Tần suất lớp chỉ lấy từ train.
 
 ```text
 pi[c] = train_count[c] / sum(train_count)
-loss = cross_entropy(raw_logits + tau * log(pi), target)
+loss  = cross_entropy(logits + tau * log(pi), target)
 ```
 
-Train shuffle tự nhiên; batch 512; AdamW LR 0.001; weight decay 0.0001.
-100 epoch, cosine LR schedule về 0.00001.
-Chọn checkpoint bằng validation Macro‑F1.
-Inference sử dụng raw logits.
+LoRA có rank 8 và alpha 16, gắn vào `q_proj` và `v_proj` của hai block vision cuối. AdamW dùng LR 0,0001 cho LoRA và head, tích lũy gradient qua bốn micro-batch. Khi chỉ học head, LR ban đầu là 0,001. [EMA](../geofusion/ema.py) sao chép tham số sau bước cập nhật thành công đầu tiên, rồi dùng hệ số 0,99. [Quá trình huấn luyện](../geofusion/ema_train.py) dùng trọng số EMA để chấm validation ở các giai đoạn bật EMA.
 
-## Fine-tune LoRA global
+Chọn checkpoint theo Macro-F1 validation, sau đó xét Top-1. Gộp cập nhật `(alpha / rank) × B @ A` của checkpoint đã chọn vào encoder gốc một lần, đóng băng encoder và học tiếp global head từ trọng số đã chọn. Khi dự đoán, các head trả về logit thô.
 
-LoRA rank=8, alpha=16, q_proj/v_proj trên 2 vision block cuối.
-LoRA B khởi tạo zero; backbone frozen. Chỉ LoRA và global head được cập nhật.
-6 epoch; micro batch 8; effective batch 32; head LR và LoRA LR cùng 0.0001.
-Weight decay head=0.0001, LoRA=0.
-τ=0.5; gradient clipping 5; AMP FP16 + GradScaler; cosine LR về 0.000001.
-Có đối chứng checkpoint epoch 0 trước fine-tune.
-Checkpoint best chọn theo validation Macro‑F1; last có optimizer/scheduler/scaler và offset để resume.
+## 3. Ba nguồn điểm cho mỗi quốc gia
 
-## Local head và rerank
-
-Encoder LoRA và global head được chốt trước khi train local head.
-Cùng encoder của mỗi seed trích cả global và crop; cache được ràng buộc với hash checkpoint.
-Local head là cosine scale 25.
+**G** là điểm từ global head trên toàn ảnh. **L** gộp điểm của bốn crop bằng log-mean-exp riêng cho từng lớp, với nhiệt độ bằng 1. Do đó một crop có thể ảnh hưởng mạnh tới điểm của một nước và ít ảnh hưởng tới nước khác.
 
 ```text
-local_score[c] = logsumexp(crop_logits[:, c]) - log(4)
-train_logits[c] = global_logits[c] + 0.5 * local_score[c]
-loss = cross_entropy(train_logits + 0.5 * log(pi), target)
+L[c] = logsumexp(crop_logits[:, c]) - log(4)
 ```
 
-60 epoch; batch 512; AdamW LR 0.001; weight decay 0.0001; cosine LR về 0.00001.
-Validation chọn λ trong {0,0.125,0.25,0.5,0.75,1,1.5}.
-Quy tắc chọn: Macro‑F1, Top‑1, λ nhỏ hơn, rồi epoch sớm hơn; có epoch 0 / λ=0.
+**D** dùng [nhánh uniform dense](../geofusion/uniform_dense.py). Từ đầu vào block vision cuối, lấy nhánh value qua `v_proj` và `out_proj`, cộng residual, áp dụng MLP với residual, rồi chiếu từng patch sang không gian 768 chiều. Bỏ token CLS và loại các patch có tâm nằm trong vùng đệm hoặc giao diện. Lấy trung bình đều các patch còn lại, chuẩn hóa L2 và đưa qua head phụ. Khi dự đoán, G và D dùng chung lượt chạy trên toàn ảnh.
 
-Ở test, chỉ cộng điểm local vào đúng năm ứng viên global:
+Trong lúc học local head, logit huấn luyện là `G + 0.5 L`. Khi học dense head, cố định hai head trước và dùng `G + λ L + 0.5 D`. Hệ số 0,5 trong lúc huấn luyện được thay bằng hệ số chọn trên validation khi suy luận.
+
+## 4. Chọn hệ số và số ứng viên
+
+Thí nghiệm gốc chọn λ rồi β trên validation với tập ứng viên Top-5 của G. Mỗi bước xét các giá trị `{0, 0.125, 0.25, 0.5, 0.75, 1, 1.5}`, ưu tiên Macro-F1, Top-1, hệ số nhỏ hơn rồi epoch sớm hơn. [Hệ số và mã kiểm tra từng cặp checkpoint](../results/full_train_checkpoints.json) được lưu theo seed.
+
+| Seed | λ cho crop | β cho dense |
+|---:|---:|---:|
+| 406 | 0,5 | 0,75 |
+| 407 | 0,75 | 1 |
+| 408 | 0,5 | 0,125 |
+
+Sau khi cố định hai hệ số, [thí nghiệm chọn K trên validation](../results/validation_selection.json) so sánh K cố định và K thích nghi qua ba seed. Top-10, Top-20, toàn bộ 124 lớp và cấu hình thích nghi tốt nhất đồng hạng về Macro-F1 và Top-1 trung bình. Top-10 có số ứng viên trung bình nhỏ nhất trong nhóm này. Bản mã nguồn này dùng cố định chính sách đã chọn.
 
 ```text
-score[candidate] = global_logit[candidate] + lambda * local_score[candidate]
+candidates = top10(G)
+S[c] = G[c] + λ L[c] + β D[c]    for c in candidates
+prediction = top5(S over candidates)
 ```
 
-Sắp lại thứ tự năm ứng viên. Không đưa một nhãn ngoài tập này vào Top‑5.
-Score được export dưới dạng softmax có điều kiện trong năm ứng viên khi xuất báo cáo;
-CLI predict trả logit kết hợp chưa hiệu chỉnh.
+[Mã xếp hạng](../geofusion/top10.py) giữ năm ứng viên đầu theo `torch.topk(5)` của thí nghiệm gốc rồi bổ sung năm nhãn theo thứ tự G giảm dần. Khi S bằng nhau, giữ thứ tự ứng viên ban đầu. Các nhãn hạng 6–10 có thể lọt vào năm kết quả cuối. Lệnh `predict` trả điểm S, còn CSV đánh giá lưu softmax có điều kiện trên năm nhãn được trả về.
 
-## Đánh giá
+## 5. Cách tính kết quả
 
-Split cố định 49.996 ảnh duy nhất, 34.997 / 7.495 / 7.504.
-Top‑1 và Top‑5 tính trên ảnh. F1 từng lớp từ confusion matrix toàn test:
+Top-1/3/5 tính trên 7.504 ảnh test. Macro-F1 cho mỗi seed dùng các dự đoán Top-1 trên toàn bộ tập test.
 
 ```text
-F1[c] = 2*TP[c] / (2*TP[c] + FP[c] + FN[c])
-Macro-F1 = mean(F1[c] for classes with test_support[c] > 0)
+F1[c] = 2 * correct_top1[c] / (test_support[c] + predicted_top1[c])
+Macro-F1 = mean(F1[c] for c with test_support[c] > 0)
+Weighted-F1 = sum(test_support[c] * F1[c] for supported c) / 7504
 ```
 
-Đầu ra vẫn có 124 nhãn; Macro‑F1 trung bình trên 111 nhãn có test.
-Nhóm 1–19 có 24 nhãn được chấm trên 36 ảnh test; nhóm 20–99 có 31 nhãn trên 269 ảnh test.
-Ngưỡng nhóm dựa trên tổng số ảnh duy nhất của lớp trong dataset.
-Tính F1 toàn test rồi lấy trung bình trong nhóm để giữ false positive từ các nhóm khác.
-Ba seed dùng cùng split. Báo trung bình và độ lệch chuẩn mẫu qua seed.
+Trong số 124 nhãn đầu ra, 111 nhãn có ảnh test. Nhóm 1–19 ảnh nguồn có 24 nhãn được chấm trên 36 ảnh test. Nhóm 20–99 có 31 nhãn trên 269 ảnh test. Nhóm được xác định bằng số ảnh duy nhất của từng lớp trong cả bộ dữ liệu. F1 từng lớp được tính trước khi lấy trung bình theo nhóm để giữ cả các dự đoán nhầm đến từ nhóm khác.
 
-Kết quả hiện tại là số đo trong bộ GeoGuessr này. Overlap với dữ liệu pretraining StreetCLIP
-và tính độc lập địa lý giữa các nhóm chưa được xác minh.
+[Script kiểm tra](../scripts/verify_results.py) đối chiếu số đếm từng lớp với manifest và tính lại trung bình, độ lệch chuẩn mẫu giữa ba seed. Bước này kiểm tra phép tính trên kết quả đã lưu. Việc tái lập từ ảnh cần dữ liệu gốc và cặp trọng số tương ứng hoặc một lần huấn luyện mới.
+
+Kết quả chỉ mô tả split GeoGuessr này. Chưa kiểm chứng tính độc lập địa lý giữa các nhóm ảnh hoặc mức độ trùng với dữ liệu pretraining của StreetCLIP.
