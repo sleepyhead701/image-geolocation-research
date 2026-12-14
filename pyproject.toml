@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "streetclip-geoguessr"
-version = "1.0.0"
-description = "StreetCLIP LoRA 672 with candidate-specific crop reranking for 124 countries"
+version = "2.0.0"
+description = "StreetCLIP LoRA with EMA, local and dense evidence for Top-10 country reranking"
 requires-python = ">=3.11"
 dependencies = [
   "torch>=2.6,<3",

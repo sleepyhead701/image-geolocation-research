@@ -1,1 +1,1 @@
-"""StreetCLIP LoRA 672 x 294 with candidate-specific crop reranking."""
+"""StreetCLIP country classification with global, crop and dense evidence."""

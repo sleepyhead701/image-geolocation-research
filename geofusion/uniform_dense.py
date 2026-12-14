@@ -170,7 +170,6 @@ def build_cache(
         gx = torch.from_numpy(old_global[ids].copy()).to(device)
         with torch.no_grad():
             expected = head(gx)
-            candidates = expected.topk(5, dim=1).indices
         values = encode_batch(images, model, processor, device)
         fresh = torch.from_numpy(values["global"]).to(device)
         with torch.no_grad():
