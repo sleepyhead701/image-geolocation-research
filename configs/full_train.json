@@ -1,0 +1,77 @@
+{
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "last_blocks": 2
+  },
+  "warmup": {
+    "epochs": 100,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "tau": 1.0,
+    "ema_decay": 0.0
+  },
+  "finetune": {
+    "epochs": 6,
+    "micro_batch": 8,
+    "effective_batch": 32,
+    "workers": 4,
+    "lr_head": 0.0001,
+    "lr_lora": 0.0001,
+    "weight_decay_head": 0.0001,
+    "weight_decay_lora": 0.0,
+    "tau": 1.0,
+    "ema_decay": 0.99,
+    "checkpoint_steps": 100,
+    "warmup_min_steps": 20,
+    "warmup_fraction": 0.01,
+    "minimum_lr_fraction": 0.1
+  },
+  "classifier": {
+    "epochs": 100,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "tau": 0.5,
+    "ema_decay": 0.99
+  },
+  "reranker": {
+    "epochs": 60,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "eta_min": 1e-05,
+    "train_weight": 0.5,
+    "tau": 0.5,
+    "method": "classwise"
+  },
+  "cosine_scale": 25.0,
+  "global_size": [
+    672,
+    294
+  ],
+  "crop_size": 336,
+  "member_seed_offset": 142919,
+  "candidate_count": 10,
+  "returned_predictions": 5,
+  "pretrained": {
+    "spec": {
+      "repo": "geolocal/StreetCLIP",
+      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+      "weights": "pytorch_model.bin",
+      "pooling": "image_embeds",
+      "canvas_size": 336
+    },
+    "sha256": {
+      "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+      "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+      "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+    }
+  }
+}
