@@ -1,4 +1,4 @@
-# Nộp job trên Slurm MIG 35GB
+# StreetCLIP Top-10 trên Slurm MIG 35GB
 
 Chạy các lệnh trong Bash sau khi đã đăng nhập HPC.
 Đặt tất cả đường dẫn ghi vào thư mục được cấp cho bạn.
@@ -15,7 +15,7 @@ cd "$GEO_CODE_DIR"
 sbatch --export=ALL \
   --output="$GEO_ROOT/logs/streetclip_%j.out" \
   --error="$GEO_ROOT/logs/streetclip_%j.err" \
-  hpc/train_mig35.sbatch
+  hpc/full_train_mig35.sbatch
 ```
 
 Script yêu cầu account `uit`, partition `normal`, QoS `mig2-35`,
@@ -33,8 +33,17 @@ tail -F "$GEO_ROOT/logs/streetclip_JOB_ID.out"
 sacct -j JOB_ID --format=JobID,State,Elapsed,ExitCode
 ```
 
-Nếu job bị hết walltime/ngắt ngoài ý muốn, nộp lại cùng seed và cùng đường dẫn
-để tiếp tục. Source/config thay đổi thì dùng thư mục run/cache mới.
-Job hoàn thành xuất `$GEO_ROOT/runs/streetclip672/seed_SEED/inference.pt`,
-`test/metrics.json`, `test/per_class.csv` và `test/predictions.csv`.
-Đóng terminal sau khi sbatch đã trả Job ID không làm dừng job.
+## Chạy tiếp và kiểm tra đầu ra
+
+Nếu job bị ngắt trong lúc trích đặc trưng hoặc huấn luyện, nộp lại cùng seed, cấu hình và thư mục để tiếp tục. Giữ mã nguồn và metadata cố định trong suốt lần chạy. Chạy các seed lần lượt để tránh tranh chấp khóa cache. Đặt bản clone bên trong `GEO_ROOT` để bước chuẩn bị chấp nhận đường dẫn tới split.
+
+Mỗi seed lưu vào `$GEO_ROOT/runs/full_train/seed_SEED/`. Cặp `base.pt` và `uniform.pt` đi cùng `validation.json` và `training_complete.json`. Bước đánh giá ghi `test/metrics.json`, `test/per_class.csv` và `test/predictions.csv`.
+
+Nếu thư mục `test/` đã có dữ liệu, lệnh đánh giá dừng để bảo vệ kết quả cũ. Có thể chạy lại riêng bước đánh giá trong phiên GPU với một thư mục đầu ra mới, chẳng hạn khi bước ghi báo cáo bị ngắt.
+
+```bash
+"$GEO_PYTHON" -m geofusion.full_eval evaluate --root "$GEO_ROOT" --seed "$GEO_SEED" \
+  --output "$GEO_ROOT/runs/full_train/seed_$GEO_SEED/replay"
+```
+
+Lệnh tổng hợp trong [README](../README.md) đọc thư mục `test/` của từng seed. Script [train_mig35.sbatch](../hpc/train_mig35.sbatch) vẫn dành cho phiên bản v1.
