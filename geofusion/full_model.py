@@ -10,13 +10,29 @@ from .foundation_backbones import download_model, load_encoder
 from .foundation_train import CountryHead
 from .streetclip_views import encode_e2_tiles
 from .top10 import rank_features
+from .streetclip_views import NATIVE_SIZE
 from .train import MANIFEST
-from .uniform_dense import encode_batch
+from .uniform_dense import SIZE, encode_batch
 
 REPO = Path(__file__).resolve().parents[1]
 CONFIG = load_json(REPO / "configs/full_train.json")
 SPLIT = REPO / "metadata/split"
 SEEDS = tuple(CONFIG["seeds"])
+
+
+def check_protocol(config):
+    if (
+        tuple(config["global_size"]) != SIZE
+        or config["crop_size"] != NATIVE_SIZE
+        or config["candidate_count"] != 10
+        or config["returned_predictions"] != 5
+        or config["reranker"]["method"] != "classwise"
+        or config["cosine_scale"] != 25.0
+    ):
+        raise ValueError("Expected the fixed Top-10 full-data evaluation protocol")
+
+
+check_protocol(CONFIG)
 
 
 def native_model(root):

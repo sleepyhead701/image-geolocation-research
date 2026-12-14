@@ -24,7 +24,7 @@ def start_run(directory, spec):
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
     if (directory / "spec.json").exists() and load_json(directory / "spec.json") != spec:
-        raise ValueError("LT-Soups resume provenance changed")
+        raise ValueError("Full-data resume provenance changed")
     atomic_json(directory / "spec.json", spec)
     marker = directory / "training_complete.json"
     if marker.exists():
@@ -33,7 +33,7 @@ def start_run(directory, spec):
             result["spec"] != spec
             or file_sha256(directory / "best.pt") != result["checkpoint_sha256"]
         ):
-            raise ValueError("Completed LT-Soups checkpoint changed")
+            raise ValueError("Completed full-data checkpoint changed")
         return result
     return None
 

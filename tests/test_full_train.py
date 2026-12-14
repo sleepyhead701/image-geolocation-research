@@ -6,7 +6,7 @@ import torch
 from PIL import Image
 from geobaseline.io import file_sha256, load_json
 from geofusion import full_train as train
-from geofusion.full_model import read_pair, predict_batch
+from geofusion.full_model import read_pair, predict_batch, check_protocol
 from geofusion.residual_cache import atomic_json
 
 
@@ -95,3 +95,8 @@ def test_full_train_and_restore(tmp_path, monkeypatch):
     torch.save(dense, out / "wrong.pt")
     with pytest.raises(ValueError, match="different base"):
         read_pair(out / "base.pt", out / "wrong.pt", device)
+
+
+def test_protocol_rejects_inconsistent_candidate_config():
+    with pytest.raises(ValueError, match="Top-10"):
+        check_protocol(dict(train.CONFIG, candidate_count=5))
