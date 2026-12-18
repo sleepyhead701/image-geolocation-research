@@ -1,0 +1,488 @@
+{
+  "baseline_id": "streetclip_fulltrain_ema_uniform_top10_20261213",
+  "status": "frozen_current_baseline",
+  "authorization": "User explicitly requested to finalize the highest current baseline on 2026-12-13",
+  "frozen_at_server_local": "2026-12-13T12:42:53.205220+07:00",
+  "method": "Full-train LoRA + EMA + classifier/reranker retraining + uniform dense + global Top10 candidate reranking",
+  "reference_job": "381644",
+  "policy": "B1_top10",
+  "candidate_count": 10,
+  "returned_predictions": 5,
+  "score_formula": "S = G + local_weight * L + dense_weight * D; global_order(G)[:10], ranked by S",
+  "local_pooling": "Classwise log-mean-exp across the four E2 crops, temperature 1",
+  "dense_pooling": "Uniform dense value-path readout on valid patches of the masked 672x294 global image",
+  "selection": "B1_top10 selected on validation across seeds 406/407/408 before test evaluation",
+  "seed_protocol": "Three separate models and metrics; mean +/- sample SD, not an ensemble",
+  "seeds": {
+    "406": {
+      "base_checkpoint": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_406/inference.pt",
+        "sha256": "31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52"
+      },
+      "uniform_checkpoint": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_406/inference.pt",
+        "sha256": "b9734e38b64f07e6ea8d9d87c0bf20fe4b4156248a5a1d9346572eef6e8b1635"
+      },
+      "local_weight": 0.5,
+      "dense_weight": 0.75,
+      "global_head_scale": 25.0,
+      "uniform_head_scale": 25.0,
+      "metrics": {
+        "samples": 7504,
+        "num_output_labels": 124,
+        "evaluated_labels": 111,
+        "label_coverage": 0.8951612903225806,
+        "unsupported_labels": [
+          "Antarctica",
+          "Armenia",
+          "Belarus",
+          "Gibraltar",
+          "Mozambique",
+          "Nepal",
+          "Pitcairn Islands",
+          "Qatar",
+          "South Georgia and South Sandwich Islands",
+          "South Sudan",
+          "Svalbard and Jan Mayen",
+          "Tanzania",
+          "Venezuela"
+        ],
+        "macro_f1_supported": 0.6539079164823739,
+        "weighted_f1": 0.8781810655077735,
+        "top1_accuracy": 0.8776652452025586,
+        "top3_accuracy": 0.9638859275053305,
+        "top5_accuracy": 0.9826759061833689,
+        "train_majority_label": "United States",
+        "majority_baseline_accuracy": 0.24080490405117272,
+        "cohorts_by_unique_image_count": {
+          "1-19": {
+            "total_labels": 37,
+            "evaluated_labels": 24,
+            "samples": 36,
+            "macro_f1_supported": 0.40932539682539676,
+            "top1_accuracy": 0.5,
+            "top3_accuracy": 0.7222222222222222,
+            "top5_accuracy": 0.75
+          },
+          "20-99": {
+            "total_labels": 31,
+            "evaluated_labels": 31,
+            "samples": 269,
+            "macro_f1_supported": 0.6298961594861378,
+            "top1_accuracy": 0.6765799256505576,
+            "top3_accuracy": 0.8847583643122676,
+            "top5_accuracy": 0.929368029739777
+          },
+          "100-499": {
+            "total_labels": 33,
+            "evaluated_labels": 33,
+            "samples": 1040,
+            "macro_f1_supported": 0.7003667841448882,
+            "top1_accuracy": 0.7355769230769231,
+            "top3_accuracy": 0.9144230769230769,
+            "top5_accuracy": 0.9596153846153846
+          },
+          "500+": {
+            "total_labels": 23,
+            "evaluated_labels": 23,
+            "samples": 6159,
+            "macro_f1_supported": 0.8748297558644519,
+            "top1_accuracy": 0.9126481571683714,
+            "top3_accuracy": 0.9771066731612275,
+            "top5_accuracy": 0.9902581587920117
+          }
+        },
+        "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+        "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+        "seed": 406,
+        "split": "test",
+        "prediction_score_type": "softmax conditional on the fixed global Top-5"
+      },
+      "recomputed_metrics": {
+        "top1_accuracy": 0.8776652452025586,
+        "top5_accuracy": 0.9826759061833689,
+        "macro_f1_supported": 0.6539079164823739,
+        "macro_f1_1-19": 0.4093253968253968,
+        "macro_f1_20-99": 0.6298961594861378
+      },
+      "prediction_csv": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_406/validation_selected/test/predictions.csv",
+        "sha256": "a66a468f45048056421e0bc4fed47ded120fbaf6500cc85c2544bd3d75d22f33"
+      },
+      "metric_json": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_406/validation_selected/test/metrics.json",
+        "sha256": "9f93fcfad40debde614112f9a22591274b1b03036a169eff8f016e9b7c723bdc"
+      }
+    },
+    "407": {
+      "base_checkpoint": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_407/inference.pt",
+        "sha256": "b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a"
+      },
+      "uniform_checkpoint": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_407/inference.pt",
+        "sha256": "15d920a2a1f43b1fdfa550bbef66a990e02433cb1efd06a4c7ef5f3ff86608fe"
+      },
+      "local_weight": 0.75,
+      "dense_weight": 1.0,
+      "global_head_scale": 25.0,
+      "uniform_head_scale": 25.0,
+      "metrics": {
+        "samples": 7504,
+        "num_output_labels": 124,
+        "evaluated_labels": 111,
+        "label_coverage": 0.8951612903225806,
+        "unsupported_labels": [
+          "Antarctica",
+          "Armenia",
+          "Belarus",
+          "Gibraltar",
+          "Mozambique",
+          "Nepal",
+          "Pitcairn Islands",
+          "Qatar",
+          "South Georgia and South Sandwich Islands",
+          "South Sudan",
+          "Svalbard and Jan Mayen",
+          "Tanzania",
+          "Venezuela"
+        ],
+        "macro_f1_supported": 0.6589663394869664,
+        "weighted_f1": 0.8788469575515827,
+        "top1_accuracy": 0.8797974413646056,
+        "top3_accuracy": 0.9645522388059702,
+        "top5_accuracy": 0.9821428571428571,
+        "train_majority_label": "United States",
+        "majority_baseline_accuracy": 0.24080490405117272,
+        "cohorts_by_unique_image_count": {
+          "1-19": {
+            "total_labels": 37,
+            "evaluated_labels": 24,
+            "samples": 36,
+            "macro_f1_supported": 0.4232142857142857,
+            "top1_accuracy": 0.5,
+            "top3_accuracy": 0.7222222222222222,
+            "top5_accuracy": 0.7222222222222222
+          },
+          "20-99": {
+            "total_labels": 31,
+            "evaluated_labels": 31,
+            "samples": 269,
+            "macro_f1_supported": 0.6369559101955898,
+            "top1_accuracy": 0.6617100371747212,
+            "top3_accuracy": 0.862453531598513,
+            "top5_accuracy": 0.9144981412639405
+          },
+          "100-499": {
+            "total_labels": 33,
+            "evaluated_labels": 33,
+            "samples": 1040,
+            "macro_f1_supported": 0.7010741600439898,
+            "top1_accuracy": 0.7355769230769231,
+            "top3_accuracy": 0.9048076923076923,
+            "top5_accuracy": 0.9538461538461539
+          },
+          "500+": {
+            "total_labels": 23,
+            "evaluated_labels": 23,
+            "samples": 6159,
+            "macro_f1_supported": 0.8742191447128459,
+            "top1_accuracy": 0.9158954375710343,
+            "top3_accuracy": 0.9805163175840234,
+            "top5_accuracy": 0.9913947069329436
+          }
+        },
+        "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+        "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+        "seed": 407,
+        "split": "test",
+        "prediction_score_type": "softmax conditional on the fixed global Top-5"
+      },
+      "recomputed_metrics": {
+        "top1_accuracy": 0.8797974413646056,
+        "top5_accuracy": 0.9821428571428571,
+        "macro_f1_supported": 0.6589663394869664,
+        "macro_f1_1-19": 0.4232142857142857,
+        "macro_f1_20-99": 0.63695591019559
+      },
+      "prediction_csv": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_407/validation_selected/test/predictions.csv",
+        "sha256": "b10551c9feb5053f34af51f73a3db1d65cfaf16d3984531b68104cffd1109218"
+      },
+      "metric_json": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_407/validation_selected/test/metrics.json",
+        "sha256": "f59f8c26781b736ef463e2e9756159c572189b34e85452c8ce24193f61d37696"
+      }
+    },
+    "408": {
+      "base_checkpoint": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_408/inference.pt",
+        "sha256": "31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae"
+      },
+      "uniform_checkpoint": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_408/inference.pt",
+        "sha256": "60ce44805e36d90383e52bf59a2ebb0658663d497343e6ce1dd50a6f28c594ae"
+      },
+      "local_weight": 0.5,
+      "dense_weight": 0.125,
+      "global_head_scale": 25.0,
+      "uniform_head_scale": 25.0,
+      "metrics": {
+        "samples": 7504,
+        "num_output_labels": 124,
+        "evaluated_labels": 111,
+        "label_coverage": 0.8951612903225806,
+        "unsupported_labels": [
+          "Antarctica",
+          "Armenia",
+          "Belarus",
+          "Gibraltar",
+          "Mozambique",
+          "Nepal",
+          "Pitcairn Islands",
+          "Qatar",
+          "South Georgia and South Sandwich Islands",
+          "South Sudan",
+          "Svalbard and Jan Mayen",
+          "Tanzania",
+          "Venezuela"
+        ],
+        "macro_f1_supported": 0.658950990073782,
+        "weighted_f1": 0.8773863617709163,
+        "top1_accuracy": 0.8772654584221748,
+        "top3_accuracy": 0.9636194029850746,
+        "top5_accuracy": 0.9810767590618337,
+        "train_majority_label": "United States",
+        "majority_baseline_accuracy": 0.24080490405117272,
+        "cohorts_by_unique_image_count": {
+          "1-19": {
+            "total_labels": 37,
+            "evaluated_labels": 24,
+            "samples": 36,
+            "macro_f1_supported": 0.4454365079365079,
+            "top1_accuracy": 0.5277777777777778,
+            "top3_accuracy": 0.7222222222222222,
+            "top5_accuracy": 0.75
+          },
+          "20-99": {
+            "total_labels": 31,
+            "evaluated_labels": 31,
+            "samples": 269,
+            "macro_f1_supported": 0.6259712586422533,
+            "top1_accuracy": 0.6654275092936803,
+            "top3_accuracy": 0.8773234200743495,
+            "top5_accuracy": 0.929368029739777
+          },
+          "100-499": {
+            "total_labels": 33,
+            "evaluated_labels": 33,
+            "samples": 1040,
+            "macro_f1_supported": 0.6946593528165327,
+            "top1_accuracy": 0.7298076923076923,
+            "top3_accuracy": 0.9134615384615384,
+            "top5_accuracy": 0.9557692307692308
+          },
+          "500+": {
+            "total_labels": 23,
+            "evaluated_labels": 23,
+            "samples": 6159,
+            "macro_f1_supported": 0.8749659150807901,
+            "top1_accuracy": 0.9134599772690372,
+            "top3_accuracy": 0.9772690371813606,
+            "top5_accuracy": 0.9889592466309466
+          }
+        },
+        "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+        "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+        "seed": 408,
+        "split": "test",
+        "prediction_score_type": "softmax conditional on the fixed global Top-5"
+      },
+      "recomputed_metrics": {
+        "top1_accuracy": 0.8772654584221748,
+        "top5_accuracy": 0.9810767590618337,
+        "macro_f1_supported": 0.658950990073782,
+        "macro_f1_1-19": 0.4454365079365079,
+        "macro_f1_20-99": 0.6259712586422533
+      },
+      "prediction_csv": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_408/validation_selected/test/predictions.csv",
+        "sha256": "171ee87b8ecaadc44e4375ade0d6552da0bc46dccf9b4d907e18762d92e27f52"
+      },
+      "metric_json": {
+        "path": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_408/validation_selected/test/metrics.json",
+        "sha256": "d7e57595267ddd109fa9db71668e33c75030346376ba181c6bd32d299f9abb9b"
+      }
+    }
+  },
+  "dataset": {
+    "images": 49996,
+    "train": 34997,
+    "val": 7495,
+    "test": 7504,
+    "output_classes": 124,
+    "test_supported_classes": 111,
+    "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "prepared_remote": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/artifacts/streetclip_visual_split_20261110"
+  },
+  "test_summary_fraction_units": {
+    "variant": "B1_top10",
+    "runs": 3,
+    "test_images": 7504,
+    "top1_accuracy_mean": 0.8782427149964463,
+    "top1_accuracy_std": 0.0013611898939272218,
+    "top5_accuracy_mean": 0.9819651741293532,
+    "top5_accuracy_std": 0.0008142458590895262,
+    "macro_f1_supported_mean": 0.6572750820143741,
+    "macro_f1_supported_std": 0.0029160609889093314,
+    "samples_1-19": 36,
+    "labels_1-19": 24,
+    "macro_f1_1-19_mean": 0.4259920634920635,
+    "macro_f1_1-19_std": 0.01821510701195002,
+    "samples_20-99": 269,
+    "labels_20-99": 31,
+    "macro_f1_20-99_mean": 0.630941109441327,
+    "macro_f1_20-99_std": 0.005566379680159445,
+    "samples_100-499": 1040,
+    "labels_100-499": 33,
+    "macro_f1_100-499_mean": 0.6987000990018035,
+    "macro_f1_100-499_std": 0.003517217290130553,
+    "samples_500+": 6159,
+    "labels_500+": 23,
+    "macro_f1_500+_mean": 0.8746716052193626,
+    "macro_f1_500+_std": 0.0003977124784520871
+  },
+  "components": {
+    "clahe": false,
+    "xai_dense": false,
+    "ranking_loss": false,
+    "adaptive_k": false
+  },
+  "global_canvas": [
+    672,
+    294
+  ],
+  "crop_canvas": [
+    336,
+    336
+  ],
+  "crop_count": 4,
+  "mask_ui": true,
+  "pretrained": {
+    "spec": {
+      "repo": "geolocal/StreetCLIP",
+      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+      "weights": "pytorch_model.bin",
+      "pooling": "image_embeds",
+      "canvas_size": 336
+    },
+    "sha256": {
+      "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+      "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+      "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+    }
+  },
+  "source_remote": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729",
+  "results_remote": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive",
+  "source_files_sha256": {
+    "geofusion/streetclip_linear_la.py": "e33683bc84c4bf92541331833a50a2c9ee05eb2838fa1b4f7236a77fa9c5a63b",
+    "geofusion/streetclip_crop_experiments.py": "7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f",
+    "geofusion/external_geometry.py": "e1d368f9bafacf26b53a3fa87b1167dc736b16ebbe278fd6e66bd42d73d051d2",
+    "geofusion/candidate_schedule.py": "53c60b9caf68d91a9f5d3582f2efe437506c0b4fb60f186544310d75fe7f9842",
+    "geofusion/streetclip_adapt.py": "fcf0e6adafbdb6f30a630431c60a5ffffcde41329e657feb142e00d079ae6e08",
+    "geofusion/osv_adapt.py": "a6a4c8cef1fe3f0b74233f379d0a889a746072a9a2a5a86a8bec21e7702e4a79",
+    "geofusion/lt_soups_reranker_retrain.py": "589afec9361f462f21c9f6d1499e0a393de4ec6e811c14b42b577c8e14be22b3",
+    "geofusion/lt_soups_recovery.py": "73edc01a18ff9f1bb09711945d7ca5f25468dfd3d551c81a514ea1263a090b24",
+    "geofusion/osv_100k_train.py": "4dbbeca12375aa179d8a8fa161a123cf10c3a2e99c648f5d348c73ec8f9f59cb",
+    "geofusion/residual_train.py": "9fea094e007d6a445e8cd889572bc5647a6c41d5e87dc3ed526c2f8e11dc891f",
+    "geofusion/foundation_cache.py": "43f181c3de1378e5ccb181a60b7b4c7cebda4f4c2243f616f464c10377bb017b",
+    "geofusion/lt_soups_ablations.py": "dc82619e64d98dacf5338baf8d22fbf006e788ad573a4715567ec0300830b1ec",
+    "geofusion/streetclip_clahe.py": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+    "geofusion/residual_predict.py": "c7c165f014f9d2bae6611b6863004cfe6c5416d62717f1f33a6ac824f4f01579",
+    "geofusion/prototype_suite.py": "d4bca15b48ccae3657d25757c40f3f8165f712335af916cf24074d0706b5a8fb",
+    "geofusion/lt_soups_math.py": "e1c1b23a3125cd8b8a69af02b02ea78d15813b4395f2f6c0276dc60153266c7d",
+    "geofusion/streetclip_rerank.py": "36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8",
+    "geofusion/data.py": "55d9ad7a44daca083aac931763e1d18f0a0cf07bba91585a078f71bb5fde00f2",
+    "geofusion/streetclip_views.py": "4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe",
+    "geofusion/osv_100k_data.py": "960905df677982362e2250bb4b8baada697011e8a428ef121eeb1c597c1cc456",
+    "geofusion/streetclip_ablation.py": "55bd1c51a880e298a22870e4df1e7a7832145c8f5d4b1e6ac629d305bcabb3e8",
+    "geofusion/residual_cache.py": "aba550c7cfbae579b08793ac2eb61a9c448890cd5bcd331fd2f2777be07e0b85",
+    "geofusion/streetclip_crop_fusion.py": "838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408",
+    "geofusion/fulltrain_dense_study.py": "aeb6680c282459a8971b30f9ec5b32de93d61bb3c663ae5af3adadeac9668f10",
+    "geofusion/foundation_predict.py": "eb7c70095b8566c107f18e0789071f0ce06be83a046adbebb74f355d041237b2",
+    "geofusion/geobench_metrics.py": "92e1988ea22d60b0ae91b19889f23b34cb7bc780781d7fc47b2bc0800d706b6a",
+    "geofusion/streetclip_xai_regions.py": "cf25e61f69cfa51f66ace830c215cb0052918ce07f9a255e84bb85704cef9ba9",
+    "geofusion/fulltrain_clahe_schedule.py": "dfc79f1700a22a28708354daa86cecbbdfdd5f14a78f4ebd052f4ea132d4d50a",
+    "geofusion/lt_soups_suite.py": "df91c37312ac568ef19565d5e69b3c9154324ef634ecba4c529d26ac2c34acc2",
+    "geofusion/lt_soups_train.py": "7a0bcad2efc8efd163bcf1c2542e1bf97c397ae06f2a7b77a0f41ecfa621789e",
+    "geofusion/foundation_suite.py": "2459a03c4bda455c7675e5880a7e94c3a60ac0bc6d2459641eed70a748ef2689",
+    "geofusion/lt_soups_predict.py": "da987818f46bd66e037a4e6c58c71b39b67de0f0862c907c2c620bd402ec772d",
+    "geofusion/streetclip_extensions.py": "9d1468dd471121ca0ba19cca2638b2fa142bb6df93f855f649c568ad690d2884",
+    "geofusion/geobench_train.py": "214cc876340d4df5586f8b309420707eac0b21ab23871babf7fce5aad270fcaf",
+    "geofusion/predict.py": "27925553acb0c04a38de5ca7c2a77a2a1513f2881cd46a37138e16a1fcdf89b6",
+    "geofusion/streetclip_geometry.py": "ece2ef627c5d27aa3e7863719882e3e4a68fa365a62ffb05433e46ae0cbf377f",
+    "geofusion/external_dedup.py": "b04bf995ce83ff9de312fb701bbe10379cb9613e24cdc6b1c625daa04f137d9f",
+    "geofusion/streetclip_clahe_recovery.py": "527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135",
+    "geofusion/road.py": "097c999824a43b36ba0439b58ae2b5293bed8592331c797b0713b688d57b6a8d",
+    "geofusion/candidate_study.py": "8e62c9ec56b32e1126c6f6eea02a586ca2ac39c1eceb44415e6e4ba06d1b5b27",
+    "geofusion/streetclip_gradcam.py": "3a9ccbbe9347041c322dcb8ca2d95f54df589dc80965303be3a67ef1b82d53ce",
+    "geofusion/fulltrain_dense_features.py": "ed0bd621145df53203b6fb87dd1ab94ed0e0662006991358daf8876b63622549",
+    "geofusion/train.py": "074c82f4ba87a6e05c9a295092c60934f8417a88bf6f19f4cb155bba0f0419c9",
+    "geofusion/external_evaluate.py": "e9a9e9e57885c42c71b2e732e337808da35bed0cd75e5abc9c5c3d6f0fc3fa41",
+    "geofusion/osv_spatial_data.py": "a9a804bbc4a8e7717144313bedd2254c18b3fac2f9787b4f393317fb87044f3f",
+    "geofusion/osv_range_zip.py": "e8b39a3c7fcffb8f651e7997bffa77cd76a689f6624282437a80587eb18bafd1",
+    "geofusion/prototype_xai.py": "ccf65245eba8a7bae7719a2a4a7ef7f82b97cbd58344589aa5a9c588f8ddfa4c",
+    "geofusion/candidate_methods.py": "97241e51929d1ecb2253b2723358d58dd820e68ace7ab56d59f35a954d563f19",
+    "geofusion/cache.py": "88f1b98048c024226aee65515a915a50d7ead65286bb890656722284ed1393de",
+    "geofusion/lt_soups_sampling.py": "5ca31d32ee680cbc11b3e1531091929bd06def76fda355da984f5f41ada88bdb",
+    "geofusion/detector.py": "95320005fe80bae1f5ed699c7d92eac74f6e9fc0f1558ce28296aa265e3f4ea1",
+    "geofusion/streetclip_linear_la_rerank.py": "dbea0ef37eae3ef73fbbdbc354607820dd2d8cb3c4cf4b3de9001db15ed5ccd5",
+    "geofusion/lt_soups_classifier_control.py": "ead8a627183aa3a77574f29248434451bbd999af86f3304a50a97cf0c70a69ae",
+    "geofusion/streetclip_xai_rerank.py": "e25cb8fdc7e82d655ce719c4b0d4b4a475a0d4bc0e59d9a87dfeda2cdabafc4b",
+    "geofusion/streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+    "geofusion/__init__.py": "30d6f79345232c26213f13e00244638a91eef2c29a63e6be7ed3951dd3c8af62",
+    "geofusion/osv_pretrained_train.py": "6de9c060960f96b926a366e5f3b46e5793aa0e964ed6c31ba5c25463f201fc05",
+    "geofusion/residual_data.py": "bf8b9263de835089a5343c273559b41de1d9370ceec707c4acda08c150f3a1d8",
+    "geofusion/foundation_train.py": "a0f45dab7c5271ed90371d6a2cc80b67ee0d51d0d23c93b37e6ca17dd779b9b7",
+    "geofusion/durable_json.py": "64348df4fbb7794510001285a07ad6ad9db4ae8572adb3157b40d03d47571edf",
+    "geofusion/streetclip_lora_xai.py": "1463358a386ee15941a2d6ec77183aca70c49b3be58055c18d0ff6b15c76aa7b",
+    "geofusion/model.py": "a075ba9fd33ec1353d1752cf17d4a4f68dacc249a6c4cf3056613bb890182ede",
+    "geofusion/residual.py": "a54389302a3f09f0ca0c70de0e966c30ded246333ec73327fb586f5f022cedd4",
+    "geofusion/foundation_backbones.py": "d9be41fa9bba0555259ef8d67e7147af559ae2c832352f474dbaa927e0d6cfee",
+    "geofusion/residual_suite.py": "5ebe1e26eadb688b4f57d6040fa41ee7dfa21c07312f2b5f5c7f7b6f91020472",
+    "geofusion/fulltrain_dense_schedule.py": "4e54edb01df81de4c9cba08ef1fc3b3b85b9f87fd9f7a6b21f395114f59ba866",
+    "geofusion/fulltrain_clahe_study.py": "226f9e96eadea747b038dc6975efac5c00d3ff3ee6e4557a2121c1951b55ad56",
+    "geofusion/external_osv5m.py": "d2fbc66a65f075853049bf92d5daf6cef4d6dcea117a50b2d9e4b428e7e3b21e",
+    "geobaseline/vlm_protocol.py": "da79734479595711e9ae900fea7b9381b68efdb3134a56cedecf29c674d1ab9c",
+    "geobaseline/runtime.py": "9b064ba6e4b1e4d2c56a8b26c1a8e82f029ee72073b3d3ac6a3622ba9c3c27c7",
+    "geobaseline/qwen_matched.py": "bc816baad741a1dfac59eedee49e388eaca4e42e249f036b14d0b6cdc70ac8a1",
+    "geobaseline/io.py": "a5da3a2a3ce13fd5e0b98430e4d23c5349eb76b2c00d5903876a7556579696ba",
+    "geobaseline/data.py": "619afad0dff3f8196fefce4eb742bc80287ccca6f9260a9cdafdcd9aa1c24ddc",
+    "geobaseline/preprocessing.py": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b",
+    "geobaseline/preview.py": "93edf07e793a82582e61f150a519f111fc81577057a01d34d243e31c98af1eea",
+    "geobaseline/metrics.py": "a0b686b5050439dafd68590ffd86f5025106e42bedb8e06c7394635dcea1c4cf",
+    "geobaseline/predict.py": "5a33e18a7f33c1f7b039c7f5754f65793acd23ac90d4dd87b9d90216aa3b6332",
+    "geobaseline/evaluation.py": "2a3cba060204359c69eb020c1c727a8d71823e812c841888467214abccec1175",
+    "geobaseline/train.py": "a0be4ea7c4de1d41c35fa89a0afb19caa7f36a09d7b3665c326262746fdf5913",
+    "geobaseline/bootstrap.py": "58ef1b8461d5b7a60050f713777e915cee9115b1e5c6e05c67661eb2fc6b33af",
+    "geobaseline/checkpoint_archive.py": "fa1f713cd51e77a0b6c0a3f1c47dea14113c42ffc0bfe3dee848db5b68b35239",
+    "geobaseline/prepare.py": "6b8fd3b1673e723fa920adbf086030819ab12a5d868c520b3f30cb047c4feb84",
+    "geobaseline/__init__.py": "a6f7153d655581fd560c4ba01ae470754a40966f478dea62d374490371d62281",
+    "geobaseline/vlm_benchmark.py": "48f1036e06b29652c3949bc8ed42a4c97e6523756852ce3bedad136f31a148e2",
+    "geobaseline/model.py": "4d14fba9395cfee49827b58af23f40238035e0083bd671f79612db56502ecd8a",
+    "geobaseline/resume.py": "73c4fc27f3054866dad1192dfbb7f52abb9f64f1bfb1b9911fed1e20108bf5c3"
+  },
+  "validation_selection_sha256": "e9a37664148a4d627849abdbdbd8ef63f06fb557bc48c92087a1e27f41f4c9d1",
+  "inference_entrypoints": [
+    "geofusion.candidate_methods.global_order",
+    "geofusion.candidate_methods.rank_candidates",
+    "geofusion.fulltrain_dense_features.dense_readout",
+    "geofusion.streetclip_rerank.local_scores"
+  ],
+  "independent_audit_local": "artifacts/current_baseline_top10_20261213/independent_audit.json",
+  "comparison_to_uniform_top5": {
+    "macro_f1_delta_percentage_points": 0.012211141613560628,
+    "interpretation": "Numerically highest in this completed study; the gain is small and statistical significance has not been established"
+  },
+  "new_training_or_slurm_jobs_submitted": false
+}

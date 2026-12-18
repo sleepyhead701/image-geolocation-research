@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/Fahim17/EarthVision26_55",
+  "sha": "a9c3dbfd822eb929dcf94c6d4d97fb6aeab371de",
+  "default_branch": "main",
+  "files": [
+    "README.md",
+    "figs/eval_results.png",
+    "figs/overview.png",
+    "figs/table7.png",
+    "index.html"
+  ],
+  "inference_or_environment_files": []
+}

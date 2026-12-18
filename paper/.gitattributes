@@ -1,0 +1,5 @@
+# Preserve evidence and source SHA-256 across all platforms.
+** -text
+*.pt binary
+*.npz binary
+*.npy binary

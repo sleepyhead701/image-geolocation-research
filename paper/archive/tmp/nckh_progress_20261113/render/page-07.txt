@@ -1,0 +1,35 @@
+Trang7
+4 Các đối chứng global crop và hình học đầu vào
+4 1 Chuyển ý tưởng từ tài liệu E1 E1 HR E2 E3
+TàiliệuConvNeXt_tiny_report_revised.pdfcungcấpýtưởngglobal,tăngđộphângiải,globalkếthợp
+bốncropvàhuấnluyệnlạiclassifiercânbằnglớp.KếtquảtrongtàiliệulàvalidationcủaE1vàE1-HR;
+E2vàE3ởphầnthiếtkế.NhómchuyểncácýtưởngnàysangStreetCLIPvớiencodercốđịnh.[8]
+E1dùngglobal336×336.E1-HRtăngkhungvuônglên504×504.E2ghépembeddingglobalvới
+trungbìnhbốnembeddingcrop336×336,chuẩnhóatừngphầntrướckhinốithành1.536chiều.Bốn
+croplàcácvùnggóccókíchthước65%chiềurộngvàchiềucaoảnh,chồnglấn30%theomỗitrục.
+Giaodiệnđượcchetrênảnhgốctrướckhicắt;localcropkhôngbịáplạimặtnạtheotọađộmới.
+E3giữđặctrưngcốđịnhvàsohuấnluyệnlinearbằngphânbốtựnhiênvớicRT.cRTchọnlớpđồng
+đềurồichọnảnhđồngđềutronglớp,đượctriểnkhaibằnglấymẫuảnhcótrọngsốnghịchsốảnh
+traincủalớp.Haicáchlấymẫucócùngsốlượtrútảnhmỗiepoch,cùngkhởitạovàngânsách.[3]
+Cấuhình Top-1 Macro-F1 F11–19 F120–99
+Toànảnh336cosineLA0,5 77,56 48,34 24,27 42,50
+E1global336linearCE 79,09 44,14 7,78 41,03
+E3globallinearcRT 72,29 46,82 24,80 41,34
+E1HRvuông504linearCE 80,79 47,68 11,21 44,49
+E2globalvàcroplinearCE 83,94 49,67 9,68 46,43
+E3globalvàcroplinearcRT 78,43 53,03 27,44 48,74
+E2linearCEcóTop-183,94%nhưngF1nhóm1–19chỉ9,68%.ChuyểnsangE3localcRTlàmTop-1
+còn78,43%,đồngthờităngMacro-F1lên53,03%vàF1nhómhiếmlên27,44%.Cropđemlạithông
+tincóích,còncáchphânloạiquyếtđịnhmôhìnhphânbổkhảnăngnhậnbiếtgiữacáclớpnhưthế
+nào.
+CáchàngcosineLAvàlinearCEđồngthờikhácloạiheadvàloss,nênbảngE1–E3môtảhệthống.
+Cácđốichứnggiữcùngheadởphầntiếptheogiúpxácđịnhtácđộngcủađầuvàorõhơn.
+4 2 Giữ cùng cosine LA để thay đổi đầu vào
+Đầuvàovàbiểudiễn Top-1 Macro-F1 F11–19 F120–99
+Toànảnh336cosineLA0,5 77,56 48,34 24,27 42,50
+Chữnhật504×224cosineLA 84,50 57,98 31,05 55,07
+Vuông504×504cosineLA 78,59 50,48 25,36 46,18
+GlobalvàtrungbìnhcropcosineLA 81,66 53,54 28,64 47,54
+KhigiữcosineLAτ=0,5,đổitừglobal336vuôngsangchữnhật504×224tăngTop-1từ77,56%lên
+84,50%vàMacro-F1từ48,34%lên57,98%.Globalkếthợptrungbìnhcropđạt81,66%và53,54%.
+Bảnchữnhậtsửdụngmộtlượtencoder,trongkhiglobalvàbốncropcầnnămlượtencoder.

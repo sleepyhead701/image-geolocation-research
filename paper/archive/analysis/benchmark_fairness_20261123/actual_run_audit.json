@@ -1,0 +1,599 @@
+{
+  "as_of_utc": "2026-11-23T09:05:19.477189+00:00",
+  "models": [
+    {
+      "model": "qwen4",
+      "repo": "Qwen/Qwen3-VL-4B-Instruct",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "plan": {
+        "model": {
+          "key": "qwen4",
+          "repo": "Qwen/Qwen3-VL-4B-Instruct",
+          "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+          "max_new_tokens": 128,
+          "paper": "2604.16248"
+        },
+        "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+        "samples": 7504,
+        "preflight_only": false,
+        "ui_mask": true,
+        "prompt": "Determine the country or territory where this street scene was captured.\nChoose only from the following 124 labels, copying their spelling exactly:\n[\"Aland\", \"Albania\", \"American Samoa\", \"Andorra\", \"Antarctica\", \"Argentina\", \"Armenia\", \"Australia\", \"Austria\", \"Bangladesh\", \"Belarus\", \"Belgium\", \"Bermuda\", \"Bhutan\", \"Bolivia\", \"Botswana\", \"Brazil\", \"Bulgaria\", \"Cambodia\", \"Canada\", \"Chile\", \"China\", \"Colombia\", \"Costa Rica\", \"Croatia\", \"Curacao\", \"Czechia\", \"Denmark\", \"Dominican Republic\", \"Ecuador\", \"Egypt\", \"Estonia\", \"Eswatini\", \"Faroe Islands\", \"Finland\", \"France\", \"Germany\", \"Ghana\", \"Gibraltar\", \"Greece\", \"Greenland\", \"Guam\", \"Guatemala\", \"Hong Kong\", \"Hungary\", \"Iceland\", \"India\", \"Indonesia\", \"Iraq\", \"Ireland\", \"Isle of Man\", \"Israel\", \"Italy\", \"Japan\", \"Jersey\", \"Jordan\", \"Kenya\", \"Kyrgyzstan\", \"Laos\", \"Latvia\", \"Lebanon\", \"Lesotho\", \"Lithuania\", \"Luxembourg\", \"Macao\", \"Madagascar\", \"Malaysia\", \"Malta\", \"Martinique\", \"Mexico\", \"Monaco\", \"Mongolia\", \"Montenegro\", \"Mozambique\", \"Myanmar\", \"Nepal\", \"Netherlands\", \"New Zealand\", \"Nigeria\", \"North Macedonia\", \"Northern Mariana Islands\", \"Norway\", \"Pakistan\", \"Palestine\", \"Paraguay\", \"Peru\", \"Philippines\", \"Pitcairn Islands\", \"Poland\", \"Portugal\", \"Puerto Rico\", \"Qatar\", \"Reunion\", \"Romania\", \"Russia\", \"San Marino\", \"Senegal\", \"Serbia\", \"Singapore\", \"Slovakia\", \"Slovenia\", \"South Africa\", \"South Georgia and South Sandwich Islands\", \"South Korea\", \"South Sudan\", \"Spain\", \"Sri Lanka\", \"Svalbard and Jan Mayen\", \"Sweden\", \"Switzerland\", \"Taiwan\", \"Tanzania\", \"Thailand\", \"Tunisia\", \"Turkey\", \"US Virgin Islands\", \"Uganda\", \"Ukraine\", \"United Arab Emirates\", \"United Kingdom\", \"United States\", \"Uruguay\", \"Venezuela\", \"Vietnam\"]\nReturn exactly five distinct labels, ordered from most to least likely.\nRespond with ONLY a JSON object in this format:\n{\"predictions\":[\"Country1\",\"Country2\",\"Country3\",\"Country4\",\"Country5\"]}\nDo not include an explanation or any other text.",
+        "greedy_decoding": true,
+        "max_pixels": 802816,
+        "qwen_pixel_budget_enforced": true,
+        "max_new_tokens": 128,
+        "dtype": "float16",
+        "dynamic_tiles": null,
+        "legacy_source_sha256": null,
+        "normalization": "primary preserves invalid rank slots; secondary EarthVision filtering",
+        "source_sha256": "05dee2f87bb452b80501c479637332eb5cf87a42e5ae505815ee8206f4fbb508",
+        "metrics_sha256": "92e1988ea22d60b0ae91b19889f23b34cb7bc780781d7fc47b2bc0800d706b6a"
+      },
+      "actual_model_loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "released_dtype": null,
+      "native_image_processor": {
+        "_processor_class": "Qwen3VLProcessor",
+        "size": {
+          "longest_edge": 16777216,
+          "shortest_edge": 65536
+        },
+        "min_pixels": null,
+        "max_pixels": null,
+        "patch_size": 16,
+        "temporal_patch_size": 2,
+        "merge_size": 2,
+        "image_mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "image_std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "image_processor_type": "Qwen2VLImageProcessorFast",
+        "crop_size": null,
+        "pad_size": null,
+        "do_resize": true,
+        "default_to_square": true,
+        "resample": 3,
+        "do_center_crop": null,
+        "do_rescale": true,
+        "rescale_factor": 0.00392156862745098,
+        "do_normalize": true,
+        "do_pad": null,
+        "do_convert_rgb": true,
+        "return_tensors": null,
+        "data_format": "channels_first",
+        "input_data_format": null,
+        "device": null,
+        "disable_grouping": null
+      },
+      "observed_processor_configuration": {
+        "policy": "Explicit image_processor.size.longest_edge pixel-area budget",
+        "max_pixels": 802816,
+        "resolved_configuration": {
+          "_processor_class": "Qwen3VLProcessor",
+          "size": {
+            "longest_edge": 802816,
+            "shortest_edge": 65536
+          },
+          "min_pixels": null,
+          "max_pixels": 802816,
+          "patch_size": 16,
+          "temporal_patch_size": 2,
+          "merge_size": 2,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_processor_type": "Qwen2VLImageProcessorFast",
+          "crop_size": null,
+          "pad_size": null,
+          "do_resize": true,
+          "default_to_square": true,
+          "resample": 3,
+          "do_center_crop": null,
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "do_pad": null,
+          "do_convert_rgb": true,
+          "return_tensors": null,
+          "data_format": "channels_first",
+          "input_data_format": null,
+          "device": null,
+          "disable_grouping": null
+        }
+      },
+      "native_generation_configuration": {
+        "bos_token_id": 151643,
+        "pad_token_id": 151643,
+        "do_sample": true,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "top_k": 20,
+        "top_p": 0.8,
+        "repetition_penalty": 1.0,
+        "temperature": 0.7,
+        "transformers_version": "4.56.0"
+      },
+      "token_lengths_retokenized": {
+        "min": 13,
+        "median": 15.0,
+        "p99": 20.0,
+        "max": 25,
+        "at_least_125_tokens": 0,
+        "limitation": "Decoded text retokenization is not proof of EOS; generated token IDs were not saved"
+      },
+      "invalid_schema": 0,
+      "invalid_top1": 0,
+      "paper_parser_all_five_scores_unchanged": true,
+      "unique_top1_predictions": 78,
+      "top1_prediction_counts": [
+        [
+          "United States",
+          2069
+        ],
+        [
+          "United Kingdom",
+          582
+        ],
+        [
+          "Japan",
+          553
+        ],
+        [
+          "France",
+          540
+        ],
+        [
+          "Brazil",
+          365
+        ],
+        [
+          "Australia",
+          273
+        ],
+        [
+          "Russia",
+          267
+        ],
+        [
+          "Spain",
+          239
+        ]
+      ],
+      "bad_schema_outputs": [],
+      "native_processor_validation_probe": {
+        "split": "val",
+        "relative_path": "Aland/canvas_1629586212.jpg",
+        "original_width_height": [
+          1536,
+          662
+        ],
+        "native_input_shapes": {
+          "pixel_values": [
+            4032,
+            1536
+          ],
+          "image_grid_thw": [
+            1,
+            3
+          ]
+        },
+        "native_image_grid_thw": [
+          [
+            1,
+            42,
+            96
+          ]
+        ],
+        "native_resized_pixels": 1032192,
+        "native_exceeds_run_pixel_cap": true
+      },
+      "predictions_sha256": "a5c754af10b97182868fc4ba2c083acdc1621c97d24d0f86db77d0df49e424d9"
+    },
+    {
+      "model": "qwen8",
+      "repo": "Qwen/Qwen3-VL-8B-Instruct",
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "plan": {
+        "model": {
+          "key": "qwen8",
+          "repo": "Qwen/Qwen3-VL-8B-Instruct",
+          "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+          "max_new_tokens": 128,
+          "paper": "2604.16248"
+        },
+        "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+        "samples": 7504,
+        "preflight_only": false,
+        "ui_mask": true,
+        "prompt": "Determine the country or territory where this street scene was captured.\nChoose only from the following 124 labels, copying their spelling exactly:\n[\"Aland\", \"Albania\", \"American Samoa\", \"Andorra\", \"Antarctica\", \"Argentina\", \"Armenia\", \"Australia\", \"Austria\", \"Bangladesh\", \"Belarus\", \"Belgium\", \"Bermuda\", \"Bhutan\", \"Bolivia\", \"Botswana\", \"Brazil\", \"Bulgaria\", \"Cambodia\", \"Canada\", \"Chile\", \"China\", \"Colombia\", \"Costa Rica\", \"Croatia\", \"Curacao\", \"Czechia\", \"Denmark\", \"Dominican Republic\", \"Ecuador\", \"Egypt\", \"Estonia\", \"Eswatini\", \"Faroe Islands\", \"Finland\", \"France\", \"Germany\", \"Ghana\", \"Gibraltar\", \"Greece\", \"Greenland\", \"Guam\", \"Guatemala\", \"Hong Kong\", \"Hungary\", \"Iceland\", \"India\", \"Indonesia\", \"Iraq\", \"Ireland\", \"Isle of Man\", \"Israel\", \"Italy\", \"Japan\", \"Jersey\", \"Jordan\", \"Kenya\", \"Kyrgyzstan\", \"Laos\", \"Latvia\", \"Lebanon\", \"Lesotho\", \"Lithuania\", \"Luxembourg\", \"Macao\", \"Madagascar\", \"Malaysia\", \"Malta\", \"Martinique\", \"Mexico\", \"Monaco\", \"Mongolia\", \"Montenegro\", \"Mozambique\", \"Myanmar\", \"Nepal\", \"Netherlands\", \"New Zealand\", \"Nigeria\", \"North Macedonia\", \"Northern Mariana Islands\", \"Norway\", \"Pakistan\", \"Palestine\", \"Paraguay\", \"Peru\", \"Philippines\", \"Pitcairn Islands\", \"Poland\", \"Portugal\", \"Puerto Rico\", \"Qatar\", \"Reunion\", \"Romania\", \"Russia\", \"San Marino\", \"Senegal\", \"Serbia\", \"Singapore\", \"Slovakia\", \"Slovenia\", \"South Africa\", \"South Georgia and South Sandwich Islands\", \"South Korea\", \"South Sudan\", \"Spain\", \"Sri Lanka\", \"Svalbard and Jan Mayen\", \"Sweden\", \"Switzerland\", \"Taiwan\", \"Tanzania\", \"Thailand\", \"Tunisia\", \"Turkey\", \"US Virgin Islands\", \"Uganda\", \"Ukraine\", \"United Arab Emirates\", \"United Kingdom\", \"United States\", \"Uruguay\", \"Venezuela\", \"Vietnam\"]\nReturn exactly five distinct labels, ordered from most to least likely.\nRespond with ONLY a JSON object in this format:\n{\"predictions\":[\"Country1\",\"Country2\",\"Country3\",\"Country4\",\"Country5\"]}\nDo not include an explanation or any other text.",
+        "greedy_decoding": true,
+        "max_pixels": 802816,
+        "qwen_pixel_budget_enforced": true,
+        "max_new_tokens": 128,
+        "dtype": "float16",
+        "dynamic_tiles": null,
+        "legacy_source_sha256": null,
+        "normalization": "primary preserves invalid rank slots; secondary EarthVision filtering",
+        "source_sha256": "05dee2f87bb452b80501c479637332eb5cf87a42e5ae505815ee8206f4fbb508",
+        "metrics_sha256": "92e1988ea22d60b0ae91b19889f23b34cb7bc780781d7fc47b2bc0800d706b6a"
+      },
+      "actual_model_loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "released_dtype": null,
+      "native_image_processor": {
+        "_processor_class": "Qwen3VLProcessor",
+        "size": {
+          "longest_edge": 16777216,
+          "shortest_edge": 65536
+        },
+        "min_pixels": null,
+        "max_pixels": null,
+        "patch_size": 16,
+        "temporal_patch_size": 2,
+        "merge_size": 2,
+        "image_mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "image_std": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "image_processor_type": "Qwen2VLImageProcessorFast",
+        "crop_size": null,
+        "pad_size": null,
+        "do_resize": true,
+        "default_to_square": true,
+        "resample": 3,
+        "do_center_crop": null,
+        "do_rescale": true,
+        "rescale_factor": 0.00392156862745098,
+        "do_normalize": true,
+        "do_pad": null,
+        "do_convert_rgb": true,
+        "return_tensors": null,
+        "data_format": "channels_first",
+        "input_data_format": null,
+        "device": null,
+        "disable_grouping": null
+      },
+      "observed_processor_configuration": {
+        "policy": "Explicit image_processor.size.longest_edge pixel-area budget",
+        "max_pixels": 802816,
+        "resolved_configuration": {
+          "_processor_class": "Qwen3VLProcessor",
+          "size": {
+            "longest_edge": 802816,
+            "shortest_edge": 65536
+          },
+          "min_pixels": null,
+          "max_pixels": 802816,
+          "patch_size": 16,
+          "temporal_patch_size": 2,
+          "merge_size": 2,
+          "image_mean": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_std": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "image_processor_type": "Qwen2VLImageProcessorFast",
+          "crop_size": null,
+          "pad_size": null,
+          "do_resize": true,
+          "default_to_square": true,
+          "resample": 3,
+          "do_center_crop": null,
+          "do_rescale": true,
+          "rescale_factor": 0.00392156862745098,
+          "do_normalize": true,
+          "do_pad": null,
+          "do_convert_rgb": true,
+          "return_tensors": null,
+          "data_format": "channels_first",
+          "input_data_format": null,
+          "device": null,
+          "disable_grouping": null
+        }
+      },
+      "native_generation_configuration": {
+        "bos_token_id": 151643,
+        "pad_token_id": 151643,
+        "do_sample": true,
+        "eos_token_id": [
+          151645,
+          151643
+        ],
+        "top_k": 20,
+        "top_p": 0.8,
+        "repetition_penalty": 1.0,
+        "temperature": 0.7,
+        "transformers_version": "4.56.0"
+      },
+      "token_lengths_retokenized": {
+        "min": 13,
+        "median": 18.0,
+        "p99": 23.0,
+        "max": 28,
+        "at_least_125_tokens": 0,
+        "limitation": "Decoded text retokenization is not proof of EOS; generated token IDs were not saved"
+      },
+      "invalid_schema": 1,
+      "invalid_top1": 1,
+      "paper_parser_all_five_scores_unchanged": true,
+      "unique_top1_predictions": 80,
+      "top1_prediction_counts": [
+        [
+          "United States",
+          2003
+        ],
+        [
+          "Japan",
+          569
+        ],
+        [
+          "United Kingdom",
+          533
+        ],
+        [
+          "France",
+          498
+        ],
+        [
+          "Brazil",
+          413
+        ],
+        [
+          "Australia",
+          309
+        ],
+        [
+          "Germany",
+          253
+        ],
+        [
+          "Spain",
+          246
+        ]
+      ],
+      "bad_schema_outputs": [
+        "{\"predictions\":[\"Bulgaria\", \"Romania\", \"Serbia\", \"North Macedonia\"]}"
+      ],
+      "native_processor_validation_probe": {
+        "split": "val",
+        "relative_path": "Aland/canvas_1629586212.jpg",
+        "original_width_height": [
+          1536,
+          662
+        ],
+        "native_input_shapes": {
+          "pixel_values": [
+            4032,
+            1536
+          ],
+          "image_grid_thw": [
+            1,
+            3
+          ]
+        },
+        "native_image_grid_thw": [
+          [
+            1,
+            42,
+            96
+          ]
+        ],
+        "native_resized_pixels": 1032192,
+        "native_exceeds_run_pixel_cap": true
+      },
+      "predictions_sha256": "c9da744f88cf7eb5bab84d93f760b6938f17936f703bae90d711d6ff2416db60"
+    },
+    {
+      "model": "llava_mistral",
+      "repo": "llava-hf/llava-v1.6-mistral-7b-hf",
+      "revision": "2424fdd47412fccc66d91719126b420e9fbd7065",
+      "plan": {
+        "model": {
+          "key": "llava_mistral",
+          "repo": "llava-hf/llava-v1.6-mistral-7b-hf",
+          "revision": "2424fdd47412fccc66d91719126b420e9fbd7065",
+          "max_new_tokens": 128,
+          "paper": "2604.16248"
+        },
+        "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+        "samples": 7504,
+        "preflight_only": false,
+        "ui_mask": true,
+        "prompt": "Determine the country or territory where this street scene was captured.\nChoose only from the following 124 labels, copying their spelling exactly:\n[\"Aland\", \"Albania\", \"American Samoa\", \"Andorra\", \"Antarctica\", \"Argentina\", \"Armenia\", \"Australia\", \"Austria\", \"Bangladesh\", \"Belarus\", \"Belgium\", \"Bermuda\", \"Bhutan\", \"Bolivia\", \"Botswana\", \"Brazil\", \"Bulgaria\", \"Cambodia\", \"Canada\", \"Chile\", \"China\", \"Colombia\", \"Costa Rica\", \"Croatia\", \"Curacao\", \"Czechia\", \"Denmark\", \"Dominican Republic\", \"Ecuador\", \"Egypt\", \"Estonia\", \"Eswatini\", \"Faroe Islands\", \"Finland\", \"France\", \"Germany\", \"Ghana\", \"Gibraltar\", \"Greece\", \"Greenland\", \"Guam\", \"Guatemala\", \"Hong Kong\", \"Hungary\", \"Iceland\", \"India\", \"Indonesia\", \"Iraq\", \"Ireland\", \"Isle of Man\", \"Israel\", \"Italy\", \"Japan\", \"Jersey\", \"Jordan\", \"Kenya\", \"Kyrgyzstan\", \"Laos\", \"Latvia\", \"Lebanon\", \"Lesotho\", \"Lithuania\", \"Luxembourg\", \"Macao\", \"Madagascar\", \"Malaysia\", \"Malta\", \"Martinique\", \"Mexico\", \"Monaco\", \"Mongolia\", \"Montenegro\", \"Mozambique\", \"Myanmar\", \"Nepal\", \"Netherlands\", \"New Zealand\", \"Nigeria\", \"North Macedonia\", \"Northern Mariana Islands\", \"Norway\", \"Pakistan\", \"Palestine\", \"Paraguay\", \"Peru\", \"Philippines\", \"Pitcairn Islands\", \"Poland\", \"Portugal\", \"Puerto Rico\", \"Qatar\", \"Reunion\", \"Romania\", \"Russia\", \"San Marino\", \"Senegal\", \"Serbia\", \"Singapore\", \"Slovakia\", \"Slovenia\", \"South Africa\", \"South Georgia and South Sandwich Islands\", \"South Korea\", \"South Sudan\", \"Spain\", \"Sri Lanka\", \"Svalbard and Jan Mayen\", \"Sweden\", \"Switzerland\", \"Taiwan\", \"Tanzania\", \"Thailand\", \"Tunisia\", \"Turkey\", \"US Virgin Islands\", \"Uganda\", \"Ukraine\", \"United Arab Emirates\", \"United Kingdom\", \"United States\", \"Uruguay\", \"Venezuela\", \"Vietnam\"]\nReturn exactly five distinct labels, ordered from most to least likely.\nRespond with ONLY a JSON object in this format:\n{\"predictions\":[\"Country1\",\"Country2\",\"Country3\",\"Country4\",\"Country5\"]}\nDo not include an explanation or any other text.",
+        "greedy_decoding": true,
+        "max_pixels": 802816,
+        "qwen_pixel_budget_enforced": false,
+        "max_new_tokens": 128,
+        "dtype": "float16",
+        "dynamic_tiles": null,
+        "legacy_source_sha256": null,
+        "normalization": "primary preserves invalid rank slots; secondary EarthVision filtering",
+        "source_sha256": "05dee2f87bb452b80501c479637332eb5cf87a42e5ae505815ee8206f4fbb508",
+        "metrics_sha256": "92e1988ea22d60b0ae91b19889f23b34cb7bc780781d7fc47b2bc0800d706b6a"
+      },
+      "actual_model_loading": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "released_dtype": "float16",
+      "native_image_processor": {
+        "_processor_class": "LlavaNextProcessor",
+        "aspect_ratio_setting": "anyres",
+        "image_processor_type": "LlavaNextImageProcessor",
+        "do_resize": true,
+        "size": {
+          "shortest_edge": 336
+        },
+        "image_grid_pinpoints": [
+          [
+            336,
+            672
+          ],
+          [
+            672,
+            336
+          ],
+          [
+            672,
+            672
+          ],
+          [
+            1008,
+            336
+          ],
+          [
+            336,
+            1008
+          ]
+        ],
+        "resample": 3,
+        "do_center_crop": true,
+        "crop_size": {
+          "height": 336,
+          "width": 336
+        },
+        "do_rescale": true,
+        "rescale_factor": 0.00392156862745098,
+        "do_normalize": true,
+        "image_mean": [
+          0.48145466,
+          0.4578275,
+          0.40821073
+        ],
+        "image_std": [
+          0.26862954,
+          0.26130258,
+          0.27577711
+        ],
+        "do_pad": true,
+        "do_convert_rgb": true
+      },
+      "observed_processor_configuration": {
+        "policy": "Native model processor unchanged"
+      },
+      "native_generation_configuration": {
+        "_from_model_config": true,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "transformers_version": "4.39.0.dev0"
+      },
+      "token_lengths_retokenized": {
+        "min": 23,
+        "median": 30.0,
+        "p99": 40.0,
+        "max": 45,
+        "at_least_125_tokens": 0,
+        "limitation": "Decoded text retokenization is not proof of EOS; generated token IDs were not saved"
+      },
+      "invalid_schema": 0,
+      "invalid_top1": 0,
+      "paper_parser_all_five_scores_unchanged": true,
+      "unique_top1_predictions": 29,
+      "top1_prediction_counts": [
+        [
+          "United Kingdom",
+          3950
+        ],
+        [
+          "United States",
+          1905
+        ],
+        [
+          "Denmark",
+          1088
+        ],
+        [
+          "Finland",
+          189
+        ],
+        [
+          "France",
+          109
+        ],
+        [
+          "Japan",
+          91
+        ],
+        [
+          "Australia",
+          46
+        ],
+        [
+          "Spain",
+          30
+        ]
+      ],
+      "bad_schema_outputs": [],
+      "native_processor_validation_probe": {
+        "split": "val",
+        "relative_path": "Aland/canvas_1629586212.jpg",
+        "original_width_height": [
+          1536,
+          662
+        ],
+        "native_input_shapes": {
+          "pixel_values": [
+            1,
+            4,
+            3,
+            336,
+            336
+          ],
+          "image_sizes": [
+            1,
+            2
+          ]
+        },
+        "native_image_grid_thw": null
+      },
+      "predictions_sha256": "d02463d41cdc7a72da20cdded1b09a43f67f47d4f1bbe1ba42866851fa59087c",
+      "chat_template_prefix_suffix": {
+        "prefix": "[INST] <image>\nDetermine the country or territory ",
+        "suffix": "o not include an explanation or any other text. [/INST]",
+        "uses_inst_template": true,
+        "has_image_token": true
+      }
+    }
+  ],
+  "new_slurm_jobs_submitted": 0,
+  "gpu_inference_calls": 0,
+  "model_weight_loads": 0,
+  "validation_images_preprocessed": 1,
+  "test_predictions_reused": 7504
+}

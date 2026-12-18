@@ -1,0 +1,9 @@
+{
+  "job_id": "66091",
+  "kind": "CPU-only preparation, no GPU inference",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_external_osv5m_20261119",
+  "data": "/datastore/binhvp/DinhThienPhuc/data/external_osv5m_cff33609b56b",
+  "prepared": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_prepare_20261119",
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/external_osv5m_prepare_20261119_66091.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/external_osv5m_prepare_20261119_66091.err"
+}

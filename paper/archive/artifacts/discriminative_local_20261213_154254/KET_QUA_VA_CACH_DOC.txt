@@ -1,0 +1,105 @@
+CANDIDATE-DISCRIMINATIVE LOCAL EVIDENCE — KẾT QUẢ GIAI ĐOẠN 1
+Ngày 13/12/2026. Giờ máy chủ UTC+7.
+
+1. ĐÃ CHẠY GÌ?
+Job Slurm 391711, COMPLETED, exit 0:0.
+Bắt đầu 15:44:44, kết thúc 15:45:09; thời gian 25 giây.
+Tài nguyên: 4 CPU, RAM 16 GB, không cấp GPU.
+Chạy nhanh vì dùng embedding bốn crop và checkpoint đã có; không đọc lại ảnh,
+không fine-tune encoder, không huấn luyện lại local/dense head.
+Source máy chủ:
+  /datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254
+Kết quả đầy đủ máy chủ:
+  /datastore/binhvp/DinhThienPhuc/runs/discriminative_local_20261213_154254
+
+Giữ nguyên baseline đã chốt, split, bốn crop, encoder/head, seed 406/407/408,
+global Top-10 và trả về năm dự đoán cuối. Mỗi seed có 7.504 ảnh test.
+Các hệ số và temperature được chọn bằng validation. Cấu hình của cả ba seed
+được khóa trước khi đánh giá các phương pháp mới trên test.
+
+2. KẾT QUẢ TEST
+Các số bên dưới theo đơn vị %, trung bình ba seed; SD là độ lệch chuẩn mẫu.
+
+Mã  | Phương pháp                      | Macro-F1 ± SD | Top-1 | Top-5 | F1 1–19
+E0  | Baseline classwise LME           | 65,7275 ±0,2916 |87,8243|98,1965|42,5992
+E1  | Mean crop logits                 | 65,1898 ±0,7685 |87,7621|98,2232|41,4881
+E2  | Max crop logits                  | 65,5399 ±0,4712 |87,8021|98,1565|41,9048
+E3  | Pairwise, trọng số crop đều       | 65,1898 ±0,7685 |87,7621|98,2232|41,4881
+E4  | Pairwise softmax, thay LME        | 65,5485 ±0,0983 |87,8109|98,2010|42,8770
+E5  | Pairwise softmax, cộng thêm LME   | 65,6274 ±0,2545 |87,7932|98,1876|42,8307
+ĐC  | LME chọn lại hệ số cùng grid      | 65,7275 ±0,2916 |87,8243|98,1965|42,5992
+
+E5 được chọn theo Macro-F1 validation trung bình: 70,0073%, so với E0 69,9327%.
+Trên test, E5 thấp hơn E0 khoảng 0,1001 điểm Macro-F1; E4 thấp hơn 0,1790 điểm.
+E4 hơn E3 khoảng 0,3587 điểm, nhưng chưa vượt baseline LME.
+Giữ baseline chính thức ở 65,727508%, không thay bằng E4/E5.
+
+3. PHÉP TÍNH ĐÃ TRIỂN KHAI
+Giữ ma trận logits 4 crop x 10 ứng viên. Với mỗi cặp A, B:
+  delta_r = logit(r,A) - logit(r,B)
+  w_r = softmax_r(abs(delta_r) / T)
+  M(A,B) = sum_r w_r * delta_r
+  P(c) = mean_{j != c} M(c,j)
+E4: G + alpha*P + beta*D.
+E5: G + lambda_baseline*LME + alpha*P + beta*D.
+Tính 45 cặp không thứ tự; M(B,A) = -M(A,B), trọng số vùng không đổi khi đảo A/B.
+
+Đối chứng E3 có đẳng thức:
+  P_uniform(c) = K/(K-1) * (mean_crop_logit(c) - mean_candidate_crop_logit).
+Do đó dùng alpha = (K-1)/K * gamma = 0,9*gamma, giúp E3 tương đương E1
+về thứ hạng với cùng grid hệ số; đã kiểm tra trên cả validation và test.
+
+Grid gamma/beta: 0; 0,125; 0,25; 0,5; 0,75; 1; 1,5.
+Grid temperature: 0,1; 0,2; 0,5; 1; 2; 5; 10; 25.
+Temperature tác động lên logits của head có scale 25, không phải xác suất.
+
+Cấu hình E4 theo thứ tự seed 406/407/408:
+  alpha = 0,225 / 0,45 / 0,45
+  beta  = 1 / 1 / 0,125
+  T     = 0,1 / 2 / 2
+Cấu hình E5:
+  lambda_baseline = 0,5 / 0,75 / 0,5
+  alpha = 0 / 0 / 0,1125
+  beta  = 0,75 / 1 / 0,125
+  T     = 25 / 25 / 0,2
+Hai seed đầu của E5 chọn hệ số bổ sung bằng 0, tức quay về baseline.
+
+Để tái sử dụng điểm dense đã lưu, D_eff được phục hồi đại số từ S0, G và LME:
+  D_eff = (S0 - G_CPU - lambda_baseline*LME_CPU) / beta_baseline.
+Đây là residual dense có chứa sai số làm tròn FP32 gốc, không phải trích xuất
+dense mới. E0 được tái hiện chính xác bằng dạng cập nhật chênh lệch từ S0.
+Sai khác LME CPU so với phép tính gốc tối đa khoảng 4,97e-7 trong preflight.
+
+4. ĐỌC KẾT QUẢ ĐÚNG MỨC
+E4 sửa 105 lượt Top-1 sai thành đúng, đồng thời làm sai 108 lượt vốn đúng,
+cộng gộp 22.512 lượt test của ba seed. Đây là thay đổi thực sự về cách chấm
+điểm, nhưng lợi ích và tác hại gần triệt tiêu nhau.
+E5 sửa 24 lượt và làm sai 31 lượt; chỉ seed 408 sử dụng thành phần mới.
+Cả E4 và E5 không sửa được lượt Top-1 sai nào trong nhóm 1–19 ảnh nguồn.
+F1 nhóm hiếm tăng nhẹ vẫn có thể xuất phát từ thay đổi false positive ở các
+ảnh thuộc nhóm khác. Không diễn giải mức tăng đó là đã nhận đúng thêm ảnh hiếm.
+Nhóm hiếm chỉ có 36 ảnh test, 24 lớp có mẫu test; chưa có kiểm định chứng minh
+cải thiện và đây không phải bằng chứng về khả năng đọc biển hiệu/OCR.
+
+Kết quả chỉ kiểm chứng heuristic softmax trên chênh lệch bốn crop hiện có.
+Nó chưa bác bỏ learned reliability weighting hoặc cách lấy vùng ảnh tốt hơn.
+Chưa huấn luyện E6–E10 và chưa chạy OSV-5M trong job này, theo trình tự kiểm
+chứng chi phí thấp trước mà người dùng yêu cầu.
+
+5. KIỂM TRA VÀ FILE ĐỐI CHIẾU
+- 22 bài kiểm tra CPU qua trên máy chủ trước khi nộp.
+- Tính lại độc lập toàn bộ 21 CSV dự đoán = 157.584 dòng.
+- Top-1, Top-5, Macro-F1, F1 hai nhóm ít dữ liệu và mean/SD đều khớp.
+- E0 khớp chính xác thứ tự Top-5 baseline; E1/E3 tương đương dự kiến.
+- Checkpoint/cache nguồn không bị thay đổi.
+- complete.json: kết quả đầy đủ và cấu hình đã chọn.
+- latest_status.json: trạng thái Slurm và log hoàn tất.
+- independent_results_audit.json: tính lại chỉ số từ các dòng dự đoán.
+- Source: geofusion/discriminative_local.py và discriminative_local_study.py.
+- Test: tests/test_discriminative_local.py.
+- Paper, khác biệt với phương pháp hiện tại và giao thức:
+  research/discriminative_local_evidence_20261213.txt.
+
+File pair_evidence_cases.json trong output máy chủ lưu logits, trọng số vùng
+và margin 45 cặp cho 64 ảnh đầu tiên theo manifest của mỗi seed. Đây là mẫu
+chọn trước theo thứ tự, không chọn riêng ảnh dự đoán đúng để minh họa.

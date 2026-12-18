@@ -1,0 +1,72 @@
+{
+  "spec": {
+    "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+    "detector_sha256": "0a1d07ced27b07cdf6f698a00d092c4c3e5f1a4f2898e891fa69173a4dd04036",
+    "detector_names": [
+      "traffic_sign"
+    ],
+    "ultralytics_version": "8.3.221",
+    "confidence": 0.25,
+    "iou": 0.5,
+    "imgsz": 1280,
+    "max_crops": 4,
+    "preprocessing_version": 1,
+    "road_version": 1,
+    "road_names": [
+      "all_white_density",
+      "all_yellow_density",
+      "all_edge_density",
+      "left_white_density",
+      "left_yellow_density",
+      "left_edge_density",
+      "center_white_density",
+      "center_yellow_density",
+      "center_edge_density",
+      "right_white_density",
+      "right_yellow_density",
+      "right_edge_density",
+      "line_angle_0",
+      "line_angle_1",
+      "line_angle_2",
+      "line_angle_3",
+      "line_angle_4",
+      "line_angle_5",
+      "line_angle_6",
+      "line_angle_7",
+      "line_length_density",
+      "line_count_scaled",
+      "left_slanted_fraction",
+      "right_slanted_fraction",
+      "horizontal_fraction",
+      "vertical_fraction",
+      "white_yellow_ratio",
+      "marking_found",
+      "roi_fraction"
+    ],
+    "implementation_sha256": {
+      "geofusion/cache.py": "88f1b98048c024226aee65515a915a50d7ead65286bb890656722284ed1393de",
+      "geofusion/road.py": "097c999824a43b36ba0439b58ae2b5293bed8592331c797b0713b688d57b6a8d",
+      "geobaseline/preprocessing.py": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b"
+    }
+  },
+  "fingerprint": "c20912d04edef671b1ec57a2efb6c57b756d026a92522d069c3edecef797a5b5",
+  "npz_sha256": "fd5458b4e2802aa262b7aaffab3c41faf64d79c6750ebbd2059e45ec643bae30",
+  "images": 49996,
+  "coverage": {
+    "train": {
+      "images": 34997,
+      "with_sign": 3890,
+      "with_road_candidate": 33478
+    },
+    "val": {
+      "images": 7497,
+      "with_sign": 806,
+      "with_road_candidate": 7158
+    },
+    "test": {
+      "images": 7502,
+      "with_sign": 815,
+      "with_road_candidate": 7148
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "gpu_validation": {
+    "native": {
+      "composition": "paper_stacked_named_additive_adapters",
+      "reasoning_tensors_before": 256,
+      "reasoning_tensors_preserved": 256,
+      "active_lora_tensors_after": 512,
+      "active_lora_layers": 128,
+      "both_simultaneously_preserved": true,
+      "preflight_passed": true
+    },
+    "likelihood124": {
+      "composition": "paper_stacked_named_additive_adapters",
+      "reasoning_tensors_before": 256,
+      "reasoning_tensors_preserved": 256,
+      "active_lora_tensors_after": 512,
+      "active_lora_layers": 128,
+      "both_simultaneously_preserved": true,
+      "preflight_passed": true
+    }
+  },
+  "test_prediction_counts": {
+    "native": 144,
+    "likelihood124": 0
+  }
+}

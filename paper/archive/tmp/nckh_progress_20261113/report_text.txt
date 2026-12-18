@@ -1,0 +1,687 @@
+Báo cáo NCKH
+Cập nhật thực nghiệm phân loại quốc gia từ ảnh đường phố
+Giai đoạn cập nhật từ ngày 08 đến ngày 12 tháng 11 năm 2026
+Ngày tổng hợp 13 tháng 11 năm 2026
+StreetCLIP chữ nhật 672 × 294 kết hợp classifier cosine, logit adjustment và LoRA đạt 86,48% Top-1 và 62,09 ± 0,26% Macro-F1 trên 7.504 ảnh test. Đây là Macro-F1 cao nhất trong các cấu hình đã hoàn tất ở giai đoạn này. Kết quả là trung bình ba seed 406, 407 và 408.
+Sau báo cáo gần nhất về job 10680, nhóm đã thử prototype, đánh giá Qwen3-VL-4B trên test có che giao diện, kiểm tra ảnh gần trùng, chia lại dữ liệu, giải thích dự đoán bằng XAI, thay đổi hình học đầu vào, kết hợp crop, rerank Top-5 và adaptation nhẹ của encoder. Báo cáo trình bày cả các cấu hình tăng điểm và các đối chứng có kết quả thấp hơn.
+
+So với đối chứng StreetCLIP 336 × 336 được huấn luyện lại trên cùng split mới, cấu hình LoRA 672 tăng 8,92 điểm phần trăm Top-1 và 13,75 điểm Macro-F1. So với rerank 504, mức tăng tương ứng là 0,96 và 0,99 điểm. Nhóm cực ít ảnh vẫn là phần khó nhất của bài toán.
+Các kết quả 7.502 ảnh test của split cũ được trình bày riêng với các kết quả 7.504 ảnh test của split mới. Ba seed đo biến động do huấn luyện trên cùng phân hoạch dữ liệu. Các giá trị ± là độ lệch chuẩn mẫu, không phải khoảng tin cậy.
+1 Mốc báo cáo và các câu hỏi nghiên cứu
+Báo cáo gần nhất là bản Bao_cao_NCKH trong thư mục nckh_cap_nhat, cập nhật ngày 08/11/2026. Mốc đó kết thúc ở job 10680, với 45 lượt thử ba encoder và năm classifier trên split cũ. StreetCLIP cosine với LA τ = 0,5 đạt 76,88% Top-1 và 48,19% Macro-F1. EfficientNet-B0 đạt 62,73% và 33,12% trên split đó.
+Giai đoạn tiếp theo tập trung vào bốn câu hỏi. Prototype toàn ảnh có cải thiện các lớp hiếm không? Hình ảnh đang mất thông tin do độ phân giải và padding đến mức nào? Crop cục bộ có giúp phân biệt những quốc gia đã nằm trong Top-5 không? Khi classifier đã được tối ưu, adaptation nhẹ của StreetCLIP có tăng chất lượng đặc trưng không?
+
+Tất cả 11 job đã hoàn tất với mã thoát 0:0. Thời gian trong bảng là thời gian allocation của từng job, gồm các bước thực hiện trong job. Những job dùng cache có thể chỉ cần vài phút. Các con số này không đại diện cho thời gian suy luận một ảnh.
+2 Dữ liệu và giao thức đánh giá
+Bài toán nhận một ảnh đường phố và dự đoán một trong 124 nhãn quốc gia hoặc vùng lãnh thổ. Dataset có 49.997 ảnh hợp lệ. Sau khi bỏ một ảnh trùng byte bằng SHA256, mọi thí nghiệm đầy đủ dùng 49.996 ảnh duy nhất. Nhãn được cung cấp theo dữ liệu ban đầu; các nhãn được giữ thống nhất qua các giai đoạn.
+
+Train có đủ 124 nhãn. Validation có 106 nhãn có ảnh thật, test có 111 nhãn. Mô hình luôn có 124 đầu ra. Macro-F1 toàn tập lấy trung bình trên các nhãn có ground truth trong split đánh giá; nhãn chưa có ảnh thật được ghi là chưa được đánh giá.
+Top-1 tính tỷ lệ ảnh có nhãn đứng đầu đúng; Top-5 tính tỷ lệ ảnh mà nhãn thật nằm trong năm dự đoán. Macro-F1 cho mỗi nhãn trọng số ngang nhau, vì vậy phản ánh chất lượng ở lớp ít ảnh rõ hơn accuracy toàn tập.
+Các nhóm 1–19, 20–99, 100–499 và 500+ được xác định bằng số ảnh duy nhất của mỗi nhãn trong toàn dataset. F1 mỗi lớp vẫn tính từ ma trận nhầm lẫn đủ 124 đầu ra, bao gồm false positive đến từ ảnh của các nhóm khác. Việc chỉ lọc ảnh trong nhóm trước khi tính F1 sẽ cho một phép đo khác.
+
+Nhóm 1–19 chỉ có 36 ảnh test thuộc 24 nhãn. Một ảnh tương đương 2,78 điểm phần trăm accuracy của nhóm; Macro-F1 còn phụ thuộc số dự đoán nhầm vào từng lớp. Vì vậy các khác biệt vài phần mười điểm ở nhóm này cần thêm dữ liệu để kiểm chứng.
+2 1 Kiểm tra ảnh gần trùng
+Nhóm quét pHash DCT trên thumbnail đã che giao diện. Ứng viên có khoảng cách Hamming không quá 7 được so thêm trên vùng cảnh ngoài giao diện. Một cặp được giữ khi MAE màu chuẩn hóa không quá 0,045, tương quan mức xám ít nhất 0,98 và độ lệch chuẩn mức xám của mỗi ảnh ít nhất 8. Điều kiện tương phản giúp giảm các cặp giống nhau chủ yếu vì ảnh tối hoặc vùng đệm.
+
+Split mới gom các cặp được giữ vào cùng một phân hoạch. Kiểm tra lại cho thấy cả 87 cặp từng nằm khác split đều đã ở chung split. Việc này kiểm soát các góc chụp gần như giống nhau; chưa xác minh được độc lập địa lý giữa các góc chụp khác nhau của cùng một địa điểm, cũng như mức trùng với dữ liệu tiền huấn luyện StreetCLIP.
+
+Hình 1. Ba ví dụ gần trùng giữa train và test của split cũ. Việc gom nhóm sử dụng nội dung ngoài giao diện; các cặp này được đặt chung split trong phân hoạch mới.
+Kiểm tra độ nhạy trên dự đoán StreetCLIP cũ cho thấy bỏ riêng 36 ảnh test có cặp gần trùng trong train làm Top-1 trung bình đổi từ 76,88% xuống khoảng 76,84%. Đây là phép tính trên mô hình đã huấn luyện. Đối chứng chính thức của split mới được huấn luyện lại và đạt 77,56% Top-1, 48,34% Macro-F1; thay đổi thành phần test cũng góp phần làm các số đo khác split cũ.
+3 Prototype và đối chứng Qwen trên split cũ
+3 1 Prototype toàn ảnh
+Job 11924 dùng embedding toàn ảnh từ StreetCLIP, SigLIP 2 và DINOv2 đã cố định. Với mỗi nhãn, nhóm lấy trung bình các embedding train đã chuẩn hóa rồi chuẩn hóa tâm lớp. Điểm prototype là cosine giữa ảnh và tâm lớp, cùng thang điểm 25 với classifier. Tâm lớp chỉ dùng train. Trọng số phối hợp α được chọn trên validation qua lưới 0; 0,1; 0,2; 0,35; 0,5; 0,75; 1. [1, 11, 12]
+Điểm phối hợp = (1 − α) × điểm classifier + α × điểm prototype
+
+Classifier và phối hợp báo trung bình ba seed. Prototype đơn thuần được đánh giá một lần vì tâm lớp cố định theo cùng train split, nên bảng không gán độ lệch chuẩn ba seed cho phương án đó.
+StreetCLIP phối hợp prototype tăng Macro-F1 từ 48,19% lên 48,31%, trong khi Top-1 giảm từ 76,88% xuống 76,75%. F1 nhóm 1–19 tăng từ 21,42% lên 21,93%. Mức tăng nhỏ cho thấy tâm toàn lớp bổ sung ít thông tin sau classifier cosine đã học. Với SigLIP 2 và DINOv2, phương án classifier có điểm validation tốt hơn phối hợp; hàng phối hợp α = 0,1 được giữ làm đối chứng thử nghiệm.
+Một quốc gia có thể chứa nhiều kiểu cảnh khác nhau. Tâm embedding gộp các kiểu đường, đô thị, nông thôn và khí hậu vào một vector, có thể làm mất các mode riêng. Đây là giả thuyết giải thích kết quả và là cơ sở để cân nhắc prototype theo vùng trong tương lai; giai đoạn này đã thực hiện prototype toàn ảnh.
+3 2 Qwen3 VL 4B trên cùng test có che giao diện
+Job 11926 đánh giá Qwen3-VL-4B-Instruct theo zero-shot với danh sách 124 nhãn trong prompt, trên đúng 7.502 ảnh test của split cũ. Ảnh được che giao diện, letterbox 512 × 256 và qua native processor. Model chạy FP16, SDPA trên một MIG 35 GB, batch 4, tối đa 128 token sinh. StreetCLIP dùng head đã học trên train với letterbox 336 × 336. [9, 10]
+
+Qwen đạt 63,50% Top-1, 82,88% Top-5 và 23,27% Macro-F1. So với StreetCLIP cosine LA trên cùng split, mức chênh là −13,38; −11,99 và −24,93 điểm phần trăm. Phép so này cho biết hiệu quả hai hệ thống trong thiết lập đã chạy. StreetCLIP đã học nhãn của dataset, còn Qwen được hỏi zero-shot; đầu vào, tiền huấn luyện và cách sinh nhãn cũng khác.
+Log ghi nhận 0 mẫu sai schema và 148 tên quốc gia ngoài tập nhãn trong các câu trả lời; các tên không hợp lệ được xử lý theo bộ đánh giá. Sai số định dạng chỉ giải thích một phần hạn chế. Một diễn giải có thể là head học có giám sát thích nghi tốt hơn với 124 nhãn và phân bố ảnh của bộ dữ liệu, trong khi Qwen phải sinh danh sách dự đoán từ tri thức tổng quát. Chưa có đối chứng huấn luyện Qwen hoặc phân rã lỗi thị giác và lỗi sinh nhãn để xác định nguyên nhân nhân quả.
+4 Các đối chứng global crop và hình học đầu vào
+4 1 Chuyển ý tưởng từ tài liệu E1 E1 HR E2 E3
+Tài liệu ConvNeXt_tiny_report_revised.pdf cung cấp ý tưởng global, tăng độ phân giải, global kết hợp bốn crop và huấn luyện lại classifier cân bằng lớp. Kết quả trong tài liệu là validation của E1 và E1-HR; E2 và E3 ở phần thiết kế. Nhóm chuyển các ý tưởng này sang StreetCLIP với encoder cố định. [8]
+E1 dùng global 336 × 336. E1-HR tăng khung vuông lên 504 × 504. E2 ghép embedding global với trung bình bốn embedding crop 336 × 336, chuẩn hóa từng phần trước khi nối thành 1.536 chiều. Bốn crop là các vùng góc có kích thước 65% chiều rộng và chiều cao ảnh, chồng lấn 30% theo mỗi trục. Giao diện được che trên ảnh gốc trước khi cắt; local crop không bị áp lại mặt nạ theo tọa độ mới.
+E3 giữ đặc trưng cố định và so huấn luyện linear bằng phân bố tự nhiên với cRT. cRT chọn lớp đồng đều rồi chọn ảnh đồng đều trong lớp, được triển khai bằng lấy mẫu ảnh có trọng số nghịch số ảnh train của lớp. Hai cách lấy mẫu có cùng số lượt rút ảnh mỗi epoch, cùng khởi tạo và ngân sách. [3]
+
+E2 linear CE có Top-1 83,94% nhưng F1 nhóm 1–19 chỉ 9,68%. Chuyển sang E3 local cRT làm Top-1 còn 78,43%, đồng thời tăng Macro-F1 lên 53,03% và F1 nhóm hiếm lên 27,44%. Crop đem lại thông tin có ích, còn cách phân loại quyết định mô hình phân bổ khả năng nhận biết giữa các lớp như thế nào.
+Các hàng cosine LA và linear CE đồng thời khác loại head và loss, nên bảng E1–E3 mô tả hệ thống. Các đối chứng giữ cùng head ở phần tiếp theo giúp xác định tác động của đầu vào rõ hơn.
+4 2 Giữ cùng cosine LA để thay đổi đầu vào
+
+Khi giữ cosine LA τ = 0,5, đổi từ global 336 vuông sang chữ nhật 504 × 224 tăng Top-1 từ 77,56% lên 84,50% và Macro-F1 từ 48,34% lên 57,98%. Global kết hợp trung bình crop đạt 81,66% và 53,54%. Bản chữ nhật sử dụng một lượt encoder, trong khi global và bốn crop cần năm lượt encoder.
+
+Hình 2. Minh họa hình học với ảnh ví dụ 1536 × 662. Phần cảnh được giữ tỷ lệ rồi đệm vào khung. Màu xanh là phần ảnh thật, màu xám là phần đệm; đây là sơ đồ kích thước, không phải ảnh dữ liệu.
+Ở ví dụ trên, khung 336 vuông có khoảng 57% diện tích đệm, còn khung chữ nhật 504 × 224 chỉ khoảng 3%. Cả hai có 576 patch 14 × 14, nhưng phần cảnh trong bản chữ nhật lớn hơn. Khung vuông 504 × 504 có 1.296 patch, giữ cảnh gần cùng độ phân giải với khung chữ nhật nhưng Macro-F1 chỉ 50,48%. Kết quả gợi ý cả padding, cách bố trí patch và nội suy positional embedding đều có thể ảnh hưởng; chưa tách riêng được phần đóng góp của mỗi cơ chế.
+5 XAI cho checkpoint StreetCLIP gốc
+Job 11924 có XAI cho phương án phối hợp prototype. Job 12397 bổ sung XAI trực tiếp cho checkpoint StreetCLIP cosine LA τ = 0,5 của seed 407, trên split cũ. Nhóm chọn 12 ảnh test theo bốn nhóm tần suất lớp, ba lớp khác nhau mỗi nhóm, bằng seed cố định trước khi đọc kết quả dự đoán.
+Phương pháp chia ảnh thành lưới 4 × 6, lần lượt che từng ô và đo thay đổi chênh lệch logit giữa nhãn dự đoán đứng đầu với nhãn thứ hai. Hai nhãn đích được cố định khi thực hiện các lần che. Màu đỏ biểu thị vùng mà che đi làm giảm lợi thế của nhãn đứng đầu; màu xanh biểu thị chiều ngược lại. [7]
+Độ nhạy của vùng = chênh lệch logit ảnh gốc − chênh lệch logit sau khi che vùng
+Ngoài heatmap, nhóm truy hồi ảnh train gần nhất trong nhãn dự đoán và nhãn đứng thứ hai. Các ảnh truy hồi giúp người đọc đối chiếu hình thức cảnh. Ở checkpoint này, quyết định vẫn do classifier tính từ embedding ảnh; các ảnh minh họa được tìm sau dự đoán.
+
+Hình 3. Ảnh Slovenia được dự đoán đúng. Heatmap đo ảnh hưởng đến chênh lệch Slovenia so với Slovakia. Vùng đường cong và khu vực cánh đồng có độ nhạy đáng chú ý. Hai ảnh dưới là các ví dụ train được truy hồi theo embedding.
+Heatmap thể hiện độ nhạy với phép che đã chọn. Việc một vùng chứa đường hoặc cây có màu đỏ chưa đủ để gán ý nghĩa ngữ nghĩa chính xác cho mô hình. Kết luận về một vật thể cụ thể cần đối chiếu vùng nhỏ hơn hoặc annotation của người.
+
+Hình 4. Ảnh Iceland bị dự đoán thành Finland. Những vùng củng cố nhãn Finland cũng có thể xuất hiện trên ảnh của Iceland. XAI giúp khảo sát lý do mô hình ưu tiên một nhãn, kể cả khi dự đoán đó sai.
+Trên 12 ca mô tả, che đồng thời ba ô có độ nhạy cao nhất làm giảm chênh lệch logit trung bình 1,382, còn che ba ô ngẫu nhiên có trung bình −0,007. Mỗi ảnh chỉ có tám phép rút ngẫu nhiên để đối chiếu. Do ba ô nổi bật được chọn từ chính kết quả occlusion, phép so này là kiểm tra độ nhạy mang tính mô tả; nó chưa phải đánh giá faithfulness độc lập trên toàn test.
+Giai đoạn hiện tại đã có XAI trực tiếp cho bản StreetCLIP gốc và bản prototype. Chưa xuất XAI tương ứng cho checkpoint LoRA 672, nên các hình trong phần này được gắn rõ với mô hình và split cũ.
+6 Rerank Top 5 bằng bốn crop E2
+Rerank dùng classifier toàn ảnh để tạo một danh sách năm ứng viên cố định cho mỗi ảnh. Một local classifier học trên bốn crop E2 và bổ sung điểm để đổi thứ tự trong danh sách đó. Nhóm so hai cách gộp local có cùng số crop, kích thước crop, số tham số head, khởi tạo và ngân sách huấn luyện.
+Ở cách trung bình, nhóm lấy trung bình bốn embedding đã chuẩn hóa rồi đưa qua cosine head. Ở cách theo ứng viên, cosine head chấm từng crop cho từng nhãn, sau đó gộp bốn điểm bằng log-mean-exp với temperature 1. Cách gộp sau cho phép các ứng viên được hỗ trợ bởi các crop khác nhau; đây là một phép gộp mềm, không phải chọn cứng duy nhất một crop.
+l(c) = log[Σ exp(zᵢ(c)) / 4]       S(c) = g(c) + λ l(c)
+Local head được học tối đa 60 epoch, với điểm train g(c) + 0,5 l(c) trên đủ 124 lớp và LA τ = 0,5 trong loss. Hệ số suy luận λ được chọn trên validation từ 0; 0,125; 0,25; 0,5; 0,75; 1; 1,5, cùng với checkpoint epoch. Tại test, chỉ năm ứng viên từ global được xếp lại. Hai cách gộp có các head được huấn luyện riêng, nên kết quả so các hệ thống đã học tương ứng.
+
+Ở global 336, rerank theo ứng viên đạt 55,22% Macro-F1, tăng 6,87 điểm so với global dùng riêng. Khi đổi global sang chữ nhật 504, phương án này đạt 61,10%, tăng 3,12 điểm so với global chữ nhật. Rerank trung bình crop đạt 60,05% Macro-F1 và Top-1 85,60%, nhỉnh hơn Top-1 85,51% của cách theo ứng viên.
+Với global chữ nhật, rerank theo ứng viên tăng F1 nhóm 1–19 từ 31,05% lên 37,49%, còn nhóm 20–99 tăng từ 55,07% lên 57,34%. Trung bình crop có F1 nhóm 20–99 cao hơn, đạt 57,78%, nhưng nhóm cực hiếm chỉ đạt 31,80%. Hai cách gộp tạo ra đánh đổi giữa các nhóm lớp.
+Top-5 giữ nguyên trong từng bộ đối chứng, lần lượt là 95,20% cho global 336 và 97,09% cho global chữ nhật 504. Khi nhãn thật nằm ngoài danh sách năm ứng viên, rerank không thể đưa nhãn đó trở lại. Các xác suất trong file dự đoán rerank được chuẩn hóa trong năm ứng viên, vì vậy không dùng trực tiếp như xác suất trên đủ 124 lớp để so calibration với một classifier thông thường.
+Job 12409 cần 46 phút 20 giây vì trích đủ embedding bốn crop trước khi train. Job 12718 chỉ cần 1 phút 2 giây vì tái sử dụng cache đã kiểm tra hash cho toàn bộ 49.996 ảnh và thay global bằng cache chữ nhật. Chênh lệch thời gian job chủ yếu do tái sử dụng đặc trưng.
+7 Tối ưu classifier và tăng độ phân giải chữ nhật
+Job 13164 dùng embedding 504 × 224 đã cache; job 13165 trích thêm embedding 672 × 294. Cả hai chạy bảy classifier, mỗi classifier ba seed, tổng cộng 42 lượt huấn luyện. Encoder StreetCLIP giữ cố định. Các classifier có ngân sách 100 epoch, chọn checkpoint theo Macro-F1 validation; patience được đặt 101 để các đối chứng có cùng ngân sách tối đa.
+Năm cấu hình cosine gồm CE và LA ở τ = 0,25; 0,5; 0,75; 1, cùng lấy mẫu shuffle. Hai cấu hình linear CE dùng lấy mẫu tự nhiên có hoàn lại và lấy mẫu đều theo lớp có hoàn lại. Mỗi cặp natural/cRT giữ cùng số lượt rút ảnh, cùng head ban đầu và số epoch. Tần suất cho LA chỉ lấy từ train. [2, 3]
+Loss huấn luyện = CE(z + τ log π, y)       π(c) = số ảnh train lớp c / tổng ảnh train
+Khi đánh giá, classifier dùng logits gốc. Tăng τ làm prior correction mạnh hơn trong loss nhưng kết quả không tăng đơn điệu, vì mô hình có thể dự đoán quá nhiều ảnh vào một số lớp hiếm và làm giảm precision.
+7 1 Kết quả đầy đủ tại 504 nhân 224
+
+LA τ = 0,5 tiếp tục được chọn theo validation, đạt 58,97% Macro-F1 test. Đây là lần refit với ngân sách cố định 100 epoch. Checkpoint seed 406 được chọn ở epoch 26 thay cho epoch 13 của bản chữ nhật trước, trong khi hai seed còn lại vẫn ở epoch 25 và 24. Vì vậy mức tăng từ 57,98% lên 58,97% còn phản ánh thay đổi ngân sách và dừng sớm, cùng quy tắc lựa chọn checkpoint, dù loại head và τ giữ nguyên.
+7 2 Kết quả đầy đủ tại 672 nhân 294
+
+LA τ = 0,5 cũng được chọn ở 672 × 294, đạt 86,23% Top-1 và 59,79% Macro-F1. So với cùng classifier refit ở 504, Top-1 tăng 1,69 điểm, Macro-F1 tăng 0,82 điểm. Tuy nhiên F1 nhóm 1–19 giảm từ 33,17% xuống 29,72%. Tăng chi tiết giúp tổng thể nhưng vẫn cần theo dõi từng nhóm lớp.
+Linear CE tự nhiên ở 672 đạt Top-1 cao nhất trong nhóm thử nghiệm này, 86,82%, nhưng Macro-F1 chỉ 54,93% và F1 nhóm cực hiếm 16,63%. Nếu chọn theo accuracy chung, hệ thống có thể bỏ qua một phần năng lực nhận biết lớp hiếm mà mục tiêu nghiên cứu đang ưu tiên.
+
+Hình 5. Macro-F1 test của bảy classifier trên hai độ phân giải. Mỗi ô là trung bình ba seed; hai cột thể hiện toàn bộ nhãn có test và nhóm 1–19 ảnh. τ = 0,5 là điểm cân bằng tốt nhất trong lưới đã thử.
+7 3 Chi phí của độ phân giải lớn hơn
+
+Đo trên NVIDIA H200 MIG 2g.35gb, cùng 32 ảnh validation và batch 4, đầu vào 672 đạt khoảng 44,96 ảnh/giây so với 64,04 ảnh/giây của 504, tức throughput giảm khoảng 30%. Phép đo gồm resize, processor, chuyển tensor và forward encoder; đã bỏ thời gian đọc ảnh từ đĩa. Đây là một lần đo trong cùng allocation, áp dụng cho trích đặc trưng frozen, chưa đại diện chi phí toàn bộ train LoRA hoặc hệ thống triển khai.
+8 Adaptation nhẹ bằng LoRA
+Job 13166 bắt đầu từ các checkpoint chữ nhật 504 gốc. Job 13167 đợi 13164 và 13165 thành công, chọn kích thước và classifier theo Macro-F1 validation trung bình ba seed. Cấu hình được chọn là 672 × 294, cosine LA τ = 0,5. Trong mỗi job, nhóm so checkpoint trước adaptation, huấn luyện tiếp riêng head và LoRA kết hợp head.
+LoRA thêm một cập nhật ma trận hạng thấp vào Q và V của hai block cuối của StreetCLIP ViT-L/14. Ma trận B được khởi tạo bằng 0 để đầu ra lúc bắt đầu trùng với mô hình nền. Với rank 8, alpha 16 và hidden size 1.024, bốn lớp Q/V có tổng 65.536 tham số adapter; head cosine có 95.232 tham số. Trọng số pretrained còn lại cố định. Đây là cách triển khai LoRA trên encoder thị giác, dựa trên nguyên lý LoRA và hướng adaptation nhẹ cho long-tail trong LIFT. [4, 5]
+W hiệu dụng = W cố định + (α / r) BA       r = 8       α = 16
+
+Head-only dùng embedding frozen đã cache. LoRA đọc ảnh gốc và trích embedding online để truyền gradient. Hai nhánh dùng cùng thứ tự rút mẫu theo seed, learning rate head, effective batch và ngân sách epoch; không thêm augmentation ngẫu nhiên vào riêng nhánh LoRA. So sánh head-only giúp khảo sát liệu cải thiện có chỉ đến từ việc cho classifier thêm lượt cập nhật hay không.
+8 1 Kiểm tra thực thi và tính lặp lại
+Trước khi nộp, nhóm kiểm tra LoRA cho cùng đầu ra ở khởi tạo, chỉ adapter nhận cập nhật, lựa chọn cấu hình dùng validation, tích lũy gradient ở batch cuối và resume optimizer/scheduler qua gián đoạn giả lập. Trong allocation, mỗi run kiểm tra backward FP16 trên batch 8 trước khi train đầy đủ.
+Cosine giữa embedding online ở khởi tạo và cache trên 16 ảnh train có giá trị nhỏ nhất trên 0,9999998 ở cả hai độ phân giải. Log xác nhận 65.536 tham số encoder được học. VRAM đỉnh ghi trong các epoch train lớn nhất khoảng 1,84 GiB ở 504 và 2,17 GiB ở 672, với phần lớn encoder cố định và micro batch 8.
+Qua 18 epoch của ba seed, GradScaler bỏ qua tổng cộng 6 bước cập nhật ở job 504 và 5 bước ở job 672 khi kiểm soát gradient FP16. Mỗi job có khoảng 19.692 nhóm cập nhật dự kiến, nên tỷ lệ này dưới 0,04%. Ngân sách epoch giống nhau nhưng số bước thực hiện của nhánh AMP có thể lệch nhẹ so với head-only. Các run cũng có cảnh báo FlashAttention backward mang yếu tố không deterministic; seed và hash được lưu để truy vết, còn khả năng lặp lại bit tuyệt đối cần một đối chứng deterministic riêng.
+8 2 Kết quả adaptation trên ba seed
+
+LoRA 504 tăng Macro-F1 từ 57,98% lên 60,50%, tăng 2,52 điểm, còn head-only đạt 57,93%. Nhóm 20–99 ảnh đạt 58,39%, cao hơn cả rerank 504 và LoRA 672 trong những cấu hình đối chiếu chính. Cấu hình 504 LoRA vẫn có Macro-F1 tổng thể thấp hơn rerank 504 theo ứng viên 0,60 điểm.
+LoRA 672 tăng Macro-F1 từ 59,79% lên 62,09%, tăng 2,31 điểm. Top-1 tăng từ 86,23% lên 86,48%. F1 nhóm 1–19 tăng mạnh từ 29,72% lên 37,63%; nhóm 20–99 tăng từ 57,26% lên 57,64%. Head-only ở 672 chọn epoch 0 cho cả ba seed, sau khi đã chạy đủ sáu epoch, nên giữ đúng kết quả checkpoint khởi đầu.
+
+Hình 6. Đường học Macro-F1 trên validation của LoRA qua sáu epoch. Các đường là từng seed; hình này dùng validation, còn các bảng điểm chính dùng test sau lựa chọn checkpoint.
+
+Ba seed LoRA 672 đạt Macro-F1 61,82%; 62,33%; 62,13%, đều chọn epoch 6 theo validation. Kết quả cho thấy cải thiện ở cả ba lần huấn luyện trên cùng split. Việc checkpoint tốt nhất nằm ở epoch cuối tạo cơ sở để thử ngân sách dài hơn ở nghiên cứu tiếp theo, với lịch LR và đối chứng được chốt trước khi mở test.
+9 So sánh các phương pháp hoàn chỉnh
+
+
+Hình 7. Macro-F1 trên cùng test split mới của các nhánh đã hoàn thành. Thanh sai số là độ lệch chuẩn mẫu qua ba seed. Các hàng là những hệ thống đối chứng riêng; mức tăng của từng hàng không được cộng dồn thành hiệu quả của một mô hình đã ghép tất cả thành phần.
+LoRA 672 đạt Macro-F1 cao nhất trong tập thử nghiệm đã hoàn tất, hơn rerank theo ứng viên 0,99 điểm và hơn global 336 trên split mới 13,75 điểm. Top-1 của LoRA 672 là 86,48%, còn linear CE 672 có Top-1 86,82% với Macro-F1 54,93%. Do mục tiêu ưu tiên chất lượng cân bằng giữa các nhãn, LoRA 672 là cấu hình chính phù hợp nhất theo bằng chứng hiện có.
+
+Hình 8. Đánh đổi giữa Top-1 và Macro-F1 của bốn cấu hình chính trên cùng test. Sự thay đổi của hai chỉ số được xem đồng thời khi đánh giá một hướng cải tiến.
+9 1 Các lớp ít ảnh
+
+Hình 9. Macro-F1 theo bốn nhóm số ảnh duy nhất mỗi lớp. Nhóm 1–19 có 36 ảnh test, nhóm 20–99 có 269 ảnh test; hai nhóm còn lại có 1.040 và 6.159 ảnh test. F1 của mỗi lớp tính cả false positive từ những nhóm khác.
+So với rerank 504, LoRA 672 tăng F1 nhóm 1–19 từ 37,49% lên 37,63%, chỉ 0,14 điểm; nhóm 20–99 tăng từ 57,34% lên 57,64%, khoảng 0,31 điểm. Vì vậy chưa đủ cơ sở để nói LoRA đã vượt rerank rõ rệt ở nhóm cực hiếm. Lợi thế Macro-F1 toàn tập còn đến từ nhóm 100–499 và 500+ ảnh, vốn đạt lần lượt 67,10% và 86,42% ở LoRA 672.
+Paired comparison với checkpoint 672 trước adaptation cho thấy LoRA sửa thêm ròng 14, 25 và 18 dự đoán trên toàn test ở ba seed. Trong nhóm 1–19, các mức ròng là 5, 4 và 4 ảnh đúng thêm; ở nhóm 20–99 là 10, 12 và 11. Chênh lệch accuracy có thể nhỏ trong khi Macro-F1 tăng, vì số lỗi, false positive và true positive được phân bố lại giữa các nhãn.
+10 Những kết luận được hỗ trợ và giới hạn còn lại
+Kết quả hỗ trợ ba nhận định thực nghiệm. Thứ nhất, hình học đầu vào là một thành phần ảnh hưởng lớn đến chất lượng StreetCLIP trên ảnh đường phố rộng. Thứ hai, crop cung cấp tín hiệu bổ sung khi được gộp và phân loại phù hợp; rerank đặc biệt hữu ích khi nhãn đúng đã nằm trong Top-5. Thứ ba, LoRA trên Q/V hai block cuối giúp cải thiện hơn việc chỉ kéo dài huấn luyện head trong thiết lập đã thử.
+Các đối chứng cũng ghi nhận những hướng có lợi ích hạn chế. Prototype toàn ảnh chỉ tăng rất ít Macro-F1 của StreetCLIP và không tăng chất lượng hai encoder còn lại. Linear CE có thể đạt accuracy cao nhưng F1 nhóm cực hiếm thấp. Tăng τ lên 0,75 hoặc 1 làm giảm kết quả trong lưới hiện tại. cRT giúp một số nhóm ít ảnh nhưng chưa vượt cosine LA τ = 0,5 về Macro-F1 tổng thể trong các job classifier chữ nhật.
+Phân hoạch mới đã xử lý các cặp gần trùng phát hiện được, nhưng thiếu GPS và panorama ID nên chưa chứng minh độc lập địa lý. pHash và kiểm tra tương đồng đang ưu tiên những ảnh gần cùng góc nhìn. Dữ liệu StreetCLIP pretrained có thể giao nhau về vị trí hoặc nguồn ảnh với dataset; giai đoạn này chưa kiểm tra được giao nhau đó.
+Các mô hình có 124 đầu ra nhưng test chỉ có 111 nhãn có ảnh thật. Vì vậy phát biểu về năng lực trên đủ 124 nhãn cần thêm mẫu đánh giá cho các lớp chưa được phủ. Nhóm cực hiếm có số mẫu quá nhỏ để suy ra mức cải thiện ổn định theo từng quốc gia.
+Ba seed cùng một split phản ánh biến động từ huấn luyện, còn biến động khi lấy một tập ảnh hoặc nhóm địa điểm mới chưa được đo. Độ lệch chuẩn thấp của một head đã hội tụ không đồng nghĩa với độ bất định thống kê nhỏ trên ảnh mới. Nên bổ sung paired bootstrap theo nhóm ảnh và một tập kiểm chứng độc lập để lượng hóa độ chắc chắn của chênh lệch.
+Trong quá trình nghiên cứu, bảng test đã được xem nhiều lần để định hướng các thí nghiệm tiếp theo. Validation vẫn là nơi chọn checkpoint và tham số trong code, nhưng việc lựa chọn hướng nghiên cứu theo kết quả test khiến test hiện tại mang tính benchmark phát triển. Một tập kiểm chứng chưa dùng để chọn hướng sẽ cần thiết cho kết luận tổng quát và công bố khoa học.
+Qwen và StreetCLIP có mức giám sát, processor và cách đưa ra nhãn khác nhau. Các kết quả trong báo cáo mô tả hệ thống đã chạy trên cùng ảnh. Các số country-level theo ngưỡng khoảng cách trong paper tọa độ cũng có định nghĩa khác accuracy theo đúng nhãn quốc gia của nghiên cứu này. Báo cáo chưa có đối chứng đủ điều kiện để tuyên bố state of the art trên benchmark công bố.
+11 Các bước tiếp theo từ kết quả hiện có
+Ưu tiên đầu tiên là kết hợp encoder LoRA 672 với rerank đã có đối chứng. Cần trích lại embedding crop bằng encoder sau LoRA hoặc giữ crop encoder frozen như một nhánh riêng được khai báo rõ, sau đó so baseline LoRA, rerank trung bình và rerank theo ứng viên trên cùng danh sách ứng viên. Các crop, số lượt encoder và cách chọn λ phải được giữ tương ứng giữa các đối chứng.
+Ưu tiên thứ hai là kiểm tra ngân sách adaptation dài hơn. Cả ba seed 672 hiện chọn epoch 6, nên có thể thử tiếp một lịch 10–12 epoch hoặc một LR nhỏ hơn với head-only control tương ứng. Việc này cần xuất phát từ cùng checkpoint khởi tạo đã chốt và chọn số epoch bằng validation. Chưa có kết quả cho thử nghiệm này.
+Ưu tiên thứ ba là phân tích lỗi theo từng nhãn và bằng chứng cục bộ. Nhóm có thể xuất occlusion map trên đúng checkpoint LoRA, đối chiếu các cặp nhãn hay nhầm, rồi thử crop hướng theo bằng chứng hoặc pooling theo vùng đường, công trình, cây cối. Các cách chọn vùng cần đối chứng crop ngẫu nhiên và crop cố định có cùng diện tích và ngân sách để đo phần đóng góp của lựa chọn vùng. [7]
+Đối với các lớp 1–19 ảnh, tăng số ảnh độc lập theo địa điểm và nguồn có thể quan trọng hơn việc tăng số crop của cùng một ảnh. Kế hoạch dữ liệu cần giữ lại nhóm địa điểm hoặc nguồn ảnh làm kiểm chứng, kiểm tra gần trùng với train và báo đủ coverage từng lớp. Trong khi chưa có thêm ảnh, báo cáo nên giữ cả điểm từng lớp, confusion matrix và các ca sửa sai thay vì chỉ nêu trung bình nhóm.
+Các hướng ở phần này là đề xuất cho giai đoạn sau. Các job đã hoàn tất trong báo cáo kết thúc ở LoRA 672; hiện chưa có kết quả cho LoRA kết hợp rerank, crop theo XAI, prototype theo vùng, OCR hay semantic pooling trong pipeline StreetCLIP mới.
+12 Tài liệu tham khảo
+[1] Lukas Haas, Silas Alberti và Michal Skreta. Learning Generalized Zero-Shot Learners for Open-Domain Image Geolocalization. 2023. Cơ sở của StreetCLIP. https://arxiv.org/abs/2302.00275
+[2] Aditya Krishna Menon và cộng sự. Long-tail learning via logit adjustment. ICLR 2021. https://arxiv.org/abs/2007.07314
+[3] Bingyi Kang và cộng sự. Decoupling Representation and Classifier for Long-Tailed Recognition. ICLR 2020. Cơ sở đối chứng cRT. https://arxiv.org/abs/1910.09217
+[4] Edward J. Hu và cộng sự. LoRA Low-Rank Adaptation of Large Language Models. ICLR 2022. Báo cáo tái sử dụng nguyên lý cập nhật hạng thấp cho encoder thị giác. https://arxiv.org/abs/2106.09685
+[5] Jiang-Xin Shi và cộng sự. Long-Tail Learning with Foundation Model Heavy Fine-Tuning Hurts. ICML 2024. Định hướng adaptation nhẹ cho long-tail. https://proceedings.mlr.press/v235/shi24g.html
+[6] Baifeng Shi và cộng sự. When Do We Not Need Larger Vision Models. ECCV 2024. Cơ sở nghiên cứu tăng thang ảnh với encoder cố định; các job hiện tại là đối chứng resize và crop riêng. https://arxiv.org/abs/2403.13043
+[7] Emilie Durrieu, Christophe Hurter, Philippe Muller và Victor Boutin. Object-Level Explanations for Image Geolocation Models a GeoGuessr use-case. Preprint 2026. https://arxiv.org/abs/2605.00912
+[8] ConvNeXt_tiny_report_revised.pdf. Tài liệu thực nghiệm nội bộ do thành viên cung cấp, gồm E1, E1-HR và thiết kế E2, E3. Kết quả trong tài liệu là validation; nghiên cứu này chuyển ý tưởng sang StreetCLIP.
+[9] Qwen Team. Qwen3-VL-4B-Instruct model card. Checkpoint được dùng cho đối chứng zero-shot, revision được cố định trong cấu hình job. https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct
+[10] Siddhant Bharadwaj và cộng sự. Where Do Vision-Language Models Fail World Scale Analysis for Image Geolocalization. Preprint 2026. Tài liệu tham khảo về đánh giá VLM country-level. https://arxiv.org/abs/2604.16248
+[11] Michael Tschannen và cộng sự. SigLIP 2 Multilingual Vision-Language Encoders with Improved Semantic Understanding Localization and Dense Features. 2025. https://arxiv.org/abs/2502.14786
+[12] Maxime Oquab và cộng sự. DINOv2 Learning Robust Visual Features without Supervision. TMLR 2024. https://arxiv.org/abs/2304.07193
+Các số liệu thực nghiệm riêng của nhóm lấy từ các CSV, JSON, checkpoint metadata và log của các job nêu trong phụ lục. Bài báo tham khảo cung cấp cơ sở phương pháp; điểm của các paper không được thay thế cho kết quả chạy của nhóm.
+Phụ lục Nguồn số liệu và khả năng truy vết
+Mốc báo cáo trước là output/nckh_cap_nhat/Bao_cao_NCKH.docx ngày 08/11/2026. Các bảng test mới có cùng manifest SHA256 dưới đây; hai job prototype và Qwen dùng manifest cũ đã nêu ở phần dữ liệu.
+Manifest split mới
+ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68
+Manifest split cũ
+9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040
+
+Thư mục runs nằm trong /datastore/binhvp/DinhThienPhuc. Các stage của suite cuối gồm classifier504, resolution672, adapt504 và adapt_selected. Mỗi run có checkpoint, history, metric theo lớp và confusion matrix; các job adaptation có paired_changes.csv, job resolution có benchmark.json. Workspace trước đó dùng tên phucdt và đã được di chuyển sang DinhThienPhuc, vì vậy một số metadata lịch sử còn lưu tiền tố cũ.
+Code chính gồm geofusion/streetclip_ablation.py, streetclip_views.py, streetclip_geometry.py, streetclip_rerank.py, streetclip_extensions.py và streetclip_adapt.py. Cache có hash ảnh, thứ tự đường dẫn, model revision và hash trọng số. Các source snapshot và output của từng suite được lưu riêng để truy lại cấu hình đã thực thi.
+Đơn vị báo cáo trong các bảng là phần trăm; chênh lệch hai tỷ lệ được diễn đạt bằng điểm phần trăm. Số liệu được tính từ giá trị đầy đủ trước khi làm tròn. Tất cả biểu đồ được dựng từ bảng số liệu tương ứng, còn ảnh XAI và ảnh gần trùng được lấy từ output kiểm tra thực tế.
+Mốc trên split mới
+Top-1 (%)
+Macro-F1 (%)
+StreetCLIP toàn ảnh 336 × 336
+77,56
+48,34
+StreetCLIP chữ nhật 504 × 224
+84,50
+57,98
+Chữ nhật 504 và rerank theo ứng viên
+85,51
+61,10
+Chữ nhật 672 và LoRA
+86,48
+62,09 ± 0,26
+Job
+Nội dung
+Thời gian GPU/job
+Trạng thái
+11924
+Prototype và XAI trên ba encoder
+00:01:36
+COMPLETED
+11926
+Qwen3-VL-4B trên test che giao diện
+04:56:42
+COMPLETED
+12397
+XAI cho checkpoint StreetCLIP gốc
+00:00:34
+COMPLETED
+12398
+Global HR crop và cRT
+01:36:16
+COMPLETED
+12401
+Hình học đầu vào và đối chứng cùng head
+00:24:28
+COMPLETED
+12409
+Rerank trên global 336
+00:46:20
+COMPLETED
+12718
+Rerank trên global chữ nhật 504
+00:01:02
+COMPLETED
+13164
+Bảy classifier trên embedding 504
+00:04:42
+COMPLETED
+13165
+Độ phân giải 672 và bảy classifier
+00:30:58
+COMPLETED
+13166
+LoRA và tiếp tục head ở 504
+05:33:41
+COMPLETED
+13167
+LoRA trên cấu hình chọn theo validation
+06:55:04
+COMPLETED
+Phân hoạch
+Train
+Validation
+Test
+Nhóm ảnh
+Split cũ
+34.997
+7.497
+7.502
+SHA256
+Split mới
+34.997
+7.495
+7.504
+SHA256 và nhóm gần trùng
+Ảnh duy nhất mỗi lớp
+Số nhãn toàn dataset
+Nhãn có test
+Ảnh test
+1–19
+37
+24
+36
+20–99
+31
+31
+269
+100–499
+33
+33
+1040
+500+
+23
+23
+6159
+Hạng mục
+Kết quả
+Ảnh đã quét
+49.996
+Ứng viên pHash
+1.259 cặp
+Cặp gần trùng được giữ
+210
+Cặp nằm khác split cũ
+87
+Ảnh test có cặp gần trùng trong train cũ
+36
+Nhóm gần trùng
+208 nhóm gồm 417 ảnh
+Metadata GPS panorama EXIF XMP
+Chưa tìm thấy trong bộ ảnh và tệp đi kèm
+Encoder
+Phương án
+n
+Top-1
+Macro-F1
+F1 1–19
+streetclip
+Classifier
+3
+76,88
+48,19
+21,42
+streetclip
+Prototype đơn thuần
+1
+62,70
+38,16
+17,02
+streetclip
+Phối hợp α = 0,1
+3
+76,75
+48,31
+21,93
+siglip2
+Classifier
+3
+73,38
+44,12
+22,28
+siglip2
+Prototype đơn thuần
+1
+50,35
+28,17
+11,10
+siglip2
+Phối hợp α = 0,1
+3
+73,18
+44,11
+22,12
+dinov2
+Classifier
+3
+65,27
+32,63
+8,76
+dinov2
+Prototype đơn thuần
+1
+37,86
+17,18
+5,12
+dinov2
+Phối hợp α = 0,1
+3
+64,33
+31,81
+7,51
+Mô hình và thiết lập
+n
+Top-1 (%)
+Top-5 (%)
+Macro-F1 (%)
+Qwen3-VL-4B-Instruct zero-shot danh sách 124 nhãn
+1
+63,50
+82,88
+23,27
+StreetCLIP linear CE
+3
+78,63
+95,57
+44,27
+StreetCLIP cosine LA 0,5
+3
+76,88
+94,87
+48,19
+Cấu hình
+Top-1
+Macro-F1
+F1 1–19
+F1 20–99
+Toàn ảnh 336 cosine LA 0,5
+77,56
+48,34
+24,27
+42,50
+E1 global 336 linear CE
+79,09
+44,14
+7,78
+41,03
+E3 global linear cRT
+72,29
+46,82
+24,80
+41,34
+E1 HR vuông 504 linear CE
+80,79
+47,68
+11,21
+44,49
+E2 global và crop linear CE
+83,94
+49,67
+9,68
+46,43
+E3 global và crop linear cRT
+78,43
+53,03
+27,44
+48,74
+Đầu vào và biểu diễn
+Top-1
+Macro-F1
+F1 1–19
+F1 20–99
+Toàn ảnh 336 cosine LA 0,5
+77,56
+48,34
+24,27
+42,50
+Chữ nhật 504 × 224 cosine LA
+84,50
+57,98
+31,05
+55,07
+Vuông 504 × 504 cosine LA
+78,59
+50,48
+25,36
+46,18
+Global và trung bình crop cosine LA
+81,66
+53,54
+28,64
+47,54
+Global và cách rerank
+Top-1
+Macro-F1 ± std
+F1 1–19
+F1 20–99
+336 × 336 Toàn ảnh
+77,56
+48,34 ± 0,67
+24,27
+42,50
+336 × 336 Rerank trung bình crop
+81,41
+54,52 ± 0,93
+27,98
+51,22
+336 × 336 Rerank theo ứng viên
+81,45
+55,22 ± 0,64
+31,45
+50,67
+504 × 224 Toàn ảnh
+84,50
+57,98 ± 1,71
+31,05
+55,07
+504 × 224 Rerank trung bình crop
+85,60
+60,05 ± 0,14
+31,80
+57,78
+504 × 224 Rerank theo ứng viên
+85,51
+61,10 ± 1,01
+37,49
+57,34
+Classifier
+Top-1
+Macro-F1
+F1 1–19
+F1 20–99
+Cosine CE
+85,13
+52,31
+14,78
+48,50
+Cosine LA τ = 0,25
+85,31
+54,80
+20,65
+51,35
+Cosine LA τ = 0,5
+84,54
+58,97
+33,17
+56,56
+Cosine LA τ = 0,75
+82,66
+55,28
+27,41
+49,46
+Cosine LA τ = 1
+75,93
+50,40
+15,29
+47,70
+Linear CE tự nhiên
+85,67
+53,82
+14,54
+51,86
+Linear CE lấy mẫu đều theo lớp
+80,14
+55,18
+29,43
+50,50
+Classifier
+Top-1
+Macro-F1
+F1 1–19
+F1 20–99
+Cosine CE
+86,43
+53,40
+16,25
+47,78
+Cosine LA τ = 0,25
+86,78
+57,73
+23,43
+55,18
+Cosine LA τ = 0,5
+86,23
+59,79
+29,72
+57,26
+Cosine LA τ = 0,75
+83,85
+57,73
+27,37
+53,62
+Cosine LA τ = 1
+77,87
+51,93
+14,84
+48,64
+Linear CE tự nhiên
+86,82
+54,93
+16,63
+50,81
+Linear CE lấy mẫu đều theo lớp
+82,26
+57,83
+32,44
+52,76
+Kích thước
+Patch
+Ảnh mỗi giây
+VRAM đỉnh GiB
+504 × 224
+576
+64,04
+1,26
+672 × 294
+1008
+44,96
+1,33
+Thiết lập adaptation
+Giá trị
+Epoch tối đa mỗi seed và phương án
+6
+Micro batch và effective batch
+8 và 32 qua tích lũy gradient
+Optimizer
+AdamW
+LR head và LoRA
+1e-4 cho mỗi nhóm
+Weight decay
+Head 1e-4, LoRA 0
+Loss và lấy mẫu của cấu hình được chọn
+Cosine LA τ = 0,5, shuffle
+Tiền xử lý
+Che giao diện, giữ tỷ lệ, letterbox đúng kích thước
+Lựa chọn checkpoint
+Macro-F1 validation, gồm cả epoch 0
+Tiếp tục khi gián đoạn
+last.pt chứa optimizer, scheduler, AMP scaler và epoch
+Độ phân giải và phương án
+Top-1
+Macro-F1 ± std
+F1 1–19
+F1 20–99
+504 × 224 Checkpoint trước adaptation
+84,50
+57,98 ± 1,71
+31,05
+55,07
+504 × 224 Huấn luyện tiếp head
+84,57
+57,93 ± 1,80
+29,75
+55,30
+504 × 224 LoRA và head
+85,24
+60,50 ± 0,44
+34,12
+58,39
+672 × 294 Checkpoint trước adaptation
+86,23
+59,79 ± 0,13
+29,72
+57,26
+672 × 294 Huấn luyện tiếp head
+86,23
+59,79 ± 0,13
+29,72
+57,26
+672 × 294 LoRA và head
+86,48
+62,09 ± 0,26
+37,63
+57,64
+Kích thước
+Seed
+Epoch chọn
+Top-1
+Macro-F1
+F1 1–19
+504 × 224
+406
+4
+85,37
+61,01
+36,60
+504 × 224
+407
+6
+85,21
+60,26
+32,35
+504 × 224
+408
+6
+85,15
+60,24
+33,42
+672 × 294
+406
+6
+86,42
+61,82
+37,14
+672 × 294
+407
+6
+86,57
+62,33
+38,15
+672 × 294
+408
+6
+86,45
+62,13
+37,60
+Phương pháp
+Top-1
+Top-5
+Macro-F1 ± std
+336 global cosine LA
+77,56
+95,20
+48,34 ± 0,67
+504 chữ nhật cosine LA
+84,50
+97,09
+57,98 ± 1,71
+504 rerank theo ứng viên
+85,51
+97,09
+61,10 ± 1,01
+672 frozen cosine LA
+86,23
+97,66
+59,79 ± 0,13
+504 LoRA
+85,24
+97,34
+60,50 ± 0,44
+672 LoRA
+86,48
+97,88
+62,09 ± 0,26
+Job
+Đường dẫn tương đối trong runs
+11924
+prototype_xai_20261108_193328/test_mean_std.csv
+11926
+qwen_matched_20261108_195900/comparison.csv
+12397
+streetclip_followup_20261110_183539/xai/summary.csv
+12398
+streetclip_followup_20261110_183539/ablation/test_mean_std.csv
+12401
+streetclip_geometry_20261110_185627/geometry/test_mean_std.csv
+12409
+streetclip_rerank_20261110_191445/rerank/test_mean_std.csv
+12718
+streetclip_rerank_rectangular_20261111_175051/rerank_rectangular/test_mean_std.csv
+13164 đến 13167
+streetclip_extensions_20261112_141508/{stage}/test_mean_std.csv

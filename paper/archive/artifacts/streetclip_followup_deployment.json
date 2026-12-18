@@ -1,0 +1,18 @@
+{
+  "source": "/datastore/binhvp/phucdt/projects/geoguessr_streetclip_followup_20261110_183539",
+  "jobs": {
+    "xai": {
+      "job_id": "12397",
+      "output": "/datastore/binhvp/phucdt/runs/streetclip_followup_20261110_183539/xai",
+      "log": "/datastore/binhvp/phucdt/logs/streetclip_followup_20261110_183539_xai_12397.out",
+      "queue": "12397|PENDING|(Priority)"
+    },
+    "ablation": {
+      "job_id": "12398",
+      "output": "/datastore/binhvp/phucdt/runs/streetclip_followup_20261110_183539/ablation",
+      "log": "/datastore/binhvp/phucdt/logs/streetclip_followup_20261110_183539_ablation_12398.out",
+      "queue": "12398|PENDING|(Priority)"
+    }
+  },
+  "visual_manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68"
+}

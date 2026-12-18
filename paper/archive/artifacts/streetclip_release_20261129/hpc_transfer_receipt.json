@@ -1,0 +1,20 @@
+[
+  {
+    "seed": 406,
+    "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_406/inference.pt",
+    "sha256": "13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700",
+    "bytes": 1031381
+  },
+  {
+    "seed": 407,
+    "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_407/inference.pt",
+    "sha256": "ec7ea65a00cec7528db1d2df9236a493f52ab109fd1ca7f1be788987cd804e15",
+    "bytes": 1031381
+  },
+  {
+    "seed": 408,
+    "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_408/inference.pt",
+    "sha256": "c519a711aee85a776a0da0dfdeb16ced8c6eedbc0e9b779bdf43d9367ed96487",
+    "bytes": 1031381
+  }
+]

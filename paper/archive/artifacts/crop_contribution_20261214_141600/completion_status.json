@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-15T11:55:34.779541+07:00",
+  "slurm": {
+    "JobId": "405558",
+    "JobState": "COMPLETED",
+    "StartTime": "2026-12-14T14:45:10",
+    "EndTime": "2026-12-14T14:45:23",
+    "Elapsed": "00:00:13",
+    "ExitCode": "0:0"
+  },
+  "result_files": [
+    "complete.json"
+  ]
+}

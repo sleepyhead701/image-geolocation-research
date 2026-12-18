@@ -1,0 +1,67 @@
+THUYẾT MINH ĐỀ TÀI NCKH SINH VIÊN UIT 2026
+
+Bản cập nhật mở rộng B1 và đồng bộ mục tiêu B2.1 cùng phần đầu B2.2.
+Nếu chỉ cần sửa B1 trong dự án đã có, thay duy nhất gioi-thieu.tex.
+Tệp này đã bao gồm tiêu đề B và dùng lại các khóa của ref.bib.
+
+1. Tải nguyên tệp ZIP lên Overleaf bằng New Project > Upload Project.
+   Tệp chính là main.tex. Chọn pdfLaTeX và mã hóa UTF-8. Overleaf tự gọi
+   Biber để tạo danh mục tài liệu từ ref.bib. Nếu thay đổi trích dẫn mà
+   chưa thấy kết quả, dùng Recompile from scratch.
+   Trên máy có TeX Live đầy đủ, lần lượt chạy
+     pdflatex main
+     biber main
+     pdflatex main
+     pdflatex main
+
+2. Mở thong-tin.tex để điền A4, A5 và ngày ký thực tế. Tên chủ nhiệm,
+   MSSV và khoa dùng chung ở A4 và hàng đầu A5. Nếu chỉ có một người,
+   đổi \HaiSVtrue thành \HaiSVfalse. Giữ trống ô ngày nhận hồ sơ cho
+   cơ quan quản lý. Đừng chia sẻ dự án có CCCD, số tài khoản hoặc số
+   điện thoại qua đường dẫn công khai. Có thể điền các mục này trên
+   bản sao riêng ở máy cá nhân. Tên GVHD do nhóm cung cấp là Võ Phương Bình.
+
+3. Trước khi đăng ký, rà lại tên đề tài ở cả hai ngôn ngữ, thông tin
+   sinh viên và sự đồng ý của GVHD. Hãy xem yêu cầu hiển thị trong
+   biểu mẫu sau khi đăng nhập. Trang quy trình của UIT hướng dẫn nộp
+   PDF qua biểu mẫu ở bước đăng ký. ZIP dùng để chỉnh sửa trên Overleaf.
+   Hạn đợt 2 ghi trong thông báo là ngày 15/12/2026.
+
+4. Hồ sơ dựa trên mẫu LaTeX nhóm gửi. Khổ A4 và logo lấy theo mẫu
+   K01.KHCN.D02-NCKH-SV-TMĐT trong thư mục biểu mẫu do UIT liên kết.
+   Kinh phí 1.000.000 đồng, 06 tháng tính từ khi ký hợp đồng, tối đa
+   02 sinh viên hệ chính quy tính cả chủ nhiệm theo thông báo 13/08/2026.
+   Chính sách hỗ trợ công bố Scopus phụ thuộc điều kiện và kinh phí
+   còn lại của từng đề án, không cộng vào kinh phí đăng ký.
+
+Thông báo chính thức
+https://khcn.uit.edu.vn/thong-bao-ve-viec-dang-ky-de-tai-nghien-cuu-khoa-hoc-sinh-vien-nam-2026
+Quy trình và thư mục biểu mẫu
+https://khcn.uit.edu.vn/van-ban/quy-trinh-chuc-va-thuc-hien-de-tai-nckh-cua-sinh-vien-hoc-vien
+https://drive.google.com/drive/folders/1-tpLuTRzdR3dvRPL9vSgMuXqwCu-b-Db
+Mẫu tham chiếu có logo
+https://drive.google.com/file/d/1gtGfLdjn7WI4jJrhAbSC_GRbBjKKey_5/view
+Biểu mẫu đăng ký do thông báo dẫn đến
+https://bit.ly/2ImBA2K
+
+Căn cứ số liệu nội bộ của nhóm (không cần tải dữ liệu lên Overleaf)
+- Bảng 1 dùng đúng tập StreetCLIP, mã SHA-256 của manifest.csv là
+  ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68.
+- Mốc Top-10 là cấu hình B1_top10 được chọn trên xác thực, job 381644.
+  Kiểm tra lại theo configs/current_best_baseline.json.
+- Thay đổi theo từng ảnh và kết quả OSV-5M với 5 ứng viên được tổng hợp
+  trong outputs/dinh_huong_co_che_20261214/kiem_chung.json. Mức 65,76%
+  là E6_pair_crop được chọn trên xác thực của GeoGuessr, job 405100.
+- Tỷ lệ hiển thị tính theo ánh xạ phần ảnh được giữ lại, xem
+  artifacts/crop_mechanism_preflight_20261215_115400/native_geometry_manifest_audit.json.
+- Các đối chứng trong Bảng 2 và biến thể gộp theo độ ổn định là nội dung
+  dự kiến nghiên cứu. Chưa có kết luận về nguyên nhân.
+- Đếm lỗi ở B1 trên 7.504 ảnh × 3 seed, giữ thứ tự manifest và so dự đoán
+  với E0_baseline. Với mỗi lượt sai Top-1, xếp vào đúng một nhóm theo
+  vị trí nhãn đúng. Theo thứ tự ngoài Top-10 / hạng 6–10 / hạng 2–5:
+  406 = 59 / 71 / 788, 407 = 60 / 74 / 768, 408 = 58 / 84 / 779.
+  Tổng cộng 177 / 229 / 2.335. Nhãn đúng lọt Top-10 trong 2.564/2.741 lỗi.
+- Hai kết quả về OSV ở B1 được tính trên cùng 10.000 ảnh thuộc 113 nhãn,
+  theo OSV_ext và OSV_nat trong kiem_chung.json. Không dùng điểm trên
+  toàn bộ 167.048 ảnh của thí nghiệm chuyển miền để so với mẫu 10.000 ảnh.
+- Tên mỗi bài trong B4 của bản PDF có liên kết dẫn đến nguồn.

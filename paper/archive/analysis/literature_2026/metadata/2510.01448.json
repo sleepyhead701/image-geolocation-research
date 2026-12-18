@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2510.01448",
+  "url": "https://arxiv.org/abs/2510.01448",
+  "checked_on": "2026-10-20",
+  "title": "GeoSURGE: Geo-localization using Semantic Fusion with Hierarchy of Geographic Embeddings",
+  "authors": [
+    "Daruna, Angel",
+    "Meegan, Nicholas",
+    "Chiu, Han-Pang",
+    "Samarasekera, Supun",
+    "Kumar, Rakesh"
+  ],
+  "first_submission": "2025/10/01",
+  "abstract": "Abstract: Worldwide visual geo-localization aims to determine the geographic location of an image anywhere on Earth using only its visual content. Despite recent progress, learning expressive representations of geographic space remains challenging due to the inherently low-dimensional nature of geographic coordinates. We formulate global geo-localization as aligning the visual representation of a query image with a learned geographic representation. Our approach explicitly models the world as a hierarchy of learned geographic embeddings, enabling a distributed and multi-scale representation of geographic space. In addition, we introduce a semantic fusion module that efficiently integrates appearance features with semantic segmentation through latent cross-attention, producing a more robust visual representation for localization. Experiments on five widely used geo-localization benchmarks demonstrate that our method achieves new state-of-the-art results on 22 of 25 reported metrics. Ablation studies show that these improvements are primarily driven by the proposed geographic representation and semantic fusion mechanism.",
+  "history": "Submission history From: Angel Daruna [ view email ] [v1] Wed, 1 Oct 2025 20:39:48 UTC (2,478 KB) [v2] Fri, 27 Mar 2026 15:56:10 UTC (2,443 KB)",
+  "comments": "Accepted to CVPR 2026 main track",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

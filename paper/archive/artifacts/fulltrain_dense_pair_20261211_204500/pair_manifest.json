@@ -1,0 +1,19 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500",
+  "output_root": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500",
+  "minimum_break_seconds": 14400,
+  "authorization": "Explicit user request in this conversation on 2026-12-11: create and submit two jobs in order (1) 65.29% + uniform dense (2) 65.29% + XAI dense. Earlier one-MIG/no-back-to-back rule retained with a minimum four-hour break. No other jobs authorized.",
+  "jobs": {
+    "uniform_dense": {
+      "job_id": "369705",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500/run_uniform_dense.sbatch",
+      "comment": "fulltrain_dense_pair_20261211_204500_uniform_dense"
+    },
+    "xai_dense": {
+      "job_id": "369707",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500/run_xai_dense.sbatch",
+      "comment": "fulltrain_dense_pair_20261211_204500_xai_dense"
+    }
+  },
+  "automatic_additional_jobs": false
+}

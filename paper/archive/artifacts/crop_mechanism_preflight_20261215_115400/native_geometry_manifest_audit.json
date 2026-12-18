@@ -1,0 +1,30 @@
+{
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "calculation": "Uses recorded width and height with exact rounded crop and resize; ratios apply only to retained source pixels",
+  "by_split": {
+    "train": {
+      "images": 34997,
+      "median_xy": [
+        0.7695390781563126,
+        0.7697674418604651
+      ],
+      "fraction_images_all_four_crops_xy_in_075_079": 0.998885618767323
+    },
+    "val": {
+      "images": 7495,
+      "median_xy": [
+        0.7695390781563126,
+        0.7697674418604651
+      ],
+      "fraction_images_all_four_crops_xy_in_075_079": 0.9989326217478319
+    },
+    "test": {
+      "images": 7504,
+      "median_xy": [
+        0.7695390781563126,
+        0.7697674418604651
+      ],
+      "fraction_images_all_four_crops_xy_in_075_079": 0.9989339019189766
+    }
+  }
+}

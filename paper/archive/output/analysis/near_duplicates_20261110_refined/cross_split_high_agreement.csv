@@ -1,0 +1,88 @@
+image_a,image_b,label_a,label_b,split_a,split_b,hamming,rgb_mae,gray_correlation,scene_gray_std_min,high_agreement
+Argentina/canvas_1629277109.jpg,Argentina/canvas_1629907442.jpg,Argentina,Argentina,val,train,4,0.018633414059877396,0.9861940145492554,40.281761169433594,True
+Argentina/canvas_1629902336.jpg,Argentina/canvas_1630028585.jpg,Argentina,Argentina,train,val,2,0.011480123735964298,0.9971280097961426,63.50730514526367,True
+Australia/canvas_1629992440.jpg,Australia/canvas_1630109934.jpg,Australia,Australia,train,val,0,0.0,1.0,55.20958709716797,True
+Austria/canvas_1629350794.jpg,Austria/canvas_1630059391.jpg,Austria,Austria,val,test,0,1.4170076383379637e-06,0.9999999403953552,53.932037353515625,True
+Brazil/canvas_1629476046.jpg,Brazil/canvas_1629548045.jpg,Brazil,Brazil,train,val,0,0.0002581315638963133,0.9998171925544739,52.686336517333984,True
+Brazil/canvas_1629535094.jpg,Brazil/canvas_1629585394.jpg,Brazil,Brazil,train,val,0,0.0017811785219237208,0.99982750415802,39.968772888183594,True
+Brazil/canvas_1629522278.jpg,Brazil/canvas_1629614785.jpg,Brazil,Brazil,val,train,0,0.0,1.0,53.49083709716797,True
+Brazil/canvas_1629612833.jpg,Brazil/canvas_1629718313.jpg,Brazil,Brazil,test,train,0,0.00029355677543208003,0.9997669458389282,46.196136474609375,True
+Brazil/canvas_1629305975.jpg,Brazil/canvas_1629849926.jpg,Brazil,Brazil,val,train,2,0.0012535793939605355,0.9997439980506897,43.53162384033203,True
+Brazil/canvas_1629872139.jpg,Brazil/canvas_1629935290.jpg,Brazil,Brazil,train,val,4,0.0186908021569252,0.9853819012641907,60.8944091796875,True
+Brazil/canvas_1629939187.jpg,Brazil/canvas_1629992987.jpg,Brazil,Brazil,train,val,0,0.002945014275610447,0.9994823336601257,54.733192443847656,True
+Brazil/canvas_1629707201.jpg,Brazil/canvas_1630120458.jpg,Brazil,Brazil,test,train,0,0.0,1.0000001192092896,42.148677825927734,True
+Brazil/canvas_1629680105.jpg,Brazil/canvas_1630136723.jpg,Brazil,Brazil,val,train,0,0.001620820607058704,0.9998839497566223,44.031734466552734,True
+Brazil/canvas_1630104528.jpg,Brazil/canvas_1630259169.jpg,Brazil,Brazil,val,train,2,0.0009465611074119806,0.9999279379844666,35.346954345703125,True
+Brazil/canvas_1629843785.jpg,Brazil/canvas_1630267062.jpg,Brazil,Brazil,test,val,2,0.002101658610627055,0.9997953176498413,45.944332122802734,True
+Canada/canvas_1629826117.jpg,Canada/canvas_1629837841.jpg,Canada,Canada,val,train,0,2.1255114006635267e-06,1.0000001192092896,37.92958068847656,True
+Canada/canvas_1629771335.jpg,Canada/canvas_1629965031.jpg,Canada,Canada,val,train,0,0.0,1.0000001192092896,52.840824127197266,True
+Ecuador/canvas_1629578384.jpg,Ecuador/canvas_1629913309.jpg,Ecuador,Ecuador,train,val,0,0.00018255782197229564,0.9996165037155151,30.304372787475586,True
+Finland/canvas_1629524409.jpg,Finland/canvas_1629536283.jpg,Finland,Finland,train,val,0,2.3616793498604238e-07,1.0,47.482696533203125,True
+Finland/canvas_1629691405.jpg,Finland/canvas_1630004564.jpg,Finland,Finland,train,test,0,0.002525343792513013,0.9998511075973511,46.942054748535156,True
+France/canvas_1629927106.jpg,France/canvas_1630016377.jpg,France,France,test,val,0,0.0,1.0,41.020355224609375,True
+France/canvas_1629905802.jpg,France/canvas_1630271583.jpg,France,France,val,train,0,9.446717399441695e-07,1.0,61.427101135253906,True
+Germany/canvas_1629670304.jpg,Germany/canvas_1629995365.jpg,Germany,Germany,test,val,0,0.0030283816158771515,0.9998372793197632,59.00115966796875,True
+Greece/canvas_1629419262.jpg,Greece/canvas_1629518913.jpg,Greece,Greece,test,train,0,0.0022350933868438005,0.9998027086257935,42.93055725097656,True
+India/canvas_1629416184.jpg,India/canvas_1629429373.jpg,India,India,test,train,0,0.00324943452142179,0.9995447993278503,40.37805938720703,True
+Ireland/canvas_1629409067.jpg,Ireland/canvas_1629836635.jpg,Ireland,Ireland,train,val,0,4.7233586997208477e-07,1.0000001192092896,46.54045104980469,True
+Israel/canvas_1629968951.jpg,Israel/canvas_1630020358.jpg,Israel,Israel,train,test,0,0.0021715641487389803,0.9996764659881592,41.15376281738281,True
+Israel/canvas_1629754433.jpg,Israel/canvas_1630091664.jpg,Israel,Israel,val,test,0,0.0,1.0000001192092896,33.45467758178711,True
+Italy/canvas_1629831512.jpg,Italy/canvas_1630283396.jpg,Italy,Italy,val,train,0,0.0,0.9999998807907104,30.101037979125977,True
+Japan/canvas_1629264797.jpg,Japan/canvas_1629530786.jpg,Japan,Japan,test,train,0,0.0,1.0,43.42837142944336,True
+Japan/canvas_1629408586.jpg,Japan/canvas_1629549943.jpg,Japan,Japan,val,train,0,4.7233586997208477e-07,1.0,40.915313720703125,True
+Japan/canvas_1629538639.jpg,Japan/canvas_1629771717.jpg,Japan,Japan,val,test,0,9.446717399441695e-07,1.0,50.79887008666992,True
+Japan/canvas_1629507096.jpg,Japan/canvas_1629859086.jpg,Japan,Japan,test,train,0,7.085038191689819e-07,1.0000001192092896,44.895503997802734,True
+Japan/canvas_1629478377.jpg,Japan/canvas_1629943173.jpg,Japan,Japan,val,train,0,2.1255114006635267e-06,0.9999999403953552,33.23465347290039,True
+Japan/canvas_1629388543.jpg,Japan/canvas_1630090370.jpg,Japan,Japan,test,train,0,0.0,1.0000001192092896,41.19733810424805,True
+Japan/canvas_1629957093.jpg,Japan/canvas_1630107253.jpg,Japan,Japan,val,train,0,0.0,1.0000001192092896,46.67752456665039,True
+Japan/canvas_1629419969.jpg,Japan/canvas_1630125115.jpg,Japan,Japan,train,val,0,0.0,0.9999999403953552,46.084293365478516,True
+Japan/canvas_1630060038.jpg,Japan/canvas_1630142164.jpg,Japan,Japan,val,train,0,0.002205336233600974,0.9998120069503784,48.8297004699707,True
+Japan/canvas_1630094594.jpg,Japan/canvas_1630272759.jpg,Japan,Japan,train,val,0,0.0,0.9999999403953552,50.280662536621094,True
+Japan/canvas_1629688855.jpg,Japan/canvas_1630275772.jpg,Japan,Japan,test,train,0,0.001942717470228672,0.9999271631240845,63.605613708496094,True
+Malaysia/canvas_1629270616.jpg,Malaysia/canvas_1629900322.jpg,Malaysia,Malaysia,test,train,0,9.446717399441695e-07,0.9999999403953552,46.03216552734375,True
+Malta/canvas_1629259314.jpg,Malta/canvas_1629547463.jpg,Malta,Malta,test,train,0,4.7233586997208477e-07,0.9999998807907104,42.66984939575195,True
+Malta/canvas_1629310491.jpg,Malta/canvas_1630269241.jpg,Malta,Malta,val,train,0,0.0005675115389749408,0.9999312162399292,27.812408447265625,True
+Mexico/canvas_1629260605.jpg,Mexico/canvas_1629426658.jpg,Mexico,Mexico,train,test,0,2.1255114006635267e-06,0.9999998211860657,27.510465621948242,True
+Netherlands/canvas_1629310503.jpg,Netherlands/canvas_1630001303.jpg,Netherlands,Netherlands,train,val,0,4.2510228013270535e-06,0.9999997615814209,65.37971496582031,True
+New Zealand/canvas_1629739422.jpg,New Zealand/canvas_1630054806.jpg,New Zealand,New Zealand,train,test,0,0.001445583999156952,0.9999479651451111,55.59638977050781,True
+Norway/canvas_1629314686.jpg,Norway/canvas_1629899770.jpg,Norway,Norway,val,train,0,9.446717399441695e-07,0.9999999403953552,47.76323318481445,True
+Philippines/canvas_1629501874.jpg,Philippines/canvas_1629772148.jpg,Philippines,Philippines,test,train,0,0.0,0.9999999403953552,45.92396926879883,True
+Russia/canvas_1629305981.jpg,Russia/canvas_1629737364.jpg,Russia,Russia,train,test,0,0.001089678960852325,0.9998992681503296,30.577259063720703,True
+Russia/canvas_1629440648.jpg,Russia/canvas_1629751598.jpg,Russia,Russia,test,train,0,0.001314038410782814,0.9998587369918823,30.50117301940918,True
+Russia/canvas_1629859870.jpg,Russia/canvas_1630088878.jpg,Russia,Russia,test,train,0,2.3616792077518767e-06,1.0,52.709163665771484,True
+South Africa/canvas_1629274185.jpg,South Africa/canvas_1629307510.jpg,South Africa,South Africa,test,train,0,0.0,1.0000001192092896,50.652000427246094,True
+South Africa/canvas_1629483249.jpg,South Africa/canvas_1629503422.jpg,South Africa,South Africa,test,train,2,0.0002524635347072035,0.9998576045036316,52.21673583984375,True
+South Africa/canvas_1629747717.jpg,South Africa/canvas_1629937290.jpg,South Africa,South Africa,test,train,0,4.7233586997208477e-07,1.0000001192092896,38.954376220703125,True
+Spain/canvas_1629504486.jpg,Spain/canvas_1629705761.jpg,Spain,Spain,train,test,0,4.7233586997208477e-07,1.0,45.20616912841797,True
+Spain/canvas_1630004489.jpg,Spain/canvas_1630060129.jpg,Spain,Spain,test,train,0,0.0017509490717202425,0.9998424053192139,36.80961608886719,True
+Spain/canvas_1629830404.jpg,Spain/canvas_1630267875.jpg,Spain,Spain,train,val,0,0.0,1.0,45.80674362182617,True
+Sweden/canvas_1629942716.jpg,Sweden/canvas_1630220869.jpg,Sweden,Sweden,train,test,0,2.3616793498604238e-07,1.0,42.81005096435547,True
+Taiwan/canvas_1629538863.jpg,Taiwan/canvas_1629788634.jpg,Taiwan,Taiwan,test,train,0,0.0,1.0000001192092896,68.44766998291016,True
+Taiwan/canvas_1629846002.jpg,Taiwan/canvas_1629871924.jpg,Taiwan,Taiwan,val,train,0,0.000354251911630854,0.9989869594573975,44.26217269897461,True
+Thailand/canvas_1629762157.jpg,Thailand/canvas_1629909014.jpg,Thailand,Thailand,train,val,0,4.7233586997208477e-07,0.9999998211860657,59.139442443847656,True
+Turkey/canvas_1629766078.jpg,Turkey/canvas_1630000114.jpg,Turkey,Turkey,test,train,0,2.3616793498604238e-07,1.0,33.630775451660156,True
+Uganda/canvas_1629544533.jpg,Uganda/canvas_1629904359.jpg,Uganda,Uganda,test,val,0,0.0006404874147847295,0.9995552897453308,61.40555953979492,True
+United Kingdom/canvas_1629736988.jpg,United Kingdom/canvas_1629738688.jpg,United Kingdom,United Kingdom,val,train,0,7.085038191689819e-07,0.9999998807907104,39.48360061645508,True
+United Kingdom/canvas_1629329360.jpg,United Kingdom/canvas_1629764394.jpg,United Kingdom,United Kingdom,val,train,2,0.002563602989539504,0.9998034238815308,51.50312805175781,True
+United Kingdom/canvas_1629671609.jpg,United Kingdom/canvas_1630039040.jpg,United Kingdom,United Kingdom,train,val,0,0.0018645458621904254,0.9999004602432251,55.252906799316406,True
+United Kingdom/canvas_1629782133.jpg,United Kingdom/canvas_1630052790.jpg,United Kingdom,United Kingdom,val,train,0,0.0011043213307857513,0.9998575448989868,31.515867233276367,True
+United Kingdom/canvas_1629769067.jpg,United Kingdom/canvas_1630266708.jpg,United Kingdom,United Kingdom,train,val,0,1.1808396038759383e-06,1.0,27.863706588745117,True
+United States/canvas_1629284982.jpg,United States/canvas_1629350635.jpg,United States,United States,val,train,0,4.7233586997208477e-07,1.0000001192092896,35.449981689453125,True
+United States/canvas_1629305908.jpg,United States/canvas_1629450953.jpg,United States,United States,train,test,0,0.0014429861912503839,0.9997621774673462,54.88271713256836,True
+United States/canvas_1629401705.jpg,United States/canvas_1629574410.jpg,United States,United States,test,train,0,0.0008251707768067718,0.9985575079917908,31.491117477416992,True
+United States/canvas_1629543679.jpg,United States/canvas_1629684318.jpg,United States,United States,val,train,0,4.7233586997208477e-07,1.0,52.337158203125,True
+United States/canvas_1629415379.jpg,United States/canvas_1629717049.jpg,United States,United States,val,train,0,0.00183974823448807,0.9999428391456604,67.33094787597656,True
+United States/canvas_1629347850.jpg,United States/canvas_1629831474.jpg,United States,United States,train,test,0,2.3616792077518767e-06,0.9999998807907104,57.49765396118164,True
+United States/canvas_1629572160.jpg,United States/canvas_1629867141.jpg,United States,United States,train,test,0,0.002876289188861847,0.9997646808624268,49.33277893066406,True
+United States/canvas_1629276544.jpg,United States/canvas_1629901001.jpg,United States,United States,test,val,0,0.0,1.0000001192092896,42.022884368896484,True
+United States/canvas_1629771005.jpg,United States/canvas_1629926727.jpg,United States,United States,val,train,0,9.446717399441695e-07,0.9999998807907104,62.38966751098633,True
+United States/canvas_1629690542.jpg,United States/canvas_1629938004.jpg,United States,United States,val,train,0,4.7233586997208477e-07,1.0,36.292842864990234,True
+United States/canvas_1629419801.jpg,United States/canvas_1630038147.jpg,United States,United States,test,train,0,0.0,1.0000001192092896,32.56109619140625,True
+United States/canvas_1629329642.jpg,United States/canvas_1630061153.jpg,United States,United States,test,train,0,0.0022837440483272076,0.9998443722724915,50.16639709472656,True
+United States/canvas_1630021511.jpg,United States/canvas_1630062705.jpg,United States,United States,test,train,0,0.0,1.0000001192092896,50.640743255615234,True
+United States/canvas_1630067100.jpg,United States/canvas_1630083210.jpg,United States,United States,val,test,0,0.0014543221332132816,0.9998536109924316,38.82108688354492,True
+United States/canvas_1629749740.jpg,United States/canvas_1630093676.jpg,United States,United States,val,test,0,0.0,0.9999999403953552,25.71657943725586,True
+United States/canvas_1629764042.jpg,United States/canvas_1630267411.jpg,United States,United States,test,train,0,0.00046076366561464965,0.9993950128555298,47.20188903808594,True
+United States/canvas_1630211448.jpg,United States/canvas_1630275269.jpg,United States,United States,train,test,0,9.446717399441695e-07,1.0,39.57437515258789,True
+United States/canvas_1629765573.jpg,United States/canvas_1630285912.jpg,United States,United States,train,val,0,6.943337939446792e-05,0.9999111890792847,49.8430061340332,True
+United States/canvas_1629258568.jpg,United States/canvas_1630335976.jpg,United States,United States,test,train,2,5.1720780902542174e-05,0.9999282956123352,20.84687042236328,True

@@ -1,0 +1,20 @@
+{
+  "changes": [
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652",
+      "old": "052d7fc99eb48886107e217330ee82477595f1225a2d14b05fb3b47768300d77",
+      "new": "ad2c6d4004b17cd3cb3222aedbdd4446f9ddaef8c62254b32d34044ca8fae8a0"
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143954",
+      "old": "92d966a3dd21c4c9f760a6587b436e2dc6a21334fac866b1ebf1182366888b56",
+      "new": "ef44a4a889f3644c2505622d7a0fc811aa99e7d2ee28479b42bb5bb28f60a734"
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_145455",
+      "old": "75dbc753bda35224a84435d701b405eec8bf7ee6ffd925d5954bddfa34aa57f5",
+      "new": "ea0f2c75ab30c8c5278d0796e21cf318bfe877599dee7149201d2bbccbda58f7"
+    }
+  ],
+  "policy": "Reject partially initialized pretrained weights; preserve compatible journals"
+}

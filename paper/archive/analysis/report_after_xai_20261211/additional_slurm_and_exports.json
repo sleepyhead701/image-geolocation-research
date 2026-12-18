@@ -1,0 +1,42 @@
+{
+  "extra_jobs": [
+    {
+      "JobIDRaw": "76223",
+      "JobName": "phucdt_osv_train",
+      "State": "CANCELLED",
+      "ExitCode": "0:0",
+      "Submit": "2026-11-20T13:15:08",
+      "Start": "None",
+      "End": "2026-11-20T17:04:55",
+      "Elapsed": "00:00:00",
+      "Timelimit": "2-00:00:00",
+      "ReqTRES": "billing=2,cpu=8,gres/gpu:2g.35gb=1,gres/gpu=1,mem=48G,node=1",
+      "AllocTRES": "",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc",
+      "SubmitLine": "sbatch --parsable --job-name=phucdt_osv_train --export ALL,GEO_ROOT=/datastore/binhvp/DinhThienPhuc,GEO_CODE_DIR=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_osv_adapt_20261120_131408,GEO_OSV_ADAPT_PREPARED=/datastore/binhvp/DinhThienPhuc/runs/osv_adapt_prepare_20261120_131408,GEO_OSV_ADAPT_IMAGES=/datastore/binhvp/DinhThienPhuc/data/osv_adapt_images_20261120_131408,GEO_OSV_ADAPT_OUTPUT=/datastore/binhvp/DinhThienPhuc/runs/osv_adapt_20261120_131408,GEO_OSV_BASELINE_EXTERNAL=/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913 --output=/datastore/binhvp/DinhThienPhuc/logs/osv_adapt_train_20261120_131408_%A_%a.out --error=/datastore/binhvp/DinhThienPhuc/logs/osv_adapt_train_20261120_131408_%A_%a.err --dependency=afterok:76221:66808 --kill-on-invalid-dep=yes /datastore/binhvp/DinhThienPhuc/projects/geoguessr_osv_adapt_20261120_131408/hpc/train_osv_adapt_35gb.sbatch",
+      "Comment": ""
+    },
+    {
+      "JobIDRaw": "76225",
+      "JobName": "phucdt_osv_summary",
+      "State": "CANCELLED",
+      "ExitCode": "0:0",
+      "Submit": "2026-11-20T13:15:08",
+      "Start": "None",
+      "End": "2026-11-20T17:04:55",
+      "Elapsed": "00:00:00",
+      "Timelimit": "00:30:00",
+      "ReqTRES": "cpu=2,mem=8G,node=1",
+      "AllocTRES": "",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc",
+      "SubmitLine": "sbatch --parsable --job-name=phucdt_osv_summary --export ALL,GEO_ROOT=/datastore/binhvp/DinhThienPhuc,GEO_CODE_DIR=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_osv_adapt_20261120_131408,GEO_OSV_ADAPT_PREPARED=/datastore/binhvp/DinhThienPhuc/runs/osv_adapt_prepare_20261120_131408,GEO_OSV_ADAPT_IMAGES=/datastore/binhvp/DinhThienPhuc/data/osv_adapt_images_20261120_131408,GEO_OSV_ADAPT_OUTPUT=/datastore/binhvp/DinhThienPhuc/runs/osv_adapt_20261120_131408,GEO_OSV_BASELINE_EXTERNAL=/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913 --output=/datastore/binhvp/DinhThienPhuc/logs/osv_adapt_summary_20261120_131408_%A_%a.out --error=/datastore/binhvp/DinhThienPhuc/logs/osv_adapt_summary_20261120_131408_%A_%a.err --dependency=afterok:76223 --kill-on-invalid-dep=yes /datastore/binhvp/DinhThienPhuc/projects/geoguessr_osv_adapt_20261120_131408/hpc/summarize_osv_adapt_cpu.sbatch",
+      "Comment": ""
+    }
+  ],
+  "exports": [
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/exports/GeoFusion_Job10312_HPC_results.export.json",
+      "bytes": 555
+    }
+  ]
+}

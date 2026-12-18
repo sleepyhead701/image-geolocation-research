@@ -1,0 +1,2682 @@
+[
+  {
+    "kind": "title",
+    "text": "Báo cáo tiến độ nghiên cứu"
+  },
+  {
+    "kind": "subtitle",
+    "text": "Phân loại quốc gia từ ảnh đường phố\nCập nhật sau báo cáo có XAI ngày 13/11/2026"
+  },
+  {
+    "kind": "p",
+    "text": "Ngày tổng hợp: 11/12/2026. Phạm vi dữ liệu đối chiếu trên server được chốt lúc 00:36 ngày 11/12/2026, giờ Việt Nam/UTC+7. Bản báo cáo này bổ sung những công việc sau báo cáo tổng hợp ngày 13/11; các kết quả trước mốc chỉ được nhắc để làm đối chứng.",
+    "source_id": null
+  },
+  {
+    "kind": "p",
+    "text": "Kết quả nổi bật mới nhất là đối chứng một LoRA học trên toàn bộ train, có EMA, huấn luyện lại classifier và reranker: 65,29 ± 0,15% Macro-F1 qua ba seed. Cấu hình này cao hơn baseline phát hành 0,96 điểm phần trăm. Đây là mức trung bình cao nhất quan sát trong các cấu hình ba seed đã hoàn tất được tổng hợp ở báo cáo; chưa phải một kết luận vượt trội trên tập kiểm chứng độc lập.",
+    "source_id": "E02–E04, E16"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 1. Các mốc cần nắm trước khi đọc chi tiết",
+    "headers": [
+      "Mốc / nhánh",
+      "Số seed",
+      "Macro-F1 (%)",
+      "Ý nghĩa"
+    ],
+    "rows": [
+      [
+        "Mốc báo cáo 13/11: LoRA 672 global",
+        "3",
+        "62,09 ± 0,26",
+        "Encoder đã thích nghi, chưa ghép rerank LoRA mới"
+      ],
+      [
+        "Baseline phát hành, tái lập 21–23/11",
+        "3",
+        "64,33 ± 0,39",
+        "Mốc so sánh chính của các thử nghiệm sau"
+      ],
+      [
+        "LT-Soups K-Means, classifier 0,5 và reranker học lại",
+        "3",
+        "64,62 ± 0,95",
+        "Tăng nhỏ; khoảng tin cậy chênh lệch còn chứa 0"
+      ],
+      [
+        "Một LoRA toàn train, EMA và học lại head",
+        "3",
+        "65,29 ± 0,15",
+        "Đối chứng mới; không gộp nhiều mô hình"
+      ],
+      [
+        "Consistency regularization",
+        "1",
+        "64,15",
+        "Không cải thiện so với baseline cùng seed"
+      ],
+      [
+        "Thêm nhiệm vụ dấu hiệu địa lý",
+        "1",
+        "64,45",
+        "Pilot tăng nhẹ; nhóm cực hiếm giảm"
+      ]
+    ],
+    "source_id": "E01, E03–E04, E15–E18",
+    "widths": [
+      2.55,
+      0.45,
+      1.0,
+      2.5
+    ]
+  },
+  {
+    "kind": "p",
+    "text": "Các kết quả mới không cộng dồn với nhau. XAI, CLAHE, fusion, LT-Soups, consistency và cue supervision là các nhánh thử nghiệm riêng trừ khi báo cáo nói rõ chúng được kết hợp. Checkpoint đang phát hành trên GitHub vẫn là bản baseline khoảng 64,33% Macro-F1; báo cáo không tự thay phiên bản phát hành bằng cấu hình mới.",
+    "source_id": null
+  },
+  {
+    "kind": "heading",
+    "text": "1. Mốc bắt đầu và cách đối chiếu lịch sử",
+    "level": 1
+  },
+  {
+    "kind": "p",
+    "text": "Bản gốc được dùng là output/nckh_tong_hop_20261113/Bao_cao_NCKH_cap_nhat_20261113.docx. Nội dung bản này chốt các thí nghiệm đến ngày 12/11: prototype, Qwen trên split cũ, audit ảnh gần trùng, hình học đầu vào, crop/rerank frozen và LoRA 672. Báo cáo đã có XAI cho checkpoint trước, nhưng phần “việc tiếp theo” còn đề xuất ghép LoRA với rerank và đưa XAI vào chọn vùng. Các việc đó được triển khai ở giai đoạn mới.",
+    "source_id": "E01"
+  },
+  {
+    "kind": "p",
+    "text": "Đối chiếu sử dụng bốn lớp bằng chứng: nội dung các báo cáo cũ; source/config và biên nhận triển khai; Slurm accounting cùng log và marker trên HPC; lịch sử hội thoại dự án tìm qua chỉ mục Orca/Codex. Bốn tệp lịch sử truy cập được có 664 tin nhắn user/assistant sau mốc lọc. Lịch sử chat giúp xác định mục đích và lần thay thế job; số điểm được ưu tiên lấy từ dự đoán, metric và manifest, thay vì lấy một phát biểu cũ làm số liệu cuối.",
+    "source_id": "E02–E04, E21"
+  },
+  {
+    "kind": "p",
+    "text": "Danh mục cuối có 82 job sau mốc: 33 COMPLETED, 41 CANCELLED, 6 FAILED, 1 OUT_OF_MEMORY và 1 PENDING đang hold. Các job tải trọng số, chuẩn bị dữ liệu và tổng hợp cũng được ghi riêng. Không coi một job COMPLETED là bằng chứng đã hoàn thành toàn bộ benchmark nếu nó chỉ chuẩn bị môi trường. Các job của dự án khác trong tài khoản dùng chung đã được loại khỏi danh mục.",
+    "source_id": "E02"
+  },
+  {
+    "kind": "p",
+    "text": "Trong lần tổng hợp này, nhóm tính lại 266 bộ metric GeoGuessr trên 7.504 ảnh và 12 bộ metric OSV từ dự đoán có sẵn; tất cả khớp số đã lưu. Số tệp metric không phải số mô hình huấn luyện độc lập: một số là bản sao đối chứng, nhiều tệp thuộc các seed hoặc các cách rerank cùng backbone. Danh mục đi kèm giữ cả nguồn tệp và SHA256 để truy vết nhưng không cộng các bản sao thành thí nghiệm mới.",
+    "source_id": "E03"
+  },
+  {
+    "kind": "p",
+    "text": "Báo cáo có 38 báo cáo/tài liệu ghi chép trong danh mục nguồn, gồm cả bản cũ và các bản trùng nội dung cần nhận diện. Phụ lục có đủ 82 job; các CSV kèm theo chứa 61 hàng tổng hợp sau mốc, kể cả các hàng đối chứng được dẫn lại, và 173 bản kết quả theo seed/track sau mốc. Việc lập báo cáo không nộp thêm job GPU.",
+    "source_id": "E02–E04, E21"
+  },
+  {
+    "kind": "heading",
+    "text": "2. Dữ liệu, metric và pipeline đối chứng",
+    "level": 1
+  },
+  {
+    "kind": "p",
+    "text": "Các thí nghiệm GeoGuessr mới giữ nguyên split đã gom ảnh gần trùng: 34.997 train, 7.495 validation và 7.504 test, tổng 49.996 ảnh duy nhất. Mô hình có 124 đầu ra; test có 111 nhãn có ground truth. Manifest SHA256 bắt đầu ec450201953174f9 và được ghi đầy đủ trong phụ lục bằng chứng. Không trộn các số trên split cũ 7.502 ảnh test với bảng mới.",
+    "source_id": "E01, E03"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 2. Các nhóm đánh giá trên GeoGuessr",
+    "headers": [
+      "Số ảnh duy nhất/lớp trong toàn dataset",
+      "Nhãn có test",
+      "Ảnh test"
+    ],
+    "rows": [
+      [
+        "1–19",
+        "24",
+        "36"
+      ],
+      [
+        "20–99",
+        "31",
+        "269"
+      ],
+      [
+        "100–499",
+        "33",
+        "1.040"
+      ],
+      [
+        "500+",
+        "23",
+        "6.159"
+      ]
+    ],
+    "source_id": "E01, E03",
+    "widths": [
+      3.6,
+      1.2,
+      1.7
+    ]
+  },
+  {
+    "kind": "p",
+    "text": "Macro-F1 lấy trung bình F1 trên 111 nhãn có ảnh test; dự đoán vẫn cạnh tranh trên đủ 124 nhãn. F1 theo nhóm được tính từ ma trận nhầm lẫn đầy đủ, bao gồm false positive đến từ các nhóm khác. Các nhóm trên được xác định bằng số ảnh duy nhất mỗi lớp của GeoGuessr gốc, không phải số ảnh trong riêng test. Một ảnh tương đương 2,78 điểm accuracy ở nhóm 1–19, nên biến động ở nhóm này cần được đọc cùng cỡ mẫu.",
+    "source_id": null
+  },
+  {
+    "kind": "p",
+    "text": "Các chỉ số trong bảng có đơn vị %. Với ba seed 406/407/408, báo cáo dùng mean ± độ lệch chuẩn mẫu. Các seed dùng cùng split, không phải ba cách chia dữ liệu độc lập. Biến động giữa seed khác với bất định do lấy mẫu ảnh/địa điểm. Pilot một seed không được coi là trung bình ba seed.",
+    "source_id": null
+  },
+  {
+    "kind": "p",
+    "text": "Pipeline baseline sau khi hoàn thiện gồm: che giao diện; tạo một ảnh global 672 × 294 và bốn crop 336 × 336; trích đặc trưng StreetCLIP; fine-tune LoRA trên Q/V hai vision block cuối với rank 8, alpha 16; học classifier cosine với logit adjustment τ = 0,5; sau đó dùng local classifier để xếp lại đúng năm ứng viên của global. Rerank giữ nguyên tập Top-5, nên nó có thể đổi Top-1 và Macro-F1 nhưng không tự bổ sung nhãn thật đang nằm ngoài Top-5.",
+    "source_id": "E06, E10"
+  },
+  {
+    "kind": "equation",
+    "text": "Loss phân loại: CE(s(x) + τ log π_train, y). Khi suy luận dùng điểm s(x) gốc."
+  },
+  {
+    "kind": "equation",
+    "text": "Điểm rerank trong tập ứng viên global Top-5: s_global(k) + λ · s_local(k)."
+  },
+  {
+    "kind": "p",
+    "text": "Warm-up head dùng 100 epoch; LoRA dùng 6 epoch, microbatch 8, effective batch 32, learning rate head/LoRA 10⁻⁴. Local head học 60 epoch trên embedding đã cố định. Checkpoint và λ được chọn trên validation; λ thuộc {0; 0,125; 0,25; 0,5; 0,75; 1; 1,5}. Không dùng ground truth của test để tạo hoặc bổ sung danh sách ứng viên hay prompt.",
+    "source_id": "E06, E10"
+  },
+  {
+    "kind": "figure",
+    "filename": "pipeline.png",
+    "caption": "Hình 1. Pipeline đối chứng. Các nhánh cải tiến được so riêng với pipeline này; XAI và cue supervision không mặc nhiên là thành phần của checkpoint phát hành."
+  },
+  {
+    "kind": "heading",
+    "text": "3. XAI sau báo cáo cũ và kết hợp LoRA với rerank",
+    "level": 1
+  },
+  {
+    "kind": "heading",
+    "text": "3.1. Giải thích đúng checkpoint LoRA bằng occlusion và Grad-CAM",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Job 16968 và 20182 đã hoàn tất ngày 13/11, lần lượt 52 và 53 giây. Hai phép giải thích dùng đúng checkpoint LoRA 672 seed 407, epoch 6; seed được chọn bằng validation. Có 16 ảnh minh họa, trong đó 12 ảnh chọn phân tầng và 4 ảnh chọn theo kết quả để minh họa ca sửa đúng/đổi sai. Bốn ảnh bổ sung không tham gia thống kê trung bình.",
+    "source_id": "E05"
+  },
+  {
+    "kind": "p",
+    "text": "Đã xuất đủ PNG, CAM thô NPZ và evidence JSON; kiểm tra gradient patch khác 0, bản đồ hữu hạn, lưới CAM 21 × 48 và bỏ padding đúng hình học. Forward dùng attribution khớp logits inference trên các ảnh kiểm tra; trọng số không thay đổi. Grad-CAM chuẩn xét logit nhãn dự đoán, contrastive xét chênh Top-1 trừ Top-2; occlusion đo thay đổi chênh này khi che các ô 4 × 6.",
+    "source_id": "E05"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 3. Che đồng thời ba vùng trên 12 ảnh chọn phân tầng",
+    "headers": [
+      "Cách chọn vùng",
+      "Mức giảm chênh logit trung bình"
+    ],
+    "rows": [
+      [
+        "Grad-CAM contrastive",
+        "0,375"
+      ],
+      [
+        "Occlusion",
+        "1,689"
+      ],
+      [
+        "Ngẫu nhiên, 16 lượt/ảnh",
+        "−0,012"
+      ]
+    ],
+    "source_id": "E05",
+    "widths": [
+      3.8,
+      2.7
+    ]
+  },
+  {
+    "kind": "p",
+    "text": "Grad-CAM contrastive cho mức giảm dương ở 5/12 ảnh và hơn đối chứng ngẫu nhiên trung bình ở 6/12 ảnh; trung vị mức giảm khoảng −0,076. Vì vậy, các vùng sáng chưa chứng minh khả năng chọn bằng chứng ổn định. Occlusion có lợi thế vì cách chọn và cách đánh giá cùng dựa trên che vùng. Các ví dụ này giải thích hành vi của checkpoint có sẵn, không phải một lần tăng accuracy hoặc Macro-F1.",
+    "source_id": "E05"
+  },
+  {
+    "kind": "figure",
+    "filename": "xai_example.png",
+    "caption": "Hình 2. Ví dụ Slovenia từ artifact Grad-CAM/occlusion thật. Frozen đoán Slovakia, LoRA sửa thành Slovenia. Heatmap biểu diễn độ nhạy của mô hình; không được diễn giải thành nhãn vật thể địa lý đã được kiểm chứng."
+  },
+  {
+    "kind": "heading",
+    "text": "3.2. LoRA 672 kết hợp classwise rerank",
+    "level": 2
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 4. Job 23357, đủ ba seed",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "LoRA global",
+        "86,48 ± 0,08",
+        "97,88 ± 0,04",
+        "62,09 ± 0,26",
+        "37,63 ± 0,51",
+        "57,64 ± 0,26"
+      ],
+      [
+        "LoRA + classwise rerank",
+        "87,08 ± 0,08",
+        "97,88 ± 0,04",
+        "64,32 ± 0,38",
+        "41,21 ± 1,60",
+        "61,33 ± 1,03"
+      ]
+    ],
+    "source_id": "E04, E06",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Job 23357 đã trích lại cả global và crop bằng encoder LoRA tương ứng từng seed, không dùng nhầm cache crop của encoder frozen. So với LoRA global, classwise rerank tăng khoảng 2,23 điểm Macro-F1, 3,58 điểm F1 nhóm 1–19 và 3,68 điểm F1 nhóm 20–99. Đây là bước hoàn thành trực tiếp một đề xuất còn mở trong báo cáo ngày 13/11.",
+    "source_id": "E06"
+  },
+  {
+    "kind": "p",
+    "text": "Sau đó các job 91668, 91670 và 91672 tái lập pipeline từ đầu cho ba seed trong đợt benchmark. Kết quả mới là 87,08 ± 0,06% Top-1; 97,88 ± 0,04% Top-5; 64,33 ± 0,39% Macro-F1; 41,21 ± 1,60% và 61,33 ± 1,05% F1 hai nhóm ít ảnh. Mốc 64,32% của job 23357 và 64,33% của bản tái lập có provenance riêng; chênh rất nhỏ không được gán cho một thay đổi thuật toán chưa kiểm chứng.",
+    "source_id": "E03, E06, E10"
+  },
+  {
+    "kind": "heading",
+    "text": "4. Thay classifier, crop và cách kết hợp đặc trưng",
+    "level": 1
+  },
+  {
+    "kind": "heading",
+    "text": "4.1. Linear CE và logit adjustment",
+    "level": 2
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 5a. Job 26051, backbone frozen 672",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "linear_ce",
+        "86,82 ± 0,07",
+        "97,94 ± 0,03",
+        "54,93 ± 0,22",
+        "16,63 ± 0,00",
+        "50,81 ± 0,81"
+      ],
+      [
+        "linear_la_tau025",
+        "86,68 ± 0,02",
+        "97,81 ± 0,02",
+        "57,32 ± 0,03",
+        "21,35 ± 0,00",
+        "55,23 ± 0,11"
+      ],
+      [
+        "linear_la_tau05",
+        "86,03 ± 0,02",
+        "97,65 ± 0,01",
+        "60,77 ± 0,08",
+        "34,74 ± 0,13",
+        "56,54 ± 0,31"
+      ],
+      [
+        "linear_la_tau075",
+        "83,85 ± 0,02",
+        "96,80 ± 0,01",
+        "58,38 ± 0,05",
+        "29,83 ± 0,20",
+        "53,97 ± 0,03"
+      ],
+      [
+        "linear_la_tau1",
+        "78,87 ± 0,18",
+        "94,70 ± 0,24",
+        "53,44 ± 0,03",
+        "18,70 ± 0,63",
+        "49,26 ± 0,61"
+      ]
+    ],
+    "source_id": "E04",
+    "widths": null
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 5b. Job 26051, backbone LoRA 672",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "linear_ce",
+        "87,70 ± 0,07",
+        "98,27 ± 0,02",
+        "59,40 ± 0,51",
+        "22,09 ± 1,60",
+        "58,34 ± 0,24"
+      ],
+      [
+        "linear_la_tau025",
+        "87,60 ± 0,02",
+        "98,28 ± 0,04",
+        "62,11 ± 0,29",
+        "32,83 ± 0,80",
+        "59,12 ± 0,79"
+      ],
+      [
+        "linear_la_tau05",
+        "86,82 ± 0,09",
+        "97,95 ± 0,07",
+        "63,47 ± 1,02",
+        "41,74 ± 4,56",
+        "58,08 ± 0,52"
+      ],
+      [
+        "linear_la_tau075",
+        "85,03 ± 0,10",
+        "97,50 ± 0,02",
+        "61,18 ± 0,61",
+        "37,25 ± 2,29",
+        "56,72 ± 0,31"
+      ],
+      [
+        "linear_la_tau1",
+        "81,95 ± 0,12",
+        "96,42 ± 0,05",
+        "56,82 ± 0,52",
+        "27,08 ± 1,68",
+        "52,33 ± 0,32"
+      ]
+    ],
+    "source_id": "E04",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Linear CE đạt Top-1 cao nhưng Macro-F1 và F1 lớp hiếm thấp hơn các cấu hình LA phù hợp. Với LoRA, τ = 0,5 cho Macro-F1 63,47% trong lưới đã thử, còn τ quá lớn làm giảm Top-1 và Macro-F1. Không chọn τ bằng test; thứ hạng trên test ở bảng là kết quả quan sát để phân tích, khác với cấu hình được validation chọn.",
+    "source_id": "E04"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 6. Job 65542, linear LA và rerank",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Global chọn bằng validation",
+        "87,60 ± 0,02",
+        "98,28 ± 0,04",
+        "62,11 ± 0,29",
+        "32,83 ± 0,80",
+        "59,12 ± 0,79"
+      ],
+      [
+        "Global tại tau của rerank",
+        "87,60 ± 0,02",
+        "98,28 ± 0,04",
+        "62,11 ± 0,29",
+        "32,83 ± 0,80",
+        "59,12 ± 0,79"
+      ],
+      [
+        "Linear LA + classwise rerank",
+        "87,80 ± 0,09",
+        "98,28 ± 0,04",
+        "63,56 ± 0,41",
+        "36,35 ± 1,92",
+        "60,85 ± 1,05"
+      ],
+      [
+        "Đối chứng cosine LA + rerank cũ",
+        "87,08 ± 0,08",
+        "97,88 ± 0,04",
+        "64,32 ± 0,38",
+        "41,21 ± 1,60",
+        "61,33 ± 1,03"
+      ]
+    ],
+    "source_id": "E04",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Linear LA + rerank đạt Top-1 87,80% nhưng Macro-F1 63,56%, thấp hơn cosine LA + rerank khoảng 64,32%. Hai hàng global ở bảng này bằng nhau vì lựa chọn tau trùng nhau; không được tính thành hai lượt huấn luyện mới.",
+    "source_id": "E04"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 7. Job 224941, linear CE kết hợp rerank",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Linear CE global",
+        "87,70 ± 0,07",
+        "98,27 ± 0,02",
+        "59,40 ± 0,51",
+        "22,09 ± 1,60",
+        "58,34 ± 0,24"
+      ],
+      [
+        "Linear CE + classwise rerank",
+        "87,60 ± 0,16",
+        "98,27 ± 0,02",
+        "60,28 ± 0,73",
+        "22,55 ± 4,46",
+        "60,88 ± 0,79"
+      ],
+      [
+        "Đối chứng cosine LA + rerank",
+        "87,08 ± 0,08",
+        "97,88 ± 0,04",
+        "64,32 ± 0,38",
+        "41,21 ± 1,60",
+        "61,33 ± 1,03"
+      ],
+      [
+        "Đối chứng linear LA + rerank",
+        "87,80 ± 0,09",
+        "98,28 ± 0,04",
+        "63,56 ± 0,41",
+        "36,35 ± 1,92",
+        "60,85 ± 1,05"
+      ]
+    ],
+    "source_id": "E04, E13",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Linear CE có Top-5 khoảng 98,27%, cao hơn cosine LA, nhưng F1 nhóm cực hiếm chỉ khoảng 22%. Sau rerank, Macro-F1 tăng từ 59,40 lên 60,28% mà vẫn thấp hơn baseline cân bằng. Điều này cho thấy độ phủ Top-5 cao là điều kiện hữu ích nhưng chưa đủ để giải quyết lựa chọn cuối và false positive ở lớp hiếm.",
+    "source_id": "E04, E13"
+  },
+  {
+    "kind": "heading",
+    "text": "4.2. XAI thực sự tham gia chọn vùng và pooling",
+    "level": 2
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 8. Job 65755, mọi nhánh đã hoàn tất qua ba seed",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "reference_6432",
+        "87,08 ± 0,08",
+        "97,88 ± 0,04",
+        "64,32 ± 0,38",
+        "41,21 ± 1,60",
+        "61,33 ± 1,03"
+      ],
+      [
+        "extra_e2",
+        "87,23 ± 0,06",
+        "97,88 ± 0,04",
+        "64,77 ± 0,21",
+        "42,69 ± 1,18",
+        "61,06 ± 0,44"
+      ],
+      [
+        "random4",
+        "87,35 ± 0,17",
+        "97,88 ± 0,04",
+        "64,07 ± 0,82",
+        "39,27 ± 3,10",
+        "60,84 ± 0,90"
+      ],
+      [
+        "gradcam4",
+        "87,32 ± 0,15",
+        "97,88 ± 0,04",
+        "64,23 ± 0,61",
+        "41,16 ± 2,09",
+        "59,82 ± 0,79"
+      ],
+      [
+        "finer4",
+        "87,34 ± 0,21",
+        "97,88 ± 0,04",
+        "64,28 ± 1,24",
+        "40,28 ± 4,10",
+        "60,44 ± 0,97"
+      ],
+      [
+        "uniform_dense",
+        "87,43 ± 0,23",
+        "97,88 ± 0,04",
+        "64,92 ± 0,96",
+        "42,28 ± 1,85",
+        "61,14 ± 1,08"
+      ],
+      [
+        "xai_dense",
+        "87,41 ± 0,18",
+        "97,88 ± 0,04",
+        "64,93 ± 0,08",
+        "41,30 ± 0,92",
+        "61,87 ± 0,57"
+      ],
+      [
+        "random_uniform_fusion",
+        "87,39 ± 0,15",
+        "97,88 ± 0,04",
+        "64,30 ± 0,60",
+        "39,87 ± 2,60",
+        "61,19 ± 1,15"
+      ],
+      [
+        "finer_xai_fusion",
+        "87,30 ± 0,07",
+        "97,88 ± 0,04",
+        "64,09 ± 1,32",
+        "38,06 ± 5,96",
+        "61,96 ± 0,58"
+      ]
+    ],
+    "source_id": "E04, E07",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Các đối chứng gồm bốn crop ngẫu nhiên, crop theo Grad-CAM, crop nhỏ hơn, dense pooling đều và dense pooling có trọng số XAI, cùng các cách ghép đặc trưng. Mục đích là tách lợi ích của thêm quan sát cục bộ khỏi lợi ích riêng của cách chọn vùng bằng XAI. Tập Top-5 global giữ nguyên.",
+    "source_id": "E07"
+  },
+  {
+    "kind": "p",
+    "text": "xai_dense đạt 64,93% Macro-F1 trên test nhưng uniform_dense đã đạt 64,92%, chênh chỉ khoảng 0,01 điểm. Hơn nữa, nhánh được chọn bằng validation là finer_xai_fusion, đạt khoảng 64,09% trên test. Vì vậy, chưa có bằng chứng rằng lựa chọn vùng bằng XAI tạo ra cải thiện riêng rõ ràng; không dùng riêng hàng test cao nhất như kết quả của một quy trình đã được validation chọn.",
+    "source_id": "E07"
+  },
+  {
+    "kind": "heading",
+    "text": "4.3. Fusion gate và CLAHE",
+    "level": 2
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 9. Các gate có đối chứng MLP cùng thiết kế",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Baseline phát hành",
+        "87,08 ± 0,06",
+        "97,88 ± 0,04",
+        "64,33 ± 0,39",
+        "41,21 ± 1,60",
+        "61,33 ± 1,05"
+      ],
+      [
+        "Crop gate: MLP control",
+        "87,10 ± 0,05",
+        "97,88 ± 0,04",
+        "64,33 ± 0,36",
+        "41,21 ± 1,60",
+        "61,21 ± 0,97"
+      ],
+      [
+        "Crop gate",
+        "86,99 ± 0,02",
+        "97,88 ± 0,04",
+        "63,81 ± 0,55",
+        "39,22 ± 1,21",
+        "61,27 ± 0,65"
+      ],
+      [
+        "Candidate gate: MLP control",
+        "87,04 ± 0,03",
+        "97,88 ± 0,04",
+        "64,23 ± 0,57",
+        "40,93 ± 2,53",
+        "61,37 ± 0,53"
+      ],
+      [
+        "Candidate gate",
+        "86,98 ± 0,02",
+        "97,88 ± 0,04",
+        "63,80 ± 0,50",
+        "39,22 ± 1,21",
+        "61,34 ± 0,61"
+      ]
+    ],
+    "source_id": "E04, E13",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Job 225854 học trọng số kết hợp các crop; 225856 bổ sung thông tin ứng viên. Các MLP control được dùng để kiểm soát thay đổi capacity/kiến trúc đầu phân loại. Hai gate đạt khoảng 63,81 và 63,80% Macro-F1, thấp hơn baseline 64,33%; đối chứng MLP gần baseline hơn. Các thiết kế gate đã thử chưa chứng minh lợi ích.",
+    "source_id": "E13"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 10. CLAHE: lần chạy đầu và phục hồi hoàn tất",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Baseline phát hành",
+        "87,08 ± 0,06",
+        "97,88 ± 0,04",
+        "64,33 ± 0,39",
+        "41,21 ± 1,60",
+        "61,33 ± 1,05"
+      ],
+      [
+        "Crop gốc, huấn luyện lại local head",
+        "87,08 ± 0,06",
+        "97,88 ± 0,04",
+        "64,33 ± 0,39",
+        "41,21 ± 1,60",
+        "61,33 ± 1,05"
+      ],
+      [
+        "Crop CLAHE",
+        "87,18 ± 0,16",
+        "97,88 ± 0,04",
+        "64,50 ± 0,50",
+        "40,89 ± 0,56",
+        "61,69 ± 0,83"
+      ]
+    ],
+    "source_id": "E04, E13",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "CLAHE chuyển crop sang Lab, xử lý kênh sáng L và trộn 50% kênh gốc với 50% kênh đã tăng tương phản, giữ hai kênh màu. Job 225858 thất bại do quota ghi dữ liệu; sau xử lý cache tải tạm, job 234058 tái sử dụng cache hợp lệ và hoàn tất đủ ba seed. Bản crop gốc huấn luyện lại tái tạo baseline; CLAHE tăng khoảng 0,17 điểm Macro-F1 nhưng F1 nhóm 1–19 giảm khoảng 0,32 điểm. Chưa có kiểm định riêng chứng minh mức tăng nhỏ này ổn định.",
+    "source_id": "E13"
+  },
+  {
+    "kind": "heading",
+    "text": "5. Benchmark mô hình khác trên cùng test GeoGuessr",
+    "level": 1
+  },
+  {
+    "kind": "heading",
+    "text": "5.1. Qwen, LLaVA và StreetCLIP text zero-shot",
+    "level": 2
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 11. Benchmark cùng 7.504 ảnh, khác chế độ giám sát",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Pipeline của nhóm, supervised, n = 3",
+        "87,08 ± 0,06",
+        "97,88 ± 0,04",
+        "64,33 ± 0,39",
+        "41,21 ± 1,60",
+        "61,33 ± 1,05"
+      ],
+      [
+        "Qwen3-VL-4B, zero-shot trên dataset",
+        "76,13",
+        "89,46",
+        "35,03",
+        "4,76",
+        "21,90"
+      ],
+      [
+        "Qwen3-VL-8B, zero-shot trên dataset",
+        "72,80",
+        "88,18",
+        "34,78",
+        "9,51",
+        "24,35"
+      ],
+      [
+        "LLaVA-NeXT Mistral-7B, zero-shot",
+        "28,62",
+        "47,56",
+        "3,67",
+        "0,00",
+        "2,15"
+      ],
+      [
+        "StreetCLIP text zero-shot",
+        "72,48",
+        "93,71",
+        "48,00",
+        "22,55",
+        "43,96"
+      ]
+    ],
+    "source_id": "E03, E10–E11, E19",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Qwen4, Qwen8 và LLaVA-Mistral hoàn tất đủ test ở các job 91730, 91734 và 91738. Prompt yêu cầu xếp năm nhãn trong danh sách 124 tên quốc gia/vùng lãnh thổ; ảnh được che giao diện, dtype float16, tối đa 128 token. Qwen sử dụng cap 802.816 pixel. Qwen2B ở job 91726 bị hủy sau 414 ảnh, và job tiếp tục 94874 bị hủy trước chạy; không có điểm full-test cho model này.",
+    "source_id": "E02, E10–E11"
+  },
+  {
+    "kind": "p",
+    "text": "Audit đã đối chiếu parser của benchmark tham khảo; áp lại parser không đổi năm chỉ số của các hàng đã chấm. Tuy nhiên, native processor trên một ảnh validation rộng tạo khoảng 1.032.192 pixel, khác cap của run. Repo tham khảo không cung cấp đủ inference/environment để xác minh mọi setting. Run cũ không lưu đầy đủ generated token IDs nên độ dài retokenize không chứng minh thời điểm EOS. LLaVA có dự đoán tập trung vào ít quốc gia; điểm thấp chưa đủ để khái quát năng lực của mọi thiết lập LLaVA.",
+    "source_id": "E11"
+  },
+  {
+    "kind": "p",
+    "text": "StreetCLIP text zero-shot được chạy riêng ở job 311897, hoàn tất 08/12 trong 8 phút 45 giây. Nó không học nhãn train của nhóm; so ảnh với mô tả văn bản của 124 nhãn. Đây là baseline zero-shot thực sự, khác các classifier đã được supervised train trên embedding StreetCLIP. Các hàng Qwen cũ trên split 7.502 ảnh thuộc báo cáo trước không được trộn vào bảng này.",
+    "source_id": "E02–E03, E19"
+  },
+  {
+    "kind": "p",
+    "text": "So sánh này cho biết hiệu quả các hệ thống trong protocol đã thực thi. Pipeline của nhóm đã học GeoGuessr train, trong khi các VLM trong bảng chưa fine-tune trên train đó. Cùng test không đồng nghĩa cùng supervision, pretraining, compute hoặc khớp hoàn toàn setting paper; báo cáo không dùng bảng này để tuyên bố state of the art.",
+    "source_id": "E10–E11"
+  },
+  {
+    "kind": "figure",
+    "filename": "benchmark.png",
+    "caption": "Hình 3. Macro-F1 trên cùng GeoGuessr test. Nhãn chỉ rõ mức giám sát; không diễn giải biểu đồ như đối chứng cùng chế độ huấn luyện."
+  },
+  {
+    "kind": "heading",
+    "text": "5.2. GeoReasoner: hai track, nhiều lần sửa và kiểm chứng",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "GeoReasoner dùng Qwen-VL-Chat với adapter reasoning/location, không phải Qwen3-VL. Job 137434 thất bại ở lần triển khai đầu; 154654 hoàn tất recipe cũ. Audit sau đó phát hiện vấn đề namespace/hoạt động của adapter và khác biệt template. Job 162965 được hủy để căn chỉnh; 162968 chạy bản reconstruction paper_stacked_named với template checkpoint, kiểm tra tensor adapter và parser field-prefix. Lịch sử các bản cũ được giữ riêng.",
+    "source_id": "E02, E12"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 12. Native: một câu trả lời quốc gia, Top-5 không được cung cấp",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "154654, parser strict ban đầu",
+        "48,27",
+        "N/A",
+        "24,83",
+        "8,73",
+        "12,37"
+      ],
+      [
+        "154654, cùng output, parser field-prefix",
+        "51,24",
+        "N/A",
+        "25,82",
+        "8,71",
+        "13,29"
+      ],
+      [
+        "162968, sửa adapter/template và parser",
+        "60,37",
+        "N/A",
+        "27,42",
+        "8,68",
+        "15,84"
+      ]
+    ],
+    "source_id": "E03, E12",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Sửa parser trên cùng dự đoán cũ nâng Top-1 từ 48,27 lên 51,24%, nên không được coi mức tăng đó là cải thiện của model. So hai run với cùng parser, bản sửa adapter/template đạt 60,37% Top-1 và 27,42% Macro-F1. Output không ánh xạ được giảm từ 1.520 ở run cũ đã reparsed xuống 25. Hai sửa đổi adapter/template thực hiện cùng nhau nên chưa tách được đóng góp riêng. Bản reconstruction chưa được tác giả xác nhận độc lập.",
+    "source_id": "E12"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 13. Likelihood124: phần mở rộng riêng của nhóm",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "154654, likelihood124",
+        "60,53",
+        "86,34",
+        "32,46",
+        "14,27",
+        "26,28"
+      ],
+      [
+        "162968, likelihood124",
+        "60,83",
+        "86,77",
+        "32,76",
+        "12,78",
+        "27,57"
+      ]
+    ],
+    "source_id": "E03, E12",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Track likelihood124 chấm tổng log-probability tên đầy đủ của từng nhãn và end-of-turn, sau đó xếp hạng 124 ứng viên. Đây là mở rộng của nhóm để có Top-5, không phải Top-5 nguyên bản của GeoReasoner. Native chỉ cung cấp một quốc gia nên Top-5 phải để N/A. Không lấy các tên quốc gia nhắc trong phần lý do để tự tạo thêm dự đoán.",
+    "source_id": "E12"
+  },
+  {
+    "kind": "p",
+    "text": "Trạng thái cũ ngày 27/11 mới quan sát ranking dở; lần đối chiếu hiện tại xác nhận 162968 đã COMPLETED sau 26 giờ 28 phút 17 giây và cả hai track đủ 7.504 ảnh. Ranking bản sửa đạt 60,83% Top-1; 86,77% Top-5; 32,76% Macro-F1. Đây là cập nhật trạng thái có bằng chứng mới, thay cho ghi chú đang chạy trong tài liệu bàn giao cũ.",
+    "source_id": "E02–E03, E12"
+  },
+  {
+    "kind": "heading",
+    "text": "6. Kiểm chứng ngoài miền và huấn luyện trên OSV-5M",
+    "level": 1
+  },
+  {
+    "kind": "heading",
+    "text": "6.1. Chuyển nguyên checkpoint GeoGuessr sang OSV external",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Đợt external dùng OSV-5M revision cff33609b56b54d8743b7ee7a416eb8433e9a681. Official test metadata có 210.122 ảnh; 169.625 ảnh ánh xạ được vào label space ban đầu. Sau lọc/audit, tập chấm có 167.048 ảnh thuộc 113 nhãn, vẫn giữ 124 đầu ra. Không huấn luyện hoặc chọn lại tau/lambda trên external test.",
+    "source_id": "E08"
+  },
+  {
+    "kind": "p",
+    "text": "Đã kiểm tra trùng byte/pixel, pHash/dHash và xác nhận nội dung, cùng kiểm tra embedding và SIFT/RANSAC cho ứng viên nghi trùng. Vùng UI/footer bị loại khi xét nội dung/hình học. Đây là các kiểm soát chống trùng đã thực thi; chưa phải bằng chứng loại sạch mọi trường hợp cùng địa điểm hoặc trùng với pretraining.",
+    "source_id": "E08"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 14. Không train OSV, ba checkpoint GeoGuessr chuyển nguyên sang 167.048 ảnh",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Global",
+        "55,59 ± 0,02",
+        "81,87 ± 0,03",
+        "27,92 ± 0,09",
+        "12,80 ± 0,15",
+        "19,36 ± 0,16"
+      ],
+      [
+        "Classwise rerank",
+        "55,08 ± 0,17",
+        "81,87 ± 0,03",
+        "28,12 ± 0,12",
+        "13,66 ± 0,24",
+        "20,49 ± 0,03"
+      ]
+    ],
+    "source_id": "E03–E04, E08",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Rerank đạt 55,08% Top-1 và 28,12% Macro-F1; so với global, Macro-F1 tăng nhẹ nhưng Top-1 giảm. Mức giảm lớn từ GeoGuessr cho thấy domain shift rõ. Các nhóm 1–19 và 20–99 trong bảng external kế thừa nhóm của GeoGuessr gốc; chúng có lần lượt 16.155 và 9.939 ảnh OSV, nên không được gọi là những quốc gia chỉ có vài ảnh OSV.",
+    "source_id": "E08"
+  },
+  {
+    "kind": "p",
+    "text": "Lịch sử hạ tầng: 66091 OUT_OF_MEMORY, 66206 hủy do dependency; 66806 chuẩn bị lại với RAM host 64 GB và 66808 đánh giá thành công. RAM host 64 GB và MIG GPU 35 GB là hai tài nguyên khác nhau.",
+    "source_id": "E02, E08"
+  },
+  {
+    "kind": "heading",
+    "text": "6.2. Từ pilot warm-start đến bản OSV-only pretrained",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Pilot đầu dự kiến khởi tạo checkpoint GeoGuessr, tối đa 1.000 ảnh/quốc gia và replay dữ liệu cũ. Các job 67030/67032/67034 rồi 76221/76223/76225 bị thay thế do lỗi kiểm tra metadata và timeout tải ảnh. Tiếp theo, các job 76768/76770/76772 chuyển sang 100k train, 10k validation, 10k test; trainer dùng GeoGuessr được hủy theo yêu cầu đổi khởi tạo. Job 77504 dùng pretrained gốc nhưng bị hủy khi bước dữ liệu lỗi. Các lượt này được ghi là chưa có kết quả training cuối, không gộp vào kết quả OSV-only.",
+    "source_id": "E02, E09, E21"
+  },
+  {
+    "kind": "p",
+    "text": "Bản cuối dùng StreetCLIP pretrained chính thức, LoRA và head mới; không nạp checkpoint/embedding GeoGuessr và không replay train cũ. HTTP Range reader được sửa để retry lỗi đọc, backoff và không giữ byte tải dở. Job 81243 hoàn tất chuẩn bị, sau đó 81245 train ba seed tuần tự.",
+    "source_id": "E09"
+  },
+  {
+    "kind": "p",
+    "text": "Split OSV dùng metadata GPS/sequence, chia theo ô địa lý 0,1 độ, loại sequence giao tập và giữ vùng đệm 1 km với official test cũng như train–validation theo protocol. Test 10.000 ảnh cố định có 113 nhãn; validation dùng chọn epoch/lambda. Khởi tạo từ pretrained gốc không có nghĩa là huấn luyện CLIP từ trọng số ngẫu nhiên.",
+    "source_id": "E09"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 15. Train OSV 100k/10k/10k từ pretrained, ba seed",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Global",
+        "59,92 ± 0,03",
+        "87,74 ± 0,06",
+        "59,32 ± 0,04",
+        "61,59 ± 0,13",
+        "60,32 ± 0,09"
+      ],
+      [
+        "LoRA + rerank",
+        "64,47 ± 0,17",
+        "87,74 ± 0,06",
+        "64,17 ± 0,34",
+        "67,46 ± 0,84",
+        "64,36 ± 0,69"
+      ]
+    ],
+    "source_id": "E03–E04, E09",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Bản OSV-only đạt 64,17% Macro-F1 và 64,47% Top-1 trên 10.000 test. Không lấy chênh lệch với external 167.048 ảnh làm hiệu quả nhân quả của adaptation, vì hai tập test và phân bố nhãn khác nhau. Cohort vẫn kế thừa GeoGuessr, và run này còn sử dụng helper che UI GeoGuessr trên ảnh OSV ngoài footer; đây là một hạn chế preprocessing đã được nhận diện.",
+    "source_id": "E09"
+  },
+  {
+    "kind": "p",
+    "text": "Job 111559 chuẩn bị chuyển best settings và dense XAI sang OSV, đồng thời sửa preprocessing chỉ che footer OSV. Job đã bị người dùng yêu cầu hủy trước khi train. Vì vậy chưa có kết quả OSV cho bộ setting mới hay đóng góp riêng của dense XAI.",
+    "source_id": "E02, E09"
+  },
+  {
+    "kind": "heading",
+    "text": "7. LT-Soups, audit phương pháp và các đối chứng",
+    "level": 1
+  },
+  {
+    "kind": "heading",
+    "text": "7.1. Nhánh K-Means đầu tiên",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Job 237631 triển khai một adaptation của LT-Soups cho StreetCLIP và dữ liệu quốc gia mất cân bằng. Trong mỗi seed, trích embedding pretrained để chọn đại diện bằng K-Means riêng từng lớp, dùng ba cap 64/256/1.024 ảnh mỗi lớp và hai tập con mỗi cap. Sáu LoRA độc lập được huấn luyện; hai mô hình mỗi mức được gộp rồi ba mức được kết hợp đệ quy với anchor. Toàn bộ quy trình lặp ba seed, tương ứng 18 lượt fine-tune thành viên.",
+    "source_id": "E14"
+  },
+  {
+    "kind": "p",
+    "text": "Warm-up head và LoRA ban đầu dùng LA tau 1; LoRA 6 epoch có EMA 0,99. Code hiện thực hóa các cập nhật B×A của LoRA rồi mới gộp delta trọng số, không trung bình hai factor B và A một cách ngây thơ. Hệ số giữ soup cũ thuộc {0,3; 0,7}, chọn bằng validation. Sau gộp, encoder được đóng băng để học lại classifier và reranker.",
+    "source_id": "E14"
+  },
+  {
+    "kind": "p",
+    "text": "Audit source thực chạy, số học merge/EMA và checkpoint không phát hiện lỗi số học đã xác nhận. Tuy nhiên, thiết kế chưa tách riêng tác động của tau 1; head khởi tạo khác paper; các cap không bắt đầu từ một nhánh gần cân bằng như recipe paper; và lịch cRT khác official. Vì vậy đây là adaptation có khai báo, không được gọi là tái lập chính xác toàn bộ LT-Soups gốc.",
+    "source_id": "E14"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 16. Chuỗi đối chứng LT-Soups và full-train, đủ ba seed",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Baseline phát hành",
+        "87,08 ± 0,06",
+        "97,88 ± 0,04",
+        "64,33 ± 0,39",
+        "41,21 ± 1,60",
+        "61,33 ± 1,05"
+      ],
+      [
+        "K-Means tau 1, global",
+        "81,94 ± 0,25",
+        "96,55 ± 0,15",
+        "56,68 ± 0,50",
+        "26,42 ± 3,30",
+        "52,37 ± 0,67"
+      ],
+      [
+        "K-Means tau 1 + rerank",
+        "86,98 ± 0,23",
+        "96,55 ± 0,15",
+        "62,44 ± 1,17",
+        "36,90 ± 3,18",
+        "59,17 ± 1,27"
+      ],
+      [
+        "Học lại classifier tau 0,5, global",
+        "86,82 ± 0,12",
+        "98,09 ± 0,03",
+        "63,09 ± 0,77",
+        "38,30 ± 1,29",
+        "59,55 ± 1,43"
+      ],
+      [
+        "Classifier mới + reranker cũ cố định",
+        "87,49 ± 0,53",
+        "98,09 ± 0,03",
+        "59,59 ± 1,64",
+        "23,20 ± 3,89",
+        "60,06 ± 1,80"
+      ],
+      [
+        "Classifier mới + reranker học lại",
+        "87,10 ± 0,48",
+        "98,09 ± 0,03",
+        "64,62 ± 0,95",
+        "42,12 ± 1,59",
+        "61,48 ± 0,72"
+      ],
+      [
+        "Một LoRA toàn train, global",
+        "87,15 ± 0,04",
+        "98,04 ± 0,04",
+        "64,33 ± 0,36",
+        "41,57 ± 0,70",
+        "60,62 ± 1,19"
+      ],
+      [
+        "Một LoRA toàn train + rerank",
+        "87,46 ± 0,13",
+        "98,04 ± 0,04",
+        "65,29 ± 0,15",
+        "43,85 ± 0,69",
+        "61,68 ± 0,31"
+      ]
+    ],
+    "source_id": "E03–E04, E14–E16",
+    "widths": null
+  },
+  {
+    "kind": "heading",
+    "text": "7.2. Học lại classifier và reranker",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Job 254390 giữ nguyên merged backbone/cache và học lại classifier với tau 0,5. Global Macro-F1 tăng từ 56,68 lên 63,09%. Ghép classifier mới với reranker cũ làm Macro-F1 giảm xuống 59,59%, cho thấy hai thành phần không thể thay độc lập mà mặc định giữ hiệu quả. Job 254421 học lại reranker tương ứng và đạt 64,62 ± 0,95%.",
+    "source_id": "E14–E15"
+  },
+  {
+    "kind": "p",
+    "text": "Kiểm định cũ ngày 07/12 sử dụng 10.000 paired bootstrap theo nhóm ảnh thị giác, phân tầng lớp. So K-Means đã học lại reranker với baseline, Macro-F1 tăng 0,29 điểm nhưng khoảng tin cậy conditional 95% là [-0,32; 0,94] điểm, còn chứa 0. Các seed có chênh lệch −0,62; +0,65; +0,85 điểm. Chưa đủ bằng chứng nói nhánh K-Means vượt baseline ổn định.",
+    "source_id": "E15"
+  },
+  {
+    "kind": "heading",
+    "text": "7.3. Đối chứng một mô hình toàn train và phục hồi job",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Đối chứng full-train dùng một LoRA trên toàn bộ 34.997 ảnh train cho mỗi seed, không chia subset và không gộp nhiều mô hình. “Full-train” mô tả toàn bộ tập train, không phải full fine-tune mọi tham số và không dùng validation/test để học. Nó giữ warm-up/LoRA tau 1, EMA, rồi học lại classifier tau 0,5 và reranker của nhánh đối chứng.",
+    "source_id": "E16"
+  },
+  {
+    "kind": "p",
+    "text": "Job 308696 thất bại sau 6 giờ 29 phút 52 giây vì ba tệp metadata feature seed 407 bị rỗng. Seed 406 và checkpoint hợp lệ được giữ. Đã sửa ghi metadata nguyên tử và kiểm tra lỗi ghi; job 322256 tiếp tục phần còn lại, tái tạo cache hỏng và hoàn tất seed 408. Job phục hồi chạy 4 giờ 39 phút 37 giây ngày 10/12. Hai job là hai allocation của cùng một thí nghiệm logic; không coi kết quả phục hồi là một lượt full-train độc lập thứ hai.",
+    "source_id": "E02, E16"
+  },
+  {
+    "kind": "p",
+    "text": "Bản hoàn tất đạt 65,29 ± 0,15% Macro-F1; 87,46% Top-1; 98,04% Top-5. F1 nhóm 1–19 đạt 43,85%, tăng khoảng 2,64 điểm so baseline. So K-Means đã sửa head/rerank, full-train cao hơn khoảng 0,67 điểm Macro-F1. Kết quả này chưa ủng hộ việc cần nhiều mô hình/subset để có mức điểm cao nhất trong thiết lập đã thử.",
+    "source_id": "E03–E04, E16"
+  },
+  {
+    "kind": "p",
+    "text": "Tuy vậy, so với baseline phát hành, full-train thay đồng thời tau trong warm-up/LoRA, EMA và bước học lại classifier. Không quy toàn bộ +0,96 điểm cho EMA, cRT hay riêng một yếu tố. So với K-Means, một seed full-train còn thấp hơn; kết quả ba seed và khoảng tin cậy cần được xem cùng nhau.",
+    "source_id": "E16, E22"
+  },
+  {
+    "kind": "heading",
+    "text": "7.4. Đối chứng Random và phân tích bất định mới",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Job 308698 giữ cấu trúc sáu mô hình/seed nhưng đổi K-Means thành chọn ngẫu nhiên trong từng lớp, giữ số lượng ảnh tương ứng. Đến thời điểm chốt báo cáo, job vẫn PENDING với lý do JobHeldUser, chưa train và chưa có metric. Chưa thể kết luận K-Means tốt hơn random.",
+    "source_id": "E02"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 17. Paired bootstrap bổ sung khi lập báo cáo, đơn vị điểm phần trăm",
+    "headers": [
+      "So sánh",
+      "Δ Macro-F1",
+      "95% CI theo nhóm ảnh",
+      "95% CI thêm lấy mẫu seed"
+    ],
+    "rows": [
+      [
+        "Full-train so baseline phát hành",
+        "0,96",
+        "[0,18; 1,49]",
+        "[-0,02; 1,72]"
+      ],
+      [
+        "Full-train so K-Means đã sửa",
+        "0,67",
+        "[-0,05; 1,09]",
+        "[-0,40; 1,65]"
+      ],
+      [
+        "Cue supervision so baseline seed 406",
+        "0,27",
+        "[-0,26; 0,90]",
+        "[-0,26; 0,90]"
+      ]
+    ],
+    "source_id": "E22",
+    "widths": [
+      2.4,
+      0.75,
+      1.65,
+      1.7
+    ]
+  },
+  {
+    "kind": "p",
+    "text": "Phân tích mới dùng cùng hàm paired bootstrap đã có, các dự đoán được tải về và kiểm SHA256, không train hay inference thêm. Full-train dùng 10.000 lượt, cue dùng 5.000 lượt, random seed thống kê 20261211. Lấy lại mẫu nhóm ảnh trong từng lớp, cùng lượt cho hai phương pháp và mọi seed, tính metric từng seed rồi mới trung bình. Có 7.474 nhóm thị giác trên 7.504 test.",
+    "source_id": "E22"
+  },
+  {
+    "kind": "p",
+    "text": "Full-train có CI theo ảnh không chứa 0 khi giữ ba seed hiện có cố định, nhưng CI có thêm biến động seed vẫn chạm/chứa 0. Chỉ ba seed khiến kiểm định sign-flip có độ phân giải thấp; p hai phía nhỏ nhất là 0,25. Các CI là phân tích hậu kiểm trên development test đã được xem nhiều lần, không hiệu chuẩn cho chọn hướng qua nhiều thử nghiệm. Không diễn giải tỷ lệ bootstrap dương như p-value. Với cue chỉ một seed, CI không đo được biến động huấn luyện giữa các seed.",
+    "source_id": "E15, E22"
+  },
+  {
+    "kind": "figure",
+    "filename": "paired_intervals.png",
+    "caption": "Hình 4. Chênh Macro-F1 và CI 95% theo nhóm ảnh, giữ các seed hiện có cố định. Đường 0 là mốc không thay đổi; khoảng có thêm lấy mẫu seed được báo trong Bảng 17."
+  },
+  {
+    "kind": "heading",
+    "text": "8. Consistency regularization và giám sát dấu hiệu địa lý",
+    "level": 1
+  },
+  {
+    "kind": "heading",
+    "text": "8.1. Pilot consistency regularization",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Job 322883 chạy hai nhánh baseline và consistency cùng seed 406, mỗi nhánh đủ sáu epoch và huấn luyện reranker tương ứng. Consistency dùng ảnh gốc cùng phiên bản đổi sáng/tương phản trong [0,85; 1,15] và nén JPEG chất lượng 75–95. Không đổi hình học, không lật ảnh, không teacher và không distillation.",
+    "source_id": "E17"
+  },
+  {
+    "kind": "equation",
+    "text": "L = LA-CE + λ(t) × ½[KL(p_gốc || p_biến_đổi) + KL(p_biến_đổi || p_gốc)]."
+  },
+  {
+    "kind": "p",
+    "text": "Hệ số tăng dần trong epoch đầu đến 0,1, temperature 1. Cả hai nhánh nhận gradient. Cách làm nhằm giảm nhạy với biến đổi quang học nhẹ trong khi giữ tín hiệu địa lý và bố cục.",
+    "source_id": "E17"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 18. Consistency, seed 406, đủ 7.504 test",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Baseline tái huấn luyện cùng seed",
+        "87,15",
+        "97,85",
+        "64,18",
+        "41,77",
+        "60,11"
+      ],
+      [
+        "Baseline + consistency",
+        "87,14",
+        "97,87",
+        "64,15",
+        "41,77",
+        "59,98"
+      ]
+    ],
+    "source_id": "E03, E17",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Macro-F1 giảm khoảng 0,03 điểm; Top-1 giảm một ảnh và Top-5 tăng một ảnh. Hai nhánh gần như ngang điểm trong pilot này; chưa có bằng chứng cải thiện. Kết quả không đủ để phủ nhận mọi dạng consistency khác. Baseline tái huấn luyện có cùng Top-1/Macro-F1 với checkpoint phát hành seed 406, nhưng Top-5 lệch một ảnh; hai bản vẫn được giữ riêng trong nguồn.",
+    "source_id": "E17"
+  },
+  {
+    "kind": "heading",
+    "text": "8.2. Học thêm dấu hiệu địa lý theo hướng lấy cảm hứng từ GeoReasoner",
+    "level": 2
+  },
+  {
+    "kind": "p",
+    "text": "Sau khi đọc GeoReasoner, nhóm chọn thử giám sát dấu hiệu thị giác có ý nghĩa địa lý thay cho thêm reasoning ngôn ngữ. Job 352287 chỉ train nhánh geographic_cues mới; không train lại baseline. Nó dùng official StreetCLIP, LoRA mới zero-B, cùng head warm-up frozen ban đầu của seed 406, để giữ đối chứng gần với recipe gốc.",
+    "source_id": "E18"
+  },
+  {
+    "kind": "p",
+    "text": "Một teacher SigLIP 2 NaFlex cố định tạo nhãn giả offline trên train đã che UI. Cue bank có 26 dấu hiệu thuộc tám nhóm: kiểu cảnh, thực vật, địa hình, mặt đường, vạch đường, mái nhà, dạng công trình và tuyết. Nhóm có lựa chọn không biết; chỉ nhận khi confidence ≥ 0,70 và margin ≥ 0,20. Không biết được mask, không coi là negative. Cue phải có ít nhất 32 positive và 32 negative mới được dùng.",
+    "source_id": "E18"
+  },
+  {
+    "kind": "equation",
+    "text": "L = LA-CE quốc gia + 0,1 × masked multi-label BCE của đầu cue trên đặc trưng dùng chung."
+  },
+  {
+    "kind": "p",
+    "text": "Kết quả sinh nhãn thực tế: 13/26 cue đủ support; 46,82% ảnh train có ít nhất một cue khả dụng. Các cue mặt đường, vạch đường, mái và tuyết không vượt đủ điều kiện positive/negative trong cấu hình này; không được mô tả là đã học đầy đủ cả 26 dấu hiệu. Tất cả 34.997 ảnh vẫn tham gia loss quốc gia. Teacher không nhận country label để tạo cue, và nhãn giả chưa được con người xác minh độ chính xác.",
+    "source_id": "E18"
+  },
+  {
+    "kind": "table",
+    "title": "Bảng 19. Cue supervision, seed 406; baseline chỉ đọc kết quả cũ",
+    "headers": [
+      "Hệ thống / cấu hình",
+      "Top-1",
+      "Top-5",
+      "Macro-F1",
+      "F1 1–19",
+      "F1 20–99"
+    ],
+    "rows": [
+      [
+        "Baseline phát hành seed 406",
+        "87,15",
+        "97,84",
+        "64,18",
+        "41,77",
+        "60,11"
+      ],
+      [
+        "StreetCLIP + nhiệm vụ cue",
+        "87,37",
+        "97,88",
+        "64,45",
+        "41,07",
+        "60,84"
+      ]
+    ],
+    "source_id": "E03, E18",
+    "widths": null
+  },
+  {
+    "kind": "p",
+    "text": "Job hoàn tất lúc 19:34 ngày 10/12 sau 3 giờ 30 phút 35 giây, dù Slurm cho phép 24 giờ. Macro-F1 tăng 0,265 điểm; Top-1 tăng khoảng 0,21 điểm. F1 nhóm 1–19 giảm khoảng 0,69 điểm; nhóm 20–99 tăng khoảng 0,73 điểm. Bootstrap một seed có CI Macro-F1 chứa 0. Đây là tín hiệu pilot nhỏ, chưa chứng minh cải thiện lớp cực hiếm hoặc lợi ích ổn định.",
+    "source_id": "E02–E03, E18, E22"
+  },
+  {
+    "kind": "p",
+    "text": "Đã có hai gói chuẩn bị v1/v2 vì cần giữ nguyên byte metadata của dataset để khớp checksum. Bản v1 không nộp GPU; bản v2 là source chạy của job 352287. Đã kiểm tra trọng số, tokenizer, cấu trúc tensor teacher và sau đó suy luận GPU thật đã hoàn thành trong job. Việc sửa đóng gói không được đếm thành một thí nghiệm model độc lập.",
+    "source_id": "E18"
+  },
+  {
+    "kind": "p",
+    "text": "Chưa chạy distillation country-logit, consistency model sinh hoặc một pipeline PLONK trên dataset này. Việc đọc và phân tích GeoReasoner/PLONK là hoạt động khảo sát; cue supervision là adaptation ý tưởng có khai báo, không tái lập nguyên pipeline reasoning của GeoReasoner.",
+    "source_id": "E18–E19, E21"
+  },
+  {
+    "kind": "heading",
+    "text": "9. Khảo sát paper và các benchmark chưa hoàn tất",
+    "level": 1
+  },
+  {
+    "kind": "p",
+    "text": "Đợt 07/12 có báo cáo khảo sát 27 nhóm công trình, kiểm tra checkpoint, source, recipe và điều kiện tái lập. Những pipeline đã đủ test như Qwen4, Qwen8, LLaVA-Mistral và GeoReasoner được nhận diện để tránh chạy lại. Danh mục paper ở phụ lục ghi rõ trạng thái; số lượng paper đã khảo sát không phải số pipeline đã đánh giá.",
+    "source_id": "E19"
+  },
+  {
+    "kind": "p",
+    "text": "Hai job 311672/311674 từng được nộp để chuẩn bị rồi đánh giá tuần tự 15 pipeline/chế độ. Theo yêu cầu chia sẻ server, cả hai đã hủy trước khi bắt đầu. StreetCLIP zero-shot được tách thành một job ngắn đã hoàn tất. PLONK mới được kiểm tra nạp checkpoint/sampler CPU bằng embedding tổng hợp, chưa chấm full-test; GAEA bị chặn khi tải base vì quota. GeoAgent, HoloGeo, GLOBE, GeoCLIP, InternVL và các LLaVA còn lại chưa có kết quả full-test mới.",
+    "source_id": "E02, E19"
+  },
+  {
+    "kind": "p",
+    "text": "Các công trình không đủ checkpoint hoặc thiếu thành phần dịch vụ/cấu hình được ghi là chỉ khảo sát hoặc chưa tái lập. Bài Around the World in 80 Timesteps đã được đọc cả phần chính/phụ lục và liên hệ với pipeline, nhưng chưa được tính vào bảng điểm benchmark của nhóm.",
+    "source_id": "E19, E21"
+  },
+  {
+    "kind": "p",
+    "text": "Các job bị hủy ngày 22/11 và job tổng hợp 17 hệ thống được ghi trong phụ lục. Vì chưa chạy hết chiến dịch, không có cơ sở nói đã hoàn tất 16 model đối chứng hoặc có báo cáo kết quả đầy đủ 17 hệ thống. Các marker chuẩn bị hoặc test trên vài ảnh chỉ là preflight, không thay thế full-test.",
+    "source_id": "E02, E19"
+  },
+  {
+    "kind": "heading",
+    "text": "10. Tái lập, phát hành và vận hành server",
+    "level": 1
+  },
+  {
+    "kind": "p",
+    "text": "Ngày 29/11, source phương pháp StreetCLIP LoRA 672 + rerank được đưa lên repository private, kèm code train/evaluate/predict, metadata split và hướng dẫn Slurm. Ba inference checkpoint seed 406/407/408 được đưa lên Release; đã tải ngược và đối chiếu SHA256. Mỗi gói inference khoảng 1 MB, chứa adapter/head/cấu hình và sử dụng backbone StreetCLIP đã pin riêng. Người dùng checkpoint không phải huấn luyện lại.",
+    "source_id": "E20"
+  },
+  {
+    "kind": "p",
+    "text": "Ngày 07/12 repository đổi tên thành image-geolocation-research; lịch sử, quyền private và Release được giữ. Bản phát hành ứng với mean ba seed khoảng 64,33% Macro-F1; một checkpoint riêng không tự có nghĩa là mô hình ensemble đạt đúng mean đó. Các nhánh nghiên cứu mới hơn như LT-Soups, consistency và cue supervision vẫn có source snapshot/output riêng trên HPC; báo cáo này không tự cập nhật Release.",
+    "source_id": "E20"
+  },
+  {
+    "kind": "p",
+    "text": "Các snapshot có hash source, model revision, manifest và fingerprint cache; marker completion đi cùng predictions/metrics. Chẩn đoán đã phân biệt lỗi số học với khác biệt recipe, lỗi parser với lỗi model và partial output với full-test. Các sửa metadata nguyên tử giữ checkpoint tốt và phục hồi phần còn thiếu, thay vì ghi đè kết quả cũ.",
+    "source_id": "E03, E12, E14, E16, E18"
+  },
+  {
+    "kind": "p",
+    "text": "Tài khoản binhvp dùng chung. Phạm vi báo cáo chỉ gồm job có bằng chứng thuộc GeoGuessr của DinhThienPhuc/phucdt; không lấy các job của thư mục người khác làm thành tích hay can thiệp vào chúng. Chính sách hiện hành từ 07/12 là tối đa một job dự án/một MIG 35 GB, không tự dependency chain, requeue hoặc chạy nối tiếp; giữ khoảng nghỉ khi xếp lịch. Riêng cue job có walltime 24 giờ theo yêu cầu sau cùng. Các job lịch sử tháng 11 được mô tả theo thời gian thực chạy, không gán ngược chính sách mới cho chúng.",
+    "source_id": "E02, E21"
+  },
+  {
+    "kind": "heading",
+    "text": "11. Kết luận thực nghiệm và giới hạn",
+    "level": 1
+  },
+  {
+    "kind": "bullet",
+    "text": "Đã hoàn tất việc ghép LoRA 672 với rerank và tái lập ba seed, đưa mốc đối chứng từ khoảng 62,09 lên 64,33% Macro-F1 trên cùng split mới."
+  },
+  {
+    "kind": "bullet",
+    "text": "XAI hậu kiểm đã được kiểm tra kỹ về gradient, logits và trọng số; XAI tham gia chọn vùng/dense pooling chưa chứng minh lợi ích riêng rõ ràng so với uniform và lựa chọn validation."
+  },
+  {
+    "kind": "bullet",
+    "text": "Linear CE tăng Top-1/Top-5 nhưng làm giảm cân bằng lớp; gate fusion chưa hiệu quả; CLAHE chỉ cho mức tăng nhỏ và không cải thiện nhóm cực hiếm."
+  },
+  {
+    "kind": "bullet",
+    "text": "LT-Soups K-Means cần sửa classifier/reranker mới đạt 64,62%; đối chứng một LoRA toàn train hiện có mean 65,29%, cho thấy chưa cần gộp nhiều mô hình để đạt mức cao nhất đã quan sát."
+  },
+  {
+    "kind": "bullet",
+    "text": "Consistency chưa cải thiện ở seed 406; cue supervision có tăng nhẹ tổng thể nhưng giảm F1 cực hiếm và chưa đủ bằng chứng ổn định. Distillation chưa chạy."
+  },
+  {
+    "kind": "bullet",
+    "text": "Benchmark VLM và GeoReasoner đã có các hàng đủ test với protocol được khai báo. Chuyển miền OSV giảm mạnh; OSV-only đã có kết quả riêng. Những pipeline đã hủy/hold/chỉ chuẩn bị đều được tách khỏi kết quả hoàn tất."
+  },
+  {
+    "kind": "p",
+    "text": "Giới hạn chung còn lại là số ảnh cực hiếm rất nhỏ, test chỉ có 111/124 nhãn, ba seed cùng một split và test đã được xem nhiều lần để định hướng nghiên cứu. Việc chống gần trùng chưa bảo đảm độc lập địa điểm và không loại sạch overlap với pretraining. NLL hay metric GPS từ paper khác không thay cho Macro-F1 quốc gia; kết quả khác dataset hoặc khác chế độ giám sát không tạo thành ablation nhân quả.",
+    "source_id": "E01, E03, E08–E12, E22"
+  },
+  {
+    "kind": "p",
+    "text": "Khi báo cáo với giảng viên, có thể khẳng định các cấu hình, lần chạy và chỉ số đã kiểm chứng ở đây. Các phát biểu về đóng góp mới riêng của XAI/K-Means/cue, độ ổn định trên seed mới và khả năng tổng quát hóa cần thêm đối chứng hoặc một tập kiểm chứng chưa dùng để chọn hướng. Báo cáo không tự đặt lịch hay nộp các thử nghiệm tiếp theo.",
+    "source_id": null
+  },
+  {
+    "kind": "heading",
+    "text": "Phụ lục A. Danh mục đầy đủ các job sau mốc báo cáo",
+    "level": 1
+  },
+  {
+    "kind": "p",
+    "text": "Thời gian ở bảng là giờ server UTC+7; elapsed là thời gian allocation, không phải độ trễ suy luận một ảnh. COMPLETED có thể là tải trọng số hoặc chuẩn bị dữ liệu. Dấu “—” ở thời gian bắt đầu nghĩa là job chưa được chạy. Các chi tiết Command/WorkDir, tài nguyên và mã thoát đầy đủ có trong Danh_muc_tat_ca_job.csv. Hai job 308696 và 322256 thuộc cùng thí nghiệm full-train.",
+    "source_id": null
+  },
+  {
+    "kind": "table",
+    "title": "Bảng A1. 82 job đã xác minh quyền sở hữu dự án",
+    "headers": [
+      "Job",
+      "Nội dung",
+      "Trạng thái / exit",
+      "Bắt đầu → kết thúc",
+      "Elapsed"
+    ],
+    "rows": [
+      [
+        "16968",
+        "Occlusion cho checkpoint LoRA 672",
+        "COMPLETED\n0:0",
+        "13/11 12:58 →\n13/11 12:59",
+        "00:00:52"
+      ],
+      [
+        "20182",
+        "Grad-CAM chuẩn, contrastive và đối chứng occlusion",
+        "COMPLETED\n0:0",
+        "13/11 15:50 →\n13/11 15:50",
+        "00:00:53"
+      ],
+      [
+        "23357",
+        "LoRA 672 kết hợp classwise rerank",
+        "COMPLETED\n0:0",
+        "13/11 19:07 →\n13/11 22:14",
+        "03:07:37"
+      ],
+      [
+        "26051",
+        "Linear CE/LA, hai backbone và năm mức tau",
+        "COMPLETED\n0:0",
+        "14/11 03:22 →\n14/11 03:33",
+        "00:10:51"
+      ],
+      [
+        "65542",
+        "Linear LA kết hợp classwise rerank",
+        "COMPLETED\n0:0",
+        "19/11 19:45 →\n19/11 19:47",
+        "00:02:02"
+      ],
+      [
+        "65755",
+        "XAI chọn crop và dense pooling, tám nhánh mới",
+        "COMPLETED\n0:0",
+        "20/11 01:37 →\n20/11 08:31",
+        "06:54:22"
+      ],
+      [
+        "66091",
+        "Chuẩn bị OSV external lần đầu, hết RAM",
+        "OUT_OF_MEMORY\n0:125",
+        "19/11 20:38 →\n19/11 21:28",
+        "00:49:52"
+      ],
+      [
+        "66206",
+        "Đánh giá OSV external, hủy do dependency",
+        "CANCELLED\n0:0",
+        "— →\n19/11 21:28",
+        "00:00:00"
+      ],
+      [
+        "66806",
+        "Chuẩn bị OSV external, sửa bộ nhớ",
+        "COMPLETED\n0:0",
+        "19/11 21:49 →\n19/11 22:14",
+        "00:24:12"
+      ],
+      [
+        "66808",
+        "Đánh giá chuyển miền trên 167.048 ảnh OSV",
+        "COMPLETED\n0:0",
+        "20/11 04:46 →\n20/11 13:27",
+        "08:40:56"
+      ],
+      [
+        "67030",
+        "Chuẩn bị pilot OSV, kiểm tra metadata lỗi",
+        "FAILED\n1:0",
+        "20/11 13:08 →\n20/11 13:09",
+        "00:01:03"
+      ],
+      [
+        "67032",
+        "Train pilot OSV cũ, hủy trước chạy",
+        "CANCELLED\n0:0",
+        "— →\n20/11 13:09",
+        "00:00:00"
+      ],
+      [
+        "67034",
+        "Tổng hợp pilot OSV cũ, hủy trước chạy",
+        "CANCELLED\n0:0",
+        "— →\n20/11 13:09",
+        "00:00:00"
+      ],
+      [
+        "76221",
+        "Chuẩn bị pilot OSV bản sửa, tải ảnh timeout",
+        "FAILED\n1:0",
+        "20/11 15:32 →\n20/11 17:04",
+        "01:32:27"
+      ],
+      [
+        "76223",
+        "Train pilot OSV thay thế, hủy do dependency",
+        "CANCELLED\n0:0",
+        "— →\n20/11 17:04",
+        "00:00:00"
+      ],
+      [
+        "76225",
+        "Tổng hợp pilot thay thế, hủy do dependency",
+        "CANCELLED\n0:0",
+        "— →\n20/11 17:04",
+        "00:00:00"
+      ],
+      [
+        "76768",
+        "Chuẩn bị OSV 100k/10k/10k, tải ảnh lỗi",
+        "FAILED\n1:0",
+        "20/11 15:32 →\n20/11 20:02",
+        "04:29:58"
+      ],
+      [
+        "76770",
+        "Trainer khởi tạo GeoGuessr, được thay thế",
+        "CANCELLED\n0:0",
+        "— →\n20/11 15:17",
+        "00:00:00"
+      ],
+      [
+        "76772",
+        "Tổng hợp trainer GeoGuessr, được thay thế",
+        "CANCELLED\n0:0",
+        "— →\n20/11 15:17",
+        "00:00:00"
+      ],
+      [
+        "77504",
+        "Trainer khởi tạo StreetCLIP gốc, dependency hỏng",
+        "CANCELLED\n0:0",
+        "— →\n20/11 20:02",
+        "00:00:00"
+      ],
+      [
+        "81243",
+        "Sửa HTTP Range/retry và hoàn tất dữ liệu OSV",
+        "COMPLETED\n0:0",
+        "20/11 23:23 →\n21/11 07:21",
+        "07:58:51"
+      ],
+      [
+        "81245",
+        "Train OSV từ pretrained gốc, đủ ba seed",
+        "COMPLETED\n0:0",
+        "21/11 07:27 →\n22/11 09:47",
+        "1-02:19:48"
+      ],
+      [
+        "91668",
+        "Tái lập pipeline phát hành, seed 406",
+        "COMPLETED\n0:0",
+        "21/11 14:32 →\n21/11 17:40",
+        "03:07:53"
+      ],
+      [
+        "91670",
+        "Tái lập pipeline phát hành, seed 407",
+        "COMPLETED\n0:0",
+        "21/11 14:32 →\n21/11 17:42",
+        "03:09:59"
+      ],
+      [
+        "91672",
+        "Tái lập pipeline phát hành, seed 408",
+        "COMPLETED\n0:0",
+        "21/11 17:40 →\n21/11 20:44",
+        "03:03:57"
+      ],
+      [
+        "91724",
+        "Chuẩn bị Qwen3-VL-2B",
+        "COMPLETED\n0:0",
+        "21/11 17:42 →\n21/11 17:43",
+        "00:00:47"
+      ],
+      [
+        "91726",
+        "Đánh giá Qwen3-VL-2B, hủy khi mới có 414 ảnh",
+        "CANCELLED\n0:0",
+        "21/11 17:43 →\n21/11 19:41",
+        "01:57:35"
+      ],
+      [
+        "91728",
+        "Chuẩn bị Qwen3-VL-4B",
+        "COMPLETED\n0:0",
+        "21/11 19:41 →\n21/11 19:41",
+        "00:00:32"
+      ],
+      [
+        "91730",
+        "Đánh giá Qwen3-VL-4B đủ 7.504 ảnh",
+        "COMPLETED\n0:0",
+        "21/11 19:42 →\n22/11 22:32",
+        "1-02:50:01"
+      ],
+      [
+        "91732",
+        "Chuẩn bị Qwen3-VL-8B",
+        "COMPLETED\n0:0",
+        "21/11 20:44 →\n21/11 20:46",
+        "00:02:04"
+      ],
+      [
+        "91734",
+        "Đánh giá Qwen3-VL-8B đủ 7.504 ảnh",
+        "COMPLETED\n0:0",
+        "21/11 20:47 →\n23/11 03:21",
+        "1-06:34:30"
+      ],
+      [
+        "91736",
+        "Chuẩn bị LLaVA-NeXT Mistral",
+        "COMPLETED\n0:0",
+        "22/11 09:48 →\n22/11 09:49",
+        "00:01:49"
+      ],
+      [
+        "91738",
+        "Đánh giá LLaVA-NeXT Mistral đủ 7.504 ảnh",
+        "COMPLETED\n0:0",
+        "22/11 09:50 →\n22/11 11:51",
+        "02:01:29"
+      ],
+      [
+        "91740",
+        "Chuẩn bị LLaVA-NeXT Vicuna, đã hủy",
+        "CANCELLED\n0:0",
+        "22/11 11:51 →\n22/11 11:53",
+        "00:01:34"
+      ],
+      [
+        "91742",
+        "Đánh giá LLaVA-NeXT Vicuna, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91744",
+        "Chuẩn bị GLOBE country-prompt, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91746",
+        "Đánh giá GLOBE country-prompt, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91748",
+        "Chuẩn bị LLaVA-NeXT Llama3, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91750",
+        "Đánh giá LLaVA-NeXT Llama3, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91781",
+        "Môi trường legacy benchmark, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91783",
+        "Chuẩn bị InternVL2.5-1B, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91785",
+        "Đánh giá InternVL2.5-1B, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91787",
+        "Chuẩn bị InternVL2.5-4B, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91789",
+        "Đánh giá InternVL2.5-4B, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91791",
+        "Chuẩn bị InternVL2.5-8B, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91793",
+        "Đánh giá InternVL2.5-8B, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91845",
+        "Chuẩn bị GeoCLIP, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91847",
+        "Đánh giá GeoCLIP, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91849",
+        "Chuẩn bị PLONK, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91851",
+        "Đánh giá PLONK, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91873",
+        "Chuẩn bị SigLIP 2 matched probe, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91875",
+        "Đánh giá SigLIP 2 matched probe, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91877",
+        "Chuẩn bị DINOv2 matched probe, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91879",
+        "Đánh giá DINOv2 matched probe, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91881",
+        "Chuẩn bị StreetCLIP zero-shot trong campaign cũ, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91883",
+        "Đánh giá StreetCLIP zero-shot trong campaign cũ, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91965",
+        "Môi trường PEFT cho benchmark, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91967",
+        "Chuẩn bị GAEA country-prompt, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "91969",
+        "Đánh giá GAEA country-prompt, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "92171",
+        "Tổng hợp đầy đủ 17 hệ thống, đã hủy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "94874",
+        "Qwen3-VL-2B tiếp tục, hủy trước chạy",
+        "CANCELLED\n0:0",
+        "— →\n22/11 11:53",
+        "00:00:00"
+      ],
+      [
+        "111559",
+        "OSV best settings và dense XAI, hủy trước chạy",
+        "CANCELLED\n0:0",
+        "— →\n23/11 02:14",
+        "00:00:00"
+      ],
+      [
+        "137434",
+        "GeoReasoner native triển khai đầu, thất bại",
+        "FAILED\n1:0",
+        "24/11 17:52 →\n24/11 17:53",
+        "00:01:51"
+      ],
+      [
+        "154654",
+        "GeoReasoner recipe cũ, native và likelihood124",
+        "COMPLETED\n0:0",
+        "25/11 22:12 →\n26/11 14:29",
+        "16:17:49"
+      ],
+      [
+        "162965",
+        "GeoReasoner alignment trung gian, hủy sau 2 phút 44",
+        "CANCELLED\n0:0",
+        "26/11 14:54 →\n26/11 14:57",
+        "00:02:44"
+      ],
+      [
+        "162968",
+        "GeoReasoner sửa adapter/template, đủ hai track",
+        "COMPLETED\n0:0",
+        "26/11 15:01 →\n27/11 17:29",
+        "1-02:28:17"
+      ],
+      [
+        "224941",
+        "Linear CE và classwise rerank",
+        "COMPLETED\n0:0",
+        "30/11 20:29 →\n30/11 20:30",
+        "00:00:57"
+      ],
+      [
+        "225854",
+        "Fusion gate học trọng số bốn crop",
+        "COMPLETED\n0:0",
+        "30/11 21:59 →\n30/11 22:00",
+        "00:01:33"
+      ],
+      [
+        "225856",
+        "Fusion gate có thông tin ứng viên",
+        "COMPLETED\n0:0",
+        "30/11 22:01 →\n30/11 22:02",
+        "00:01:34"
+      ],
+      [
+        "225858",
+        "CLAHE crop lần đầu, thất bại quota",
+        "FAILED\n1:0",
+        "30/11 22:03 →\n30/11 23:37",
+        "01:34:36"
+      ],
+      [
+        "234058",
+        "CLAHE phục hồi, hoàn tất ba seed",
+        "COMPLETED\n0:0",
+        "02/12 03:58 →\n02/12 07:08",
+        "03:09:06"
+      ],
+      [
+        "237631",
+        "LT-Soups K-Means, tau 1, đủ ba seed",
+        "COMPLETED\n0:0",
+        "02/12 07:08 →\n03/12 05:13",
+        "22:05:30"
+      ],
+      [
+        "254390",
+        "LT-Soups học lại classifier tau 0,5",
+        "COMPLETED\n0:0",
+        "03/12 14:06 →\n03/12 14:08",
+        "00:02:20"
+      ],
+      [
+        "254421",
+        "LT-Soups học lại reranker theo classifier mới",
+        "COMPLETED\n0:0",
+        "03/12 15:55 →\n03/12 15:57",
+        "00:02:08"
+      ],
+      [
+        "308696",
+        "Đối chứng một LoRA toàn train, lỗi metadata seed 407",
+        "FAILED\n1:0",
+        "07/12 17:11 →\n07/12 23:41",
+        "06:29:52"
+      ],
+      [
+        "308698",
+        "LT-Soups Random, đang hold, chưa train",
+        "PENDING / HOLD\n0:0",
+        "— →\n—",
+        "00:00:00"
+      ],
+      [
+        "311672",
+        "Chuỗi 15 pipeline: chuẩn bị, hủy trước chạy",
+        "CANCELLED\n0:0",
+        "— →\n07/12 21:53",
+        "00:00:00"
+      ],
+      [
+        "311674",
+        "Chuỗi 15 pipeline: đánh giá, hủy trước chạy",
+        "CANCELLED\n0:0",
+        "— →\n07/12 21:53",
+        "00:00:00"
+      ],
+      [
+        "311897",
+        "StreetCLIP text zero-shot đủ 7.504 ảnh",
+        "COMPLETED\n0:0",
+        "08/12 17:25 →\n08/12 17:34",
+        "00:08:45"
+      ],
+      [
+        "322256",
+        "Phục hồi đối chứng full-train, hoàn tất ba seed",
+        "COMPLETED\n0:0",
+        "10/12 00:30 →\n10/12 05:09",
+        "04:39:37"
+      ],
+      [
+        "322883",
+        "Baseline cùng seed và consistency regularization",
+        "COMPLETED\n0:0",
+        "09/12 11:41 →\n09/12 20:20",
+        "08:39:14"
+      ],
+      [
+        "352287",
+        "StreetCLIP thêm giám sát dấu hiệu địa lý, seed 406",
+        "COMPLETED\n0:0",
+        "10/12 16:03 →\n10/12 19:34",
+        "03:30:35"
+      ]
+    ],
+    "source_id": "E02",
+    "widths": [
+      0.5,
+      2.45,
+      0.95,
+      1.5,
+      1.1
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "Phụ lục B. Danh mục báo cáo và tài liệu ghi chép",
+    "level": 1
+  },
+  {
+    "kind": "p",
+    "text": "Danh mục này giữ cả bản báo cáo trước mốc, các ghi chép theo job, bản khảo sát paper và các snapshot báo cáo LT-Soups. Những tệp trùng SHA256 là bản sao nội dung, không phải kết quả mới. Đường dẫn đầy đủ và hash nằm trong Danh_muc_bao_cao_va_nguon.csv; các tài liệu trạng thái cũ được đọc theo ngày, không thay cho trạng thái Slurm chốt trong báo cáo này.",
+    "source_id": null
+  },
+  {
+    "kind": "table",
+    "title": "Bảng B1. 38 báo cáo/tài liệu ghi chép",
+    "headers": [
+      "#",
+      "Đường dẫn trong workspace",
+      "Vai trò khi đối chiếu"
+    ],
+    "rows": [
+      [
+        "1",
+        "artifacts/lt_soups_geolocation_20261201/research_and_implementation.html",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "2",
+        "output/Bao_cao_NCKH.docx",
+        "Báo cáo cũ của job 10680; trước phạm vi bổ sung"
+      ],
+      [
+        "3",
+        "output/Bao_cao_NCKH_nhan_dien_quoc_gia.docx",
+        "Báo cáo cũ của job 10680; trước phạm vi bổ sung"
+      ],
+      [
+        "4",
+        "output/foundation_v3_run.md",
+        "Kết quả nền trước mốc; chỉ dùng nhận diện lịch sử"
+      ],
+      [
+        "5",
+        "output/gated_v2_run.md",
+        "Kết quả nền trước mốc; chỉ dùng nhận diện lịch sử"
+      ],
+      [
+        "6",
+        "output/OSV_ADAPT_67032.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "7",
+        "output/analysis/fusion_job10312_audit/PHAN_TICH_FUSION_JOB10312.md",
+        "Kết quả nền trước mốc; chỉ dùng nhận diện lịch sử"
+      ],
+      [
+        "8",
+        "output/analysis/streetclip_gradcam_20261113_135500/Ket_qua_XAI_LoRA_672.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "9",
+        "output/analysis/streetclip_linear_la_20261113_231849/KET_QUA_JOB_26051.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "10",
+        "output/analysis/streetclip_linear_la_rerank_20261119_194450/JOB_65542.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "11",
+        "output/analysis/streetclip_linear_la_rerank_20261119_194450/KET_QUA_JOB_65542_VA_TRANG_THAI_65755.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "12",
+        "output/analysis/streetclip_lora_rerank_20261113_185850/KET_QUA_JOB_23357.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "13",
+        "output/analysis/streetclip_xai_rerank_20261119_200509/JOB_65755.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "14",
+        "output/nckh_cap_nhat/Bao_cao_NCKH.docx",
+        "Báo cáo cũ của job 10680; trước phạm vi bổ sung"
+      ],
+      [
+        "15",
+        "output/nckh_tong_hop_20261113/Bao_cao_NCKH_cap_nhat_20261113.docx",
+        "Báo cáo gốc để xác định mốc kết thúc 12/11"
+      ],
+      [
+        "16",
+        "output/results/job_10312/README_KET_QUA.md",
+        "Kết quả nền trước mốc; chỉ dùng nhận diện lịch sử"
+      ],
+      [
+        "17",
+        "output/XAI_StreetCLIP_LoRA672_job20182/streetclip_gradcam_20261113_135500/Ket_qua_XAI_LoRA_672.md",
+        "Bản sao trùng SHA256 với mục 8"
+      ],
+      [
+        "18",
+        "outputs/lt_classifier_control_audit_20261203_140925/results_report.html",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "19",
+        "outputs/lt_reranker_retrain_audit_20261203_155825/results_report.html",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "20",
+        "outputs/lt_soups_237631_implementation_audit_20261203_134014/audit_report.html",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "21",
+        "outputs/lt_soups_paired_statistics_20261207_163334/statistics_report.html",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "22",
+        "outputs/lt_soups_three_steps_20261207_165402/report.html",
+        "Snapshot ngày 07/12, trước kết quả full-train hiện tại"
+      ],
+      [
+        "23",
+        "outputs/lt_soups_three_steps_20261207_165455/report.html",
+        "Snapshot ngày 07/12, trước kết quả full-train hiện tại"
+      ],
+      [
+        "24",
+        "outputs/paper_pipeline_survey_20261207/report.html",
+        "Khảo sát 27 nhóm công trình; không phải 27 benchmark hoàn tất"
+      ],
+      [
+        "25",
+        "analysis/external_osv5m/JOB_66206.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "26",
+        "analysis/external_osv5m/TOM_TAT_CHUAN_BI.md",
+        "Tài liệu thực nghiệm / ghi chép đối chiếu"
+      ],
+      [
+        "27",
+        "BAN_GIAO_NGU_CANH_GEOGUESSR_20261130.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "28",
+        "EXTERNAL_OSV5M_EVALUATION.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "29",
+        "GEOPAPER_NATIVE_20261124.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "30",
+        "GRADCAM_STREETCLIP.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "31",
+        "OSV_ADAPT_FINETUNE.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "32",
+        "OSV_BEST_SETTINGS_20261122.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "33",
+        "STREETCLIP_CLAHE_CROP_FUSION_20261130.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "34",
+        "STREETCLIP_LINEAR_CE_RERANK.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "35",
+        "STREETCLIP_LINEAR_LA_RERANK.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "36",
+        "STREETCLIP_LORA_RERANK.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "37",
+        "STREETCLIP_NEXT_EXPERIMENTS.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ],
+      [
+        "38",
+        "STREETCLIP_XAI_RESEARCH.md",
+        "Tài liệu phương pháp/trạng thái; cần đối chiếu với artifact cuối"
+      ]
+    ],
+    "source_id": "E21",
+    "widths": [
+      0.3,
+      3.7,
+      2.5
+    ]
+  },
+  {
+    "kind": "heading",
+    "text": "Phụ lục C. Khảo sát 27 nhóm công trình và trạng thái thực thi",
+    "level": 1
+  },
+  {
+    "kind": "p",
+    "text": "Bảng sau được cập nhật từ báo cáo khảo sát 07/12. “Chưa chạy” hoặc “chỉ khảo sát” không phải 0% accuracy. Các thông tin release/điều kiện tái lập là kết quả kiểm tra đã lưu ở đợt khảo sát, không phải tuyên bố đã thực thi toàn bộ mã tác giả. CSV Khao_sat_27_nhom_cong_trinh.csv giữ URL nguồn chính, ý tưởng và nguyên nhân chưa tái lập chi tiết.",
+    "source_id": null
+  },
+  {
+    "kind": "table",
+    "title": "Bảng C1. Danh mục nghiên cứu",
+    "headers": [
+      "Công trình / nhóm",
+      "Trạng thái đến mốc báo cáo"
+    ],
+    "rows": [
+      [
+        "Where Do Vision-Language Models Fail?",
+        "Qwen4, Qwen8, LLaVA-Mistral đã đủ test; các model khác chưa đủ"
+      ],
+      [
+        "HoloGeo",
+        "Đã khảo sát checkpoint; job campaign bị hủy trước chạy"
+      ],
+      [
+        "GeoAgent — Reinforced Geographic Characteristics",
+        "Đã khảo sát checkpoint; job campaign bị hủy trước chạy"
+      ],
+      [
+        "GAEA: A Geolocation Aware Conversational Assistant",
+        "Chưa có full-test; campaign hủy và tải base bị quota"
+      ],
+      [
+        "Recognition through Reasoning — GLOBE",
+        "Đã chuẩn bị, chưa có full-test"
+      ],
+      [
+        "GeoReasoner",
+        "Đủ hai track ở 162968; có sửa adapter/template và parser được công bố"
+      ],
+      [
+        "GeoCLIP",
+        "Đã khảo sát, job benchmark hủy; chưa có full-test"
+      ],
+      [
+        "PLONK / Riemannian Flow Matching",
+        "Checkpoint và sampler CPU đã kiểm tra; chưa có full-test GPU"
+      ],
+      [
+        "StreetCLIP",
+        "Supervised ba seed và text zero-shot 311897 đã hoàn tất"
+      ],
+      [
+        "SigLIP 2",
+        "Frozen classifier có trong báo cáo trước; matched probe mới chưa chạy"
+      ],
+      [
+        "DINOv2",
+        "Frozen classifier có trong báo cáo trước; matched probe mới chưa chạy"
+      ],
+      [
+        "LT-Soups",
+        "K-Means và full-train đã xong; Random 308698 vẫn hold"
+      ],
+      [
+        "NAVIG",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "DualGeo",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "GeoRanker",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "GeoSURGE",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "GeoMetric (tên cũ TransGeoCLIP)",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "Pinpoint",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "GeoRouter",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "REVERSE",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "SpotAgent",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "Learning to Wander / GeoAoT",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "Geo-R",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "GRE Suite",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "Scaling Image Geo-Localization to Continent Level / UniGeoCLIP",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "GeoRC",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ],
+      [
+        "GeoZero",
+        "Chỉ khảo sát/kiểm tra điều kiện tái lập; chưa chạy full pipeline"
+      ]
+    ],
+    "source_id": "E19",
+    "widths": [
+      2.2,
+      4.3
+    ]
+  },
+  {
+    "kind": "p",
+    "text": "Các tài liệu bổ sung được thảo luận sau khảo sát gồm GeoDistill, consistency regularization/consistency models và phân tích sâu GeoReasoner, EarthVision 2026, PLONK. Đây là khảo sát ý tưởng; chỉ consistency regularization và cue supervision đã chuyển thành hai job thực nghiệm mô tả ở Mục 8. Các bài mới chỉ được đọc chưa có kết quả đánh giá trên bộ dữ liệu của nhóm.",
+    "source_id": "E21"
+  },
+  {
+    "kind": "heading",
+    "text": "Phụ lục D. Chỉ mục bằng chứng và tệp kèm theo",
+    "level": 1
+  },
+  {
+    "kind": "table",
+    "title": "Bảng D1. Nguồn bằng chứng dùng trong nội dung",
+    "headers": [
+      "Mã",
+      "Nội dung",
+      "Vị trí"
+    ],
+    "rows": [
+      [
+        "E01",
+        "Báo cáo gốc và dữ liệu chuẩn",
+        "output/nckh_tong_hop_20261113/Bao_cao_NCKH_cap_nhat_20261113.docx; artifacts/streetclip_visual_split_20261110/"
+      ],
+      [
+        "E02",
+        "Slurm, job đúng dự án và trạng thái mới",
+        "analysis/report_after_xai_20261211/scoped_jobs.json; server_inventory.json; slurm_known_jobs.json"
+      ],
+      [
+        "E03",
+        "Tính lại dự đoán GeoGuessr và OSV",
+        "analysis/report_after_xai_20261211/independent_prediction_audit.json; independent_osv_audit.json"
+      ],
+      [
+        "E04",
+        "Snapshot metric/CSV gốc trên HPC",
+        "analysis/report_after_xai_20261211/server_metadata.json; all_summary_rows.json"
+      ],
+      [
+        "E05",
+        "XAI đúng checkpoint LoRA",
+        "output/analysis/streetclip_gradcam_20261113_135500/Ket_qua_XAI_LoRA_672.md; verification_summary.json"
+      ],
+      [
+        "E06",
+        "LoRA + rerank và classifier",
+        "output/analysis/streetclip_lora_rerank_20261113_185850/KET_QUA_JOB_23357.md; runs/streetclip_lora_rerank_20261113_185850/"
+      ],
+      [
+        "E07",
+        "XAI chọn vùng/dense pooling",
+        "runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv; selected_by_validation.json"
+      ],
+      [
+        "E08",
+        "OSV external",
+        "analysis/job66808_results/computed_comparison.json; runs/external_osv5m_eval_repaired_20261119_214913/complete.json"
+      ],
+      [
+        "E09",
+        "OSV-only và lịch sử thay thế",
+        "artifacts/osv_pretrained_deployment.json; runs/osv_native_repair_20261120_212429/complete.json; artifacts/osv_best_cancelled_20261123.json"
+      ],
+      [
+        "E10",
+        "Benchmark rút gọn và tái lập baseline",
+        "outputs/geoguessr_benchmark_reduced_20261123/Ket_qua_da_kiem_chung.json"
+      ],
+      [
+        "E11",
+        "Audit setting Qwen/LLaVA",
+        "analysis/benchmark_fairness_20261123/audit_summary.json"
+      ],
+      [
+        "E12",
+        "GeoReasoner và parser",
+        "analysis/georeasoner_audit_20261126/audit_summary.json; parser_reanalysis.json; runs/geopaper_native_20261126_145819/"
+      ],
+      [
+        "E13",
+        "Fusion/CLAHE/linear CE",
+        "outputs/four_jobs_audit_20261201_110819/; outputs/clahe_234058_audit_20261203_133533/; snapshot E04"
+      ],
+      [
+        "E14",
+        "LT-Soups implementation audit",
+        "outputs/lt_soups_237631_implementation_audit_20261203_134014/audit_findings.json; numerical_validation_audit.json"
+      ],
+      [
+        "E15",
+        "Đối chứng classifier/reranker và CI cũ",
+        "outputs/lt_reranker_retrain_audit_20261203_155825/; outputs/lt_soups_paired_statistics_20261207_163334/paired_statistics.json"
+      ],
+      [
+        "E16",
+        "Full-train và phục hồi",
+        "artifacts/lt_soups_recovery_20261208.deployment.json; runs/lt_soups_matched_ablations_20261207_164003_full_train/complete.json"
+      ],
+      [
+        "E17",
+        "Consistency pilot",
+        "outputs/consistency_regularization_20261208/results/comparison.json; completion_verification.json; snapshot E04"
+      ],
+      [
+        "E18",
+        "Cue supervision và nhãn giả",
+        "artifacts/geographic_cue_pilot_20261210.deployment.json; runs/geographic_cue_pilot_20261210_review_v2/comparison.json; labels/quality_report.json"
+      ],
+      [
+        "E19",
+        "Khảo sát paper và kiểm tra chưa chạy",
+        "outputs/paper_pipeline_survey_20261207/survey_and_execution.json; plonk_cpu_sampler_sanity.json; artifacts/recent_papers_short_20261207_preparation.json"
+      ],
+      [
+        "E20",
+        "Source và checkpoint phát hành",
+        "artifacts/github_streetclip_publication_20261129.json; github_checkpoint_release_20261129.json; github_repo_rename_20261207_renamed.json"
+      ],
+      [
+        "E21",
+        "Chỉ mục tài liệu và lịch sử truy cập được",
+        "analysis/report_after_xai_20261211/extended_report_catalog.json; chat_source_inventory.json; chat_messages.json; BAN_GIAO_NGU_CANH_GEOGUESSR_20261130.md"
+      ],
+      [
+        "E22",
+        "Phân tích paired mới khi lập báo cáo",
+        "analysis/report_after_xai_20261211/new_paired_statistics.json; paired_inputs_index.json; paired_report_analysis.py"
+      ]
+    ],
+    "source_id": null,
+    "widths": [
+      0.4,
+      1.8,
+      4.3
+    ]
+  },
+  {
+    "kind": "p",
+    "text": "Các đường dẫn runs/... trong chỉ mục là tương đối với /datastore/binhvp/DinhThienPhuc; những đường dẫn còn lại tương đối với workspace F:/geoguessr. Snapshot E04 lưu đường dẫn gốc, hash và nội dung metadata được đọc. Các CSV giao kèm dùng giá trị đầy đủ chưa làm tròn; số hiển thị trong Word/PDF được làm tròn sau tính toán.",
+    "source_id": null
+  },
+  {
+    "kind": "table",
+    "title": "Bảng D2. Tệp dữ liệu kèm báo cáo",
+    "headers": [
+      "Tệp",
+      "Nội dung"
+    ],
+    "rows": [
+      [
+        "Danh_muc_tat_ca_job.csv",
+        "82 job, tên, mục đích, trạng thái, exit, thời gian, tài nguyên, WorkDir và SubmitLine"
+      ],
+      [
+        "Tat_ca_bien_the_va_nam_chi_so.csv",
+        "61 hàng tổng hợp sau mốc, có family/variant, mean và sample SD; giữ hàng đối chứng được dẫn lại"
+      ],
+      [
+        "Chi_tiet_tung_seed_va_ban_du_doan.csv",
+        "173 bản kết quả sau mốc, số ảnh/nhãn, metric tính lại, đường dẫn và SHA256"
+      ],
+      [
+        "Danh_muc_bao_cao_va_nguon.csv",
+        "38 báo cáo/tài liệu ghi chép, đường dẫn đầy đủ và SHA256"
+      ],
+      [
+        "Khao_sat_27_nhom_cong_trinh.csv",
+        "Nguồn chính, ý tưởng, điều kiện tái lập và trạng thái hiện tại của 27 nhóm công trình"
+      ],
+      [
+        "Kiem_chung_pham_vi_bao_cao.json",
+        "Phạm vi, đơn vị đếm, số job/metric đã đối chiếu và chính sách không nộp GPU mới"
+      ]
+    ],
+    "source_id": null,
+    "widths": [
+      2.6,
+      3.9
+    ]
+  },
+  {
+    "kind": "p",
+    "text": "Manifest GeoGuessr đầy đủ: ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68. Manifest test OSV 10k: b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f. Cả hai được giữ nguyên để đối chiếu các lần chạy.",
+    "source_id": null
+  },
+  {
+    "kind": "heading",
+    "text": "Tài liệu phương pháp tham khảo",
+    "level": 1
+  },
+  {
+    "kind": "reference",
+    "text": "[1] StreetCLIP. Learning Generalized Zero-Shot Learners for Open-Domain Image Geolocalization. 2023.",
+    "url": "https://arxiv.org/abs/2302.00275"
+  },
+  {
+    "kind": "reference",
+    "text": "[2] Menon và cộng sự. Long-tail learning via logit adjustment. ICLR 2021.",
+    "url": "https://arxiv.org/abs/2007.07314"
+  },
+  {
+    "kind": "reference",
+    "text": "[3] Hu và cộng sự. LoRA: Low-Rank Adaptation of Large Language Models. ICLR 2022.",
+    "url": "https://arxiv.org/abs/2106.09685"
+  },
+  {
+    "kind": "reference",
+    "text": "[4] Kang và cộng sự. Decoupling Representation and Classifier for Long-Tailed Recognition. ICLR 2020.",
+    "url": "https://arxiv.org/abs/1910.09217"
+  },
+  {
+    "kind": "reference",
+    "text": "[5] Astruc và cộng sự. OpenStreetView-5M: The Many Roads to Global Visual Geolocation. CVPR 2024.",
+    "url": "https://arxiv.org/abs/2404.18873"
+  },
+  {
+    "kind": "reference",
+    "text": "[6] GeoReasoner. ICML 2024; source/checkpoint tác giả được đối chiếu trong audit.",
+    "url": "https://arxiv.org/abs/2406.18572"
+  },
+  {
+    "kind": "reference",
+    "text": "[7] LT-Soups: Bridging Head and Tail Classes via Subsampled Model Soups. 2025.",
+    "url": "https://arxiv.org/abs/2511.10683"
+  },
+  {
+    "kind": "reference",
+    "text": "[8] Where Do Vision-Language Models Fail? World Scale Analysis for Image Geolocalization. 2026.",
+    "url": "https://arxiv.org/abs/2604.16248"
+  },
+  {
+    "kind": "reference",
+    "text": "[9] Dufour và cộng sự. Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation. CVPR 2025.",
+    "url": "https://arxiv.org/abs/2412.06781"
+  },
+  {
+    "kind": "reference",
+    "text": "[10] Dror và cộng sự. The Hitchhiker’s Guide to Testing Statistical Significance in Natural Language Processing. ACL 2018. Cơ sở tham khảo kiểm định ghép cặp.",
+    "url": "https://aclanthology.org/P18-1128/"
+  },
+  {
+    "kind": "p",
+    "text": "Các tài liệu tham khảo cung cấp cơ sở phương pháp; mọi điểm số của dự án trong báo cáo lấy từ artifact đã chạy và được chỉ mục bằng E01–E22, không lấy điểm trong paper khác để thay cho kết quả thực nghiệm của nhóm.",
+    "source_id": null
+  }
+]

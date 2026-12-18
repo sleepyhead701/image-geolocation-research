@@ -1,0 +1,8 @@
+{
+  "version": "candidate-discriminative-local-evidence-learned-v1",
+  "geoguessr_complete": true,
+  "osv_spatial_subset_complete": true,
+  "osv_full_5m_run": false,
+  "job_id": "405100",
+  "completed_at": "2026-12-14T14:45:08.765603+07:00"
+}

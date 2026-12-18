@@ -1,0 +1,12 @@
+{
+  "source": "/datastore/binhvp/phucdt/projects/geoguessr_streetclip_rerank_20261110_191445",
+  "jobs": {
+    "rerank": {
+      "job_id": "12409",
+      "output": "/datastore/binhvp/phucdt/runs/streetclip_rerank_20261110_191445/rerank",
+      "log": "/datastore/binhvp/phucdt/logs/streetclip_rerank_20261110_191445_rerank_12409.out",
+      "queue": "12409|PENDING|(Priority)"
+    }
+  },
+  "visual_manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68"
+}

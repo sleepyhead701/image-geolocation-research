@@ -1,0 +1,1681 @@
+{
+  "val": {
+    "top10": {
+      "n": 432,
+      "before": 89.58333333333334,
+      "after": 89.12037037037037,
+      "fix": 8,
+      "harm": 10,
+      "diff": -0.462962962962965,
+      "coverage": 432,
+      "both_in_pool": 177,
+      "top2_is_pair": 9,
+      "fixes_unique": 4,
+      "harms_unique": 6,
+      "net_ci": null,
+      "true_margin_change": 0.9213496971874737,
+      "by_country": {
+        "Vietnam": {
+          "n": 6,
+          "before": 50.0,
+          "after": 50.0,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        },
+        "Thailand": {
+          "n": 426,
+          "before": 90.14084507042254,
+          "after": 89.67136150234741,
+          "fix": 8,
+          "harm": 10,
+          "diff": -0.46948356807512415
+        }
+      },
+      "per_seed": [
+        {
+          "n": 144,
+          "before": 88.19444444444444,
+          "after": 89.58333333333334,
+          "fix": 3,
+          "harm": 1,
+          "diff": 1.388888888888895
+        },
+        {
+          "n": 144,
+          "before": 90.27777777777779,
+          "after": 88.19444444444444,
+          "fix": 2,
+          "harm": 5,
+          "diff": -2.083333333333337
+        },
+        {
+          "n": 144,
+          "before": 90.27777777777779,
+          "after": 89.58333333333334,
+          "fix": 3,
+          "harm": 4,
+          "diff": -0.694444444444442
+        }
+      ],
+      "vn_predictions": [
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "406",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "406",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "407",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Laos"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "407",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "408",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "408",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        }
+      ],
+      "changes": [
+        "406 Thailand/canvas_1629319161.jpg Myanmar > Thailand",
+        "406 Thailand/canvas_1629449747.jpg Cambodia > Thailand",
+        "406 Thailand/canvas_1629686960.jpg Ghana > Thailand",
+        "406 Thailand/canvas_1629971688.jpg Thailand > Puerto Rico",
+        "407 Thailand/canvas_1629448926.jpg Thailand > Philippines",
+        "407 Thailand/canvas_1629449747.jpg Cambodia > Thailand",
+        "407 Thailand/canvas_1629483740.jpg Thailand > Laos",
+        "407 Thailand/canvas_1629685889.jpg Thailand > Mexico",
+        "407 Thailand/canvas_1629686960.jpg Ghana > Thailand",
+        "407 Thailand/canvas_1629958655.jpg Thailand > Malaysia",
+        "407 Thailand/canvas_1629971688.jpg Thailand > Puerto Rico",
+        "408 Thailand/canvas_1629429264.jpg Thailand > Laos",
+        "408 Thailand/canvas_1629448926.jpg Thailand > Philippines",
+        "408 Thailand/canvas_1629449747.jpg Cambodia > Thailand",
+        "408 Thailand/canvas_1629483740.jpg Thailand > Laos",
+        "408 Thailand/canvas_1629686960.jpg Ghana > Thailand",
+        "408 Thailand/canvas_1629971688.jpg Thailand > Puerto Rico",
+        "408 Thailand/canvas_1630108349.jpg Sri Lanka > Thailand"
+      ],
+      "runner_up_counts": {
+        "Cambodia": 122,
+        "Indonesia": 76,
+        "Laos": 66,
+        "Taiwan": 43,
+        "Philippines": 23,
+        "Mexico": 23,
+        "Singapore": 14,
+        "Malaysia": 11
+      },
+      "drop_1": {
+        "max_error_LME": 4.7982451345518484e-15,
+        "highest_weight_favors_runner": 54,
+        "highest_not_max_winner_effect": 98,
+        "true_both_signs": 430,
+        "winner_pair_both_signs": 432,
+        "some_removal_fixes": 9,
+        "some_removal_harms": 10,
+        "positions": {
+          "top_left": {
+            "n": 432,
+            "before": 89.12037037037037,
+            "after": 88.6574074074074,
+            "fix": 1,
+            "harm": 3,
+            "diff": -0.462962962962965
+          },
+          "top_right": {
+            "n": 432,
+            "before": 89.12037037037037,
+            "after": 88.88888888888889,
+            "fix": 3,
+            "harm": 4,
+            "diff": -0.23148148148148806
+          },
+          "bottom_left": {
+            "n": 432,
+            "before": 89.12037037037037,
+            "after": 89.81481481481481,
+            "fix": 6,
+            "harm": 3,
+            "diff": 0.694444444444442
+          },
+          "bottom_right": {
+            "n": 432,
+            "before": 89.12037037037037,
+            "after": 88.42592592592592,
+            "fix": 1,
+            "harm": 4,
+            "diff": -0.694444444444442
+          }
+        },
+        "high": {
+          "delta_acc": -0.23148148148148145,
+          "true_margin": -0.20433408958284394,
+          "true_margin_on_correct": -0.2608042853082506,
+          "true_margin_on_wrong": 0.25824091795506227,
+          "winner_margin": -0.2517596486384732,
+          "fix": 9,
+          "harm": 10,
+          "true_margin_increased": 88
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.09349368263694864,
+          "true_margin_on_correct": 0.11914649426636559,
+          "true_margin_on_wrong": -0.11664105092316876,
+          "winner_margin": 0.1390590101583663,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 287
+        },
+        "all": {
+          "delta_acc": -0.1736111111111111,
+          "true_margin": -0.006775468522198479,
+          "true_margin_on_correct": -0.009195400061131561,
+          "true_margin_on_wrong": 0.013047374935019323,
+          "winner_margin": 0.0024767387742173686,
+          "fix": 2.75,
+          "harm": 3.5,
+          "true_margin_increased": 197
+        },
+        "high_vs_low_ci": null,
+        "high_vs_all_ci": null
+      },
+      "drop_2": {
+        "max_error_LME": 1.4654943925052066e-14,
+        "highest_weight_favors_runner": 81,
+        "highest_not_max_winner_effect": 179,
+        "true_both_signs": 432,
+        "winner_pair_both_signs": 432,
+        "some_removal_fixes": 21,
+        "some_removal_harms": 16,
+        "high": {
+          "delta_acc": 1.8518518518518516,
+          "true_margin": -0.3333257698114739,
+          "true_margin_on_correct": -0.4302771428970993,
+          "true_margin_on_wrong": 0.4608503714218405,
+          "winner_margin": -0.39355324921758833,
+          "fix": 20,
+          "harm": 12,
+          "true_margin_increased": 110
+        },
+        "low": {
+          "delta_acc": -0.23148148148148145,
+          "true_margin": 0.20047813276916604,
+          "true_margin_on_correct": 0.2543111204551273,
+          "true_margin_on_wrong": -0.240494213169027,
+          "winner_margin": 0.29540685249343696,
+          "fix": 0,
+          "harm": 1,
+          "true_margin_increased": 311
+        },
+        "all": {
+          "delta_acc": 0.27006172839506165,
+          "true_margin": -0.020184466479215728,
+          "true_margin_on_correct": -0.02669857241358008,
+          "true_margin_on_wrong": 0.03317576298313058,
+          "winner_margin": 0.008980738689382322,
+          "fix": 6.166666666666665,
+          "harm": 5.0,
+          "true_margin_increased": 190
+        },
+        "high_vs_low_ci": null,
+        "high_vs_all_ci": null
+      }
+    },
+    "forced_pair": {
+      "n": 432,
+      "before": 99.30555555555556,
+      "after": 99.30555555555556,
+      "fix": 0,
+      "harm": 0,
+      "diff": 0.0,
+      "coverage": 432,
+      "both_in_pool": 432,
+      "top2_is_pair": 432,
+      "fixes_unique": 0,
+      "harms_unique": 0,
+      "net_ci": null,
+      "true_margin_change": 2.8484954401171594,
+      "by_country": {
+        "Vietnam": {
+          "n": 6,
+          "before": 50.0,
+          "after": 50.0,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        },
+        "Thailand": {
+          "n": 426,
+          "before": 100.0,
+          "after": 100.0,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        }
+      },
+      "per_seed": [
+        {
+          "n": 144,
+          "before": 99.30555555555556,
+          "after": 99.30555555555556,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        },
+        {
+          "n": 144,
+          "before": 99.30555555555556,
+          "after": 99.30555555555556,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        },
+        {
+          "n": 144,
+          "before": 99.30555555555556,
+          "after": 99.30555555555556,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        }
+      ],
+      "vn_predictions": [
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "406",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "406",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Thailand"
+        },
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "407",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "407",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Thailand"
+        },
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "408",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "408",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Thailand"
+        }
+      ],
+      "changes": [],
+      "runner_up_counts": {
+        "Vietnam": 426,
+        "Thailand": 6
+      },
+      "drop_1": {
+        "max_error_LME": 4.794775687599895e-15,
+        "highest_weight_favors_runner": 83,
+        "highest_not_max_winner_effect": 133,
+        "true_both_signs": 432,
+        "winner_pair_both_signs": 432,
+        "some_removal_fixes": 0,
+        "some_removal_harms": 0,
+        "positions": {
+          "top_left": {
+            "n": 432,
+            "before": 99.30555555555556,
+            "after": 99.30555555555556,
+            "fix": 0,
+            "harm": 0,
+            "diff": 0.0
+          },
+          "top_right": {
+            "n": 432,
+            "before": 99.30555555555556,
+            "after": 99.30555555555556,
+            "fix": 0,
+            "harm": 0,
+            "diff": 0.0
+          },
+          "bottom_left": {
+            "n": 432,
+            "before": 99.30555555555556,
+            "after": 99.30555555555556,
+            "fix": 0,
+            "harm": 0,
+            "diff": 0.0
+          },
+          "bottom_right": {
+            "n": 432,
+            "before": 99.30555555555556,
+            "after": 99.30555555555556,
+            "fix": 0,
+            "harm": 0,
+            "diff": 0.0
+          }
+        },
+        "high": {
+          "delta_acc": 0.0,
+          "true_margin": -0.17286061439652756,
+          "true_margin_on_correct": -0.17364174297325302,
+          "true_margin_on_wrong": -0.06115922792478656,
+          "winner_margin": -0.17201118067534996,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 84
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.11690376127137529,
+          "true_margin_on_correct": 0.11807828558980839,
+          "true_margin_on_wrong": -0.05105321626455991,
+          "winner_margin": 0.11761283371949417,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 342
+        },
+        "all": {
+          "delta_acc": 0.0,
+          "true_margin": 0.00476370942624782,
+          "true_margin_on_correct": 0.004877515226968409,
+          "true_margin_on_wrong": -0.011510520076796352,
+          "winner_margin": 0.004923577760647769,
+          "fix": 0.0,
+          "harm": 0.0,
+          "true_margin_increased": 223
+        },
+        "high_vs_low_ci": null,
+        "high_vs_all_ci": null
+      },
+      "drop_2": {
+        "max_error_LME": 9.325873406851315e-15,
+        "highest_weight_favors_runner": 83,
+        "highest_not_max_winner_effect": 173,
+        "true_both_signs": 432,
+        "winner_pair_both_signs": 432,
+        "some_removal_fixes": 0,
+        "some_removal_harms": 0,
+        "high": {
+          "delta_acc": 0.0,
+          "true_margin": -0.3480777668345658,
+          "true_margin_on_correct": -0.3531449300595555,
+          "true_margin_on_wrong": 0.37652657433895964,
+          "winner_margin": -0.3533073025892736,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 86
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.2712877760333288,
+          "true_margin_on_correct": 0.27372694317864815,
+          "true_margin_on_wrong": -0.07751312574732931,
+          "winner_margin": 0.27236434722426395,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 346
+        },
+        "all": {
+          "delta_acc": 0.0,
+          "true_margin": 0.012668405939443626,
+          "true_margin_on_correct": 0.012660571580480784,
+          "true_margin_on_wrong": 0.013788719271130075,
+          "winner_margin": 0.012476895949566821,
+          "fix": 0.0,
+          "harm": 0.0,
+          "true_margin_increased": 226
+        },
+        "high_vs_low_ci": null,
+        "high_vs_all_ci": null
+      }
+    },
+    "top10_with_dense": {
+      "n": 432,
+      "before": 88.42592592592592,
+      "after": 89.58333333333334,
+      "fix": 9,
+      "harm": 4,
+      "diff": 1.157407407407407,
+      "coverage": 432,
+      "both_in_pool": 177,
+      "top2_is_pair": 8,
+      "fixes_unique": 6,
+      "harms_unique": 2,
+      "net_ci": null,
+      "true_margin_change": 0.9459276026873676,
+      "by_country": {
+        "Vietnam": {
+          "n": 6,
+          "before": 50.0,
+          "after": 50.0,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        },
+        "Thailand": {
+          "n": 426,
+          "before": 88.96713615023474,
+          "after": 90.14084507042254,
+          "fix": 9,
+          "harm": 4,
+          "diff": 1.1737089201877993
+        }
+      },
+      "per_seed": [
+        {
+          "n": 144,
+          "before": 89.58333333333334,
+          "after": 90.27777777777779,
+          "fix": 2,
+          "harm": 1,
+          "diff": 0.694444444444442
+        },
+        {
+          "n": 144,
+          "before": 87.5,
+          "after": 89.58333333333334,
+          "fix": 4,
+          "harm": 1,
+          "diff": 2.083333333333337
+        },
+        {
+          "n": 144,
+          "before": 88.19444444444444,
+          "after": 88.88888888888889,
+          "fix": 3,
+          "harm": 2,
+          "diff": 0.694444444444442
+        }
+      ],
+      "vn_predictions": [
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "406",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "406",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "407",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Laos"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "407",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629282260.jpg",
+          "seed": "408",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629418736.jpg",
+          "seed": "408",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        }
+      ],
+      "changes": [
+        "406 Thailand/canvas_1629319161.jpg Myanmar > Thailand",
+        "406 Thailand/canvas_1629448926.jpg Thailand > Philippines",
+        "406 Thailand/canvas_1629582329.jpg Indonesia > Thailand",
+        "407 Thailand/canvas_1629319161.jpg Myanmar > Thailand",
+        "407 Thailand/canvas_1629431898.jpg Mexico > Thailand",
+        "407 Thailand/canvas_1629448926.jpg Thailand > Philippines",
+        "407 Thailand/canvas_1629449747.jpg Cambodia > Thailand",
+        "407 Thailand/canvas_1630108349.jpg Cambodia > Thailand",
+        "408 Thailand/canvas_1629431898.jpg Mexico > Thailand",
+        "408 Thailand/canvas_1629448926.jpg Thailand > Philippines",
+        "408 Thailand/canvas_1629449747.jpg Cambodia > Thailand",
+        "408 Thailand/canvas_1629686960.jpg Ghana > Thailand",
+        "408 Thailand/canvas_1629971688.jpg Thailand > Puerto Rico"
+      ],
+      "runner_up_counts": {
+        "Cambodia": 120,
+        "Indonesia": 77,
+        "Laos": 66,
+        "Taiwan": 39,
+        "Philippines": 28,
+        "Mexico": 25,
+        "Malaysia": 12,
+        "Brazil": 11
+      },
+      "drop_1": {
+        "max_error_LME": 3.0927855677875815e-07,
+        "highest_weight_favors_runner": 55,
+        "highest_not_max_winner_effect": 101,
+        "true_both_signs": 431,
+        "winner_pair_both_signs": 432,
+        "some_removal_fixes": 3,
+        "some_removal_harms": 10,
+        "positions": {
+          "top_left": {
+            "n": 432,
+            "before": 89.58333333333334,
+            "after": 89.12037037037037,
+            "fix": 0,
+            "harm": 2,
+            "diff": -0.462962962962965
+          },
+          "top_right": {
+            "n": 432,
+            "before": 89.58333333333334,
+            "after": 89.12037037037037,
+            "fix": 1,
+            "harm": 3,
+            "diff": -0.462962962962965
+          },
+          "bottom_left": {
+            "n": 432,
+            "before": 89.58333333333334,
+            "after": 89.58333333333334,
+            "fix": 2,
+            "harm": 2,
+            "diff": 0.0
+          },
+          "bottom_right": {
+            "n": 432,
+            "before": 89.58333333333334,
+            "after": 88.88888888888889,
+            "fix": 2,
+            "harm": 5,
+            "diff": -0.6944444444444531
+          }
+        },
+        "high": {
+          "delta_acc": -1.3888888888888888,
+          "true_margin": -0.20974885487267572,
+          "true_margin_on_correct": -0.261560057952035,
+          "true_margin_on_wrong": 0.23582749160981364,
+          "winner_margin": -0.24979124892111776,
+          "fix": 3,
+          "harm": 9,
+          "true_margin_increased": 87
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.10002266776321657,
+          "true_margin_on_correct": 0.12402625584955554,
+          "true_margin_on_wrong": -0.10640818977929872,
+          "winner_margin": 0.14493323643216766,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 291
+        },
+        "all": {
+          "delta_acc": -0.40509259259259256,
+          "true_margin": -0.008044574675641722,
+          "true_margin_on_correct": -0.009759059435618637,
+          "true_margin_on_wrong": 0.006699994260159755,
+          "winner_margin": 0.0019256691930213527,
+          "fix": 1.25,
+          "harm": 3.0,
+          "true_margin_increased": 188
+        },
+        "high_vs_low_ci": null,
+        "high_vs_all_ci": null
+      },
+      "drop_2": {
+        "max_error_LME": 3.092785572644807e-07,
+        "highest_weight_favors_runner": 79,
+        "highest_not_max_winner_effect": 177,
+        "true_both_signs": 431,
+        "winner_pair_both_signs": 432,
+        "some_removal_fixes": 18,
+        "some_removal_harms": 14,
+        "high": {
+          "delta_acc": 0.9259259259259258,
+          "true_margin": -0.3513394461769749,
+          "true_margin_on_correct": -0.4405969378153762,
+          "true_margin_on_wrong": 0.4162749819132762,
+          "winner_margin": -0.3956481846304794,
+          "fix": 16,
+          "harm": 12,
+          "true_margin_increased": 107
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.2029083360794847,
+          "true_margin_on_correct": 0.2526431379686942,
+          "true_margin_on_wrong": -0.22481096016771676,
+          "winner_margin": 0.29444017965361013,
+          "fix": 1,
+          "harm": 1,
+          "true_margin_increased": 313
+        },
+        "all": {
+          "delta_acc": -0.15432098765432106,
+          "true_margin": -0.0230710125823841,
+          "true_margin_on_correct": -0.028489885797783304,
+          "true_margin_on_wrong": 0.023531297070049056,
+          "winner_margin": 0.007924631376539402,
+          "fix": 4.333333333333334,
+          "harm": 5.0,
+          "true_margin_increased": 181
+        },
+        "high_vs_low_ci": null,
+        "high_vs_all_ci": null
+      }
+    }
+  },
+  "test": {
+    "top10": {
+      "n": 429,
+      "before": 86.24708624708624,
+      "after": 85.54778554778555,
+      "fix": 3,
+      "harm": 6,
+      "diff": -0.6993006993006978,
+      "coverage": 429,
+      "both_in_pool": 181,
+      "top2_is_pair": 2,
+      "fixes_unique": 2,
+      "harms_unique": 4,
+      "net_ci": {
+        "micro_percentile_ci95": [
+          -0.02797202797202797,
+          0.011655011655011654
+        ],
+        "balanced_percentile_ci95": [
+          -0.014184397163120565,
+          0.00591016548463357
+        ],
+        "images_per_country": [
+          2,
+          141
+        ],
+        "draws": 10000,
+        "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+      },
+      "true_margin_change": 0.9807566632733488,
+      "by_country": {
+        "Vietnam": {
+          "n": 6,
+          "before": 50.0,
+          "after": 50.0,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        },
+        "Thailand": {
+          "n": 423,
+          "before": 86.7612293144208,
+          "after": 86.05200945626478,
+          "fix": 3,
+          "harm": 6,
+          "diff": -0.7092198581560294
+        }
+      },
+      "per_seed": [
+        {
+          "n": 143,
+          "before": 86.7132867132867,
+          "after": 86.7132867132867,
+          "fix": 1,
+          "harm": 1,
+          "diff": 0.0
+        },
+        {
+          "n": 143,
+          "before": 86.01398601398601,
+          "after": 84.61538461538461,
+          "fix": 1,
+          "harm": 3,
+          "diff": -1.3986013986013957
+        },
+        {
+          "n": 143,
+          "before": 86.01398601398601,
+          "after": 85.3146853146853,
+          "fix": 1,
+          "harm": 2,
+          "diff": -0.6993006993006978
+        }
+      ],
+      "vn_predictions": [
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "406",
+          "before": "Cambodia",
+          "after": "Cambodia",
+          "rival": "Thailand"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "406",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "407",
+          "before": "Cambodia",
+          "after": "Thailand",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "407",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "408",
+          "before": "Cambodia",
+          "after": "Thailand",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "408",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        }
+      ],
+      "changes": [
+        "406 Thailand/canvas_1629483366.jpg Vietnam > Thailand",
+        "406 Thailand/canvas_1630075355.jpg Thailand > Philippines",
+        "407 Thailand/canvas_1629425391.jpg Thailand > Philippines",
+        "407 Thailand/canvas_1629483366.jpg Vietnam > Thailand",
+        "407 Thailand/canvas_1629853334.jpg Thailand > Colombia",
+        "407 Thailand/canvas_1630075355.jpg Thailand > Philippines",
+        "408 Thailand/canvas_1629613024.jpg Cambodia > Thailand",
+        "408 Thailand/canvas_1630019390.jpg Thailand > Singapore",
+        "408 Thailand/canvas_1630075355.jpg Thailand > Philippines"
+      ],
+      "runner_up_counts": {
+        "Cambodia": 127,
+        "Laos": 77,
+        "Indonesia": 69,
+        "Taiwan": 28,
+        "Philippines": 23,
+        "Sri Lanka": 14,
+        "Singapore": 13,
+        "Mexico": 12
+      },
+      "drop_1": {
+        "max_error_LME": 3.4416913763379853e-15,
+        "highest_weight_favors_runner": 57,
+        "highest_not_max_winner_effect": 101,
+        "true_both_signs": 426,
+        "winner_pair_both_signs": 429,
+        "some_removal_fixes": 3,
+        "some_removal_harms": 3,
+        "positions": {
+          "top_left": {
+            "n": 429,
+            "before": 85.54778554778555,
+            "after": 85.08158508158508,
+            "fix": 0,
+            "harm": 2,
+            "diff": -0.4662004662004726
+          },
+          "top_right": {
+            "n": 429,
+            "before": 85.54778554778555,
+            "after": 85.54778554778555,
+            "fix": 0,
+            "harm": 0,
+            "diff": 0.0
+          },
+          "bottom_left": {
+            "n": 429,
+            "before": 85.54778554778555,
+            "after": 85.54778554778555,
+            "fix": 1,
+            "harm": 1,
+            "diff": 0.0
+          },
+          "bottom_right": {
+            "n": 429,
+            "before": 85.54778554778555,
+            "after": 86.01398601398601,
+            "fix": 2,
+            "harm": 0,
+            "diff": 0.4662004662004615
+          }
+        },
+        "high": {
+          "delta_acc": 0.0,
+          "true_margin": -0.18353716067224388,
+          "true_margin_on_correct": -0.2564635175659023,
+          "true_margin_on_wrong": 0.2481398228757018,
+          "winner_margin": -0.2659735241229993,
+          "fix": 3,
+          "harm": 3,
+          "true_margin_increased": 100
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.08369511827938292,
+          "true_margin_on_correct": 0.11755128129294404,
+          "true_margin_on_wrong": -0.11671152407508377,
+          "winner_margin": 0.1330732921110045,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 296
+        },
+        "all": {
+          "delta_acc": 0.0,
+          "true_margin": -0.004827876255748801,
+          "true_margin_on_correct": -0.005699538107205192,
+          "true_margin_on_wrong": 0.0003317995423882311,
+          "winner_margin": 0.0023719811157143804,
+          "fix": 0.75,
+          "harm": 0.75,
+          "true_margin_increased": 205
+        },
+        "high_vs_low_ci": {
+          "micro_percentile_ci95": [
+            -0.33891289107194517,
+            -0.196226016207158
+          ],
+          "balanced_percentile_ci95": [
+            -0.5451493584753306,
+            -0.22786836378690475
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        },
+        "high_vs_all_ci": {
+          "micro_percentile_ci95": [
+            -0.22866963841791568,
+            -0.12953516171996768
+          ],
+          "balanced_percentile_ci95": [
+            -0.4113540282125344,
+            -0.17071352905401757
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        }
+      },
+      "drop_2": {
+        "max_error_LME": 1.021405182655144e-14,
+        "highest_weight_favors_runner": 73,
+        "highest_not_max_winner_effect": 170,
+        "true_both_signs": 428,
+        "winner_pair_both_signs": 429,
+        "some_removal_fixes": 11,
+        "some_removal_harms": 10,
+        "high": {
+          "delta_acc": 0.6993006993006993,
+          "true_margin": -0.2734603070080905,
+          "true_margin_on_correct": -0.4167240707791875,
+          "true_margin_on_wrong": 0.5745687462821131,
+          "winner_margin": -0.4245625108825598,
+          "fix": 10,
+          "harm": 7,
+          "true_margin_increased": 111
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.1785884881695063,
+          "true_margin_on_correct": 0.2685563508920829,
+          "true_margin_on_wrong": -0.3539632153657454,
+          "winner_margin": 0.3240629943328569,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 301
+        },
+        "all": {
+          "delta_acc": -0.03885003885003888,
+          "true_margin": -0.011644129992497554,
+          "true_margin_on_correct": -0.016386747185934986,
+          "true_margin_on_wrong": 0.01642910403962399,
+          "winner_margin": 0.007809820784084861,
+          "fix": 2.833333333333333,
+          "harm": 3.0,
+          "true_margin_increased": 197
+        },
+        "high_vs_low_ci": {
+          "micro_percentile_ci95": [
+            -0.6005225291368745,
+            -0.30535847472574335
+          ],
+          "balanced_percentile_ci95": [
+            -0.6535285253912543,
+            -0.12406260484415087
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        },
+        "high_vs_all_ci": {
+          "micro_percentile_ci95": [
+            -0.3456527992957706,
+            -0.17638354538408416
+          ],
+          "balanced_percentile_ci95": [
+            -0.413760368868191,
+            -0.052930883056512286
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        }
+      }
+    },
+    "forced_pair": {
+      "n": 429,
+      "before": 98.6013986013986,
+      "after": 99.06759906759906,
+      "fix": 2,
+      "harm": 0,
+      "diff": 0.4662004662004615,
+      "coverage": 429,
+      "both_in_pool": 429,
+      "top2_is_pair": 429,
+      "fixes_unique": 1,
+      "harms_unique": 0,
+      "net_ci": {
+        "micro_percentile_ci95": [
+          0.0,
+          0.013986013986013986
+        ],
+        "balanced_percentile_ci95": [
+          0.0,
+          0.0070921985815602835
+        ],
+        "images_per_country": [
+          2,
+          141
+        ],
+        "draws": 10000,
+        "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+      },
+      "true_margin_change": 2.860209508318564,
+      "by_country": {
+        "Vietnam": {
+          "n": 6,
+          "before": 50.0,
+          "after": 50.0,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        },
+        "Thailand": {
+          "n": 423,
+          "before": 99.29078014184397,
+          "after": 99.76359338061465,
+          "fix": 2,
+          "harm": 0,
+          "diff": 0.47281323877068626
+        }
+      },
+      "per_seed": [
+        {
+          "n": 143,
+          "before": 98.6013986013986,
+          "after": 99.3006993006993,
+          "fix": 1,
+          "harm": 0,
+          "diff": 0.6993006993006978
+        },
+        {
+          "n": 143,
+          "before": 98.6013986013986,
+          "after": 99.3006993006993,
+          "fix": 1,
+          "harm": 0,
+          "diff": 0.6993006993006978
+        },
+        {
+          "n": 143,
+          "before": 98.6013986013986,
+          "after": 98.6013986013986,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        }
+      ],
+      "vn_predictions": [
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "406",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "406",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Thailand"
+        },
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "407",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "407",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Thailand"
+        },
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "408",
+          "before": "Thailand",
+          "after": "Thailand",
+          "rival": "Vietnam"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "408",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Thailand"
+        }
+      ],
+      "changes": [
+        "406 Thailand/canvas_1629483366.jpg Vietnam > Thailand",
+        "407 Thailand/canvas_1629483366.jpg Vietnam > Thailand"
+      ],
+      "runner_up_counts": {
+        "Vietnam": 423,
+        "Thailand": 6
+      },
+      "drop_1": {
+        "max_error_LME": 4.579669976578771e-15,
+        "highest_weight_favors_runner": 108,
+        "highest_not_max_winner_effect": 159,
+        "true_both_signs": 429,
+        "winner_pair_both_signs": 429,
+        "some_removal_fixes": 1,
+        "some_removal_harms": 0,
+        "positions": {
+          "top_left": {
+            "n": 429,
+            "before": 99.06759906759906,
+            "after": 99.06759906759906,
+            "fix": 0,
+            "harm": 0,
+            "diff": 0.0
+          },
+          "top_right": {
+            "n": 429,
+            "before": 99.06759906759906,
+            "after": 99.06759906759906,
+            "fix": 0,
+            "harm": 0,
+            "diff": 0.0
+          },
+          "bottom_left": {
+            "n": 429,
+            "before": 99.06759906759906,
+            "after": 99.3006993006993,
+            "fix": 1,
+            "harm": 0,
+            "diff": 0.2331002331002363
+          },
+          "bottom_right": {
+            "n": 429,
+            "before": 99.06759906759906,
+            "after": 99.06759906759906,
+            "fix": 0,
+            "harm": 0,
+            "diff": 0.0
+          }
+        },
+        "high": {
+          "delta_acc": 0.2331002331002331,
+          "true_margin": -0.16362597969937834,
+          "true_margin_on_correct": -0.16294046282661184,
+          "true_margin_on_wrong": -0.23646214743082616,
+          "winner_margin": -0.1592164291645378,
+          "fix": 1,
+          "harm": 0,
+          "true_margin_increased": 106
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.08093876300434619,
+          "true_margin_on_correct": 0.0819768735629335,
+          "true_margin_on_wrong": -0.029360483845553675,
+          "winner_margin": 0.0814862778546129,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 308
+        },
+        "all": {
+          "delta_acc": 0.05827505827505827,
+          "true_margin": 0.005735461073591069,
+          "true_margin_on_correct": 0.006157804076217907,
+          "true_margin_on_wrong": -0.03913848295551042,
+          "winner_margin": 0.006465316233600587,
+          "fix": 0.25,
+          "harm": 0.0,
+          "true_margin_increased": 232
+        },
+        "high_vs_low_ci": {
+          "micro_percentile_ci95": [
+            -0.3038322641323998,
+            -0.18506361355768658
+          ],
+          "balanced_percentile_ci95": [
+            -0.34102662672884937,
+            -0.2787438143734074
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        },
+        "high_vs_all_ci": {
+          "micro_percentile_ci95": [
+            -0.21310433200276138,
+            -0.12594267738760154
+          ],
+          "balanced_percentile_ci95": [
+            -0.2559372615222036,
+            -0.1956752197131307
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        }
+      },
+      "drop_2": {
+        "max_error_LME": 6.8833827526759706e-15,
+        "highest_weight_favors_runner": 117,
+        "highest_not_max_winner_effect": 212,
+        "true_both_signs": 429,
+        "winner_pair_both_signs": 429,
+        "some_removal_fixes": 1,
+        "some_removal_harms": 1,
+        "high": {
+          "delta_acc": 0.0,
+          "true_margin": -0.24970803314416148,
+          "true_margin_on_correct": -0.2519367147512211,
+          "true_margin_on_wrong": -0.01291061239407676,
+          "winner_margin": -0.2494672758034794,
+          "fix": 1,
+          "harm": 1,
+          "true_margin_increased": 119
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.18824894747807566,
+          "true_margin_on_correct": 0.19046827535395208,
+          "true_margin_on_wrong": -0.0475546393338,
+          "winner_margin": 0.18913574727917215,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 310
+        },
+        "all": {
+          "delta_acc": -1.293966229166849e-17,
+          "true_margin": 0.0143200029884868,
+          "true_margin_on_correct": 0.015264314960349443,
+          "true_margin_on_wrong": -0.0860131440219192,
+          "winner_margin": 0.015923977702182263,
+          "fix": 0.3333333333333333,
+          "harm": 0.33333333333333337,
+          "true_margin_increased": 228
+        },
+        "high_vs_low_ci": {
+          "micro_percentile_ci95": [
+            -0.548015220431536,
+            -0.32983192260037586
+          ],
+          "balanced_percentile_ci95": [
+            -0.6079378169225301,
+            -0.22298388923717458
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        },
+        "high_vs_all_ci": {
+          "micro_percentile_ci95": [
+            -0.32799992518389576,
+            -0.20127526133316845
+          ],
+          "balanced_percentile_ci95": [
+            -0.3731221166311461,
+            -0.09490351147523043
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        }
+      }
+    },
+    "top10_with_dense": {
+      "n": 429,
+      "before": 85.08158508158508,
+      "after": 85.78088578088578,
+      "fix": 11,
+      "harm": 8,
+      "diff": 0.6993006993007089,
+      "coverage": 429,
+      "both_in_pool": 181,
+      "top2_is_pair": 4,
+      "fixes_unique": 5,
+      "harms_unique": 5,
+      "net_ci": {
+        "micro_percentile_ci95": [
+          -0.023310023310023305,
+          0.037296037296037296
+        ],
+        "balanced_percentile_ci95": [
+          -0.011820330969267137,
+          0.018912529550827423
+        ],
+        "images_per_country": [
+          2,
+          141
+        ],
+        "draws": 10000,
+        "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+      },
+      "true_margin_change": 0.9672384065834236,
+      "by_country": {
+        "Vietnam": {
+          "n": 6,
+          "before": 50.0,
+          "after": 50.0,
+          "fix": 0,
+          "harm": 0,
+          "diff": 0.0
+        },
+        "Thailand": {
+          "n": 423,
+          "before": 85.57919621749409,
+          "after": 86.28841607565012,
+          "fix": 11,
+          "harm": 8,
+          "diff": 0.7092198581560294
+        }
+      },
+      "per_seed": [
+        {
+          "n": 143,
+          "before": 85.3146853146853,
+          "after": 86.7132867132867,
+          "fix": 4,
+          "harm": 2,
+          "diff": 1.3986013986013957
+        },
+        {
+          "n": 143,
+          "before": 85.3146853146853,
+          "after": 85.3146853146853,
+          "fix": 5,
+          "harm": 5,
+          "diff": 0.0
+        },
+        {
+          "n": 143,
+          "before": 84.61538461538461,
+          "after": 85.3146853146853,
+          "fix": 2,
+          "harm": 1,
+          "diff": 0.6993006993006978
+        }
+      ],
+      "vn_predictions": [
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "406",
+          "before": "Cambodia",
+          "after": "Cambodia",
+          "rival": "Thailand"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "406",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "407",
+          "before": "Cambodia",
+          "after": "Thailand",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "407",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Thailand"
+        },
+        {
+          "path": "Vietnam/canvas_1629326392.jpg",
+          "seed": "408",
+          "before": "Cambodia",
+          "after": "Thailand",
+          "rival": "Cambodia"
+        },
+        {
+          "path": "Vietnam/canvas_1629520125.jpg",
+          "seed": "408",
+          "before": "Vietnam",
+          "after": "Vietnam",
+          "rival": "Cambodia"
+        }
+      ],
+      "changes": [
+        "406 Thailand/canvas_1629442245.jpg Thailand > Malaysia",
+        "406 Thailand/canvas_1629483366.jpg Vietnam > Thailand",
+        "406 Thailand/canvas_1629613024.jpg Cambodia > Thailand",
+        "406 Thailand/canvas_1629706071.jpg Laos > Thailand",
+        "406 Thailand/canvas_1630029184.jpg Laos > Thailand",
+        "406 Thailand/canvas_1630075355.jpg Thailand > Philippines",
+        "407 Thailand/canvas_1629425391.jpg Thailand > Philippines",
+        "407 Thailand/canvas_1629442245.jpg Thailand > Malaysia",
+        "407 Thailand/canvas_1629483366.jpg Vietnam > Thailand",
+        "407 Thailand/canvas_1629613024.jpg Cambodia > Thailand",
+        "407 Thailand/canvas_1629688692.jpg Laos > Thailand",
+        "407 Thailand/canvas_1629703806.jpg Thailand > Indonesia",
+        "407 Thailand/canvas_1629706071.jpg Laos > Thailand",
+        "407 Thailand/canvas_1630029184.jpg Laos > Thailand",
+        "407 Thailand/canvas_1630075355.jpg Thailand > Philippines",
+        "407 Thailand/canvas_1630223050.jpg Thailand > Brazil",
+        "408 Thailand/canvas_1629613024.jpg Cambodia > Thailand",
+        "408 Thailand/canvas_1630029184.jpg Laos > Thailand",
+        "408 Thailand/canvas_1630075355.jpg Thailand > Philippines"
+      ],
+      "runner_up_counts": {
+        "Cambodia": 118,
+        "Indonesia": 87,
+        "Laos": 74,
+        "Philippines": 23,
+        "Taiwan": 20,
+        "Brazil": 14,
+        "Malaysia": 13,
+        "Sri Lanka": 13
+      },
+      "drop_1": {
+        "max_error_LME": 3.439350501066585e-07,
+        "highest_weight_favors_runner": 57,
+        "highest_not_max_winner_effect": 101,
+        "true_both_signs": 426,
+        "winner_pair_both_signs": 429,
+        "some_removal_fixes": 6,
+        "some_removal_harms": 6,
+        "positions": {
+          "top_left": {
+            "n": 429,
+            "before": 85.78088578088578,
+            "after": 85.54778554778555,
+            "fix": 1,
+            "harm": 2,
+            "diff": -0.2331002331002363
+          },
+          "top_right": {
+            "n": 429,
+            "before": 85.78088578088578,
+            "after": 85.3146853146853,
+            "fix": 0,
+            "harm": 2,
+            "diff": -0.4662004662004726
+          },
+          "bottom_left": {
+            "n": 429,
+            "before": 85.78088578088578,
+            "after": 85.54778554778555,
+            "fix": 2,
+            "harm": 3,
+            "diff": -0.2331002331002363
+          },
+          "bottom_right": {
+            "n": 429,
+            "before": 85.78088578088578,
+            "after": 86.48018648018649,
+            "fix": 3,
+            "harm": 0,
+            "diff": 0.6993006993006978
+          }
+        },
+        "high": {
+          "delta_acc": 0.2331002331002331,
+          "true_margin": -0.18266500347241332,
+          "true_margin_on_correct": -0.25782762242836005,
+          "true_margin_on_wrong": 0.2707750584257569,
+          "winner_margin": -0.2637117966483501,
+          "fix": 6,
+          "harm": 5,
+          "true_margin_increased": 102
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.0826061047786721,
+          "true_margin_on_correct": 0.11754911510629082,
+          "true_margin_on_wrong": -0.12819762965679832,
+          "winner_margin": 0.13239749169187007,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 298
+        },
+        "all": {
+          "delta_acc": -0.05827505827505827,
+          "true_margin": -0.003888411154120888,
+          "true_margin_on_correct": -0.005063017844650451,
+          "true_margin_on_wrong": 0.0031977406838279467,
+          "winner_margin": 0.0017124418094694245,
+          "fix": 1.5,
+          "harm": 1.75,
+          "true_margin_increased": 209
+        },
+        "high_vs_low_ci": {
+          "micro_percentile_ci95": [
+            -0.33690229561026375,
+            -0.19419054611058656
+          ],
+          "balanced_percentile_ci95": [
+            -0.5388891529013208,
+            -0.2750096641002933
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        },
+        "high_vs_all_ci": {
+          "micro_percentile_ci95": [
+            -0.22852766892933782,
+            -0.12945946819061738
+          ],
+          "balanced_percentile_ci95": [
+            -0.40896673996434807,
+            -0.20662088432911968
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        }
+      },
+      "drop_2": {
+        "max_error_LME": 3.439350519940376e-07,
+        "highest_weight_favors_runner": 73,
+        "highest_not_max_winner_effect": 173,
+        "true_both_signs": 425,
+        "winner_pair_both_signs": 429,
+        "some_removal_fixes": 11,
+        "some_removal_harms": 11,
+        "high": {
+          "delta_acc": 0.9324009324009324,
+          "true_margin": -0.27051289048859045,
+          "true_margin_on_correct": -0.4111150001604871,
+          "true_margin_on_wrong": 0.5777096727779334,
+          "winner_margin": -0.41416193032589166,
+          "fix": 11,
+          "harm": 7,
+          "true_margin_increased": 108
+        },
+        "low": {
+          "delta_acc": 0.0,
+          "true_margin": 0.17877955412535385,
+          "true_margin_on_correct": 0.26967328517887745,
+          "true_margin_on_wrong": -0.3695629545254117,
+          "winner_margin": 0.30238324762640933,
+          "fix": 0,
+          "harm": 0,
+          "true_margin_increased": 302
+        },
+        "all": {
+          "delta_acc": 0.03885003885003887,
+          "true_margin": -0.009857140937636295,
+          "true_margin_on_correct": -0.014473721441429202,
+          "true_margin_on_wrong": 0.017993705380327466,
+          "winner_margin": 0.005177064916539145,
+          "fix": 3.5,
+          "harm": 3.333333333333333,
+          "true_margin_increased": 197
+        },
+        "high_vs_low_ci": {
+          "micro_percentile_ci95": [
+            -0.5944015887143682,
+            -0.3052524616377048
+          ],
+          "balanced_percentile_ci95": [
+            -0.645718439039915,
+            -0.16379428260287138
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        },
+        "high_vs_all_ci": {
+          "micro_percentile_ci95": [
+            -0.34305560818019937,
+            -0.17836806088894416
+          ],
+          "balanced_percentile_ci95": [
+            -0.40985767172603155,
+            -0.07267228302057561
+          ],
+          "images_per_country": [
+            2,
+            141
+          ],
+          "draws": 10000,
+          "note": "Descriptive intervals conditional on these held-out images; two Vietnam test images give very weak coverage."
+        }
+      }
+    }
+  },
+  "rowcounts": {
+    "val_seed_406_crop_ablation.csv": 4320,
+    "val_seed_407_crop_ablation.csv": 4320,
+    "val_seed_408_crop_ablation.csv": 4320,
+    "test_seed_406_crop_ablation.csv": 4290,
+    "test_seed_407_crop_ablation.csv": 4290,
+    "test_seed_408_crop_ablation.csv": 4290
+  },
+  "hashes": {
+    "val_seed_406_crop_ablation.csv": "bd69e3dfef62cc63033de3f1a9d2ed172fe5d82e2cd881a972b6950e14438e7e",
+    "val_seed_407_crop_ablation.csv": "f772b0e3d008be7d3b7f141a0f14d06956b77fb95fc4c604883dea5d56f4b22f",
+    "val_seed_408_crop_ablation.csv": "f35660b26596e785bdc0951824a869a26772824931d8c0c45e680f6a5520ec0c",
+    "test_seed_406_crop_ablation.csv": "e20d559bf2acdc0c259e6de655ad595e5387bfe64b6a08ae2202e3554e2b3126",
+    "test_seed_407_crop_ablation.csv": "33a26fcc87c601ee36c1c2ae915b46671f772b271cd084e299499414b7863372",
+    "test_seed_408_crop_ablation.csv": "67618e9a82b8145b71d42620be6609475b3860a6f6002ea43e1dc6cacb2a9983"
+  }
+}

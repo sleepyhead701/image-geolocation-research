@@ -1,0 +1,19 @@
+{
+  "seed": 406,
+  "epochs": 30,
+  "head_only_epochs": 2,
+  "batch_size": 24,
+  "num_workers": 4,
+  "width": 512,
+  "height": 256,
+  "crop_size": 160,
+  "lr_head": 0.0005,
+  "lr_backbone": 3e-05,
+  "weight_decay": 0.0001,
+  "patience": 5,
+  "amp": true,
+  "pretrained": true,
+  "use_signs": true,
+  "use_road": true,
+  "gradient_clip": 1.0
+}

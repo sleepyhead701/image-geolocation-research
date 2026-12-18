@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2506.14674",
+  "url": "https://arxiv.org/abs/2506.14674",
+  "checked_on": "2026-10-20",
+  "title": "Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models",
+  "authors": [
+    "Li, Ling",
+    "Zhou, Yao",
+    "Liang, Yuxuan",
+    "Tsung, Fugee",
+    "Wei, Jiaheng"
+  ],
+  "first_submission": "2025/06/17",
+  "abstract": "Abstract: Previous methods for image geo-localization have typically treated the task as either classification or retrieval, often relying on black-box decisions that lack interpretability. The rise of large vision-language models (LVLMs) has enabled a rethinking of geo-localization as a reasoning-driven task grounded in visual cues. However, two major challenges persist. On the data side, existing reasoning-focused datasets are primarily based on street-view imagery, offering limited scene diversity and constrained viewpoints. On the modeling side, current approaches predominantly rely on supervised fine-tuning, which yields only marginal improvements in reasoning capabilities. To address these challenges, we propose a novel pipeline that constructs a reasoning-oriented geo-localization dataset, MP16-Reason, using diverse social media images. We introduce GLOBE, Group-relative policy optimization for Localizability assessment and Optimized visual-cue reasoning, yielding Bi-objective geo-Enhancement for the VLM in recognition and reasoning. GLOBE incorporates task-specific rewards that jointly enhance localizability assessment, visual-cue reasoning, and geolocation accuracy. Both qualitative and quantitative results demonstrate that GLOBE outperforms state-of-the-art open-source LVLMs on geo-localization tasks, particularly in diverse visual scenes, while also generating more insightful and interpretable reasoning trajectories. The data and code are available at this https URL .",
+  "history": "Submission history From: Ling Li [ view email ] [v1] Tue, 17 Jun 2025 16:07:58 UTC (4,126 KB) [v2] Fri, 24 Oct 2025 13:02:36 UTC (4,436 KB)",
+  "comments": "NeurIPS 2025",
+  "journal_reference": "",
+  "project_links": [
+    "https://github.com/lingli1996/GLOBE",
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

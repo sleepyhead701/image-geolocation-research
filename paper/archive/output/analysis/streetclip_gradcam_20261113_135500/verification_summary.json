@@ -1,0 +1,14 @@
+{
+  "cases": 16,
+  "stratified_cases": 12,
+  "outcome_selected_cases": 4,
+  "max_attribution_vs_inference_logit_difference": 0.0,
+  "class_logit_zero_positive_maps": 0,
+  "contrastive_zero_positive_maps": 0,
+  "gradcam_contrastive_top3_mean_drop": 0.3748934268951416,
+  "gradcam_contrastive_top3_median_drop": -0.07576537132263184,
+  "occlusion_top3_mean_drop": 1.6885743339856465,
+  "random_top3_mean_drop": -0.011985152959823608,
+  "gradcam_positive_drop_cases": 5,
+  "gradcam_greater_than_random_mean_cases": 6
+}

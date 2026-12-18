@@ -1,0 +1,27 @@
+{
+  "queue": "10670|PENDING|0:00|(Priority)",
+  "shorter_walltime_preflight": {
+    "code": 0,
+    "details": "sbatch: Job 10677 to start at 2026-11-19T05:24:08 a using 8 processors on nodes h200node02 in partition normal\n"
+  },
+  "model_api_verification": [
+    {
+      "model": "siglip2",
+      "all_expected_pretrained_keys_present": true,
+      "tiny_cpu_api_forward_shape": [
+        1,
+        32
+      ],
+      "note": "API/processor test only, not pretrained accuracy or a GPU training run"
+    },
+    {
+      "model": "streetclip",
+      "all_expected_pretrained_keys_present": true,
+      "tiny_cpu_api_forward_shape": [
+        1,
+        768
+      ],
+      "note": "API/processor test only, not pretrained accuracy or a GPU training run"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "root": "/datastore/binhvp/DinhThienPhuc",
+  "stamp": "crop_mechanism_preflight_20261215_115400",
+  "archive": "/datastore/binhvp/DinhThienPhuc/tmp/crop_mechanism_preflight_20261215_115400.tar.gz",
+  "sha": {
+    "geofusion/crop_mechanism_views.py": "fd4a6dbfec742006e34549ffa8f9d6536bb834f00a4933ec18b54d1b953edf58",
+    "geofusion/crop_mechanism_encoder.py": "03cf5362e7a123c7a9114dbae1dbe44d3a057ffc227b82889be04b8b12173014",
+    "geofusion/crop_mechanism_study.py": "8c62533209ad07c36278feed894f36e69035b9b85c4977d9b035a38d15d067e1",
+    "tests/test_crop_mechanism_study.py": "7a82e3fcb35d8dad69d9b6d0719100e00a57c26db7e5427578edff30d3242a36",
+    "hpc/run_crop_mechanism_35gb.sbatch": "85a745b660d79b7fd7546414ed9f45cd4e9cc2b21c688d78cd58f8d471d52638",
+    "research/crop_mechanisms_protocol_20261214.txt": "3621ade8cf8a339c47d07f5c9f097265a175a572ba971648e24b1a7b3d00c238"
+  }
+}

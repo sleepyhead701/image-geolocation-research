@@ -1,0 +1,29 @@
+{
+  "changes": [
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652",
+      "old_sha256": "bd6a8644e7692ffa4dd6926772eb968cf0cb1493abefb4396943c03584e4101d",
+      "new_sha256": "764a29c1126d74b6261904ef7f07b67dfa0a7f9581c23d9dcaf7bc7a617b64dd",
+      "reason": "Treat a missing final newline as an uncommitted prediction; all evaluators confirmed PENDING before patch"
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143954",
+      "old_sha256": "f6bb61c7ffa90fa225953240fb256189e1c3271e351ed2d6d59dd6b522919424",
+      "new_sha256": "6dffadd6767a51c9ad736ffcba8ba1debfc057f59fc56dd84b5d2ed819533158",
+      "reason": "Treat a missing final newline as an uncommitted prediction; all evaluators confirmed PENDING before patch"
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_145455",
+      "old_sha256": "3a90276add919701d13730be5ce454712cf236941e7457e79a8590f41b813689",
+      "new_sha256": "74b39ab598fa0c7eac0cc9974f0bb102b300958efb0c2011bacbcd5de5d33d56",
+      "reason": "Treat a missing final newline as an uncommitted prediction; all evaluators confirmed PENDING before patch"
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_gps_20261121_144522",
+      "old_sha256": "f6bb61c7ffa90fa225953240fb256189e1c3271e351ed2d6d59dd6b522919424",
+      "new_sha256": "6dffadd6767a51c9ad736ffcba8ba1debfc057f59fc56dd84b5d2ed819533158",
+      "reason": "Treat a missing final newline as an uncommitted prediction; all evaluators confirmed PENDING before patch"
+    }
+  ],
+  "journal_tests": "passed"
+}

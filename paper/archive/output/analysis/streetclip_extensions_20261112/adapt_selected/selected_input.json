@@ -1,0 +1,10 @@
+{
+  "stage": "resolution672",
+  "variant": "cosine_la_tau05",
+  "macro_f1": 0.6593947551161539,
+  "top1": 0.8613742494996665,
+  "cache": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/resolution672/features",
+  "directory": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/resolution672/cosine_la_tau05",
+  "width": 672,
+  "height": 294
+}

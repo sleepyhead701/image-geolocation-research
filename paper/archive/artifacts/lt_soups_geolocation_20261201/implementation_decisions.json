@@ -1,0 +1,298 @@
+{
+  "official_commit": "6c028fdf249783590c10abe9158975743b56d20b",
+  "paper_sha256": "c48b23e78709a52a350613a320ffb88cbaf4249ef44e74294817383df3619f24",
+  "official_files_sha256": {
+    "trainer.py": "ddd7b7615ceeed902d0e109b265041fd0a1a3358494e8d2ab26e92c679198049",
+    "merge.py": "084101edd260b2b32bdc1fd552511d8d3fcc41912a0491eed0e36fb609cef67a",
+    "utils/losses.py": "a1bed0bc1c3c0fd9a19ed2ca2f49e566798654dd4b03f1f97115da5d9b4c1cf6",
+    "utils/config.py": "9e16ec88a556dabf0934733f4d318cf405bd098b30e3a967589dd5177f9cdf24",
+    "scripts/run_lt_soups.sh": "9525e8e58687922d56d96cf76d7a9d64f0b1e082664876699c509e88a3f5471c"
+  },
+  "config": {
+    "version": 1,
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "caps": [
+      64,
+      256,
+      1024
+    ],
+    "members_per_cap": 2,
+    "sampling_seed": 20261201,
+    "sampling": "kmeans",
+    "kmeans": {
+      "n_init": 3,
+      "max_iter": 100,
+      "minibatch_threshold": 2048,
+      "batch_size": 2048
+    },
+    "lora": {
+      "rank": 8,
+      "alpha": 16,
+      "last_blocks": 2
+    },
+    "warmup": {
+      "epochs": 100,
+      "batch_size": 512,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "tau": 1.0,
+      "ema_decay": 0.0
+    },
+    "finetune": {
+      "epochs": 6,
+      "micro_batch": 8,
+      "effective_batch": 32,
+      "workers": 4,
+      "lr_head": 0.0001,
+      "lr_lora": 0.0001,
+      "weight_decay_head": 0.0001,
+      "weight_decay_lora": 0.0,
+      "tau": 1.0,
+      "ema_decay": 0.99,
+      "checkpoint_steps": 100,
+      "warmup_min_steps": 20,
+      "warmup_fraction": 0.01,
+      "minimum_lr_fraction": 0.1
+    },
+    "merge": {
+      "old_weights": [
+        0.3,
+        0.7
+      ],
+      "selection": "validation_macro_f1_then_top1_then_higher_retention",
+      "include_pretrained_anchor": true
+    },
+    "classifier": {
+      "epochs": 100,
+      "batch_size": 512,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "tau": 1.0,
+      "ema_decay": 0.99
+    },
+    "reranker": {
+      "epochs": 60,
+      "batch_size": 512,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "eta_min": 1e-05,
+      "train_weight": 0.5,
+      "tau": 0.5,
+      "method": "classwise"
+    },
+    "cosine_scale": 25.0,
+    "global_size": [
+      672,
+      294
+    ],
+    "crop_size": 336,
+    "primary_metric": "macro_f1_supported",
+    "secondary_metric": "top1_accuracy",
+    "test_selection": false
+  },
+  "train_statistics": {
+    "classes": 124,
+    "train_images": 34997,
+    "min_train": 1,
+    "max_train": 8407,
+    "imbalance_ratio": 8407.0,
+    "singleton_classes": 19,
+    "head_classes_over100": 44,
+    "caps": [
+      {
+        "cap": 64,
+        "images": 4978,
+        "fraction": 0.14224076349401377,
+        "classes": 124,
+        "actual_imbalance_ratio": 64.0
+      },
+      {
+        "cap": 256,
+        "images": 12095,
+        "fraction": 0.34560105151870163,
+        "classes": 124,
+        "actual_imbalance_ratio": 256.0
+      },
+      {
+        "cap": 1024,
+        "images": 22775,
+        "fraction": 0.6507700660056577,
+        "classes": 124,
+        "actual_imbalance_ratio": 1024.0
+      }
+    ]
+  },
+  "references": [
+    {
+      "name": "LT-Soups v2, Algorithm 1, section 4, Appendix A/D",
+      "url": "https://arxiv.org/pdf/2511.10683v2"
+    },
+    {
+      "name": "Official trainer, pinned commit",
+      "url": "https://github.com/Masseeh/LT-Soups/blob/6c028fdf249783590c10abe9158975743b56d20b/trainer.py"
+    },
+    {
+      "name": "Official separate merger (opposite coefficient convention)",
+      "url": "https://github.com/Masseeh/LT-Soups/blob/6c028fdf249783590c10abe9158975743b56d20b/merge.py"
+    },
+    {
+      "name": "Official LogitAdjustedLoss",
+      "url": "https://github.com/Masseeh/LT-Soups/blob/6c028fdf249783590c10abe9158975743b56d20b/utils/losses.py"
+    },
+    {
+      "name": "Model Soups, ICML 2022",
+      "url": "https://arxiv.org/abs/2203.05482"
+    },
+    {
+      "name": "Decoupling Representation and Classifier, ICLR 2020",
+      "url": "https://arxiv.org/abs/1910.09217"
+    },
+    {
+      "name": "Logit Adjustment, ICLR 2021",
+      "url": "https://arxiv.org/abs/2007.07314"
+    },
+    {
+      "name": "LoRA, effective weights W0 + alpha/r BA",
+      "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "name": "Core-set diversity context (not an implementation of k-center)",
+      "url": "https://arxiv.org/abs/1708.00489"
+    },
+    {
+      "name": "scikit-learn KMeans implementation",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html"
+    }
+  ],
+  "decisions": [
+    {
+      "component": "Progressive subsampling",
+      "source": "Paper Algorithm 1; official sample_balance_factor",
+      "implementation": "N=3 cap 64/256/1024. m_c=min(n_c,cap), using TRAIN counts only. Actual rho=max(m)/min(m).",
+      "adaptation": "With min train count=1, the first ratios 1/2/4 give only 124/229/437 images. The chosen caps retain 14.22/34.56/65.08 percent of train."
+    },
+    {
+      "component": "Diversity sampling",
+      "source": "New GeoLocation component replacing random subset sampling",
+      "implementation": "Classwise KMeans on unit-normalized 768-D ORIGINAL pretrained StreetCLIP features. Closest real assigned image per cluster. No fitted PCA, no synthetic centroid images.",
+      "adaptation": "MiniBatchKMeans for n>2048 and k>256 controls CPU cost; n_init=3, max_iter=100. Empty clusters use farthest remaining real-image fill, logged individually."
+    },
+    {
+      "component": "Two members per cap",
+      "source": "Paper M=2; official branch average",
+      "implementation": "Two distinct deterministic clustering seeds per cap, without replacement, shared across experiment seeds 406/407/408. Six member models per soup, 18 in total.",
+      "adaptation": "This is diversity-aware resampling, not bootstrap-with-replacement. Official sample_loader also selects without replacement and receives the same iteration seed for both branches; this implementation intentionally separates branch seeds."
+    },
+    {
+      "component": "Independent initialization",
+      "source": "Common pretrained theta0; current baseline warm-up; LT-Soups Appendix A PEFT compatibility",
+      "implementation": "Every member loads pinned original StreetCLIP e3561ba2ad9b. Same seeded random cosine-head anchor within one experiment seed. Warm-up head uses only that member subset for 100 epochs, then LoRA for 6 epochs.",
+      "adaptation": "No released GeoGuessr adapters or already-trained baseline head initialize the new members. Text-prompt initialization of the paper is replaced by subset-only cosine warm-up. Appendix A already tests LoRA-before-merge and reports little benefit on TinyImageNet-LT; LoRA plus soups alone is not a new contribution."
+    },
+    {
+      "component": "EMA",
+      "source": "Official get_ema_avg_fn(0.99), fast_adapt",
+      "implementation": "First successful optimizer step is copied. Later shadow=.99*old+.01*new; trainable A/B and classifier parameters only. Validation selects an EMA checkpoint by Macro-F1 then Top-1.",
+      "adaptation": "The printed paper formula places .99 on current weights; follow the official PyTorch implementation. In PEFT, EMA is in A/B parameter space; it is not asserted to equal EMA of the full effective W matrices."
+    },
+    {
+      "component": "Recursive averaging",
+      "source": "Paper Algorithm 1; trainer.py and merge.py compared",
+      "implementation": "First form full effective deltas alpha/r*B@A for each member; uniformly average two members per cap; recursively combine increasing caps, starting from the pretrained anchor.",
+      "adaptation": "old_weight in {.3,.7} means S=old_weight*S+(1-old_weight)*W_new. Official trainer merge_lm is 1-old_weight; separate merge.py uses the paper convention. Choose only on validation, before classifier re-training."
+    },
+    {
+      "component": "Exact compact storage",
+      "source": "Algebraic consequence of frozen baseline backbone",
+      "implementation": "Unmodified pretrained tensors are identical in every member. Store only dense Q/V deltas and reconstruct W0+delta. No SVD or rank truncation, no averaged A/B products.",
+      "adaptation": "This is exactly full-weight averaging on the changed matrices. The final encoder contains ordinary dense linear layers and has no ensemble or LoRA branches at inference."
+    },
+    {
+      "component": "Classifier re-training",
+      "source": "Paper stage 2 and cRT literature",
+      "implementation": "Freeze the entire merged encoder. Fit cosine head on all 34997 original train images, 100 epochs, EMA .99, LA tau=1.",
+      "adaptation": "Merged head initializes cRT. Keep baseline lr=.001, wd=.0001, scale25. Backbone remains frozen; full train priors are recomputed for this stage."
+    },
+    {
+      "component": "Logit Adjustment",
+      "source": "Official LogitAdjustedLoss",
+      "implementation": "CE(logits + tau*log(n_c/sum(n)), y), tau=1 for subset warm-up, LoRA and global cRT. Subset-specific counts for subset stages; full-train counts for cRT.",
+      "adaptation": "The current released baseline uses tau=.5. This global loss change is explicit. The existing local reranker keeps tau=.5 and its entire 60-epoch configuration. Inference uses raw logits without another prior correction."
+    },
+    {
+      "component": "Baseline protocol",
+      "source": "Current Release v1 and existing metric/reranker functions",
+      "implementation": "124 outputs; fixed split 34997/7495/7504; original-frame UI masking; global672x294; 4 crops336, fraction.65; candidate-classwise log-mean-exp; seeds406/407/408.",
+      "adaptation": "Macro-F1 on 111 supported test labels primary; Top-1 secondary; Top-5 and both rare-group F1 from full confusion matrices. The new soup generates its own global Top-5; reranking preserves that set."
+    },
+    {
+      "component": "Selection and reporting",
+      "source": "Validation-only model selection; stricter test sealing",
+      "implementation": "Seal member EMA epochs, merge coefficient, cRT head, local head and local lambda for ALL three seeds before test evaluation. Report mean and sample SD, five metrics, deltas against the released baseline.",
+      "adaptation": "Also report baseline-global and soup-global to separate global changes from reranking. No test-based choice of cap, seed, lambda or epochs."
+    },
+    {
+      "component": "Budget and ablations",
+      "source": "Current single-MIG execution policy",
+      "implementation": "One H200 MIG35, four CPUs, 16GB host RAM. One new sequential job afterok:234058. CLAHE and other users jobs are untouched. Cache full float32 global/crops once per soup.",
+      "adaptation": "Fine-tune lr1e-4, effective batch32, micro8, six epochs preserve baseline settings. Warmup/cosine step schedule follows official code (20-step minimum, whereas Appendix D says100). Random sampling is implemented as a matched future control; it is not silently included in the primary experiment."
+    }
+  ],
+  "baseline_modified": false,
+  "training_results_available": false,
+  "hpc_isolated_dependencies": {
+    "path": "/datastore/binhvp/DinhThienPhuc/envs/lt_soups_deps_20261201",
+    "versions": {
+      "numpy": "1.26.4",
+      "torch": "2.9.1+cu128",
+      "scipy": "1.16.3",
+      "sklearn": "1.8.0",
+      "joblib": "1.5.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "wheel_sha256": {
+      "joblib-1.5.2-py3-none-any.whl": "4e1f0bdbb987e6d843c70cf43714cb276623def372df3c22fe5266b2670bc241",
+      "scikit_learn-1.8.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "a0bcfe4d0d14aec44921545fd2af2338c7471de9cb701f1da4c9d85906ab847a",
+      "scipy-1.16.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "72d1717fd3b5e6ec747327ce9bda32d5463f472c9dce9f54499e81fbd50245a1",
+      "threadpoolctl-3.6.0-py3-none-any.whl": "43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb"
+    },
+    "baseline_environment_unchanged": true,
+    "baseline": {
+      "numpy": "1.26.4",
+      "torch": "2.9.1+cu128",
+      "scipy": "1.17.1",
+      "numpy_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/numpy/__init__.py",
+      "torch_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/torch/__init__.py",
+      "scipy_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/scipy/__init__.py"
+    }
+  },
+  "sampling_audit": {
+    "train_only": true,
+    "test_or_validation_used": false,
+    "main_subsets": 6,
+    "main_subsets_sha256": "89b651568d5c14bff04ccc37a782c34554a93163c835a08c997fc2271a8d5b9e",
+    "random_control_training_submitted": false,
+    "diagnostics_sha256": "37b002f6e9d8fcaeb39e8a190198c6c092194b90da3100c96329158a58b51893",
+    "by_cap": [
+      {
+        "cap": 64,
+        "kmeans_mean_nearest_cosine_distance": 0.052802189213544654,
+        "random_mean_nearest_cosine_distance": 0.06230555141700622
+      },
+      {
+        "cap": 256,
+        "kmeans_mean_nearest_cosine_distance": 0.034302508446130774,
+        "random_mean_nearest_cosine_distance": 0.03997464502907629
+      },
+      {
+        "cap": 1024,
+        "kmeans_mean_nearest_cosine_distance": 0.016356637127784672,
+        "random_mean_nearest_cosine_distance": 0.019050957206699737
+      }
+    ]
+  }
+}

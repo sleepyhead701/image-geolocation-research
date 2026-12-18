@@ -1,0 +1,716 @@
+{
+  "name": "paper_pipelines_20261207_214153",
+  "root": "/datastore/binhvp/DinhThienPhuc",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "test_samples": 7504,
+  "output_labels": 124,
+  "supported_test_labels": 111,
+  "allocation_budget_seconds": 248400,
+  "maximum_concurrent_gpus": 1,
+  "already_complete_do_not_rerun": [
+    "qwen4",
+    "qwen8",
+    "llava_mistral",
+    "georeasoner_native",
+    "georeasoner_likelihood124"
+  ],
+  "tasks": [
+    {
+      "key": "qwen2_resume",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/qwen2_resume",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/hpc/prepare_paper_campaign.py",
+          "copy-resume",
+          "--source",
+          "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen2",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/qwen2_resume"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652/benchmark_specs/qwen2.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/qwen2_89644892e4d8"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652/benchmark_specs/qwen2.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/qwen2_89644892e4d8",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/qwen2_resume"
+        ]
+      ],
+      "protocol": "Exact old recipe and journal fingerprint; resume 414/7504 in a new output"
+    },
+    {
+      "key": "llava_vicuna",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/llava_vicuna",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/llava_vicuna.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/llava_vicuna_c916e6cdcd76"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/llava_vicuna.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/llava_vicuna_c916e6cdcd76",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/llava_vicuna_validation",
+          "--preflight-only"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/llava_vicuna.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/llava_vicuna_c916e6cdcd76",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/llava_vicuna"
+        ]
+      ],
+      "protocol": "Matched 7504 masked test; native weights/processors, shared country Top-5 prompt; not full raw-paper reproduction"
+    },
+    {
+      "key": "llava_llama3",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/llava_llama3",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/llava_llama3.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/llava_llama3_b041c0d0ea0d"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/llava_llama3.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/llava_llama3_b041c0d0ea0d",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/llava_llama3_validation",
+          "--preflight-only"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/llava_llama3.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/llava_llama3_b041c0d0ea0d",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/llava_llama3"
+        ]
+      ],
+      "protocol": "Matched 7504 masked test; native weights/processors, shared country Top-5 prompt; not full raw-paper reproduction"
+    },
+    {
+      "key": "internvl1",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl1",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl1.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl1_9d423ea1ae9f"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl1.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl1_9d423ea1ae9f",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl1_validation",
+          "--preflight-only"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl1.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl1_9d423ea1ae9f",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl1"
+        ]
+      ],
+      "protocol": "Matched 7504 masked test; native weights/processors, shared country Top-5 prompt; not full raw-paper reproduction"
+    },
+    {
+      "key": "internvl4",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl4",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl4.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl4_2cf4a8158bbc"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl4.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl4_2cf4a8158bbc",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl4_validation",
+          "--preflight-only"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl4.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl4_2cf4a8158bbc",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl4"
+        ]
+      ],
+      "protocol": "Matched 7504 masked test; native weights/processors, shared country Top-5 prompt; not full raw-paper reproduction"
+    },
+    {
+      "key": "internvl8",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl8",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl8.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl8_e9e4c0dc1db5"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl8.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl8_e9e4c0dc1db5",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl8_validation",
+          "--preflight-only"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245/bin/python",
+          "-m",
+          "geofusion.geobench_vlm",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/internvl8.json",
+          "--model-dir",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/internvl8_e9e4c0dc1db5",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/internvl8"
+        ]
+      ],
+      "protocol": "Matched 7504 masked test; native weights/processors, shared country Top-5 prompt; not full raw-paper reproduction"
+    },
+    {
+      "key": "streetclip_zeroshot",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/streetclip_zeroshot",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_foundation",
+          "download",
+          "--encoder",
+          "streetclip",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/foundation_v3"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_foundation",
+          "evaluate",
+          "--encoder",
+          "streetclip",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/foundation_v3",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/streetclip_zeroshot"
+        ]
+      ],
+      "protocol": "Country-text zero shot"
+    },
+    {
+      "key": "siglip2_matched_probe",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/siglip2_matched_probe",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_foundation",
+          "download",
+          "--encoder",
+          "siglip2",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/foundation_v3"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_foundation",
+          "evaluate",
+          "--encoder",
+          "siglip2",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/foundation_v3",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/siglip2_matched_probe"
+        ]
+      ],
+      "protocol": "Frozen encoder; 2 heads x 3 seeds on new split; validation selects head before test"
+    },
+    {
+      "key": "dinov2_matched_probe",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/dinov2_matched_probe",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_foundation",
+          "download",
+          "--encoder",
+          "dinov2",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/foundation_v3"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "-m",
+          "geofusion.geobench_foundation",
+          "evaluate",
+          "--encoder",
+          "dinov2",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/foundation_v3",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/dinov2_matched_probe"
+        ]
+      ],
+      "protocol": "Frozen encoder; 2 heads x 3 seeds on new split; validation selects head before test"
+    },
+    {
+      "key": "geoclip",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/geoclip",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/hpc/prepare_paper_campaign.py",
+          "modern"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.geobench_gps",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/geoclip.json",
+          "--official",
+          "/datastore/binhvp/DinhThienPhuc/third_party/geobench_geoclip_38cf5e389eaa",
+          "--weights",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/geoclip_32bd64288804"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.geobench_gps",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/geoclip.json",
+          "--official",
+          "/datastore/binhvp/DinhThienPhuc/third_party/geobench_geoclip_38cf5e389eaa",
+          "--weights",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/geoclip_32bd64288804",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--geometry",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/countries.geojson",
+          "--streetclip",
+          "/datastore/binhvp/DinhThienPhuc/models/foundation_v3/streetclip_e3561ba2ad9b",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/geoclip"
+        ]
+      ],
+      "protocol": "Author GPS inference; explicit polygon-based country adapter; no GPS metric without ground truth"
+    },
+    {
+      "key": "plonk",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/plonk",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/hpc/prepare_paper_campaign.py",
+          "modern"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.geobench_gps",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/plonk.json",
+          "--official",
+          "/datastore/binhvp/DinhThienPhuc/third_party/geobench_plonk_76d46410910c",
+          "--weights",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/plonk_e23229f4dd91"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.geobench_gps",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/plonk.json",
+          "--official",
+          "/datastore/binhvp/DinhThienPhuc/third_party/geobench_plonk_76d46410910c",
+          "--weights",
+          "/datastore/binhvp/DinhThienPhuc/models/geobench/plonk_e23229f4dd91",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--geometry",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/countries.geojson",
+          "--streetclip",
+          "/datastore/binhvp/DinhThienPhuc/models/foundation_v3/streetclip_e3561ba2ad9b",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/plonk"
+        ]
+      ],
+      "protocol": "Author GPS inference; explicit polygon-based country adapter; no GPS metric without ground truth"
+    },
+    {
+      "key": "gaea_native",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/gaea_native",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/hpc/prepare_paper_campaign.py",
+          "modern"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/gaea_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/gaea_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/gaea_native_validation",
+          "--preflight-only"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/gaea_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/gaea_native"
+        ]
+      ],
+      "protocol": "author_location_inference_prompt_and_generation_sdpa_compatibility"
+    },
+    {
+      "key": "globe_native",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/globe_native",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/hpc/prepare_paper_campaign.py",
+          "modern"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/globe_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/hpc/prepare_paper_campaign.py",
+          "vllm"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/globe_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/globe_native_validation",
+          "--preflight-only"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/globe_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/globe_native"
+        ]
+      ],
+      "protocol": "current_author_README_prompt_COT_vllm085_temperature06"
+    },
+    {
+      "key": "hologeo_native",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/hologeo_native",
+      "cwd": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153",
+      "prepare": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/hpc/prepare_paper_campaign.py",
+          "modern"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "download",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/hologeo_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207"
+        ]
+      ],
+      "evaluate": [
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/hologeo_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/hologeo_native_validation",
+          "--preflight-only"
+        ],
+        [
+          "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+          "-m",
+          "geofusion.paper_native_country",
+          "evaluate",
+          "--spec",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/campaign_specs/hologeo_native.json",
+          "--models-root",
+          "/datastore/binhvp/DinhThienPhuc/models/papers_20261207",
+          "--prepared",
+          "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214153/artifacts/streetclip_visual_split_20261110",
+          "--data-root",
+          "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+          "--output",
+          "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214153/hologeo_native"
+        ]
+      ],
+      "protocol": "author_evaluate_hologeo_infer_geo_info_DEFAULT_GEO_PROMPT_3000_greedy_fp16_sdpa"
+    }
+  ]
+}

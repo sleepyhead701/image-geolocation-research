@@ -1,0 +1,8 @@
+{
+  "id": 1434213960,
+  "full_name": "sleepyhead701/image-geolocation-research",
+  "html_url": "https://github.com/sleepyhead701/image-geolocation-research",
+  "clone_url": "https://github.com/sleepyhead701/image-geolocation-research.git",
+  "private": true,
+  "description": "Country-level image geolocation research with StreetCLIP, LoRA, long-tail learning, and candidate-specific crop reranking."
+}

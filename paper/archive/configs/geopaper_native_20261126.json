@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "test_samples": 7504,
+  "output_labels": 124,
+  "supported_test_labels": 111,
+  "ui_mask": true,
+  "no_jobs_submitted": true,
+  "scope": "Audit reconstruction of paper stacked LoRAs, evaluated separately from literal released infer.py on the same masked test",
+  "ranking_extension": {
+    "question": "Identify the country or territory where this image was taken. Answer with only its country or territory name, without a city or explanation.",
+    "candidate_count": 124,
+    "candidate_names": "fixed dataset spelling",
+    "score": "sum log p(label tokens + end-of-turn)",
+    "uses_native_generated_answer": false,
+    "uses_test_labels_or_gps_in_prompt": false,
+    "vision_prefills_per_image": 1,
+    "temperature_or_sampling": "none; raw forward probabilities",
+    "native_top1_may_differ": true,
+    "not_an_original_paper_method": true
+  },
+  "environments": {
+    "modern": {
+      "python": "3.12",
+      "required_versions": {
+        "transformers": "4.57.1",
+        "peft": "0.17.1"
+      }
+    },
+    "legacy": {
+      "python": "3.11",
+      "required_versions": {
+        "transformers": "4.33.0",
+        "peft": "0.7.1"
+      }
+    },
+    "vllm": {
+      "python": "3.12",
+      "required_versions": {
+        "vllm": "0.11.0"
+      }
+    }
+  },
+  "models": {
+    "georeasoner": {
+      "key": "georeasoner",
+      "environment": "legacy",
+      "checkpoint": {
+        "repo": "ling1996/GeoReasoner_Models",
+        "revision": "78f085c66653b1efd623c2f1810aee35cca76611",
+        "files": [
+          {
+            "rfilename": "train_loc.zip",
+            "blobId": "2f949c4e22130a5a89109fcc1488e47b484add9a",
+            "size": 177236837,
+            "lfs": {
+              "sha256": "026404cf97e7c2f2d87ed7889a86383cf4bbf5b2c7f535003483b9424040590b",
+              "size": 177236837,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "train_reason.zip",
+            "blobId": "af2dba3b162ef8740c60fa43311dbc651fa77071",
+            "size": 416190392,
+            "lfs": {
+              "sha256": "1af0aff7df9ac28bdd6da1cbc8e227b05d3d3d744df06e7e673c6608538ef420",
+              "size": 416190392,
+              "pointerSize": 134
+            }
+          }
+        ],
+        "directory": "georeasoner_78f085c66653",
+        "archives": [
+          "train_reason.zip",
+          "train_loc.zip"
+        ]
+      },
+      "base": {
+        "repo": "Qwen/Qwen-VL-Chat",
+        "revision": "f57cfbd358cb56b710d963669ad1bcfb44cdcdd8",
+        "files": [
+          {
+            "rfilename": "config.json",
+            "blobId": "7ccb18926650500777d3277722d3b2733a6d12bc",
+            "size": 1159
+          },
+          {
+            "rfilename": "configuration_qwen.py",
+            "blobId": "2ccfc926ca2615796fd0822d0bc2e140a38aa1f7",
+            "size": 2087
+          },
+          {
+            "rfilename": "generation_config.json",
+            "blobId": "8fdb7a43e3764d752c513a6b6b4315b4210a5fc9",
+            "size": 221
+          },
+          {
+            "rfilename": "modeling_qwen.py",
+            "blobId": "67eee3163115ab2a5b824b8a571dc9b551d878e8",
+            "size": 44654
+          },
+          {
+            "rfilename": "pytorch_model-00001-of-00010.bin",
+            "blobId": "e8d9d9e59c39c2f9af057aff31cf1b88155531f8",
+            "size": 1964070255,
+            "lfs": {
+              "sha256": "d63e4b4238be3897d3b44d0f604422fc07dfceaf971ebde7adadd7be7a2a35bb",
+              "size": 1964070255,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00002-of-00010.bin",
+            "blobId": "8e18d3134d931ee81e2e90d85484a97a918cecc4",
+            "size": 1933791629,
+            "lfs": {
+              "sha256": "a14062dc6abcccda58a4d4ab346b0990a7fc6066b571eddfd96b92b0024c32be",
+              "size": 1933791629,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00003-of-00010.bin",
+            "blobId": "ce20f32f63d447769af1e449fccf1fceba7232c2",
+            "size": 1933791629,
+            "lfs": {
+              "sha256": "72051aea446b6961d937ff9586adb5aea2ba435d490daa31d1332bd6c7be682f",
+              "size": 1933791629,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00004-of-00010.bin",
+            "blobId": "94c7348e765443b3f78becdb0db6d1c0f59dbb1a",
+            "size": 1990406267,
+            "lfs": {
+              "sha256": "01292b3d0c48b2141e247625699f5e5889655ffc4c7f2bcf92f3692c24b21234",
+              "size": 1990406267,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00005-of-00010.bin",
+            "blobId": "5f355be21d58cb563a270252aa956f09b6e9491c",
+            "size": 1923281019,
+            "lfs": {
+              "sha256": "75544b895cfb4ac8f59c5bf27a17c355a6e380ec0b83ee27298cc2463abb9914",
+              "size": 1923281019,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00006-of-00010.bin",
+            "blobId": "4e24b03a88fda4b3ad99bd73717e49b35eba52dd",
+            "size": 1933783163,
+            "lfs": {
+              "sha256": "5f31964509ef34c82ab95eaac98121eeac193a1828a53abc2801b75b9fced230",
+              "size": 1933783163,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00007-of-00010.bin",
+            "blobId": "7c98da967003dce6d8919d51cdb741c8b1439080",
+            "size": 1933791693,
+            "lfs": {
+              "sha256": "1dc41b294fe96db7800587308d9235970490e5862d83ee50407be61085589e24",
+              "size": 1933791693,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00008-of-00010.bin",
+            "blobId": "f61a6d9ec48c4b0c52aa624376f7f2a5f2f7a168",
+            "size": 1975364797,
+            "lfs": {
+              "sha256": "164383ddd886d8e18de072be7632c258e6127a885e73cc761056ade7ff62abca",
+              "size": 1975364797,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00009-of-00010.bin",
+            "blobId": "82e9f5b337b3a1d1e58b55a11afe035497bd7278",
+            "size": 1994920659,
+            "lfs": {
+              "sha256": "930b17b36aa050b7ed1853d65f8f2e72a9e944916fdb3f002a7f6d6963ec91be",
+              "size": 1994920659,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model-00010-of-00010.bin",
+            "blobId": "e8793ebe5f3898f5a8cb775fb54aa382c8d5ec7e",
+            "size": 1730967567,
+            "lfs": {
+              "sha256": "1f6ecfbabe9f0868fa2fca4cf726d5d956850e516a12a95aea63b37abc2c27d6",
+              "size": 1730967567,
+              "pointerSize": 135
+            }
+          },
+          {
+            "rfilename": "pytorch_model.bin.index.json",
+            "blobId": "3479c0475adf8bdf2573955dcd9135128f5e28c7",
+            "size": 79941
+          },
+          {
+            "rfilename": "qwen.tiktoken",
+            "blobId": "9b9b0e0416d84d7c88333eb261c77e5fe2d7f7be",
+            "size": 2561218
+          },
+          {
+            "rfilename": "qwen_generation_utils.py",
+            "blobId": "911c6bd6967774bbd6150cab86b02ff101c5ad51",
+            "size": 14873
+          },
+          {
+            "rfilename": "tokenization_qwen.py",
+            "blobId": "98aea2531ddcb9292d846e186768a17611b53090",
+            "size": 21915
+          },
+          {
+            "rfilename": "tokenizer_config.json",
+            "blobId": "9c37cacbcfbb909b4ed2b928c969633a4f84b348",
+            "size": 173
+          },
+          {
+            "rfilename": "visual.py",
+            "blobId": "ca2674398d68c9a23705c930640c362ba20f4c1f",
+            "size": 14555
+          }
+        ],
+        "directory": "qwen_legacy_base_f57cfbd358cb",
+        "reviewed_python_sha256": {
+          "configuration_qwen.py": "8d37195dcafd46685204a9c73fdb5ebc2c3670de22ad8b8e488d137baa2850d9",
+          "modeling_qwen.py": "879c605cd38599134300e0b637e636975baa0574a76c1ce42acbe67d99b56ce0",
+          "qwen_generation_utils.py": "4d7b323726a0f1a3b96400fff2785f8dd5c5a913d9b612317b0f20c89917b4bd",
+          "tokenization_qwen.py": "e4e5da0023ec29d0fbf6784b1a14fc67424a48b5e19cbd36a049da86c4871d0b",
+          "visual.py": "1392ada917844647f958ee712e195c28217fcec11a957a469ce439917c39cec3"
+        }
+      },
+      "official_source": {
+        "repo": "lingli1996/GeoReasoner",
+        "revision": "c17450ec6bde852b75b7c11462165c2be7fa9d3e",
+        "files": {
+          "README.md": "d98be6c2d9c2913416d7630f64c60acaa41ec29439c993c4e6160bc65ee061ce",
+          "GeoReasoner/infer.py": "ac084dbf50ba45fedc7ea17064a7f4a7515ce222bc28a50decbbaf62c6f0c4a3"
+        }
+      },
+      "recipe": "paper_stacked_named_adapters_reconstruction_not_literal_infer_py",
+      "prompt": "According to the content of the image, please think step by step and deduce in which country and city the image is most likely located and offer possible explanations. Output in JSON format, e.g., {'country': '', 'city': '' ,'reasons':''}.",
+      "rank_prompt": "Identify the country or territory where this image was taken. Answer with only its country or territory name, without a city or explanation.",
+      "generation": "unchanged base GenerationConfig: sampling, top_p=0.3, max_new_tokens=512",
+      "preflight_gate": "Verify both released tensor sets remain intact and active; CPU additive-equation parity; GPU native and likelihood validation before test",
+      "known_limits": [
+        "The paper describes stacked LoRAs but released infer.py nests two default-name loads; this explicitly labelled reconstruction is not author-verified.",
+        "Location training lineage is not fully released; factor correlation and archive metadata do not prove equivalence to the authors trained stack.",
+        "Same frozen 7504-image masked test; this does not reproduce the original-paper dataset or headline F1.",
+        "Flash attention disabled as in the previous run."
+      ],
+      "adapter_loading": "paper_stacked_named"
+    }
+  },
+  "country_parser": "field_prefix_v1"
+}

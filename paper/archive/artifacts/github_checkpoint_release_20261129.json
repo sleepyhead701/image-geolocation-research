@@ -1,0 +1,34 @@
+{
+  "published_at": "2026-11-29T23:26:03.016748+07:00",
+  "release_id": 462489318,
+  "release_url": "https://github.com/sleepyhead701/cs406-geoguessr/releases/tag/streetclip-lora672-rerank-v1",
+  "tag": "streetclip-lora672-rerank-v1",
+  "source_commit": "9966246b763c7466fc6e4f9841f00483cfd9ceb2",
+  "private": true,
+  "assets": {
+    "streetclip_lora672_seed_406.pt": {
+      "bytes": 1031381,
+      "sha256": "13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700"
+    },
+    "streetclip_lora672_seed_407.pt": {
+      "bytes": 1031381,
+      "sha256": "ec7ea65a00cec7528db1d2df9236a493f52ab109fd1ca7f1be788987cd804e15"
+    },
+    "streetclip_lora672_seed_408.pt": {
+      "bytes": 1031381,
+      "sha256": "c519a711aee85a776a0da0dfdeb16ced8c6eedbc0e9b779bdf43d9367ed96487"
+    },
+    "checkpoint_manifest.json": {
+      "bytes": 3210,
+      "sha256": "a1f897938c71dd1a9fce5e01e4f665b6f60f2759cd52aa144e3217a66a98211f"
+    },
+    "SHA256SUMS": {
+      "bytes": 291,
+      "sha256": "57b3eccb6e57bcc7b63ab0d175d501589920319c2bf979551a51dd2f15d30cf0"
+    }
+  },
+  "all_assets_downloaded_and_sha256_verified": true,
+  "checkpoint_cpu_load_and_classifier_validation": true,
+  "source_test_count": 14,
+  "full_dataset_training_rerun": false
+}

@@ -1,0 +1,4 @@
+reference,source,top1_accuracy_mean,top5_accuracy_mean,macro_f1_supported_mean,macro_f1_1-19_mean,macro_f1_20-99_mean
+Frozen672 linear CE,/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/resolution672/test_mean_std.csv,0.8682480454868515,0.9793887704335466,0.5492945008419353,0.16626984126984126,0.508134712160978
+LoRA672 cosine LA 0.5,/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/adapt_selected/test_mean_std.csv,0.8647832267235253,0.9787668798862829,0.620921307505529,0.3763227513227513,0.5764277836722105
+LoRA672 classwise rerank,/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/test_mean_std.csv,0.8707800284292821,0.9787668798862829,0.6431823491865656,0.4121031746031746,0.6132639724189239

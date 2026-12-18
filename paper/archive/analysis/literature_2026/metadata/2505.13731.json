@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2505.13731",
+  "url": "https://arxiv.org/abs/2505.13731",
+  "checked_on": "2026-10-20",
+  "title": "GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization",
+  "authors": [
+    "Jia, Pengyue",
+    "Park, Seongheon",
+    "Gao, Song",
+    "Zhao, Xiangyu",
+    "Li, Sharon"
+  ],
+  "first_submission": "2025/05/19",
+  "abstract": "Abstract: Worldwide image geolocalization-the task of predicting GPS coordinates from images taken anywhere on Earth-poses a fundamental challenge due to the vast diversity in visual content across regions. While recent approaches adopt a two-stage pipeline of retrieving candidates and selecting the best match, they typically rely on simplistic similarity heuristics and point-wise supervision, failing to model spatial relationships among candidates. In this paper, we propose GeoRanker, a distance-aware ranking framework that leverages large vision-language models to jointly encode query-candidate interactions and predict geographic proximity. In addition, we introduce a multi-order distance loss that ranks both absolute and relative distances, enabling the model to reason over structured spatial relationships. To support this, we curate GeoRanking, the first dataset explicitly designed for geographic ranking tasks with multimodal candidate information. GeoRanker achieves state-of-the-art results on two well-established benchmarks (IM2GPS3K and YFCC4K), significantly outperforming current best methods.",
+  "history": "Submission history From: Pengyue Jia [ view email ] [v1] Mon, 19 May 2025 21:04:46 UTC (11,810 KB) [v2] Sun, 5 Oct 2025 22:54:40 UTC (11,837 KB) [v3] Tue, 14 Oct 2025 07:13:43 UTC (11,827 KB) [v4] Wed, 24 Jun 2026 08:21:04 UTC (11,819 KB)",
+  "comments": "NeurIPS 2025",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

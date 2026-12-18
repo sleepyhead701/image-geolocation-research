@@ -1,0 +1,162 @@
+{
+  "checked_at_utc": "2026-12-08T08:44:15.116491+00:00",
+  "queue": "322256|phuc_lt_recover|PENDING|0:00|(BeginTime)\n311897|phuc_streetclip_zs|PENDING|0:00|(BeginTime)\n322640_0|gpu.sbatch|PENDING|0:00|(Priority)\n308698|phuc_lt_random|PENDING|0:00|(JobHeldUser)\n",
+  "jobs": {
+    "311897": {
+      "rc": 0,
+      "out": "JobId=311897 JobName=phuc_streetclip_zs UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=BeginTime Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-07T22:06:00 EligibleTime=2026-12-08T17:11:50 AccrueTime=Unknown StartTime=2026-12-08T17:11:50 EndTime=2026-12-09T13:11:50 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T22:06:00 Scheduler=Main Partition=normal AllocNode:Sid=login01:2710170 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/streetclip_zeroshot_short_20261207_220538/run_short.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/streetclip_zeroshot_short_20261207_220538 Comment=streetclip_zeroshot_short_20261207_220538  StdErr=/datastore/binhvp/DinhThienPhuc/logs/streetclip_zeroshot_short_20261207_220538_311897.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/streetclip_zeroshot_short_20261207_220538_311897.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4 \n",
+      "err": ""
+    },
+    "322256": {
+      "rc": 0,
+      "out": "JobId=322256 JobName=phuc_lt_recover UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=BeginTime Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:51:59 EligibleTime=2026-12-09T17:11:50 AccrueTime=Unknown StartTime=2026-12-09T17:11:50 EndTime=2026-12-10T13:11:50 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:51:59 Scheduler=Main Partition=normal AllocNode:Sid=login01:3745325 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948/run_recovery.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948 StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4 \n",
+      "err": ""
+    },
+    "308698": {
+      "rc": 0,
+      "out": "JobId=308698 JobName=phuc_lt_random UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=0 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-07T16:51:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T16:51:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2305661 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003/hpc/run_lt_soups_matched_ablation_35gb.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc Comment=lt_soups_matched_ablations_20261207_164003_random  StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4 \n",
+      "err": ""
+    }
+  },
+  "baseline_plan": {
+    "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "split_counts": {
+      "train": 34997,
+      "val": 7495,
+      "test": 7504
+    },
+    "seed": 406,
+    "warmup": {
+      "epochs": 100,
+      "patience": 101,
+      "batch_size": 512,
+      "image_batch_size": 16,
+      "num_workers": 4,
+      "lr_linear": 0.003,
+      "lr_cosine": 0.001,
+      "weight_decay": 0.0001,
+      "cosine_scale": 25.0,
+      "deterministic": true,
+      "train_sampling": "shuffle"
+    },
+    "head": {
+      "name": "cosine_la_tau05",
+      "kind": "cosine",
+      "loss": "logit_adjusted",
+      "tau": 0.5
+    },
+    "lora": {
+      "rank": 8,
+      "alpha": 16,
+      "last_blocks": 2
+    },
+    "global_training": {
+      "epochs": 6,
+      "patience": 7,
+      "micro_batch": 8,
+      "effective_batch": 32,
+      "workers": 4,
+      "lr_head": 0.0001,
+      "lr_lora": 0.0001,
+      "tau": 0.5,
+      "checkpoint_steps": 100
+    },
+    "native_weights": {
+      "spec": {
+        "repo": "geolocal/StreetCLIP",
+        "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+        "weights": "pytorch_model.bin",
+        "pooling": "image_embeds",
+        "canvas_size": 336
+      },
+      "sha256": {
+        "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+        "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+        "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+      }
+    },
+    "source_sha256": "214cc876340d4df5586f8b309420707eac0b21ab23871babf7fce5aad270fcaf",
+    "initialization": "Official StreetCLIP only; newly trained warm-up head",
+    "selection": "Validation Macro-F1 only; fixed historical hyperparameters",
+    "test_access": "Only after global checkpoint, local checkpoint and lambda are sealed"
+  },
+  "baseline_metrics": {
+    "samples": 7504,
+    "num_output_labels": 124,
+    "evaluated_labels": 111,
+    "label_coverage": 0.8951612903225806,
+    "unsupported_labels": [
+      "Antarctica",
+      "Armenia",
+      "Belarus",
+      "Gibraltar",
+      "Mozambique",
+      "Nepal",
+      "Pitcairn Islands",
+      "Qatar",
+      "South Georgia and South Sandwich Islands",
+      "South Sudan",
+      "Svalbard and Jan Mayen",
+      "Tanzania",
+      "Venezuela"
+    ],
+    "macro_f1_supported": 0.6418336125276314,
+    "weighted_f1": 0.8729501782041625,
+    "top1_accuracy": 0.8715351812366737,
+    "top3_accuracy": 0.9620202558635395,
+    "top5_accuracy": 0.978411513859275,
+    "train_majority_label": "United States",
+    "majority_baseline_accuracy": 0.24080490405117272,
+    "cohorts_by_unique_image_count": {
+      "1-19": {
+        "total_labels": 37,
+        "evaluated_labels": 24,
+        "samples": 36,
+        "macro_f1_supported": 0.41765873015873006,
+        "top1_accuracy": 0.5277777777777778,
+        "top3_accuracy": 0.6944444444444444,
+        "top5_accuracy": 0.7777777777777778
+      },
+      "20-99": {
+        "total_labels": 31,
+        "evaluated_labels": 31,
+        "samples": 269,
+        "macro_f1_supported": 0.601091576216938,
+        "top1_accuracy": 0.6728624535315985,
+        "top3_accuracy": 0.8736059479553904,
+        "top5_accuracy": 0.9442379182156134
+      },
+      "100-499": {
+        "total_labels": 33,
+        "evaluated_labels": 33,
+        "samples": 1040,
+        "macro_f1_supported": 0.6839632957433672,
+        "top1_accuracy": 0.7221153846153846,
+        "top3_accuracy": 0.9125,
+        "top5_accuracy": 0.9557692307692308
+      },
+      "500+": {
+        "total_labels": 23,
+        "evaluated_labels": 23,
+        "samples": 6159,
+        "macro_f1_supported": 0.8702214715000586,
+        "top1_accuracy": 0.9074525085241111,
+        "top3_accuracy": 0.9758077610001623,
+        "top5_accuracy": 0.9849001461276181
+      }
+    },
+    "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+    "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "seed": 406,
+    "split": "test",
+    "prediction_score_type": "softmax conditional on the fixed global Top-5",
+    "method": "StreetCLIP LoRA672 cosine LA candidate rerank",
+    "retrained": true,
+    "selection_sha256": "96c614651c88c28129e8c669d123cb2c13bcf88636b17e08e956981f39f075a8"
+  },
+  "baseline_train_history": "epoch,train_loss,val_macro_f1,val_top1,bad_epochs,seconds\n1,0.36271193109078675,0.6533852186314708,0.857371581054036,1,1276.5988986929879\n2,0.33113721045971606,0.6540077459005043,0.857505003335557,2,1257.3509739129804\n3,0.3107866914321216,0.6569922490885785,0.8577718478985991,3,1231.4195720279822\n4,0.29363296086758817,0.660870904128994,0.866444296197465,0,1233.9956557579571\n5,0.28074804032398937,0.6592365377009491,0.8645763842561708,1,1237.990044148988\n6,0.27356972604824803,0.6638558896416638,0.8660440293529019,0,1240.7748405510793\n",
+  "capacity_probe": {
+    "passed": true,
+    "write_fsync_bytes": 2684354560
+  }
+}

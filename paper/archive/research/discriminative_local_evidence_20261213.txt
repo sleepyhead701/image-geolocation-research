@@ -1,0 +1,107 @@
+CANDIDATE-DISCRIMINATIVE LOCAL EVIDENCE — LITERATURE AND PHASE-1 PROTOCOL
+Date: 2026-12-13. The user requested paper research, code and Slurm evaluation.
+
+PRIMARY SOURCES EXAMINED
+1. Finer-CAM: Spotting the Difference Reveals Finer Details for Visual Explanation.
+   CVPR 2025.
+   https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Finer-CAM_Spotting_the_Difference_Reveals_Finer_Details_for_Visual_Explanation_CVPR_2025_paper.pdf
+   Compares a target logit against similar classes to suppress shared activation
+   and highlight discriminative details. Gradient- and score-based variants are
+   described. This is close conceptual prior art for opponent-dependent evidence.
+   Our pilot directly weights four crop logits, without saliency extraction,
+   gradients or new crops. The earlier Finer-CAM crop experiment in this project
+   did not evaluate the proposed pairwise aggregation rule.
+
+2. Peiqin Zhuang, Yali Wang, Yu Qiao. Learning Attentive Pairwise Interaction
+   for Fine-Grained Classification (API-Net). AAAI 2020.
+   https://cdn.aaai.org/ojs/7016/7016-13-10245-1-10-20200525.pdf
+   https://arxiv.org/abs/2002.10191
+   Learns a mutual vector and gates from image pairs to capture contrastive clues,
+   with score ranking regularization. This is learned image-pair interaction, not
+   comparing country columns of one image's crop-logit matrix at inference.
+
+3. Yongming Rao, Guangyi Chen, Jiwen Lu, Jie Zhou. Counterfactual Attention
+   Learning for Fine-Grained Visual Categorization and Re-Identification.
+   ICCV 2021.
+   https://openaccess.thecvf.com/content/ICCV2021/papers/Rao_Counterfactual_Attention_Learning_for_Fine-Grained_Visual_Categorization_and_Re-Identification_ICCV_2021_paper.pdf
+   Replaces learned attention with counterfactual alternatives while retaining
+   visual features, then uses prediction differences to train useful attention.
+   It motivates testing attention utility rather than equating high weight with
+   correct evidence. Our phase 1 does not train attention or establish causality.
+
+4. Yash Goyal et al. Counterfactual Visual Explanations. ICML 2019.
+   https://proceedings.mlr.press/v97/goyal19a.html
+   Finds regions in query/distractor images whose replacement changes the decision
+   to a specified alternative class. Relevant to competitor-relative explanation,
+   but uses a different counterfactual construction.
+
+5. GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization.
+   NeurIPS 2025.
+   https://proceedings.nips.cc/paper_files/paper/2025/hash/19b30d80dbb996efe36fd51a702800b7-Abstract-Conference.html
+   Models query-candidate interaction with an LVLM and geographic distance loss.
+   It concerns GPS ranking, not this frozen country-level four-crop heuristic.
+   This pilot is not an official reproduction of GeoRanker.
+
+This targeted search establishes related prior art; it does not prove novelty
+of the proposed formula or prove that no identical method exists elsewhere.
+
+USER ILLUSTRATION READ
+outputs/minh_hoa_bang_chung_cuc_bo_20261213/minh_hoa.html
+Cases: shared high scores, changed opponents and confidently incorrect evidence.
+All illustrative numbers are hypothetical, not experimental outcomes.
+
+FROZEN REFERENCE
+configs/current_best_baseline.json
+Full-train StreetCLIP LoRA + EMA + retrained heads + uniform dense + global Top10.
+Macro-F1 65.727508%, sample SD 0.291606 points; seeds 406/407/408.
+Encoder, heads, four crops, split and candidate Top10 remain frozen.
+
+PHASE 1 — ONE CPU-ONLY SLURM JOB
+E0: Original LME baseline, exact ordered prediction replay.
+E0_retuned: Same LME, validation coefficient grid; matched tuning control.
+E1: Mean of four crop logits, not classification of mean embeddings.
+E2: Maximum of four crop logits for each country.
+E3: Pairwise uniform crop weighting, mathematically matched to E1.
+E4: Softmax(abs(logit difference)/T), signed pair margin aggregation; replace LME.
+E5: Keep original lambda*LME and add pairwise evidence.
+Top10 has 45 unordered pairs. M(B,A)=-M(A,B) by construction. Swapping candidate
+order preserves crop weights. No target label enters the evidence extractor.
+
+Uniform identity:
+P_uniform(c)=K/(K-1)*(mean_crop_logit(c)-mean_candidates(mean_crop_logit)).
+Use alpha_raw=(K-1)/K*gamma; K=10 means alpha_raw=0.9*gamma. E1/E3 must then
+produce identical ranks, including global/dense fusion. Record both coefficients.
+
+Fixed coefficient grid: gamma,beta in {0,0.125,0.25,0.5,0.75,1,1.5}.
+Fixed raw-logit temperature grid: {0.1,0.2,0.5,1,2,5,10,25}.
+The frozen cosine classifier scale is 25. The illustrative T=0.2 is a grid point,
+not assumed to transfer unchanged. E5 retains the baseline local lambda.
+Per-seed settings use that seed's validation. Seal all three seeds before any
+new proposed-method test inference. Select a method family using mean validation
+Macro-F1, with Top1 and simpler-method tie breaks. Keep all validation grids.
+
+CACHE REUSE AND NUMERICS
+Existing cache has N x 4 x 768 crop embeddings and frozen local heads.
+The adaptive run retains original S0 for every class on val/test. Compute crop
+logits on CPU and gather the frozen global Top10. For beta calibration recover:
+  D_eff=(S0-G_CPU-lambda*LME_CPU)/beta_baseline.
+This effective dense residual includes original FP32 rounding; it is not freshly
+extracted dense features. Delta updates preserve S0 exactly for E0. Record CPU
+FP32/FP64 differences. Check ordered E0 prediction replay and E1/E3 equivalence.
+No training, fitted normalization, new image extraction or GPU allocation.
+
+OUTPUTS
+Per-seed and mean/SD Top1, final Top5, Macro-F1 and cohort F1; validation grids,
+test seals, every variant's prediction CSV, corrected/harmed errors versus E0,
+candidate coverage versus final Recall@5. For the first 64 manifest-ordered test
+images per seed, store all crop logits, candidate names, 45 pair margins and crop
+weights. Cases are chosen independently of correctness. Numerical weights do not
+prove that the encoder read text or detected meaningful objects.
+
+PHASE 2 — PLANNED, NOT AUTOMATICALLY SUBMITTED
+E6--E10 follow the requested low-cost hypothesis test: learned symmetric pair
+weights, global context, frozen candidate-head embeddings, full combination and
+selective reranking. Maintain swap symmetry and the separation of a trained
+component from a zero-weight fallback. OSV-5M replication follows a label/split/
+checkpoint compatibility audit. Phase-1 failure would concern this four-crop
+heuristic, not universally disprove local evidence.

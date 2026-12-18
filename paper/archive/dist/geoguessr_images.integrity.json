@@ -1,0 +1,10 @@
+{
+  "archive": "F:\\geoguessr\\dist\\geoguessr_images.zip",
+  "archive_bytes": 7186222913,
+  "image_count": 49997,
+  "label_count": 124,
+  "uncompressed_bytes": 7177028437,
+  "crc_verified_all_entries": true,
+  "all_entry_sizes_match_source": true,
+  "layout": "compressed_dataset/<label>/<image>.jpg"
+}

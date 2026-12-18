@@ -1,0 +1,25 @@
+Trang2
+1 Mốc báo cáo và các câu hỏi nghiên cứu
+BáocáogầnnhấtlàbảnBao_cao_NCKHtrongthưmụcnckh_cap_nhat,cậpnhậtngày08/11/2026.
+Mốcđókếtthúcởjob10680,với45lượtthửbaencodervànămclassifiertrênsplitcũ.StreetCLIP
+cosinevớiLAτ=0,5đạt76,88%Top-1và48,19%Macro-F1.EfficientNet-B0đạt62,73%và33,12%
+trênsplitđó.
+Giaiđoạntiếptheotậptrungvàobốncâuhỏi.Prototypetoànảnhcócảithiệncáclớphiếmkhông?
+Hìnhảnhđangmấtthôngtindođộphângiảivàpaddingđếnmứcnào?Cropcụcbộcógiúpphânbiệt
+nhữngquốcgiađãnằmtrongTop-5không?Khiclassifierđãđượctốiưu,adaptationnhẹcủa
+StreetCLIPcótăngchấtlượngđặctrưngkhông?
+Job Nộidung ThờigianGPU/job Trạngthái
+11924 PrototypevàXAItrênbaencoder 00:01:36 COMPLETED
+11926 Qwen3-VL-4Btrêntestchegiaodiện 04:56:42 COMPLETED
+12397 XAIchocheckpointStreetCLIPgốc 00:00:34 COMPLETED
+12398 GlobalHRcropvàcRT 01:36:16 COMPLETED
+12401 Hìnhhọcđầuvàovàđốichứngcùnghead 00:24:28 COMPLETED
+12409 Reranktrênglobal336 00:46:20 COMPLETED
+12718 Reranktrênglobalchữnhật504 00:01:02 COMPLETED
+13164 Bảyclassifiertrênembedding504 00:04:42 COMPLETED
+13165 Độphângiải672vàbảyclassifier 00:30:58 COMPLETED
+13166 LoRAvàtiếptụcheadở504 05:33:41 COMPLETED
+13167 LoRAtrêncấuhìnhchọntheovalidation 06:55:04 COMPLETED
+Tấtcả11jobđãhoàntấtvớimãthoát0:0.Thờigiantrongbảnglàthờigianallocationcủatừngjob,
+gồmcácbướcthựchiệntrongjob.Nhữngjobdùngcachecóthểchỉcầnvàiphút.Cácconsốnày
+khôngđạidiệnchothờigiansuyluậnmộtảnh.

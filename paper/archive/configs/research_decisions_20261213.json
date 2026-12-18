@@ -1,0 +1,118 @@
+{
+  "updated_at": "2026-12-13T15:16:09.432032+07:00",
+  "authorization": "User conclusion in this conversation: stop developing Adaptive Candidate Selection as an independent research gap; retain it as negative experimental evidence, keep the frozen best baseline, and shift the research question to discriminating competing candidates using visual evidence.",
+  "adaptive_candidate_selection": {
+    "status": "closed_as_independent_research_direction",
+    "new_gpu_experiments_authorized": false,
+    "preserve_evidence": true,
+    "completed_jobs": [
+      "381644",
+      "381646",
+      "381648"
+    ],
+    "baseline_id": "streetclip_fulltrain_ema_uniform_top10_20261213",
+    "baseline_config": "configs/current_best_baseline.json",
+    "baseline_macro_f1_percent": 65.72750820143742,
+    "findings": [
+      "Wider candidate pools increase true-label coverage but do not improve mean Top1 with the saved scorer.",
+      "Rare cohort candidate coverage: 89/108 (K5), 90/108 (K10), 96/108 (K20), 108/108 (K124), 95/108 (adaptive).",
+      "Final rare-cohort Top5 hits decrease from 89/108 at K5 to 80/108 for each expanded policy.",
+      "No rare-cohort Top1 errors are corrected by expanded pools.",
+      "Listwise and pairwise objectives tested so far do not improve test MacroF1 over the frozen uniform-dense baseline.",
+      "Oracle chooses among saved K5/10/20/124 outputs: one extra correct image only at seed407; mean-three-seed Top1 upper gain is 0.004442075337597726 percentage points."
+    ],
+    "oracle_seed407_top1_upper_gain_pp": 0.013326226012793176,
+    "oracle_three_seed_mean_top1_upper_gain_pp": 0.004442075337597726,
+    "scope": "Empirical diagnostic for this frozen scorer, tested candidate policies and dataset; not a universal bound on all adaptive candidate methods, and not an upper bound on MacroF1.",
+    "evidence": [
+      "analysis/adaptive_candidates_results_20261213/independent_results.json",
+      "analysis/adaptive_candidates_results_20261213/oracle_top1_audit.json",
+      "artifacts/job_status_checks/status_20261213_122713.json"
+    ]
+  },
+  "next_research_focus": {
+    "question": "Which visual evidence enables reliable discrimination between competing countries, especially rare classes?",
+    "status": "phase2_and_osv_subset_submitted",
+    "interpretation_limit": "Results establish that expanding the candidate pool alone is insufficient for the current scorer; they do not by themselves prove a specific visual-evidence or architecture deficiency.",
+    "latest_authorization": "Original user research request includes E6-E10 and OSV verification. User challenged omission; finish remaining work. Previous one-CPU-job limit was agent interpretation, not user scope.",
+    "phase1_job_id": "391711",
+    "phase1_variants": [
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E0_retuned"
+    ],
+    "learned_attention_training_submitted": true,
+    "osv_replication_submitted": true,
+    "literature_note": "research/discriminative_local_evidence_20261213.txt",
+    "deployment_receipt": "artifacts\\discriminative_local_20261213_154254\\deployment.json",
+    "phase1_completed_at": "2026-12-13T15:45:08.703962+07:00",
+    "phase1_results": {
+      "E0_baseline": {
+        "macro_f1_supported_mean": 0.6572750820143741,
+        "macro_f1_supported_std": 0.0029160609889093314,
+        "top1_accuracy_mean": 0.8782427149964463,
+        "top5_accuracy_mean": 0.9819651741293532,
+        "macro_f1_1-19_mean": 0.4259920634920635
+      },
+      "E1_mean": {
+        "macro_f1_supported_mean": 0.6518976066983071,
+        "macro_f1_supported_std": 0.0076848524880014256,
+        "top1_accuracy_mean": 0.8776208244491827,
+        "top5_accuracy_mean": 0.9822316986496091,
+        "macro_f1_1-19_mean": 0.41488095238095235
+      },
+      "E2_max": {
+        "macro_f1_supported_mean": 0.6553989494800857,
+        "macro_f1_supported_std": 0.004711608813272747,
+        "top1_accuracy_mean": 0.8780206112295664,
+        "top5_accuracy_mean": 0.9815653873489695,
+        "macro_f1_1-19_mean": 0.419047619047619
+      },
+      "E3_pair_uniform": {
+        "macro_f1_supported_mean": 0.6518976066983071,
+        "macro_f1_supported_std": 0.0076848524880014256,
+        "top1_accuracy_mean": 0.8776208244491827,
+        "top5_accuracy_mean": 0.9822316986496091,
+        "macro_f1_1-19_mean": 0.41488095238095235
+      },
+      "E4_pair_softmax": {
+        "macro_f1_supported_mean": 0.6554849250787252,
+        "macro_f1_supported_std": 0.0009832048851891137,
+        "top1_accuracy_mean": 0.8781094527363184,
+        "top5_accuracy_mean": 0.9820095948827292,
+        "macro_f1_1-19_mean": 0.42876984126984125
+      },
+      "E5_pair_softmax_plus_lme": {
+        "macro_f1_supported_mean": 0.6562740738754418,
+        "macro_f1_supported_std": 0.0025449304019867208,
+        "top1_accuracy_mean": 0.8779317697228145,
+        "top5_accuracy_mean": 0.9818763326226012,
+        "macro_f1_1-19_mean": 0.4283068783068783
+      },
+      "E0_retuned": {
+        "macro_f1_supported_mean": 0.6572750820143741,
+        "macro_f1_supported_std": 0.0029160609889093314,
+        "top1_accuracy_mean": 0.8782427149964463,
+        "top5_accuracy_mean": 0.9819651741293532,
+        "macro_f1_1-19_mean": 0.4259920634920635
+      }
+    },
+    "phase1_validation_selected_method": "E5_pair_softmax_plus_lme",
+    "phase1_result_interpretation": "Pairwise discriminative weighting exceeded matched mean/uniform pooling but did not improve test Macro-F1 over frozen LME baseline. E4/E5 fixed no rare-class Top1 errors. These results concern the training-free four-crop heuristic; learned reliability weighting and new region extraction remain untested.",
+    "baseline_retained": true,
+    "completion_receipt": "artifacts\\discriminative_local_20261213_154254\\complete.json",
+    "independent_audit_receipt": "artifacts\\discriminative_local_20261213_154254\\independent_results_audit.json",
+    "result_note": "artifacts\\discriminative_local_20261213_154254\\KET_QUA_VA_CACH_DOC.txt",
+    "phase2_local_tests_passed": 32,
+    "phase2_job_id": "405100",
+    "phase2_receipt": "artifacts/learned_local_20261214_133200/deployment.json",
+    "scope_audit": "artifacts\\learned_local_20261214_125000\\KIEM_TRA_PHAM_VI.txt",
+    "phase2_job_status": "PENDING",
+    "phase2_latest_status": "artifacts/learned_local_20261214_133200/latest_status.json",
+    "osv_replication_scope": "OSV-5M spatial subset, 100k/10k/10k, no compatible dense head"
+  }
+}

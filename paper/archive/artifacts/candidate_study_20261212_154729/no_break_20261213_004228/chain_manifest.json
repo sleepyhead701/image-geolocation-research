@@ -1,0 +1,40 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729",
+  "output_root": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729",
+  "minimum_break_seconds": 0,
+  "previous_job_id": "387108",
+  "authorization": "Explicit user instruction on 2026-12-13: after both CLAHE retry jobs, continue all three remaining candidate jobs without four-hour breaks; keep jobs sequential and one MIG at a time.",
+  "jobs": {
+    "adaptive": {
+      "job_id": "381644",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_adaptive.sbatch",
+      "comment": "candidate_study_20261212_154729_adaptive"
+    },
+    "ranking": {
+      "job_id": "381646",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_ranking.sbatch",
+      "comment": "candidate_study_20261212_154729_ranking"
+    },
+    "combined": {
+      "job_id": "381648",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_combined.sbatch",
+      "comment": "candidate_study_20261212_154729_combined"
+    }
+  },
+  "cron_tag": "phuc_candidate_study_20261212_154729",
+  "expires_at_server_local": "2026-12-27T15:48:56.994611",
+  "automatic_additional_jobs": false,
+  "clahe_retry_priority": {
+    "pair_source": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_v2_pair_20261213_003250",
+    "retry_second_job": "387108",
+    "authorization": "Explicit user request on 2026-12-13: fix the epoch-zero CLAHE component bug, rerun both CLAHE jobs and let validation reselect weights; submit and run immediately with no four-hour break. Exactly two retry jobs, sequential, one MIG 35GB at a time. Prioritize these before the held candidate jobs. The no-break exception applies to this retry pair.",
+    "no_break_override_scope": "Only the two CLAHE retry jobs",
+    "candidate_four_hour_break_unchanged": false,
+    "latest_override": "Explicit user instruction on 2026-12-13: after both CLAHE retry jobs, continue all three remaining candidate jobs without four-hour breaks; keep jobs sequential and one MIG at a time."
+  },
+  "authorization_history": [
+    "Explicit user request on 2026-12-12: one candidate-aware ranking-loss job, one adaptive candidate selection job, and one combining both. Adaptive first as requested preference, then ranking, then combined. Exactly three new jobs, after existing CLAHE pair; one project allocation at a time and >=4h GPU-free between jobs. No requeue or extra Slurm jobs."
+  ],
+  "user_waived_four_hour_break": true,
+  "scheduling_mechanism": "Native Slurm afterok; no four-hour breaks"
+}

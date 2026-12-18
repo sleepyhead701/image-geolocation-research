@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "seed": 406,
+    "config": {
+      "epochs": 60,
+      "batch_size": 512,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "eta_min": 1e-05,
+      "train_weight": 0.5,
+      "tau": 0.5,
+      "method": "classwise"
+    },
+    "weights": [
+      0.0,
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.5
+    ],
+    "provenance": {
+      "checkpoint_sha256": "1187580fc75e9c4782711e1ea23affed3bc7a6a949f91730e176f88fe061069c",
+      "cache_fingerprint": "5578be0af01da0920afbd275bdea487f69ebbcdeab07f0f6835ef3921696e800",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68"
+    },
+    "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+  },
+  "epoch": 55,
+  "weight": 0.75,
+  "val_macro_f1": 0.6855677373454544,
+  "val_top1": 0.8716477651767846,
+  "checkpoint_sha256": "3689e7b41cb8b12950484f4a4bdf73aa319c46e7a969c196c1689a5554b13687"
+}

@@ -1,0 +1,31 @@
+{
+  "checked_at_local": "2026-12-10T15:33:14.027841+07:00",
+  "regression_suite": {
+    "result": "28 passed",
+    "tests": [
+      "tests/test_geographic_cues.py",
+      "tests/test_image_consistency.py",
+      "tests/test_osv_adapt.py",
+      "tests/test_streetclip_lora_rerank.py"
+    ]
+  },
+  "final_config_and_cue_suite": {
+    "result": "11 passed",
+    "file": "tests/test_geographic_cues.py"
+  },
+  "final_gradient_clipping_change": {
+    "result": "3 passed",
+    "checks": [
+      "zero weight matches original baseline exactly",
+      "mid-epoch auxiliary-head resume matches uninterrupted training",
+      "cue loss backpropagates to shared features"
+    ]
+  },
+  "bash_syntax_check": "passed (Git Bash -n)",
+  "archive_hashes_verified": true,
+  "real_teacher_weights_inference": "not run",
+  "hpc_preflight": "SSH timeout; pending connection",
+  "submitted": false,
+  "job_id": null,
+  "source_archive_sha256": "6113ee39ea2c0825899796c83a4120caf585859e88aa4a6a1a686136de23acaf"
+}

@@ -1,0 +1,1189 @@
+{
+  "checked_at": "2026-12-12T11:48:36.887077+07:00",
+  "files": {
+    "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500/pair_manifest.json": {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500",
+      "output_root": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500",
+      "minimum_break_seconds": 14400,
+      "authorization": "Explicit user request in this conversation on 2026-12-11: create and submit two jobs in order (1) 65.29% + uniform dense (2) 65.29% + XAI dense. Earlier one-MIG/no-back-to-back rule retained with a minimum four-hour break. No other jobs authorized.",
+      "jobs": {
+        "uniform_dense": {
+          "job_id": "369705",
+          "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500/run_uniform_dense.sbatch",
+          "comment": "fulltrain_dense_pair_20261211_204500_uniform_dense"
+        },
+        "xai_dense": {
+          "job_id": "369707",
+          "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500/run_xai_dense.sbatch",
+          "comment": "fulltrain_dense_pair_20261211_204500_xai_dense"
+        }
+      },
+      "automatic_additional_jobs": false
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/complete.json": {
+      "version": "fulltrain6529-frozen-dense-head-v1",
+      "mode": "uniform_dense",
+      "results": [
+        {
+          "variant": "baseline_fulltrain6529",
+          "runs": 3,
+          "test_images": 7504,
+          "top1_accuracy_mean": 0.8745557924662403,
+          "top1_accuracy_std": 0.0013147342383571829,
+          "top5_accuracy_mean": 0.980366027007818,
+          "top5_accuracy_std": 0.0004071229295447328,
+          "macro_f1_supported_mean": 0.6528757056427338,
+          "macro_f1_supported_std": 0.0015460097389149116,
+          "samples_1-19": 36,
+          "labels_1-19": 24,
+          "macro_f1_1-19_mean": 0.4384920634920635,
+          "macro_f1_1-19_std": 0.00694444444444442,
+          "samples_20-99": 269,
+          "labels_20-99": 31,
+          "macro_f1_20-99_mean": 0.6167998097514367,
+          "macro_f1_20-99_std": 0.0031436545724844796,
+          "samples_100-499": 1040,
+          "labels_100-499": 33,
+          "macro_f1_100-499_mean": 0.6896277999710038,
+          "macro_f1_100-499_std": 0.0032865824870263677,
+          "samples_500+": 6159,
+          "labels_500+": 23,
+          "macro_f1_500+_mean": 0.8724731435302728,
+          "macro_f1_500+_std": 0.0012615039613424605
+        },
+        {
+          "variant": "fulltrain_uniform_dense",
+          "runs": 3,
+          "test_images": 7504,
+          "top1_accuracy_mean": 0.8782427149964463,
+          "top1_accuracy_std": 0.0013611898939272218,
+          "top5_accuracy_mean": 0.980366027007818,
+          "top5_accuracy_std": 0.0004071229295447328,
+          "macro_f1_supported_mean": 0.6571529705982385,
+          "macro_f1_supported_std": 0.0027449328602129766,
+          "samples_1-19": 36,
+          "labels_1-19": 24,
+          "macro_f1_1-19_mean": 0.4259920634920635,
+          "macro_f1_1-19_std": 0.01821510701195002,
+          "samples_20-99": 269,
+          "labels_20-99": 31,
+          "macro_f1_20-99_mean": 0.6303437378762136,
+          "macro_f1_20-99_std": 0.004612583688438784,
+          "samples_100-499": 1040,
+          "labels_100-499": 33,
+          "macro_f1_100-499_mean": 0.6989946200052813,
+          "macro_f1_100-499_std": 0.0035799883572701285,
+          "samples_500+": 6159,
+          "labels_500+": 23,
+          "macro_f1_500+_mean": 0.8744648642720888,
+          "macro_f1_500+_std": 0.00045668453540260247
+        }
+      ],
+      "comparison": [
+        {
+          "metric": "top1_accuracy",
+          "baseline_fulltrain_mean": 0.8745557924662403,
+          "candidate_mean": 0.8782427149964463,
+          "delta_percentage_points": 0.36869225302060826
+        },
+        {
+          "metric": "top5_accuracy",
+          "baseline_fulltrain_mean": 0.980366027007818,
+          "candidate_mean": 0.980366027007818,
+          "delta_percentage_points": 0.0
+        },
+        {
+          "metric": "macro_f1_supported",
+          "baseline_fulltrain_mean": 0.6528757056427338,
+          "candidate_mean": 0.6571529705982385,
+          "delta_percentage_points": 0.4277264955504734
+        },
+        {
+          "metric": "macro_f1_1-19",
+          "baseline_fulltrain_mean": 0.4384920634920635,
+          "candidate_mean": 0.4259920634920635,
+          "delta_percentage_points": -1.250000000000001
+        },
+        {
+          "metric": "macro_f1_20-99",
+          "baseline_fulltrain_mean": 0.6167998097514367,
+          "candidate_mean": 0.6303437378762136,
+          "delta_percentage_points": 1.3543928124776894
+        }
+      ],
+      "all_three_seeds_complete": true,
+      "baseline_retraining": false,
+      "old_inputs_unchanged": true,
+      "test_used_for_selection": false,
+      "plan_sha256": "d76723d52b065db62828cd80b5400f74e04de143f3e86da8cd71a8cf76c8865a"
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/validation_summary.json": {
+      "groups": {
+        "baseline_fulltrain6529": [
+          {
+            "seed": 406,
+            "val_macro_f1": 0.6947531079066943,
+            "val_top1": 0.8756504336224149
+          },
+          {
+            "seed": 407,
+            "val_macro_f1": 0.6938272671303071,
+            "val_top1": 0.8745830553702468
+          },
+          {
+            "seed": 408,
+            "val_macro_f1": 0.6970250722434155,
+            "val_top1": 0.8788525683789192
+          }
+        ],
+        "fulltrain_uniform_dense": [
+          {
+            "seed": 406,
+            "epoch": 48,
+            "weight": 0.75,
+            "val_macro_f1": 0.6999883139070088,
+            "val_top1": 0.8769846564376251
+          },
+          {
+            "seed": 407,
+            "epoch": 35,
+            "weight": 1.0,
+            "val_macro_f1": 0.699221902963742,
+            "val_top1": 0.8781854569713142
+          },
+          {
+            "seed": 408,
+            "epoch": 16,
+            "weight": 0.125,
+            "val_macro_f1": 0.698691821420574,
+            "val_top1": 0.8800533689126084
+          }
+        ]
+      },
+      "selection": {
+        "chosen_variant": "fulltrain_uniform_dense",
+        "candidates": [
+          {
+            "variant": "baseline_fulltrain6529",
+            "val_macro_f1_mean": 0.695201815760139,
+            "val_top1_mean": 0.8763620191238604
+          },
+          {
+            "variant": "fulltrain_uniform_dense",
+            "val_macro_f1_mean": 0.6993006794304416,
+            "val_top1_mean": 0.8784078274405159
+          }
+        ],
+        "test_used_for_selection": false
+      }
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_406/selection_sealed_before_test.json": {
+      "spec": {
+        "seed": 406,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "base_checkpoint_sha256": "31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52",
+          "mode": "uniform_dense",
+          "plan_sha256": "d76723d52b065db62828cd80b5400f74e04de143f3e86da8cd71a8cf76c8865a"
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 48,
+      "weight": 0.75,
+      "val_macro_f1": 0.6999883139070088,
+      "val_top1": 0.8769846564376251,
+      "checkpoint_sha256": "ede0cd15dcad779930edc3a4615b964182a714b3e7fac11ff7999586faccfde2"
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_406/baseline_replay.json": {
+      "images": 7504,
+      "top1_mismatches": 0,
+      "top5_set_mismatches": 0,
+      "five_metrics_match": true
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_406/uniform_dense/test/metrics.json": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "label_coverage": 0.8951612903225806,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Mozambique",
+        "Nepal",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.6539975874337046,
+      "weighted_f1": 0.8781781705886379,
+      "top1_accuracy": 0.8776652452025586,
+      "top3_accuracy": 0.9637526652452025,
+      "top5_accuracy": 0.9802771855010661,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24080490405117272,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "samples": 36,
+          "macro_f1_supported": 0.40932539682539676,
+          "top1_accuracy": 0.5,
+          "top3_accuracy": 0.7222222222222222,
+          "top5_accuracy": 0.8333333333333334
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 269,
+          "macro_f1_supported": 0.6298961594861378,
+          "top1_accuracy": 0.6765799256505576,
+          "top3_accuracy": 0.8847583643122676,
+          "top5_accuracy": 0.9368029739776952
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1040,
+          "macro_f1_supported": 0.7008447935106842,
+          "top1_accuracy": 0.7355769230769231,
+          "top3_accuracy": 0.9134615384615384,
+          "top5_accuracy": 0.9576923076923077
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6159,
+          "macro_f1_supported": 0.8745766761482103,
+          "top1_accuracy": 0.9126481571683714,
+          "top3_accuracy": 0.9771066731612275,
+          "top5_accuracy": 0.9868485143692158
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "seed": 406,
+      "split": "test",
+      "prediction_score_type": "softmax conditional on the fixed global Top-5",
+      "variant": "fulltrain_uniform_dense",
+      "baseline_checkpoint_sha256": "31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52",
+      "test_used_for_selection": false
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_407/selection_sealed_before_test.json": {
+      "spec": {
+        "seed": 407,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "base_checkpoint_sha256": "b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a",
+          "mode": "uniform_dense",
+          "plan_sha256": "d76723d52b065db62828cd80b5400f74e04de143f3e86da8cd71a8cf76c8865a"
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 35,
+      "weight": 1.0,
+      "val_macro_f1": 0.699221902963742,
+      "val_top1": 0.8781854569713142,
+      "checkpoint_sha256": "6c03b84d2c2e7b977923648c6f9841b442aab63c080d407a1425f1bc776e21ee"
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_407/baseline_replay.json": {
+      "images": 7504,
+      "top1_mismatches": 0,
+      "top5_set_mismatches": 0,
+      "five_metrics_match": true
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_407/uniform_dense/test/metrics.json": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "label_coverage": 0.8951612903225806,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Mozambique",
+        "Nepal",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.6584711930671042,
+      "weighted_f1": 0.8788923068016028,
+      "top1_accuracy": 0.8797974413646056,
+      "top3_accuracy": 0.964952025586354,
+      "top5_accuracy": 0.9808102345415778,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24080490405117272,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "samples": 36,
+          "macro_f1_supported": 0.4232142857142857,
+          "top1_accuracy": 0.5,
+          "top3_accuracy": 0.7222222222222222,
+          "top5_accuracy": 0.8055555555555556
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 269,
+          "macro_f1_supported": 0.6351637955002495,
+          "top1_accuracy": 0.6617100371747212,
+          "top3_accuracy": 0.8587360594795539,
+          "top5_accuracy": 0.9405204460966543
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1040,
+          "macro_f1_supported": 0.7012709329680354,
+          "top1_accuracy": 0.7355769230769231,
+          "top3_accuracy": 0.9115384615384615,
+          "top5_accuracy": 0.9586538461538462
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6159,
+          "macro_f1_supported": 0.8739626576022961,
+          "top1_accuracy": 0.9158954375710343,
+          "top3_accuracy": 0.9800292255236239,
+          "top5_accuracy": 0.9873356064296152
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "seed": 407,
+      "split": "test",
+      "prediction_score_type": "softmax conditional on the fixed global Top-5",
+      "variant": "fulltrain_uniform_dense",
+      "baseline_checkpoint_sha256": "b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a",
+      "test_used_for_selection": false
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_408/selection_sealed_before_test.json": {
+      "spec": {
+        "seed": 408,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "base_checkpoint_sha256": "31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae",
+          "mode": "uniform_dense",
+          "plan_sha256": "d76723d52b065db62828cd80b5400f74e04de143f3e86da8cd71a8cf76c8865a"
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 16,
+      "weight": 0.125,
+      "val_macro_f1": 0.698691821420574,
+      "val_top1": 0.8800533689126084,
+      "checkpoint_sha256": "d607f12f60881d0812c7afe18b61cf0ce91b6a90bcc22e6123e18ec480ebf784"
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_408/baseline_replay.json": {
+      "images": 7504,
+      "top1_mismatches": 0,
+      "top5_set_mismatches": 0,
+      "five_metrics_match": true
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_408/uniform_dense/test/metrics.json": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "label_coverage": 0.8951612903225806,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Mozambique",
+        "Nepal",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.6589901312939066,
+      "weighted_f1": 0.8773909561536237,
+      "top1_accuracy": 0.8772654584221748,
+      "top3_accuracy": 0.9634861407249466,
+      "top5_accuracy": 0.9800106609808102,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24080490405117272,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "samples": 36,
+          "macro_f1_supported": 0.4454365079365079,
+          "top1_accuracy": 0.5277777777777778,
+          "top3_accuracy": 0.7222222222222222,
+          "top5_accuracy": 0.8333333333333334
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 269,
+          "macro_f1_supported": 0.6259712586422533,
+          "top1_accuracy": 0.6654275092936803,
+          "top3_accuracy": 0.8810408921933085,
+          "top5_accuracy": 0.9330855018587361
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1040,
+          "macro_f1_supported": 0.6948681335371244,
+          "top1_accuracy": 0.7298076923076923,
+          "top3_accuracy": 0.9125,
+          "top5_accuracy": 0.9567307692307693
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6159,
+          "macro_f1_supported": 0.8748552590657601,
+          "top1_accuracy": 0.9134599772690372,
+          "top3_accuracy": 0.9771066731612275,
+          "top5_accuracy": 0.9868485143692158
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "seed": 408,
+      "split": "test",
+      "prediction_score_type": "softmax conditional on the fixed global Top-5",
+      "variant": "fulltrain_uniform_dense",
+      "baseline_checkpoint_sha256": "31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae",
+      "test_used_for_selection": false
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/complete.json": {
+      "version": "fulltrain6529-frozen-dense-head-v1",
+      "mode": "xai_dense",
+      "results": [
+        {
+          "variant": "baseline_fulltrain6529",
+          "runs": 3,
+          "test_images": 7504,
+          "top1_accuracy_mean": 0.8745557924662403,
+          "top1_accuracy_std": 0.0013147342383571829,
+          "top5_accuracy_mean": 0.980366027007818,
+          "top5_accuracy_std": 0.0004071229295447328,
+          "macro_f1_supported_mean": 0.6528757056427338,
+          "macro_f1_supported_std": 0.0015460097389149116,
+          "samples_1-19": 36,
+          "labels_1-19": 24,
+          "macro_f1_1-19_mean": 0.4384920634920635,
+          "macro_f1_1-19_std": 0.00694444444444442,
+          "samples_20-99": 269,
+          "labels_20-99": 31,
+          "macro_f1_20-99_mean": 0.6167998097514367,
+          "macro_f1_20-99_std": 0.0031436545724844796,
+          "samples_100-499": 1040,
+          "labels_100-499": 33,
+          "macro_f1_100-499_mean": 0.6896277999710038,
+          "macro_f1_100-499_std": 0.0032865824870263677,
+          "samples_500+": 6159,
+          "labels_500+": 23,
+          "macro_f1_500+_mean": 0.8724731435302728,
+          "macro_f1_500+_std": 0.0012615039613424605
+        },
+        {
+          "variant": "fulltrain_xai_dense",
+          "runs": 3,
+          "test_images": 7504,
+          "top1_accuracy_mean": 0.8753997867803838,
+          "top1_accuracy_std": 0.0008322225477609916,
+          "top5_accuracy_mean": 0.980366027007818,
+          "top5_accuracy_std": 0.0004071229295447328,
+          "macro_f1_supported_mean": 0.6530250492130436,
+          "macro_f1_supported_std": 0.005259654324120452,
+          "samples_1-19": 36,
+          "labels_1-19": 24,
+          "macro_f1_1-19_mean": 0.42228835978835977,
+          "macro_f1_1-19_std": 0.028065638085606803,
+          "samples_20-99": 269,
+          "labels_20-99": 31,
+          "macro_f1_20-99_mean": 0.6239261279075435,
+          "macro_f1_20-99_std": 0.004829763536301444,
+          "samples_100-499": 1040,
+          "labels_100-499": 33,
+          "macro_f1_100-499_mean": 0.6949023192268483,
+          "macro_f1_100-499_std": 0.004338259912755044,
+          "samples_500+": 6159,
+          "labels_500+": 23,
+          "macro_f1_500+_mean": 0.8729292751351031,
+          "macro_f1_500+_std": 0.0019032455985513528
+        }
+      ],
+      "comparison": [
+        {
+          "metric": "top1_accuracy",
+          "baseline_fulltrain_mean": 0.8745557924662403,
+          "candidate_mean": 0.8753997867803838,
+          "delta_percentage_points": 0.08439943141435036
+        },
+        {
+          "metric": "top5_accuracy",
+          "baseline_fulltrain_mean": 0.980366027007818,
+          "candidate_mean": 0.980366027007818,
+          "delta_percentage_points": 0.0
+        },
+        {
+          "metric": "macro_f1_supported",
+          "baseline_fulltrain_mean": 0.6528757056427338,
+          "candidate_mean": 0.6530250492130436,
+          "delta_percentage_points": 0.014934357030982337
+        },
+        {
+          "metric": "macro_f1_1-19",
+          "baseline_fulltrain_mean": 0.4384920634920635,
+          "candidate_mean": 0.42228835978835977,
+          "delta_percentage_points": -1.620370370370372
+        },
+        {
+          "metric": "macro_f1_20-99",
+          "baseline_fulltrain_mean": 0.6167998097514367,
+          "candidate_mean": 0.6239261279075435,
+          "delta_percentage_points": 0.712631815610687
+        }
+      ],
+      "all_three_seeds_complete": true,
+      "baseline_retraining": false,
+      "old_inputs_unchanged": true,
+      "test_used_for_selection": false,
+      "plan_sha256": "dc768dea3e156dc935b25635ddbedfa1dbe550baa679eccdb7ed507d74e15a70"
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/validation_summary.json": {
+      "groups": {
+        "baseline_fulltrain6529": [
+          {
+            "seed": 406,
+            "val_macro_f1": 0.6947531079066943,
+            "val_top1": 0.8756504336224149
+          },
+          {
+            "seed": 407,
+            "val_macro_f1": 0.6938272671303071,
+            "val_top1": 0.8745830553702468
+          },
+          {
+            "seed": 408,
+            "val_macro_f1": 0.6970250722434155,
+            "val_top1": 0.8788525683789192
+          }
+        ],
+        "fulltrain_xai_dense": [
+          {
+            "seed": 406,
+            "epoch": 47,
+            "weight": 0.75,
+            "val_macro_f1": 0.6982299885115433,
+            "val_top1": 0.876184122748499
+          },
+          {
+            "seed": 407,
+            "epoch": 13,
+            "weight": 0.125,
+            "val_macro_f1": 0.6956777681503874,
+            "val_top1": 0.8757838559039359
+          },
+          {
+            "seed": 408,
+            "epoch": 9,
+            "weight": 0.25,
+            "val_macro_f1": 0.6979692333253719,
+            "val_top1": 0.8773849232821881
+          }
+        ]
+      },
+      "selection": {
+        "chosen_variant": "fulltrain_xai_dense",
+        "candidates": [
+          {
+            "variant": "baseline_fulltrain6529",
+            "val_macro_f1_mean": 0.695201815760139,
+            "val_top1_mean": 0.8763620191238604
+          },
+          {
+            "variant": "fulltrain_xai_dense",
+            "val_macro_f1_mean": 0.6972923299957675,
+            "val_top1_mean": 0.876450967311541
+          }
+        ],
+        "test_used_for_selection": false
+      }
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/joint_validation_selection.json": {
+      "chosen_variant": "fulltrain_uniform_dense",
+      "candidates": [
+        {
+          "variant": "baseline_fulltrain6529",
+          "val_macro_f1_mean": 0.695201815760139,
+          "val_top1_mean": 0.8763620191238604
+        },
+        {
+          "variant": "fulltrain_xai_dense",
+          "val_macro_f1_mean": 0.6972923299957675,
+          "val_top1_mean": 0.876450967311541
+        },
+        {
+          "variant": "fulltrain_uniform_dense",
+          "val_macro_f1_mean": 0.6993006794304416,
+          "val_top1_mean": 0.8784078274405159
+        }
+      ],
+      "test_used_for_selection": false
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_406/selection_sealed_before_test.json": {
+      "spec": {
+        "seed": 406,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "base_checkpoint_sha256": "31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52",
+          "mode": "xai_dense",
+          "plan_sha256": "dc768dea3e156dc935b25635ddbedfa1dbe550baa679eccdb7ed507d74e15a70"
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 47,
+      "weight": 0.75,
+      "val_macro_f1": 0.6982299885115433,
+      "val_top1": 0.876184122748499,
+      "checkpoint_sha256": "2d841e3947c103b480c02866f8c59a027f9c892c351cbd6e866cfb3a99ae3afb"
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_406/baseline_replay.json": {
+      "images": 7504,
+      "top1_mismatches": 0,
+      "top5_set_mismatches": 0,
+      "five_metrics_match": true
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_406/xai_dense/test/metrics.json": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "label_coverage": 0.8951612903225806,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Mozambique",
+        "Nepal",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.6474131496182393,
+      "weighted_f1": 0.8767276772907273,
+      "top1_accuracy": 0.8760660980810234,
+      "top3_accuracy": 0.9638859275053305,
+      "top5_accuracy": 0.9802771855010661,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24080490405117272,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "samples": 36,
+          "macro_f1_supported": 0.3898809523809524,
+          "top1_accuracy": 0.5,
+          "top3_accuracy": 0.7222222222222222,
+          "top5_accuracy": 0.8333333333333334
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 269,
+          "macro_f1_supported": 0.6288030402063352,
+          "top1_accuracy": 0.6654275092936803,
+          "top3_accuracy": 0.8810408921933085,
+          "top5_accuracy": 0.9368029739776952
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1040,
+          "macro_f1_supported": 0.6935483699006167,
+          "top1_accuracy": 0.7336538461538461,
+          "top3_accuracy": 0.9153846153846154,
+          "top5_accuracy": 0.9576923076923077
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6159,
+          "macro_f1_supported": 0.8750315781463032,
+          "top1_accuracy": 0.9115116090274396,
+          "top3_accuracy": 0.9771066731612275,
+          "top5_accuracy": 0.9868485143692158
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "seed": 406,
+      "split": "test",
+      "prediction_score_type": "softmax conditional on the fixed global Top-5",
+      "variant": "fulltrain_xai_dense",
+      "baseline_checkpoint_sha256": "31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52",
+      "test_used_for_selection": false
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_407/selection_sealed_before_test.json": {
+      "spec": {
+        "seed": 407,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "base_checkpoint_sha256": "b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a",
+          "mode": "xai_dense",
+          "plan_sha256": "dc768dea3e156dc935b25635ddbedfa1dbe550baa679eccdb7ed507d74e15a70"
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 13,
+      "weight": 0.125,
+      "val_macro_f1": 0.6956777681503874,
+      "val_top1": 0.8757838559039359,
+      "checkpoint_sha256": "79ce9aacfabda7e5b0d33e6c97adffa8955121c5e16ce7ceda616dbb00cf34d1"
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_407/baseline_replay.json": {
+      "images": 7504,
+      "top1_mismatches": 0,
+      "top5_set_mismatches": 0,
+      "five_metrics_match": true
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_407/xai_dense/test/metrics.json": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "label_coverage": 0.8951612903225806,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Mozambique",
+        "Nepal",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.6538200537569357,
+      "weighted_f1": 0.8754986494991897,
+      "top1_accuracy": 0.8744669509594882,
+      "top3_accuracy": 0.9633528784648188,
+      "top5_accuracy": 0.9808102345415778,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24080490405117272,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "samples": 36,
+          "macro_f1_supported": 0.4384920634920635,
+          "top1_accuracy": 0.5277777777777778,
+          "top3_accuracy": 0.7222222222222222,
+          "top5_accuracy": 0.8055555555555556
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 269,
+          "macro_f1_supported": 0.619144936041297,
+          "top1_accuracy": 0.6654275092936803,
+          "top3_accuracy": 0.8736059479553904,
+          "top5_accuracy": 0.9405204460966543
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1040,
+          "macro_f1_supported": 0.6914024990677211,
+          "top1_accuracy": 0.7298076923076923,
+          "top3_accuracy": 0.9105769230769231,
+          "top5_accuracy": 0.9586538461538462
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6159,
+          "macro_f1_supported": 0.8713235198563195,
+          "top1_accuracy": 0.9100503328462413,
+          "top3_accuracy": 0.9775937652216269,
+          "top5_accuracy": 0.9873356064296152
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "seed": 407,
+      "split": "test",
+      "prediction_score_type": "softmax conditional on the fixed global Top-5",
+      "variant": "fulltrain_xai_dense",
+      "baseline_checkpoint_sha256": "b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a",
+      "test_used_for_selection": false
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_408/selection_sealed_before_test.json": {
+      "spec": {
+        "seed": 408,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "base_checkpoint_sha256": "31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae",
+          "mode": "xai_dense",
+          "plan_sha256": "dc768dea3e156dc935b25635ddbedfa1dbe550baa679eccdb7ed507d74e15a70"
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 9,
+      "weight": 0.25,
+      "val_macro_f1": 0.6979692333253719,
+      "val_top1": 0.8773849232821881,
+      "checkpoint_sha256": "482283d17a0fa16332859c84c0694e667362cfe3cca1492694af857d42c06968"
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_408/baseline_replay.json": {
+      "images": 7504,
+      "top1_mismatches": 0,
+      "top5_set_mismatches": 0,
+      "five_metrics_match": true
+    },
+    "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/xai_dense/seed_408/xai_dense/test/metrics.json": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "label_coverage": 0.8951612903225806,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Mozambique",
+        "Nepal",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.6578419442639559,
+      "weighted_f1": 0.8765908112903816,
+      "top1_accuracy": 0.8756663113006397,
+      "top3_accuracy": 0.9626865671641791,
+      "top5_accuracy": 0.9800106609808102,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24080490405117272,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "samples": 36,
+          "macro_f1_supported": 0.4384920634920635,
+          "top1_accuracy": 0.5277777777777778,
+          "top3_accuracy": 0.7222222222222222,
+          "top5_accuracy": 0.8333333333333334
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 269,
+          "macro_f1_supported": 0.6238304074749986,
+          "top1_accuracy": 0.6691449814126395,
+          "top3_accuracy": 0.8698884758364313,
+          "top5_accuracy": 0.9330855018587361
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1040,
+          "macro_f1_supported": 0.699756088712207,
+          "top1_accuracy": 0.7423076923076923,
+          "top3_accuracy": 0.9134615384615384,
+          "top5_accuracy": 0.9567307692307693
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6159,
+          "macro_f1_supported": 0.8724327274026866,
+          "top1_accuracy": 0.9092385127455755,
+          "top3_accuracy": 0.9764572170806949,
+          "top5_accuracy": 0.9868485143692158
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "seed": 408,
+      "split": "test",
+      "prediction_score_type": "softmax conditional on the fixed global Top-5",
+      "variant": "fulltrain_xai_dense",
+      "baseline_checkpoint_sha256": "31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae",
+      "test_used_for_selection": false
+    }
+  },
+  "logs": {
+    "/datastore/binhvp/DinhThienPhuc/logs/fulltrain_dense_pair_20261211_204500_uniform_dense_369705.out": {
+      "bytes": 62987,
+      "tail": "{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 4000, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 4400, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 4800, \"total\": 7504, \"logit_difference\": 4.76837158203125e-07}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 5200, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 5600, \"total\": 7504, \"logit_difference\": 9.5367431640625e-07}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 6000, \"total\": 7504, \"logit_difference\": 7.152557373046875e-07}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 6400, \"total\": 7504, \"logit_difference\": 9.5367431640625e-07}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 6800, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 7200, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"uniform_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 7504, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"fulltrain_dense_complete\", \"version\": \"fulltrain6529-frozen-dense-head-v1\", \"mode\": \"uniform_dense\", \"results\": [{\"variant\": \"baseline_fulltrain6529\", \"runs\": 3, \"test_images\": 7504, \"top1_accuracy_mean\": 0.8745557924662403, \"top1_accuracy_std\": 0.0013147342383571829, \"top5_accuracy_mean\": 0.980366027007818, \"top5_accuracy_std\": 0.0004071229295447328, \"macro_f1_supported_mean\": 0.6528757056427338, \"macro_f1_supported_std\": 0.0015460097389149116, \"samples_1-19\": 36, \"labels_1-19\": 24, \"macro_f1_1-19_mean\": 0.4384920634920635, \"macro_f1_1-19_std\": 0.00694444444444442, \"samples_20-99\": 269, \"labels_20-99\": 31, \"macro_f1_20-99_mean\": 0.6167998097514367, \"macro_f1_20-99_std\": 0.0031436545724844796, \"samples_100-499\": 1040, \"labels_100-499\": 33, \"macro_f1_100-499_mean\": 0.6896277999710038, \"macro_f1_100-499_std\": 0.0032865824870263677, \"samples_500+\": 6159, \"labels_500+\": 23, \"macro_f1_500+_mean\": 0.8724731435302728, \"macro_f1_500+_std\": 0.0012615039613424605}, {\"variant\": \"fulltrain_uniform_dense\", \"runs\": 3, \"test_images\": 7504, \"top1_accuracy_mean\": 0.8782427149964463, \"top1_accuracy_std\": 0.0013611898939272218, \"top5_accuracy_mean\": 0.980366027007818, \"top5_accuracy_std\": 0.0004071229295447328, \"macro_f1_supported_mean\": 0.6571529705982385, \"macro_f1_supported_std\": 0.0027449328602129766, \"samples_1-19\": 36, \"labels_1-19\": 24, \"macro_f1_1-19_mean\": 0.4259920634920635, \"macro_f1_1-19_std\": 0.01821510701195002, \"samples_20-99\": 269, \"labels_20-99\": 31, \"macro_f1_20-99_mean\": 0.6303437378762136, \"macro_f1_20-99_std\": 0.004612583688438784, \"samples_100-499\": 1040, \"labels_100-499\": 33, \"macro_f1_100-499_mean\": 0.6989946200052813, \"macro_f1_100-499_std\": 0.0035799883572701285, \"samples_500+\": 6159, \"labels_500+\": 23, \"macro_f1_500+_mean\": 0.8744648642720888, \"macro_f1_500+_std\": 0.00045668453540260247}], \"comparison\": [{\"metric\": \"top1_accuracy\", \"baseline_fulltrain_mean\": 0.8745557924662403, \"candidate_mean\": 0.8782427149964463, \"delta_percentage_points\": 0.36869225302060826}, {\"metric\": \"top5_accuracy\", \"baseline_fulltrain_mean\": 0.980366027007818, \"candidate_mean\": 0.980366027007818, \"delta_percentage_points\": 0.0}, {\"metric\": \"macro_f1_supported\", \"baseline_fulltrain_mean\": 0.6528757056427338, \"candidate_mean\": 0.6571529705982385, \"delta_percentage_points\": 0.4277264955504734}, {\"metric\": \"macro_f1_1-19\", \"baseline_fulltrain_mean\": 0.4384920634920635, \"candidate_mean\": 0.4259920634920635, \"delta_percentage_points\": -1.250000000000001}, {\"metric\": \"macro_f1_20-99\", \"baseline_fulltrain_mean\": 0.6167998097514367, \"candidate_mean\": 0.6303437378762136, \"delta_percentage_points\": 1.3543928124776894}], \"all_three_seeds_complete\": true, \"baseline_retraining\": false, \"old_inputs_unchanged\": true, \"test_used_for_selection\": false, \"plan_sha256\": \"d76723d52b065db62828cd80b5400f74e04de143f3e86da8cd71a8cf76c8865a\"}\n{\"first_job\": \"369705\", \"second_job\": \"369707\", \"released_at_server_local\": \"2026-12-11T21:49:47.391752\", \"not_before_server_local\": \"2026-12-12T01:54:47\", \"minimum_break_seconds\": 14400, \"dependency\": \"afterok:369705\", \"new_jobs_submitted\": 0, \"other_jobs_modified\": false}"
+    },
+    "/datastore/binhvp/DinhThienPhuc/logs/fulltrain_dense_pair_20261211_204500_uniform_dense_369705.err": {
+      "bytes": 0,
+      "tail": ""
+    },
+    "/datastore/binhvp/DinhThienPhuc/logs/fulltrain_dense_pair_20261211_204500_xai_dense_369707.out": {
+      "bytes": 61153,
+      "tail": "{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 3600, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 4000, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 4400, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 4800, \"total\": 7504, \"logit_difference\": 4.76837158203125e-07}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 5200, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 5600, \"total\": 7504, \"logit_difference\": 9.5367431640625e-07}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 6000, \"total\": 7504, \"logit_difference\": 7.152557373046875e-07}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 6400, \"total\": 7504, \"logit_difference\": 9.5367431640625e-07}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 6800, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 7200, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"dense_cache\", \"mode\": \"xai_dense\", \"seed\": 408, \"split\": \"test\", \"completed\": 7504, \"total\": 7504, \"logit_difference\": 0.0}\n{\"stage\": \"fulltrain_dense_complete\", \"version\": \"fulltrain6529-frozen-dense-head-v1\", \"mode\": \"xai_dense\", \"results\": [{\"variant\": \"baseline_fulltrain6529\", \"runs\": 3, \"test_images\": 7504, \"top1_accuracy_mean\": 0.8745557924662403, \"top1_accuracy_std\": 0.0013147342383571829, \"top5_accuracy_mean\": 0.980366027007818, \"top5_accuracy_std\": 0.0004071229295447328, \"macro_f1_supported_mean\": 0.6528757056427338, \"macro_f1_supported_std\": 0.0015460097389149116, \"samples_1-19\": 36, \"labels_1-19\": 24, \"macro_f1_1-19_mean\": 0.4384920634920635, \"macro_f1_1-19_std\": 0.00694444444444442, \"samples_20-99\": 269, \"labels_20-99\": 31, \"macro_f1_20-99_mean\": 0.6167998097514367, \"macro_f1_20-99_std\": 0.0031436545724844796, \"samples_100-499\": 1040, \"labels_100-499\": 33, \"macro_f1_100-499_mean\": 0.6896277999710038, \"macro_f1_100-499_std\": 0.0032865824870263677, \"samples_500+\": 6159, \"labels_500+\": 23, \"macro_f1_500+_mean\": 0.8724731435302728, \"macro_f1_500+_std\": 0.0012615039613424605}, {\"variant\": \"fulltrain_xai_dense\", \"runs\": 3, \"test_images\": 7504, \"top1_accuracy_mean\": 0.8753997867803838, \"top1_accuracy_std\": 0.0008322225477609916, \"top5_accuracy_mean\": 0.980366027007818, \"top5_accuracy_std\": 0.0004071229295447328, \"macro_f1_supported_mean\": 0.6530250492130436, \"macro_f1_supported_std\": 0.005259654324120452, \"samples_1-19\": 36, \"labels_1-19\": 24, \"macro_f1_1-19_mean\": 0.42228835978835977, \"macro_f1_1-19_std\": 0.028065638085606803, \"samples_20-99\": 269, \"labels_20-99\": 31, \"macro_f1_20-99_mean\": 0.6239261279075435, \"macro_f1_20-99_std\": 0.004829763536301444, \"samples_100-499\": 1040, \"labels_100-499\": 33, \"macro_f1_100-499_mean\": 0.6949023192268483, \"macro_f1_100-499_std\": 0.004338259912755044, \"samples_500+\": 6159, \"labels_500+\": 23, \"macro_f1_500+_mean\": 0.8729292751351031, \"macro_f1_500+_std\": 0.0019032455985513528}], \"comparison\": [{\"metric\": \"top1_accuracy\", \"baseline_fulltrain_mean\": 0.8745557924662403, \"candidate_mean\": 0.8753997867803838, \"delta_percentage_points\": 0.08439943141435036}, {\"metric\": \"top5_accuracy\", \"baseline_fulltrain_mean\": 0.980366027007818, \"candidate_mean\": 0.980366027007818, \"delta_percentage_points\": 0.0}, {\"metric\": \"macro_f1_supported\", \"baseline_fulltrain_mean\": 0.6528757056427338, \"candidate_mean\": 0.6530250492130436, \"delta_percentage_points\": 0.014934357030982337}, {\"metric\": \"macro_f1_1-19\", \"baseline_fulltrain_mean\": 0.4384920634920635, \"candidate_mean\": 0.42228835978835977, \"delta_percentage_points\": -1.620370370370372}, {\"metric\": \"macro_f1_20-99\", \"baseline_fulltrain_mean\": 0.6167998097514367, \"candidate_mean\": 0.6239261279075435, \"delta_percentage_points\": 0.712631815610687}], \"all_three_seeds_complete\": true, \"baseline_retraining\": false, \"old_inputs_unchanged\": true, \"test_used_for_selection\": false, \"plan_sha256\": \"dc768dea3e156dc935b25635ddbedfa1dbe550baa679eccdb7ed507d74e15a70\"}"
+    },
+    "/datastore/binhvp/DinhThienPhuc/logs/fulltrain_dense_pair_20261211_204500_xai_dense_369707.err": {
+      "bytes": 476,
+      "tail": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: Flash Attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:114.)\n  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass"
+    }
+  },
+  "accounting": [
+    {
+      "JobIDRaw": "308698",
+      "JobName": "phuc_lt_random",
+      "State": "PENDING",
+      "ExitCode": "0:0",
+      "Elapsed": "00:00:00",
+      "Submit": "2026-12-07T16:51:57",
+      "Start": "Unknown",
+      "End": "Unknown",
+      "Timelimit": "20:00:00",
+      "ReqTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "AllocTRES": "",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc",
+      "Comment": ""
+    },
+    {
+      "JobIDRaw": "311672",
+      "JobName": "phuc_papers_prepare",
+      "State": "CANCELLED by 000000001",
+      "ExitCode": "0:0",
+      "Elapsed": "00:00:00",
+      "Submit": "2026-12-07T21:43:57",
+      "Start": "None",
+      "End": "2026-12-07T21:53:57",
+      "Timelimit": "2-23:00:00",
+      "ReqTRES": "cpu=4,mem=48G,node=1",
+      "AllocTRES": "",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc",
+      "Comment": ""
+    },
+    {
+      "JobIDRaw": "311674",
+      "JobName": "phuc_papers_evaluate",
+      "State": "CANCELLED by 000000001",
+      "ExitCode": "0:0",
+      "Elapsed": "00:00:00",
+      "Submit": "2026-12-07T21:43:57",
+      "Start": "None",
+      "End": "2026-12-07T21:53:57",
+      "Timelimit": "2-23:00:00",
+      "ReqTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=48G,node=1",
+      "AllocTRES": "",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc",
+      "Comment": ""
+    },
+    {
+      "JobIDRaw": "322256",
+      "JobName": "phuc_lt_recover",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Elapsed": "04:39:37",
+      "Submit": "2026-12-08T14:51:59",
+      "Start": "2026-12-10T00:30:16",
+      "End": "2026-12-10T05:09:53",
+      "Timelimit": "20:00:00",
+      "ReqTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "AllocTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948",
+      "Comment": ""
+    },
+    {
+      "JobIDRaw": "322883",
+      "JobName": "phuc_consistency",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Elapsed": "08:39:14",
+      "Submit": "2026-12-08T15:54:23",
+      "Start": "2026-12-09T11:41:31",
+      "End": "2026-12-09T20:20:45",
+      "Timelimit": "20:00:00",
+      "ReqTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "AllocTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340",
+      "Comment": ""
+    },
+    {
+      "JobIDRaw": "352287",
+      "JobName": "phuc_geo_cues",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Elapsed": "03:30:35",
+      "Submit": "2026-12-10T16:03:12",
+      "Start": "2026-12-10T16:03:26",
+      "End": "2026-12-10T19:34:01",
+      "Timelimit": "1-00:00:00",
+      "ReqTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "AllocTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2",
+      "Comment": ""
+    },
+    {
+      "JobIDRaw": "369705",
+      "JobName": "phuc_ft_uniform",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Elapsed": "01:17:45",
+      "Submit": "2026-12-11T20:31:50",
+      "Start": "2026-12-11T20:32:02",
+      "End": "2026-12-11T21:49:47",
+      "Timelimit": "20:00:00",
+      "ReqTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "AllocTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500",
+      "Comment": "fulltrain_dense_pair_20261211_204500_uniform_dense"
+    },
+    {
+      "JobIDRaw": "369707",
+      "JobName": "phuc_ft_xai",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Elapsed": "01:30:22",
+      "Submit": "2026-12-11T20:31:50",
+      "Start": "2026-12-12T01:58:36",
+      "End": "2026-12-12T03:28:58",
+      "Timelimit": "20:00:00",
+      "ReqTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "AllocTRES": "billing=2,cpu=4,gres/gpu:2g.35gb=1,gres/gpu=1,mem=16G,node=1",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500",
+      "Comment": "fulltrain_dense_pair_20261211_204500_xai_dense"
+    }
+  ]
+}

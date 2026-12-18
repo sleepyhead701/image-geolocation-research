@@ -1,0 +1,70 @@
+{
+  "version": 2,
+  "baseline_sha256": "d4bcb2020b2afb8f5da9e3470fb1a1c811ac2a6eef63fc9be89f780fc40b8f60",
+  "baseline_signature": "5dd5dd4af89a9a89afe50a259cc3d32d4c485317941c1f998591e38d29e3819a",
+  "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+  "cue_cache_fingerprint": "c20912d04edef671b1ec57a2efb6c57b756d026a92522d069c3edecef797a5b5",
+  "config": {
+    "epochs": 1,
+    "head_only_epochs": 0,
+    "patience": 1,
+    "batch_size": 4,
+    "num_workers": 0,
+    "crop_size": 160,
+    "lr_head": 0.0005,
+    "lr_crop": 1e-05,
+    "weight_decay": 0.0001,
+    "amp": true,
+    "gradient_clip": 1.0,
+    "gate_bias": -1.5,
+    "max_delta": 2.0,
+    "branch_dropout": 0.1,
+    "correction_l2": 0.001,
+    "deterministic": true
+  },
+  "seeds": [
+    406
+  ],
+  "variants": [
+    {
+      "name": "sign_gate",
+      "use_signs": true,
+      "use_road": false,
+      "gate_mode": "adaptive"
+    },
+    {
+      "name": "road_gate",
+      "use_signs": false,
+      "use_road": true,
+      "gate_mode": "adaptive"
+    },
+    {
+      "name": "both_fixed",
+      "use_signs": true,
+      "use_road": true,
+      "gate_mode": "fixed"
+    },
+    {
+      "name": "both_gate",
+      "use_signs": true,
+      "use_road": true,
+      "gate_mode": "adaptive"
+    }
+  ],
+  "smoke_run": true,
+  "implementation_sha256": {
+    "geofusion/residual.py": "5ac2638be830a449794d6547d176f4bfb9533d5a1571e5b4fe329409a21d3124",
+    "geofusion/residual_train.py": "208feeeadcbfe3334396889a401997f9c4335772109d9a05c8e3eff135ccfd61",
+    "geofusion/residual_data.py": "c0d5f13835f09d20a58a2a2e0fd8b8abf1d1bf387dfff2bf3b60f41842c35101",
+    "geofusion/residual_cache.py": "0239a832a7f1c860d629bbc4888508238f973dd064463c017b4c920212f11bc5",
+    "geofusion/residual_suite.py": "0599dddfbe9b75e1f31d640092d76f38df1999dc4701e64bfa39d0baac3edc2e",
+    "geobaseline/data.py": "619afad0dff3f8196fefce4eb742bc80287ccca6f9260a9cdafdcd9aa1c24ddc",
+    "geobaseline/metrics.py": "a0b686b5050439dafd68590ffd86f5025106e42bedb8e06c7394635dcea1c4cf",
+    "geobaseline/preprocessing.py": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b",
+    "geobaseline/model.py": "4d14fba9395cfee49827b58af23f40238035e0083bd671f79612db56502ecd8a",
+    "geobaseline/evaluation.py": "2a3cba060204359c69eb020c1c727a8d71823e812c841888467214abccec1175"
+  },
+  "policy": "Frozen baseline; epoch-0 fallback; validation Macro-F1 selection; all predeclared tests after all training.",
+  "fixed_gate_control": "Constant sigmoid(-1.5), matching the initial adaptive gate; same attention and residual heads.",
+  "global_augmentation": "None: deterministic frozen baseline outputs cached once. Crop brightness/contrast jitter 0.1 for training."
+}

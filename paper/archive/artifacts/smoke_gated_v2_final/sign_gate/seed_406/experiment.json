@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "seed": 406,
+  "variant": {
+    "name": "sign_gate",
+    "use_signs": true,
+    "use_road": false,
+    "gate_mode": "adaptive"
+  },
+  "config": {
+    "epochs": 1,
+    "head_only_epochs": 0,
+    "patience": 1,
+    "batch_size": 4,
+    "num_workers": 0,
+    "crop_size": 160,
+    "lr_head": 0.0005,
+    "lr_crop": 1e-05,
+    "weight_decay": 0.0001,
+    "amp": true,
+    "gradient_clip": 1.0,
+    "gate_bias": -1.5,
+    "max_delta": 2.0,
+    "branch_dropout": 0.1,
+    "correction_l2": 0.001,
+    "deterministic": true
+  },
+  "baseline_signature": "5dd5dd4af89a9a89afe50a259cc3d32d4c485317941c1f998591e38d29e3819a",
+  "baseline_sha256": "d4bcb2020b2afb8f5da9e3470fb1a1c811ac2a6eef63fc9be89f780fc40b8f60",
+  "global_cache_fingerprint": "a8b9231476734291adec2598de13096a927ae00800e62c6f2c7b38143c13d9f2",
+  "cue_cache_fingerprint": "c20912d04edef671b1ec57a2efb6c57b756d026a92522d069c3edecef797a5b5",
+  "implementation_sha256": {
+    "geofusion/residual.py": "a54389302a3f09f0ca0c70de0e966c30ded246333ec73327fb586f5f022cedd4",
+    "geofusion/residual_train.py": "9fea094e007d6a445e8cd889572bc5647a6c41d5e87dc3ed526c2f8e11dc891f",
+    "geofusion/residual_data.py": "bf8b9263de835089a5343c273559b41de1d9370ceec707c4acda08c150f3a1d8",
+    "geofusion/residual_cache.py": "0239a832a7f1c860d629bbc4888508238f973dd064463c017b4c920212f11bc5",
+    "geofusion/residual_suite.py": "5ebe1e26eadb688b4f57d6040fa41ee7dfa21c07312f2b5f5c7f7b6f91020472",
+    "geofusion/residual_predict.py": "c7c165f014f9d2bae6611b6863004cfe6c5416d62717f1f33a6ac824f4f01579",
+    "geobaseline/data.py": "619afad0dff3f8196fefce4eb742bc80287ccca6f9260a9cdafdcd9aa1c24ddc",
+    "geobaseline/metrics.py": "a0b686b5050439dafd68590ffd86f5025106e42bedb8e06c7394635dcea1c4cf",
+    "geobaseline/preprocessing.py": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b",
+    "geobaseline/model.py": "4d14fba9395cfee49827b58af23f40238035e0083bd671f79612db56502ecd8a",
+    "geobaseline/evaluation.py": "2a3cba060204359c69eb020c1c727a8d71823e812c841888467214abccec1175"
+  },
+  "smoke_run": true
+}

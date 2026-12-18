@@ -1,0 +1,10 @@
+{
+  "epochs": 1,
+  "batch_size": 2,
+  "num_workers": 0,
+  "width": 128,
+  "height": 64,
+  "crop_size": 64,
+  "pretrained": false,
+  "head_only_epochs": 0
+}

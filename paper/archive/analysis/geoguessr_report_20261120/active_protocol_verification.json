@@ -1,0 +1,8 @@
+{
+  "qwen4_corrected_gpu_preflight_started": true,
+  "actual_config_max_pixels": 802816,
+  "validation_only_preflight_complete": true,
+  "full_test_started": true,
+  "report_dependency_corrected": true,
+  "replacement_qwen2_job": "94874"
+}

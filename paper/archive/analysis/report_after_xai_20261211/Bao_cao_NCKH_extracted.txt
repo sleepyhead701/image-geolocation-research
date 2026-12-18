@@ -1,0 +1,37 @@
+Bao_cao_NCKH
+Phân loại quốc gia từ ảnh đường phố
+StreetCLIP kết hợp phân loại cosine và điều chỉnh logit đạt 76,88% Top-1 và 48,19% Macro-F1 trên tập test. So với EfficientNet-B0, hai chỉ số tăng lần lượt 14,15 và 15,08 điểm phần trăm.
+Thay đổi phương pháp
+Bản gốc huấn luyện đầu phân loại trong 2 epoch rồi fine-tune EfficientNet-B0 khởi tạo từ ImageNet. Hàm mất mát là cross-entropy có trọng số tỉ lệ nghịch với căn bậc hai số ảnh train của mỗi lớp.
+Tiền xử lý. Cả hai bản che giao diện. Bản gốc dùng khung 512 × 256. StreetCLIP và DINOv2 đệm ảnh vào khung 336 × 336. SigLIP 2 NaFlex giữ tỉ lệ ảnh với tối đa 512 patch.
+Trích đặc trưng. Em cố định các encoder và lưu vector toàn ảnh đã chuẩn hóa L2. StreetCLIP (ViT-L/14) dùng embedding ảnh sau lớp chiếu [1], SigLIP 2-B/16 dùng đầu ra pooling [2], còn DINOv2-B/14 dùng token CLS [3].
+Huấn luyện bộ phân loại. Em thử đầu tuyến tính và cosine với cross-entropy, cosine với loss có trọng số, và cosine với logit adjustment ở τ = 0,5 và 1 [4]. Logit adjustment cộng log tần suất lớp trên tập train nhân với τ vào điểm số trước khi tính loss. Khi suy luận, mô hình dùng điểm số gốc.
+Kết quả trên tập kiểm tra
+Job 10680 gồm 45 lượt chạy (3 encoder × 5 cấu hình × 3 seed). So sánh dùng cùng 7.502 ảnh test với đầu ra 124 nhãn. Macro-F1 tính trên 111 nhãn có ảnh test.
+Cấu hình
+Top-1
+Macro-F1
+EfficientNet-B0 (đối chứng)
+62,73%
+33,12%
+SigLIP 2 + cosine và điều chỉnh logit (τ = 0,5)
+73,38%
+44,12%
+DINOv2 + cosine và điều chỉnh logit (τ = 0,5)
+65,27%
+32,63%
+StreetCLIP + phân loại tuyến tính
+78,63%
+44,27%
+StreetCLIP + cosine và điều chỉnh logit (τ = 0,5)
+76,88%
+48,19%
+Kết quả của các encoder mới là trung bình qua ba seed. Cấu hình StreetCLIP với τ = 0,5 được chọn theo Macro-F1 trên tập validation.
+Hiệu quả trên các lớp ít ảnh
+Khi dùng cùng StreetCLIP và bộ phân loại cosine, điều chỉnh logit với τ = 0,5 tăng Macro-F1 từ 42,21% lên 48,19%. Top-1 giảm từ 77,63% xuống 76,88%.
+So với bản gốc, Macro-F1 tăng từ 26,70% lên 45,75% ở nhóm lớp có 20–99 ảnh trong bộ dữ liệu. Nhóm 1–19 ảnh tăng từ 15,28% lên 21,42%, với 36 ảnh test thuộc 24 nhãn.
+Tài liệu tham khảo
+[1]L. Haas, S. Alberti và M. Skreta (2023). Learning Generalized Zero-Shot Learners for Open-Domain Image Geolocalization. arXiv:2302.00275.
+[2]M. Tschannen và cộng sự (2025). SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features. arXiv:2502.14786.
+[3]M. Oquab và cộng sự (2024). DINOv2: Learning Robust Visual Features without Supervision. TMLR.
+[4]A. K. Menon và cộng sự (2021). Long-tail learning via logit adjustment. ICLR.

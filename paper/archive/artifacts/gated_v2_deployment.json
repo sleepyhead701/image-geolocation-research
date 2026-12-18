@@ -1,0 +1,31 @@
+{
+  "stamp": "20261105_221210",
+  "source": "/datastore/binhvp/phucdt/projects/geoguessr_gated_v2_20261105_221210",
+  "suite": "/datastore/binhvp/phucdt/runs/gated_v2_20261105_221210",
+  "verified_source_files": 47,
+  "baseline_verification": {
+    "source": "/datastore/binhvp/phucdt/models/baseline_627_d4bcb202/best.pt",
+    "checkpoint": "/datastore/binhvp/phucdt/models/baseline_627_d4bcb202/best.pt",
+    "sha256": "d4bcb2020b2afb8f5da9e3470fb1a1c811ac2a6eef63fc9be89f780fc40b8f60",
+    "state_signature": "5dd5dd4af89a9a89afe50a259cc3d32d4c485317941c1f998591e38d29e3819a",
+    "epoch": 14,
+    "labels": 124,
+    "best_validation_macro_f1": 0.3616857510195292,
+    "best_validation_top1": 0.6311858076563959,
+    "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+    "smoke_run": false,
+    "note": "Original torch ZIP bytes preserved, even when the supplied filename ends in .zip."
+  },
+  "baseline": "/datastore/binhvp/phucdt/models/baseline_627_d4bcb202/best.pt",
+  "baseline_sha256": "d4bcb2020b2afb8f5da9e3470fb1a1c811ac2a6eef63fc9be89f780fc40b8f60",
+  "source_archive_sha256": "23cddb03f212627bd0c9550ab6b0e1ad41c134d5809892a75d4438276d6fe09e",
+  "slurm_preflight": {
+    "passed": true,
+    "details": "sbatch: Job 10428 to start at 2026-11-19T00:12:41 a using 8 processors on nodes h200node02 in partition normal\n"
+  },
+  "submitted": true,
+  "job_id": "10429",
+  "log_out": "/datastore/binhvp/phucdt/logs/gated_v2_10429.out",
+  "log_err": "/datastore/binhvp/phucdt/logs/gated_v2_10429.err",
+  "queue": "10429|PENDING|0:00|(Priority)"
+}

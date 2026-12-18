@@ -1,0 +1,14 @@
+{
+  "job_id": "11924",
+  "source": "/datastore/binhvp/phucdt/projects/geoguessr_prototype_xai_20261108_193328",
+  "suite": "/datastore/binhvp/phucdt/runs/prototype_xai_20261108_193328",
+  "foundation_job_id": "10680",
+  "log_out": "/datastore/binhvp/phucdt/logs/prototype_xai_11924.out",
+  "log_err": "/datastore/binhvp/phucdt/logs/prototype_xai_11924.err",
+  "overlay_sha256": {
+    "geofusion/prototype_suite.py": "562382f8b8820b584cd4fd09737bd24b478a136eb7a4d97110fb547fd8ce536d",
+    "geofusion/prototype_xai.py": "ccf65245eba8a7bae7719a2a4a7ef7f82b97cbd58344589aa5a9c588f8ddfa4c",
+    "hpc/train_prototype_xai_35gb.sbatch": "dc37b116de05d03dd35bc6f542a5dc8d100bf66229dab6e905b1c72520407a6f"
+  },
+  "queue": "11924|PENDING|(ReqNodeNotAvail, May be reserved for other job)"
+}

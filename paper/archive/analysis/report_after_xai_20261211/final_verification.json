@@ -1,0 +1,38 @@
+{
+  "verified_at_utc": "2026-12-10T18:20:24.700250+00:00",
+  "source_cutoff_utc": "2026-12-10T17:36:18.788787+00:00",
+  "report_docx_sha256": "4db1231bf322eaa5240d1d5256d73e51feae2615416798ab5fc2fc3e04824c0a",
+  "report_pdf_sha256": "0def3b24ce46b12ec808f13f2e8df1e70edaae8025cc874e754d46a96e2856dc",
+  "pdf_pages": 29,
+  "native_word_tables": 25,
+  "embedded_figures": 4,
+  "reference_hyperlinks": 10,
+  "all_final_pages_visually_inspected": true,
+  "final_changed_pages_reinspected": [
+    16,
+    26,
+    28,
+    29
+  ],
+  "pdf_blank_pages_missing_glyphs_or_outside_canvas_blocks": 0,
+  "word_tables_exactly_match_evidence_backed_content_model": true,
+  "scoped_slurm_jobs": 82,
+  "job_state_counts": {
+    "COMPLETED": 33,
+    "OUT_OF_MEMORY": 1,
+    "CANCELLED": 41,
+    "FAILED": 6,
+    "PENDING": 1
+  },
+  "catalogued_reports_unchanged": 38,
+  "baseline_report_sha256_unchanged": "fd4b6bfde966a9b1b710e886fae2cc8b571fe950d868e48935112ff604859091",
+  "survey_groups": 27,
+  "geoguessr_prediction_audits_passed": 266,
+  "osv_prediction_audits_passed": 12,
+  "summary_rows_verified_against_audited_seed_predictions": 61,
+  "all_five_summary_means_and_sample_standard_deviations_match": true,
+  "post_cutoff_seed_records_verified": 173,
+  "paired_prediction_metric_pairs_hash_verified": 12,
+  "new_gpu_jobs_submitted": 0,
+  "limits": "Counts refer to accessible project records. Summary copies, metric files, seed repetitions, Slurm jobs and independent training experiments are distinct units. Test is an already-used development test; paired analyses are post hoc."
+}

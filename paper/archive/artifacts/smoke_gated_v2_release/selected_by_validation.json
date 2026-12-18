@@ -1,0 +1,14 @@
+{
+  "criterion": "validation Macro-F1, Top-1 tie-break",
+  "selected": {
+    "variant": "sign_gate",
+    "seed": 406,
+    "directory": "F:\\geoguessr\\artifacts\\smoke_gated_v2_release\\sign_gate\\seed_406",
+    "val_macro_f1": 0.16666666666666666,
+    "val_top1": 0.125,
+    "checkpoint_epoch": 0,
+    "baseline_candidate_selected": true
+  },
+  "test_not_used_for_selection": true,
+  "reporting": "Report all seeds and mean/std; the selected seed is only a deployment candidate."
+}

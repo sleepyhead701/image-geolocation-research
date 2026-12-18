@@ -1,0 +1,14 @@
+[
+  {
+    "epoch": 1,
+    "train_weighted_loss": 14.635250091552734,
+    "val_macro_f1_supported": 0.0,
+    "val_top1": 0.0,
+    "val_top3": 0.0,
+    "val_top5": 0.0,
+    "val_nll": 4.832731246948242,
+    "bad_epochs": 0,
+    "lr_head": 0.0005,
+    "seconds": 1.7659999999996217
+  }
+]

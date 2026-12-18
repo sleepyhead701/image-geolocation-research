@@ -1,0 +1,15 @@
+{
+  "geofusion/lt_soups_math.py": true,
+  "geofusion/lt_soups_train.py": true,
+  "geofusion/lt_soups_sampling.py": true,
+  "geofusion/lt_soups_suite.py": true,
+  "geofusion/lt_soups_predict.py": true,
+  "geofusion/foundation_train.py": true,
+  "geofusion/streetclip_adapt.py": true,
+  "geofusion/streetclip_lora_rerank.py": true,
+  "geofusion/streetclip_rerank.py": true,
+  "geofusion/streetclip_views.py": true,
+  "geofusion/foundation_cache.py": true,
+  "configs/lt_soups_geolocation.json": true,
+  "hpc/run_lt_soups_geolocation_35gb.sbatch": true
+}

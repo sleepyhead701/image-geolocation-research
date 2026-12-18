@@ -1,0 +1,249 @@
+﻿label,split,images,with_sign,sign_fraction
+Aland,train,7,0,0.0
+Aland,val,1,0,0.0
+Albania,train,29,4,0.13793103448275862
+Albania,val,6,1,0.16666666666666666
+American Samoa,train,12,1,0.08333333333333333
+American Samoa,val,2,0,0.0
+Andorra,train,9,1,0.1111111111111111
+Andorra,val,2,0,0.0
+Antarctica,train,1,0,0.0
+Antarctica,val,0,0,
+Argentina,train,483,33,0.06832298136645963
+Argentina,val,103,4,0.038834951456310676
+Armenia,train,1,0,0.0
+Armenia,val,0,0,
+Australia,train,1192,87,0.07298657718120806
+Australia,val,256,18,0.0703125
+Austria,train,243,64,0.26337448559670784
+Austria,val,52,21,0.40384615384615385
+Bangladesh,train,74,5,0.06756756756756757
+Bangladesh,val,16,2,0.125
+Belarus,train,1,0,0.0
+Belarus,val,0,0,
+Belgium,train,153,25,0.16339869281045752
+Belgium,val,33,5,0.15151515151515152
+Bermuda,train,1,0,0.0
+Bermuda,val,1,1,1.0
+Bhutan,train,14,0,0.0
+Bhutan,val,3,0,0.0
+Bolivia,train,82,1,0.012195121951219513
+Bolivia,val,17,0,0.0
+Botswana,train,100,6,0.06
+Botswana,val,22,1,0.045454545454545456
+Brazil,train,1624,111,0.06834975369458128
+Brazil,val,348,32,0.09195402298850575
+Bulgaria,train,151,13,0.08609271523178808
+Bulgaria,val,33,2,0.06060606060606061
+Cambodia,train,82,4,0.04878048780487805
+Cambodia,val,18,0,0.0
+Canada,train,968,75,0.07747933884297521
+Canada,val,207,17,0.0821256038647343
+Chile,train,228,12,0.05263157894736842
+Chile,val,49,4,0.08163265306122448
+China,train,9,1,0.1111111111111111
+China,val,2,0,0.0
+Colombia,train,175,17,0.09714285714285714
+Colombia,val,38,3,0.07894736842105263
+Costa Rica,train,19,1,0.05263157894736842
+Costa Rica,val,4,0,0.0
+Croatia,train,91,5,0.054945054945054944
+Croatia,val,19,2,0.10526315789473684
+Curacao,train,7,0,0.0
+Curacao,val,1,0,0.0
+Czechia,train,179,29,0.16201117318435754
+Czechia,val,39,8,0.20512820512820512
+Denmark,train,138,18,0.13043478260869565
+Denmark,val,30,3,0.1
+Dominican Republic,train,16,1,0.0625
+Dominican Republic,val,3,0,0.0
+Ecuador,train,65,5,0.07692307692307693
+Ecuador,val,14,0,0.0
+Egypt,train,19,0,0.0
+Egypt,val,4,1,0.25
+Estonia,train,69,9,0.13043478260869565
+Estonia,val,15,2,0.13333333333333333
+Eswatini,train,44,2,0.045454545454545456
+Eswatini,val,9,0,0.0
+Faroe Islands,train,7,1,0.14285714285714285
+Faroe Islands,val,1,0,0.0
+Finland,train,735,63,0.08571428571428572
+Finland,val,157,10,0.06369426751592357
+France,train,2501,505,0.20191923230707717
+France,val,536,98,0.1828358208955224
+Germany,train,488,95,0.19467213114754098
+Germany,val,105,25,0.23809523809523808
+Ghana,train,74,3,0.04054054054054054
+Ghana,val,16,1,0.0625
+Gibraltar,train,1,1,1.0
+Gibraltar,val,0,0,
+Greece,train,174,18,0.10344827586206896
+Greece,val,37,5,0.13513513513513514
+Greenland,train,7,0,0.0
+Greenland,val,2,0,0.0
+Guam,train,6,0,0.0
+Guam,val,1,0,0.0
+Guatemala,train,55,9,0.16363636363636364
+Guatemala,val,12,1,0.08333333333333333
+Hong Kong,train,46,10,0.21739130434782608
+Hong Kong,val,10,3,0.3
+Hungary,train,118,18,0.15254237288135594
+Hungary,val,25,4,0.16
+Iceland,train,38,4,0.10526315789473684
+Iceland,val,8,1,0.125
+India,train,112,5,0.044642857142857144
+India,val,24,0,0.0
+Indonesia,train,202,18,0.0891089108910891
+Indonesia,val,43,3,0.06976744186046512
+Iraq,train,1,0,0.0
+Iraq,val,0,0,
+Ireland,train,202,16,0.07920792079207921
+Ireland,val,44,7,0.1590909090909091
+Isle of Man,train,7,1,0.14285714285714285
+Isle of Man,val,2,0,0.0
+Israel,train,228,32,0.14035087719298245
+Israel,val,49,5,0.10204081632653061
+Italy,train,553,72,0.1301989150090416
+Italy,val,118,22,0.1864406779661017
+Japan,train,2688,368,0.13690476190476192
+Japan,val,576,61,0.10590277777777778
+Jersey,train,8,1,0.125
+Jersey,val,2,0,0.0
+Jordan,train,59,11,0.1864406779661017
+Jordan,val,13,2,0.15384615384615385
+Kenya,train,90,3,0.03333333333333333
+Kenya,val,20,0,0.0
+Kyrgyzstan,train,50,2,0.04
+Kyrgyzstan,val,11,3,0.2727272727272727
+Laos,train,43,6,0.13953488372093023
+Laos,val,9,4,0.4444444444444444
+Latvia,train,81,9,0.1111111111111111
+Latvia,val,18,4,0.2222222222222222
+Lebanon,train,6,0,0.0
+Lebanon,val,1,0,0.0
+Lesotho,train,45,2,0.044444444444444446
+Lesotho,val,10,0,0.0
+Lithuania,train,98,7,0.07142857142857142
+Lithuania,val,21,2,0.09523809523809523
+Luxembourg,train,17,1,0.058823529411764705
+Luxembourg,val,4,1,0.25
+Macao,train,9,1,0.1111111111111111
+Macao,val,2,0,0.0
+Madagascar,train,9,1,0.1111111111111111
+Madagascar,val,2,0,0.0
+Malaysia,train,297,26,0.08754208754208755
+Malaysia,val,63,6,0.09523809523809523
+Malta,train,39,4,0.10256410256410256
+Malta,val,8,2,0.25
+Martinique,train,1,0,0.0
+Martinique,val,0,0,
+Mexico,train,631,41,0.06497622820919176
+Mexico,val,135,5,0.037037037037037035
+Monaco,train,1,0,0.0
+Monaco,val,0,0,
+Mongolia,train,59,6,0.1016949152542373
+Mongolia,val,12,2,0.16666666666666666
+Montenegro,train,22,4,0.18181818181818182
+Montenegro,val,5,0,0.0
+Mozambique,train,1,0,0.0
+Mozambique,val,0,0,
+Myanmar,train,1,0,0.0
+Myanmar,val,0,0,
+Nepal,train,1,0,0.0
+Nepal,val,0,0,
+Netherlands,train,405,81,0.2
+Netherlands,val,87,12,0.13793103448275862
+New Zealand,train,389,38,0.09768637532133675
+New Zealand,val,84,10,0.11904761904761904
+Nigeria,train,87,7,0.08045977011494253
+Nigeria,val,18,1,0.05555555555555555
+North Macedonia,train,25,2,0.08
+North Macedonia,val,5,2,0.4
+Northern Mariana Islands,train,6,0,0.0
+Northern Mariana Islands,val,2,0,0.0
+Norway,train,473,69,0.14587737843551796
+Norway,val,101,12,0.1188118811881188
+Pakistan,train,13,0,0.0
+Pakistan,val,3,0,0.0
+Palestine,train,32,5,0.15625
+Palestine,val,7,0,0.0
+Paraguay,train,1,0,0.0
+Paraguay,val,0,0,
+Peru,train,188,11,0.05851063829787234
+Peru,val,41,3,0.07317073170731707
+Philippines,train,153,20,0.13071895424836602
+Philippines,val,33,4,0.12121212121212122
+Pitcairn Islands,train,1,0,0.0
+Pitcairn Islands,val,0,0,
+Poland,train,605,85,0.14049586776859505
+Poland,val,129,12,0.09302325581395349
+Portugal,train,170,25,0.14705882352941177
+Portugal,val,36,6,0.16666666666666666
+Puerto Rico,train,32,3,0.09375
+Puerto Rico,val,7,0,0.0
+Qatar,train,1,0,0.0
+Qatar,val,0,0,
+Reunion,train,21,4,0.19047619047619047
+Reunion,val,4,1,0.25
+Romania,train,242,31,0.128099173553719
+Romania,val,52,7,0.1346153846153846
+Russia,train,1233,165,0.13381995133819952
+Russia,val,264,36,0.13636363636363635
+San Marino,train,2,0,0.0
+San Marino,val,1,0,0.0
+Senegal,train,53,4,0.07547169811320754
+Senegal,val,11,0,0.0
+Serbia,train,44,4,0.09090909090909091
+Serbia,val,9,1,0.1111111111111111
+Singapore,train,495,101,0.20404040404040405
+Singapore,val,106,14,0.1320754716981132
+Slovakia,train,76,8,0.10526315789473684
+Slovakia,val,16,1,0.0625
+Slovenia,train,46,7,0.15217391304347827
+Slovenia,val,10,1,0.1
+South Africa,train,829,57,0.06875753920386007
+South Africa,val,177,12,0.06779661016949153
+South Georgia and South Sandwich Islands,train,1,0,0.0
+South Georgia and South Sandwich Islands,val,0,0,
+South Korea,train,171,30,0.17543859649122806
+South Korea,val,36,10,0.2777777777777778
+South Sudan,train,1,0,0.0
+South Sudan,val,0,0,
+Spain,train,753,102,0.13545816733067728
+Spain,val,161,20,0.12422360248447205
+Sri Lanka,train,59,3,0.05084745762711865
+Sri Lanka,val,13,0,0.0
+Svalbard and Jan Mayen,train,1,0,0.0
+Svalbard and Jan Mayen,val,0,0,
+Sweden,train,508,64,0.12598425196850394
+Sweden,val,109,7,0.06422018348623854
+Switzerland,train,121,16,0.1322314049586777
+Switzerland,val,26,3,0.11538461538461539
+Taiwan,train,383,32,0.0835509138381201
+Taiwan,val,82,6,0.07317073170731707
+Tanzania,train,1,0,0.0
+Tanzania,val,0,0,
+Thailand,train,660,39,0.05909090909090909
+Thailand,val,142,11,0.07746478873239436
+Tunisia,train,61,1,0.01639344262295082
+Tunisia,val,13,2,0.15384615384615385
+Turkey,train,188,20,0.10638297872340426
+Turkey,val,40,5,0.125
+US Virgin Islands,train,4,0,0.0
+US Virgin Islands,val,1,0,0.0
+Uganda,train,39,2,0.05128205128205128
+Uganda,val,8,0,0.0
+Ukraine,train,80,10,0.125
+Ukraine,val,17,0,0.0
+United Arab Emirates,train,48,9,0.1875
+United Arab Emirates,val,11,1,0.09090909090909091
+United Kingdom,train,1738,209,0.12025316455696203
+United Kingdom,val,373,46,0.12332439678284182
+United States,train,8410,727,0.08644470868014269
+United States,val,1802,155,0.08601553829078801
+Uruguay,train,39,2,0.05128205128205128
+Uruguay,val,9,0,0.0
+Venezuela,train,1,0,0.0
+Venezuela,val,0,0,
+Vietnam,train,11,3,0.2727272727272727
+Vietnam,val,2,1,0.5

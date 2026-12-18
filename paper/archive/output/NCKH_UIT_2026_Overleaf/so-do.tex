@@ -1,0 +1,21 @@
+% Sơ đồ vector, dùng đúng một lượt mã hóa toàn ảnh để lấy G và D.
+\refstepcounter{figure}\label{fig:mo-hinh}
+{\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+ khoi/.style={draw=lineblue,fill=pale,align=center,text=ink,
+  inner sep=2pt,minimum height=1.06cm,rounded corners=1.4pt},
+ duong/.style={draw=uit,line width=0.65pt,-{Stealth[length=1.8mm]}}]
+\node[khoi,text width=3.05cm] (img) at (1.6,0) {\textbf{Ảnh đường phố}\\Đã che giao diện};
+\node[khoi,text width=3.45cm] (gl) at (5.7,0.70) {\textbf{Toàn ảnh}\\\(672\times294\) pixel};
+\node[khoi,text width=3.45cm] (lo) at (5.7,-0.70) {\textbf{Bốn vùng cắt}\\\(336\times336\) pixel/vùng};
+\node[khoi,text width=3.55cm] (gd) at (10.0,0.70) {\textbf{Điểm \(G\) và \(D\)}\\Chọn Top-10 theo \(G\)};
+\node[khoi,text width=3.55cm] (local) at (10.0,-0.70) {\textbf{Điểm \(L\)}\\Gộp theo từng nhãn};
+\node[khoi,text width=3.30cm,fill=lightteal,draw=teal] (end) at (14.25,0) {\textbf{Xếp lại 10 nhãn}\\Trả về Top-5};
+\draw[duong] (img.east) -- ++(0.32,0) |- (gl.west);
+\draw[duong] (img.east) -- ++(0.32,0) |- (lo.west);
+\draw[duong] (gl.east) -- (gd.west);
+\draw[duong] (lo.east) -- (local.west);
+\draw[duong] (gd.east) -- ++(0.31,0) |- (end.west);
+\draw[duong] (local.east) -- ++(0.31,0) |- (end.west);
+\end{tikzpicture}\par
+{\small\textbf{Hình \thefigure.} Mô hình đối chứng GeoGuessr. Hai nhánh dùng chung bộ mã hóa StreetCLIP.\par}}

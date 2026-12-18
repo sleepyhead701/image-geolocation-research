@@ -1,0 +1,3 @@
+job,macro_f1_pct,meaning,evidence,rerun
+379555,65.287571,Baseline reproduced at zero CLAHE weight for all seeds. No trained-head gain.,artifacts/fulltrain_clahe_pair_20261212_122951/completed_selections.json,387106
+379557,66.064164,Exclude. Seed 406 used an epoch-0 head with nonzero weight.,artifacts/fulltrain_clahe_pair_20261212_122951/combination_interpretation_20261213.json,387108

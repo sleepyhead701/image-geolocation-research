@@ -1,0 +1,42 @@
+{
+  "job_id": "92171",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_report_20261121_151350",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_report_20261121_151350",
+  "report": "/datastore/binhvp/DinhThienPhuc/runs/geobench_report_20261121_151350/Bao_cao_GeoGuessr_benchmark.html",
+  "dependencies": [
+    "91668",
+    "91670",
+    "91672",
+    "94874",
+    "91730",
+    "91734",
+    "91738",
+    "91742",
+    "91746",
+    "91750",
+    "91785",
+    "91789",
+    "91793",
+    "91969",
+    "91847",
+    "91851",
+    "91875",
+    "91879",
+    "91883"
+  ],
+  "baseline_configurations": 16,
+  "main_configuration": 1,
+  "seed_runs_main": 3,
+  "report_policy": "Only publish when all 19 GPU jobs succeeded and all 17 model results pass coverage, split and per-class checks",
+  "processor_revision": {
+    "phase": "DEPENDENCY_UPDATED",
+    "old_job_id": "91726",
+    "new_job_id": "94874",
+    "old_output_preserved": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen2",
+    "new_output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen2_pixels802816_v2",
+    "as_of_utc": "2026-11-21T12:41:09.834648+00:00",
+    "reason": "Fast Qwen processor ignored max_pixels unless its size.longest_edge is set; validated on one validation image",
+    "policy": "Different preprocessing uses a fresh output, never a compatible-journal migration",
+    "controller_dependency": "afterok:91672(unfulfilled),afterok:94874(unfulfilled),afterok:91730(unfulfilled),afterok:91734(unfulfilled),afterok:91738(unfulfilled),afterok:91742(unfulfilled),afterok:91746(unfulfilled),afterok:91750(unfulfilled),afterok:91785(unfulfilled),afterok:91789(unfulfilled),afterok:91793(unfulfilled),afterok:91969(unfulfilled),afterok:91847(unfulfilled),afterok:91851(unfulfilled),afterok:91875(unfulfilled),afterok:91879(unfulfilled),afterok:91883(unfulfilled)"
+  }
+}

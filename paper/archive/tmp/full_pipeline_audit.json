@@ -1,0 +1,63 @@
+{
+  "hashes": {
+    "geofusion/model.py": "a075ba9fd33ec1353d1752cf17d4a4f68dacc249a6c4cf3056613bb890182ede",
+    "geofusion/data.py": "55d9ad7a44daca083aac931763e1d18f0a0cf07bba91585a078f71bb5fde00f2",
+    "geofusion/road.py": "097c999824a43b36ba0439b58ae2b5293bed8592331c797b0713b688d57b6a8d",
+    "geofusion/cache.py": "88f1b98048c024226aee65515a915a50d7ead65286bb890656722284ed1393de",
+    "geofusion/detector.py": "95320005fe80bae1f5ed699c7d92eac74f6e9fc0f1558ce28296aa265e3f4ea1",
+    "geofusion/train.py": "074c82f4ba87a6e05c9a295092c60934f8417a88bf6f19f4cb155bba0f0419c9",
+    "geofusion/predict.py": "27925553acb0c04a38de5ca7c2a77a2a1513f2881cd46a37138e16a1fcdf89b6",
+    "configs/fusion_hpc.json": "5c401cfe3670008f60da8a35ee233edf6b26d92895e109fa4fabc3ffe9fba77c",
+    "hpc/train_full.sbatch": "6a257de1a2962a93059702f84a2cc43248e80a7838feed88858809e473448739",
+    "hpc/train_full_35gb.sbatch": "83f7683abf0d1f69fd8edd3cfea282a70ce398f1013f14d7d86afc2ed066d8d7"
+  },
+  "config": {
+    "epochs": 30,
+    "head_only_epochs": 2,
+    "batch_size": 24,
+    "num_workers": 4,
+    "width": 512,
+    "height": 256,
+    "crop_size": 160,
+    "lr_head": 0.0005,
+    "lr_backbone": 3e-05,
+    "patience": 5,
+    "amp": true,
+    "pretrained": true,
+    "use_signs": true,
+    "use_road": true
+  },
+  "progress": [
+    "{\"done\": 3200, \"total\": 49996, \"new_seconds\": 115.3}",
+    "{\"done\": 3600, \"total\": 49996, \"new_seconds\": 131.1}",
+    "{\"done\": 4000, \"total\": 49996, \"new_seconds\": 146.2}",
+    "{\"done\": 4400, \"total\": 49996, \"new_seconds\": 161.0}",
+    "{\"done\": 4800, \"total\": 49996, \"new_seconds\": 176.3}",
+    "{\"done\": 5200, \"total\": 49996, \"new_seconds\": 191.0}",
+    "{\"done\": 5600, \"total\": 49996, \"new_seconds\": 205.5}",
+    "{\"done\": 6000, \"total\": 49996, \"new_seconds\": 219.7}",
+    "{\"done\": 6400, \"total\": 49996, \"new_seconds\": 235.0}",
+    "{\"done\": 6800, \"total\": 49996, \"new_seconds\": 249.4}",
+    "{\"done\": 7200, \"total\": 49996, \"new_seconds\": 264.0}",
+    "{\"done\": 7600, \"total\": 49996, \"new_seconds\": 278.7}"
+  ],
+  "detector_validation": {
+    "metrics/precision(B)": 0.9312059126393626,
+    "metrics/recall(B)": 0.9726646905531888,
+    "metrics/mAP50(B)": 0.9818079923996486,
+    "metrics/mAP50-95(B)": 0.8623716049190107,
+    "fitness": 0.8623716049190107
+  },
+  "local_remote_match": {
+    "geofusion/model.py": true,
+    "geofusion/data.py": true,
+    "geofusion/road.py": true,
+    "geofusion/cache.py": true,
+    "geofusion/detector.py": true,
+    "geofusion/train.py": true,
+    "geofusion/predict.py": true,
+    "configs/fusion_hpc.json": true,
+    "hpc/train_full.sbatch": true,
+    "hpc/train_full_35gb.sbatch": true
+  }
+}

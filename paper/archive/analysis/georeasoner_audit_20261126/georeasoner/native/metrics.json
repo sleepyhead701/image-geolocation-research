@@ -1,0 +1,43 @@
+{
+  "samples": 7504,
+  "num_output_labels": 124,
+  "evaluated_labels": 111,
+  "top1_accuracy": 0.48267590618336886,
+  "top5_accuracy": null,
+  "macro_f1_supported": 0.2482657649766953,
+  "invalid_top1_samples": 1868,
+  "cohorts_by_unique_image_count": {
+    "1-19": {
+      "samples": 36,
+      "total_labels": 37,
+      "evaluated_labels": 24,
+      "macro_f1_supported": 0.0872848200312989,
+      "top1_accuracy": 0.1388888888888889
+    },
+    "20-99": {
+      "samples": 269,
+      "total_labels": 31,
+      "evaluated_labels": 31,
+      "macro_f1_supported": 0.12370944467718661,
+      "top1_accuracy": 0.10408921933085502
+    },
+    "100-499": {
+      "samples": 1040,
+      "total_labels": 33,
+      "evaluated_labels": 33,
+      "macro_f1_supported": 0.28759120453816905,
+      "top1_accuracy": 0.3298076923076923
+    },
+    "500+": {
+      "samples": 6159,
+      "total_labels": 23,
+      "evaluated_labels": 23,
+      "macro_f1_supported": 0.5277026824743324,
+      "top1_accuracy": 0.5270336093521676
+    }
+  },
+  "track": "native",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "normalization": "fixed_aliases",
+  "top5_status": "not_provided_by_original_pipeline"
+}

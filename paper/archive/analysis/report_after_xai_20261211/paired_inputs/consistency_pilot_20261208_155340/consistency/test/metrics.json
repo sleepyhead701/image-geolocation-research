@@ -1,0 +1,71 @@
+{
+  "samples": 7504,
+  "num_output_labels": 124,
+  "evaluated_labels": 111,
+  "label_coverage": 0.8951612903225806,
+  "unsupported_labels": [
+    "Antarctica",
+    "Armenia",
+    "Belarus",
+    "Gibraltar",
+    "Mozambique",
+    "Nepal",
+    "Pitcairn Islands",
+    "Qatar",
+    "South Georgia and South Sandwich Islands",
+    "South Sudan",
+    "Svalbard and Jan Mayen",
+    "Tanzania",
+    "Venezuela"
+  ],
+  "macro_f1_supported": 0.6415364886590831,
+  "weighted_f1": 0.8728709656948723,
+  "top1_accuracy": 0.8714019189765458,
+  "top3_accuracy": 0.9621535181236673,
+  "top5_accuracy": 0.9786780383795309,
+  "train_majority_label": "United States",
+  "majority_baseline_accuracy": 0.24080490405117272,
+  "cohorts_by_unique_image_count": {
+    "1-19": {
+      "total_labels": 37,
+      "evaluated_labels": 24,
+      "samples": 36,
+      "macro_f1_supported": 0.41765873015873006,
+      "top1_accuracy": 0.5277777777777778,
+      "top3_accuracy": 0.6944444444444444,
+      "top5_accuracy": 0.7777777777777778
+    },
+    "20-99": {
+      "total_labels": 31,
+      "evaluated_labels": 31,
+      "samples": 269,
+      "macro_f1_supported": 0.599789034672461,
+      "top1_accuracy": 0.6728624535315985,
+      "top3_accuracy": 0.8736059479553904,
+      "top5_accuracy": 0.9442379182156134
+    },
+    "100-499": {
+      "total_labels": 33,
+      "evaluated_labels": 33,
+      "samples": 1040,
+      "macro_f1_supported": 0.6839632957433672,
+      "top1_accuracy": 0.7221153846153846,
+      "top3_accuracy": 0.9125,
+      "top5_accuracy": 0.9557692307692308
+    },
+    "500+": {
+      "total_labels": 23,
+      "evaluated_labels": 23,
+      "samples": 6159,
+      "macro_f1_supported": 0.8705431253465771,
+      "top1_accuracy": 0.9072901445039779,
+      "top3_accuracy": 0.9759701250202955,
+      "top5_accuracy": 0.9852248741678844
+    }
+  },
+  "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "seed": 406,
+  "split": "test",
+  "prediction_score_type": "softmax conditional on the fixed global Top-5"
+}

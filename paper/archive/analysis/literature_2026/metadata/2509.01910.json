@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2509.01910",
+  "url": "https://arxiv.org/abs/2509.01910",
+  "checked_on": "2026-10-20",
+  "title": "Towards Interpretable Geo-localization: a Concept-Aware Global Image-GPS Alignment Framework",
+  "authors": [
+    "Jia, Furong",
+    "Liu, Lanxin",
+    "Hou, Ce",
+    "Zhang, Fan",
+    "Liu, Xinyan",
+    "Liu, Yu"
+  ],
+  "first_submission": "2025/09/02",
+  "abstract": "Abstract: Worldwide geo-localization involves determining the exact geographic location of images captured globally, typically guided by geographic cues such as climate, landmarks, and architectural styles. Despite advancements in geo-localization models like GeoCLIP, which leverages images and location alignment via contrastive learning for accurate predictions, the interpretability of these models remains insufficiently explored. Current concept-based interpretability methods fail to align effectively with Geo-alignment image-location embedding objectives, resulting in suboptimal interpretability and performance. To address this gap, we propose a novel framework integrating global geo-localization with concept bottlenecks. Our method inserts a Concept-Aware Alignment Module that jointly projects image and location embeddings onto a shared bank of geographic concepts (e.g., tropical climate, mountain, cathedral) and minimizes a concept-level loss, enhancing alignment in a concept-specific subspace and enabling robust interpretability. To our knowledge, this is the first work to introduce interpretability into geo-localization. Extensive experiments demonstrate that our approach surpasses GeoCLIP in geo-localization accuracy and boosts performance across diverse geospatial prediction tasks, revealing richer semantic insights into geographic decision-making processes.",
+  "history": "Submission history From: Furong Jia [ view email ] [v1] Tue, 2 Sep 2025 03:07:26 UTC (16,428 KB) [v2] Fri, 5 Sep 2025 10:42:33 UTC (16,427 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

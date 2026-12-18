@@ -1,0 +1,79 @@
+{
+  "date_local": "2026-11-24",
+  "tests": "23 passed: native protocol, metrics, resume, assets, trie scores and adapter key mapping",
+  "python_compilation": "passed",
+  "bash_syntax": "passed for setup and run wrappers",
+  "modern_cpu_validation": {
+    "cpu_only": true,
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "released_full_weights_loaded": false,
+    "gpu_calls": 0,
+    "user_images_used": 0,
+    "qwen25_tiny_random_model": {
+      "cached_scores": [
+        -8.40281629562378,
+        -12.444876670837402,
+        -8.308098316192627
+      ],
+      "reference_scores": [
+        -8.402816772460938,
+        -12.444877624511719,
+        -8.308097839355469
+      ],
+      "max_absolute_error": 9.5367431640625e-07,
+      "passed": true,
+      "text_forward_calls": 3,
+      "candidate_count": 3,
+      "score": "sum_logprob_including_end_of_turn",
+      "vision_prefills": 1
+    },
+    "gaea_meta_model": {
+      "released_tensors": 392,
+      "expected_tensors": 392,
+      "all_keys_and_shapes_match": true,
+      "renamed_modules": 392
+    },
+    "full_checkpoint_gpu_preflight_still_required": true
+  },
+  "georeasoner_cpu_probe": {
+    "cpu_only": true,
+    "uses_real_georeasoner_weights": false,
+    "torch": "2.9.1+cu128",
+    "transformers": "4.44.2",
+    "peft": "0.6.2",
+    "reasoning_lora_tensors_before": 2,
+    "reasoning_tensors_unchanged_after_second_load": 0,
+    "total_lora_tensors_after": 2,
+    "reasoning_checkpoint_verified_before_second_load": {
+      "tensor_count": 2,
+      "all_values_verified_after_loading": true,
+      "normalization": "strip_only_repeated_base_model_model_wrapper_prefix",
+      "wrapper_prefix_compatibility_mapping": {}
+    },
+    "location_checkpoint_verified_after_second_load": {
+      "tensor_count": 2,
+      "all_values_verified_after_loading": true,
+      "normalization": "strip_only_repeated_base_model_model_wrapper_prefix",
+      "wrapper_prefix_compatibility_mapping": {
+        "base_model.model.transformer.h.0.attn.c_attn.lora_A.weight": "base_model.model.base_model.model.transformer.h.0.attn.c_attn.lora_A.weight",
+        "base_model.model.transformer.h.0.attn.c_attn.lora_B.weight": "base_model.model.base_model.model.transformer.h.0.attn.c_attn.lora_B.weight"
+      }
+    },
+    "unmodified_nested_location_load_passed": false,
+    "author_pattern": "PeftModel.from_pretrained(base, reason); PeftModel.from_pretrained(model, location)",
+    "limitation": "A tiny model isolates PEFT composition semantics; this is not inference with the released GeoReasoner checkpoint",
+    "full_model_preflight_still_required": true,
+    "composition_preserved_both": false
+  },
+  "public_checkpoint_metadata": "three releases pinned; both GeoReasoner archives inspected; GAEA/GLOBE safetensors headers inspected",
+  "new_slurm_jobs_submitted": 0,
+  "full_checkpoint_gpu_inference_calls": 0,
+  "full_checkpoint_payloads_downloaded": false,
+  "uploaded_to_hpc": false,
+  "remaining_validation": "Run the enforced two-image validation preflight with the real checkpoints before evaluating the 7,504 test images",
+  "comparison_tracks": [
+    "native (Top-5=N/A)",
+    "likelihood124 (all five classification metrics; explicit extension)"
+  ]
+}

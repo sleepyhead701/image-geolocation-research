@@ -1,0 +1,10 @@
+{
+  "spec": {
+    "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+    "preprocessing_version": 1,
+    "road_version": 1,
+    "purpose": "SMOKE ONLY - SYNTHETIC BOXES"
+  },
+  "fingerprint": "994c0cc1516807bdf836de62e560585cccb5402b3dadd14be86846b7ab4fdca6",
+  "npz_sha256": "67a4bccf6c0c8db5ed415fb164afbdcfc36083ae4930fd0e674be4d59b6e1800"
+}

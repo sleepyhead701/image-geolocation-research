@@ -1,0 +1,11 @@
+{
+  "job_id": "16968",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_lora_xai_20261113_085857",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_xai_20261113_085857",
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_lora_xai_20261113_085857_16968.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_lora_xai_20261113_085857_16968.err",
+  "gpu": "NVIDIA H200 MIG 2g.35gb",
+  "time_limit": "00:30:00",
+  "method": "Occlusion on LoRA 672 compared with frozen 672, validation-selected seed",
+  "checks": "Unit tests, bash syntax and Slurm resource preflight passed"
+}

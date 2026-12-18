@@ -1,0 +1,83 @@
+V{
+  "version": 1,
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "caps": [
+    8407
+  ],
+  "members_per_cap": 1,
+  "sampling_seed": 20261201,
+  "sampling": "random",
+  "kmeans": {
+    "n_init": 3,
+    "max_iter": 100,
+    "minibatch_threshold": 2048,
+    "batch_size": 2048
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "last_blocks": 2
+  },
+  "warmup": {
+    "epochs": 100,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "tau": 1.0,
+    "ema_decay": 0.0
+  },
+  "finetune": {
+    "epochs": 6,
+    "micro_batch": 8,
+    "effective_batch": 32,
+    "workers": 4,
+    "lr_head": 0.0001,
+    "lr_lora": 0.0001,
+    "weight_decay_head": 0.0001,
+    "weight_decay_lora": 0.0,
+    "tau": 1.0,
+    "ema_decay": 0.99,
+    "checkpoint_steps": 100,
+    "warmup_min_steps": 20,
+    "warmup_fraction": 0.01,
+    "minimum_lr_fraction": 0.1
+  },
+  "merge": {
+    "old_weights": [
+      0.0
+    ],
+    "selection": "identity_single_model",
+    "include_pretrained_anchor": false
+  },
+  "classifier": {
+    "epochs": 100,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "tau": 0.5,
+    "ema_decay": 0.99
+  },
+  "reranker": {
+    "epochs": 60,
+    "batch_size": 512,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "eta_min": 1e-05,
+    "train_weight": 0.5,
+    "tau": 0.5,
+    "method": "classwise"
+  },
+  "cosine_scale": 25.0,
+  "global_size": [
+    672,
+    294
+  ],
+  "crop_size": 336,
+  "primary_metric": "macro_f1_supported",
+  "secondary_metric": "top1_accuracy",
+  "test_selection": false
+}

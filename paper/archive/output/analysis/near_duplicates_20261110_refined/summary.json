@@ -1,0 +1,22 @@
+{
+  "images": 49996,
+  "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+  "image_metadata": {
+    "exif": 0,
+    "gps_coordinates": 0,
+    "xmp": 0,
+    "panorama_tags": 0,
+    "timestamp": 0
+  },
+  "sidecars": [],
+  "phash_candidates": 1259,
+  "high_agreement_pairs": 210,
+  "high_agreement_cross_split_pairs": 87,
+  "high_agreement_train_test_pairs": 36,
+  "high_agreement_cross_label_pairs": 0,
+  "same_label_train_test_pairs": 36,
+  "visual_clusters": 208,
+  "clustered_images": 417,
+  "largest_visual_cluster": 3,
+  "limits": "pHash <= 7 on masked thumbnails; high agreement on non-UI pixels requires RGB MAE <= .045, gray correlation >= .98 and grayscale std >= 8 on both images. Tests aligned near copies; wide viewpoint changes and geographic separation require other evidence."
+}

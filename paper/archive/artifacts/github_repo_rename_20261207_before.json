@@ -1,0 +1,56 @@
+{
+  "old_full_name": "sleepyhead701/cs406-geoguessr",
+  "new_name": "image-geolocation-research",
+  "id": 1434213960,
+  "private": true,
+  "default_branch": "main",
+  "description": "StreetCLIP for Geolocalization",
+  "collaborators": [
+    "HiimRaccoon",
+    "dothanhson019",
+    "minhquan11032006",
+    "sleepyhead701"
+  ],
+  "main_sha": "9966246b763c7466fc6e4f9841f00483cfd9ceb2",
+  "releases": [
+    {
+      "id": 462489318,
+      "tag_name": "streetclip-lora672-rerank-v1",
+      "draft": false,
+      "prerelease": false,
+      "body": "Ba checkpoint \u0111\u00e3 hu\u1ea5n luy\u1ec7n c\u1ee7a StreetCLIP LoRA 672 \u00d7 294 + cosine LA \u03c4 = 0,5 + rerank Top-5 theo \u1ee9ng vi\u00ean.\n\nKh\u00f4ng c\u1ea7n train l\u1ea1i. T\u1ea3i checkpoint v\u00e0 ch\u1ea1y `geofusion.predict` theo README c\u1ee7a tag n\u00e0y.\n\n| Ch\u1ec9 s\u1ed1 | Trung b\u00ecnh 3 seed |\n|---|---:|\n| Top-1 | 87,08% |\n| Top-5 | 97,88% |\n| Macro-F1 | 64,33% |\n| Macro-F1 nh\u00f3m 1\u201319 | 41,21% |\n| Macro-F1 nh\u00f3m 20\u201399 | 61,33% |\n\nSeed 406, 407 v\u00e0 408 l\u00e0 ba m\u00f4 h\u00ecnh \u0111\u1ed9c l\u1eadp; b\u1ea3ng l\u1ea5y trung b\u00ecnh ch\u1ec9 s\u1ed1, kh\u00f4ng ph\u1ea3i ensemble. V\u00ed d\u1ee5 README d\u00f9ng seed 406; c\u00f3 th\u1ec3 d\u00f9ng t\u1eebng seed kh\u00e1c.\n\nM\u1ed7i file `.pt` ch\u1ee9a LoRA, global/local cosine classifier, 124 nh\u00e3n v\u00e0 \u03bb \u0111\u00e3 ch\u1ecdn b\u1eb1ng validation. Backbone StreetCLIP g\u1ed1c kh\u00f4ng \u0111\u00ednh k\u00e8m; code t\u1ef1 t\u1ea3i revision \u0111\u00e3 pin t\u1eeb Hugging Face v\u00e0 ki\u1ec3m tra hash. Kh\u00f4ng c\u1ea7n dataset \u0111\u1ec3 d\u1ef1 \u0111o\u00e1n \u1ea3nh m\u1edbi.\n\nT\u1ea3i th\u00eam `checkpoint_manifest.json` v\u00e0 `SHA256SUMS`, r\u1ed3i ch\u1ea1y:\n```bash\npython scripts/verify_checkpoints.py --directory checkpoints\npython -m geofusion.predict --checkpoint checkpoints/streetclip_lora672_seed_406.pt --models-root models --image /path/to/image.jpg\n```\n\n\u0110\u00e3 ki\u1ec3m tra byte/hash c\u1ee7a t\u1eebng bundle v\u1edbi run ho\u00e0n t\u1ea5t tr\u00ean HPC, n\u1ea1p tr\u1ecdng s\u1ed1 tr\u00ean CPU v\u00e0 ki\u1ec3m tra hai classifier c\u00f9ng c\u1ea5u tr\u00fac adapter. \u0110\u00e2y l\u00e0 checkpoint c\u1ee7a k\u1ebft qu\u1ea3 \u0111\u00e3 ch\u1ea1y; kh\u00f4ng ph\u1ea3i m\u1ed9t l\u01b0\u1ee3t hu\u1ea5n luy\u1ec7n m\u1edbi. \u0110i\u1ec1u ki\u1ec7n s\u1eed d\u1ee5ng backbone xem model card StreetCLIP (CC-BY-NC-4.0).\n\nRepo private: c\u1ea7n t\u00e0i kho\u1ea3n GitHub c\u00f3 quy\u1ec1n truy c\u1eadp repo \u0111\u1ec3 t\u1ea3i Release.\n",
+      "assets": [
+        {
+          "id": 809040473,
+          "name": "checkpoint_manifest.json",
+          "size": 3210,
+          "digest": "sha256:a1f897938c71dd1a9fce5e01e4f665b6f60f2759cd52aa144e3217a66a98211f"
+        },
+        {
+          "id": 809040532,
+          "name": "SHA256SUMS",
+          "size": 291,
+          "digest": "sha256:57b3eccb6e57bcc7b63ab0d175d501589920319c2bf979551a51dd2f15d30cf0"
+        },
+        {
+          "id": 809040226,
+          "name": "streetclip_lora672_seed_406.pt",
+          "size": 1031381,
+          "digest": "sha256:13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700"
+        },
+        {
+          "id": 809040297,
+          "name": "streetclip_lora672_seed_407.pt",
+          "size": 1031381,
+          "digest": "sha256:ec7ea65a00cec7528db1d2df9236a493f52ab109fd1ca7f1be788987cd804e15"
+        },
+        {
+          "id": 809040396,
+          "name": "streetclip_lora672_seed_408.pt",
+          "size": 1031381,
+          "digest": "sha256:c519a711aee85a776a0da0dfdeb16ced8c6eedbc0e9b779bdf43d9367ed96487"
+        }
+      ]
+    }
+  ]
+}

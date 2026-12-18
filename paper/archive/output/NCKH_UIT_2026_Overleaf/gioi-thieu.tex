@@ -1,0 +1,36 @@
+\section{B. MÔ TẢ NGHIÊN CỨU}
+\subsection{B1. Giới thiệu về đề tài}
+\tieu{Bài toán.} Hệ thống xếp hạng các quốc gia hoặc vùng lãnh thổ có thể là nơi chụp một ảnh đường phố. Mô hình chỉ dùng điểm ảnh để dự đoán, qua đó hỗ trợ tra cứu những bộ sưu tập ảnh thiếu thông tin địa lý.
+
+Xe máy và cây nhiệt đới xuất hiện ở nhiều nước Đông Nam Á. Để phân biệt Việt Nam với Thái Lan, chữ trên một biển hiệu có thể hữu ích hơn cả hàng cây. Nhưng biển hiệu cũng có thể quảng cáo một nhà hàng nước ngoài. \textbf{Vùng ảnh nào làm thay đổi thứ hạng giữa hai ứng viên, và khi nào thay đổi đó giúp dự đoán đúng?}
+
+\tieu{Các nghiên cứu liên quan.} StreetCLIP học liên hệ giữa ảnh và địa danh qua chú thích tổng hợp~\cite{streetclip}. GeoReasoner khai thác kiến thức suy luận của người chơi và đánh giá mức độ hữu ích của ảnh cho định vị~\cite{georeasoner}. Bharadwaj và cộng sự phân tích có hệ thống các lỗi dự đoán quốc gia của mô hình thị giác--ngôn ngữ~\cite{errors}. Đề tài đi sâu vào tác động của từng vùng bằng cách giữ nguyên mô hình và danh sách ứng viên, sau đó thay đổi có kiểm soát phần hình ảnh mà mô hình quan sát.
+
+\subsubsection{Cơ sở thực nghiệm của nhóm}
+Nhóm đánh giá bốn cấu hình trên cùng 7.504 ảnh kiểm thử GeoGuessr với cùng bộ mã hóa cho mỗi lần khởi tạo. Trong Bảng~\ref{tab:nen}, ba cấu hình cuối chỉ xếp lại những nhãn có điểm toàn ảnh cao nhất. Tất cả đều trả về năm nhãn.
+
+\refstepcounter{table}\label{tab:nen}
+\textbf{Bảng \thetable.} Kết quả sơ bộ trên GeoGuessr, đơn vị \%.
+\par\begingroup\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.24}
+\begin{tabularx}{\linewidth}{@{}Ycrrr@{}}
+\toprule
+\tieu{Thông tin được sử dụng} & \tieu{Số nhãn xét} & \tieu{Top-1} & \tieu{Top-5} & \tieu{Macro-F1}\\
+\midrule
+Chỉ toàn ảnh & 124 & 87,15 & 98,04 & \(64{,}33\pm0{,}36\)\\
+Toàn ảnh và bốn vùng cắt & 5 & 87,46 & 98,04 & \(65{,}29\pm0{,}15\)\\
+Thêm đặc trưng từ lưới toàn ảnh & 5 & 87,82 & 98,04 & \(65{,}72\pm0{,}27\)\\
+\textbf{Cùng ba nguồn thông tin} & \textbf{10} & \textbf{87,82} & \textbf{98,20} & \(\mathbf{65{,}73\pm0{,}29}\)\\
+\bottomrule
+\end{tabularx}
+\par\endgroup
+\ghichu{Nguồn: thực nghiệm của nhóm với ba giá trị khởi tạo ngẫu nhiên 406, 407 và 408. Top-1 và Top-5 là tỷ lệ ảnh có nhãn đúng ở vị trí đầu và trong năm vị trí đầu, lấy trung bình qua ba lần chạy. Macro-F1 là trung bình F1 của 111 nhãn có ảnh kiểm thử, báo cáo dưới dạng trung bình \(\pm\) độ lệch chuẩn mẫu qua ba lần chạy.}
+
+Khi bổ sung bốn vùng cắt vào mô hình toàn ảnh, Macro-F1 tăng 0,96 điểm phần trăm. Trong 22.512 lượt dự đoán của ba lần chạy, có 342 lượt chuyển từ sai sang đúng và 274 lượt chuyển từ đúng sang sai ở vị trí đầu. Khi đã có đủ ba nguồn thông tin, mở rộng danh sách từ 5 lên 10 chỉ sửa một lượt và làm sai thêm một lượt. Nhóm chọn 10 ứng viên trên tập xác thực. Mốc đối chứng này đạt 65,7275\% Macro-F1 trên tập kiểm thử.
+
+Ở nhóm 24 nhãn có từ 1 đến 19 ảnh nguồn mỗi nhãn, Macro-F1 chỉ đạt 42,60\%. Nhóm này có 36 ảnh kiểm thử nên chỉ vài lần đổi dự đoán cũng có thể ảnh hưởng lớn đến điểm số.
+
+\subsubsection{Vấn đề cần giải thích}
+Trong thí nghiệm riêng trên tập con OpenStreetView-5M (OSV-5M)~\cite{osv}, mô hình được huấn luyện trên chính tập huấn luyện của bộ này. Khi thêm vùng cắt để xếp lại 5 ứng viên, Macro-F1 tăng từ 59,32\% lên 64,17\% (4,85 điểm phần trăm).
+
+Với 7.496 trong 7.504 ảnh kiểm thử GeoGuessr, một chi tiết nằm trọn trong vùng cắt chỉ còn khoảng 77\% kích thước theo mỗi chiều so với khi hiển thị trên toàn ảnh. Tỷ lệ này suy ra từ phép đổi kích thước. Liệu việc loại bớt ngữ cảnh gây nhiễu có giúp mô hình phân biệt tốt hơn ngay cả khi chi tiết hiển thị nhỏ hơn?

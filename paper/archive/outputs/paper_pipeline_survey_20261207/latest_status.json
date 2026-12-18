@@ -1,0 +1,160 @@
+{
+  "checked_at_utc": "2026-12-07T14:49:06.310555+00:00",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330",
+  "tasks": [
+    {
+      "key": "qwen2_resume",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/qwen2_resume",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "llava_vicuna",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/llava_vicuna",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "llava_llama3",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/llava_llama3",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "internvl1",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/internvl1",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "internvl4",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/internvl4",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "internvl8",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/internvl8",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "streetclip_zeroshot",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/streetclip_zeroshot",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "siglip2_matched_probe",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/siglip2_matched_probe",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "dinov2_matched_probe",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/dinov2_matched_probe",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "geoclip",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/geoclip",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "plonk",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/plonk",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "gaea_native",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/gaea_native",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "globe_native",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/globe_native",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "hologeo_native",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/hologeo_native",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    },
+    {
+      "key": "geoagent_native",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330/geoagent_native",
+      "complete_marker": false,
+      "metrics": null,
+      "prediction_rows": 0,
+      "prepare": null,
+      "evaluate": null
+    }
+  ],
+  "phases": {
+    "prepare": null,
+    "evaluate": null
+  },
+  "jobs": {
+    "prepare": {
+      "job_id": "311672",
+      "returncode": 0,
+      "description": "JobId=311672 JobName=phuc_papers_prepare UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=Dependency Dependency=afterany:308698(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=2-23:00:00 TimeMin=N/A SubmitTime=2026-12-07T21:43:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T21:43:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2679340 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=48G,node=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=48G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330/prepare.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc StdErr=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_prepare_311672.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_prepare_311672.out TresPerTask=cpu=4 \n",
+      "stderr": ""
+    },
+    "evaluate": {
+      "job_id": "311674",
+      "returncode": 0,
+      "description": "JobId=311674 JobName=phuc_papers_evaluate UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=Dependency Dependency=afterany:311672(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=2-23:00:00 TimeMin=N/A SubmitTime=2026-12-07T21:43:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T21:43:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2679340 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=48G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=48G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330/evaluate.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc StdErr=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_evaluate_311674.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_evaluate_311674.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4 \n",
+      "stderr": ""
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "train_only": true,
+  "test_or_validation_used": false,
+  "main_subsets": 6,
+  "main_subsets_sha256": "89b651568d5c14bff04ccc37a782c34554a93163c835a08c997fc2271a8d5b9e",
+  "random_control_training_submitted": false,
+  "diagnostics_sha256": "37b002f6e9d8fcaeb39e8a190198c6c092194b90da3100c96329158a58b51893",
+  "by_cap": [
+    {
+      "cap": 64,
+      "kmeans_mean_nearest_cosine_distance": 0.052802189213544654,
+      "random_mean_nearest_cosine_distance": 0.06230555141700622
+    },
+    {
+      "cap": 256,
+      "kmeans_mean_nearest_cosine_distance": 0.034302508446130774,
+      "random_mean_nearest_cosine_distance": 0.03997464502907629
+    },
+    {
+      "cap": 1024,
+      "kmeans_mean_nearest_cosine_distance": 0.016356637127784672,
+      "random_mean_nearest_cosine_distance": 0.019050957206699737
+    }
+  ]
+}

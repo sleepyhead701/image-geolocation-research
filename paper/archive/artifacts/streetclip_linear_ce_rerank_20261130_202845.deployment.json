@@ -1,0 +1,39 @@
+{
+  "job_id": "224941",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_linear_ce_rerank_20261130_202845",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845",
+  "gpu": "H200 MIG 2g.35gb",
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_linear_ce_rerank_20261130_202845_224941.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_linear_ce_rerank_20261130_202845_224941.err",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "global_head": "linear_ce",
+  "global_tau": 0.0,
+  "local_tau": 0.0,
+  "local_head": "cosine + classwise E2 pooling",
+  "local_head_training_runs": 3,
+  "local_epochs": 60,
+  "time_limit": "04:00:00",
+  "nice": 1000,
+  "reference_jobs": [
+    "26051",
+    "23357",
+    "65542"
+  ],
+  "selection": "Per-seed validation epoch/lambda, all sealed before test",
+  "full_split": {
+    "train": 34997,
+    "val": 7495,
+    "test": 7504
+  },
+  "feature_extraction": "Existing seed-specific LoRA672 global/crop cache; no encoder/global head training",
+  "slurm_preflight": "sbatch: Job 224940 to start at 2027-01-12T13:51:27 a using 4 processors on nodes h200node02 in partition normal",
+  "source_overlay_sha256": "769002c8ca2dcec7d2bc8391af67ae179f274447abd45c3acebee60d464de568",
+  "snapshot_sha256": "a1a68c7686716687ce7277b0105f7334e797a28ccd3b292c29bbf18fe9b7d3c3",
+  "verified_real_inputs_sha256": "11c3ae3a8bc11504386e21998f017fa85196b25470702d0b12f3db64849d1ea3",
+  "checks": "CE loss/gradient, three-seed integration, fixed candidates, resume, replay, real input hashes, Bash, Slurm",
+  "queue_at_submission": "224941|PENDING|0:00|(Priority)"
+}

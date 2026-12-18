@@ -1,0 +1,80 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/crop_mechanism_preflight_20261215_115400",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/crop_mechanism_preflight_20261215_115400",
+  "checks": {
+    "geo": {
+      "passing": true,
+      "measurement": {
+        "dataset": "geo",
+        "split": "val",
+        "seed": 406,
+        "crop_views": 1,
+        "input_px": [
+          336,
+          336
+        ],
+        "max_frozen_logit_abs_error": 0.005991846323013306,
+        "within_replay_tolerance": true,
+        "cpu_seconds": 30.54450055095367
+      }
+    },
+    "osv": {
+      "passing": true,
+      "measurement": {
+        "dataset": "osv",
+        "split": "val",
+        "seed": 406,
+        "crop_views": 1,
+        "input_px": [
+          336,
+          336
+        ],
+        "max_frozen_logit_abs_error": 0.02497386932373047,
+        "within_replay_tolerance": true,
+        "cpu_seconds": 62.750949925975874
+      },
+      "restored_dependencies": [
+        "recent_paper_probe.py",
+        "learned_local_study.py",
+        "geobench_vlm.py",
+        "learned_local_evidence.py",
+        "geopaper_protocol.py",
+        "geopaper_scoring.py",
+        "geographic_cue_teacher.py",
+        "fulltrain_clahe_v2.py",
+        "geobench_legacy.py",
+        "geopaper_runtime.py",
+        "geobench_peft.py",
+        "geobench_predict.py",
+        "short_paper_job.py",
+        "geobench_report.py",
+        "consistency_pipeline.py",
+        "geobench_gps.py",
+        "paper_native_country.py",
+        "osv_best_cache.py",
+        "geographic_cues.py",
+        "geographic_cue_pipeline.py",
+        "streetclip_linear_ce_rerank.py",
+        "streetclip_zeroshot_probe.py",
+        "recent_paper_short_job.py",
+        "geobench_foundation.py",
+        "osv_best_views.py",
+        "image_consistency.py",
+        "geopaper_native.py",
+        "georeasoner_output.py",
+        "osv_best_train.py",
+        "learned_local_job_guard.py",
+        "paired_prediction_statistics.py",
+        "paper_campaign.py",
+        "geopaper_assets.py",
+        "geobench_budget.py",
+        "clahe_v2_schedule.py",
+        "osv_best_predict.py",
+        "trained_clahe_head.py",
+        "geobench_audit.py"
+      ]
+    }
+  },
+  "slurm_jobs_submitted": 0,
+  "full_cpu_runner_attempt": "Stopped at 235s CPU time budget before full multi-arm completion"
+}

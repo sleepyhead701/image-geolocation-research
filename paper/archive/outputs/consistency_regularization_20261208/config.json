@@ -1,0 +1,72 @@
+{
+  "name": "consistency_pilot_20261208_155340",
+  "root": "/datastore/binhvp/DinhThienPhuc",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/consistency_pilot_20261208_155340",
+  "prepared": "/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340/artifacts/streetclip_visual_split_20261110",
+  "data_root": "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+  "baseline": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_406",
+  "models_root": "/datastore/binhvp/DinhThienPhuc/models/foundation_v3",
+  "python": "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+  "seed": 406,
+  "arms": [
+    "baseline",
+    "consistency"
+  ],
+  "pilot_single_seed": true,
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "train_samples": 34997,
+  "validation_samples": 7495,
+  "test_samples": 7504,
+  "consistency": {
+    "weight": 0.1,
+    "temperature": 1.0,
+    "ramp_epochs": 1.0,
+    "brightness": [
+      0.85,
+      1.15
+    ],
+    "contrast": [
+      0.85,
+      1.15
+    ],
+    "jpeg_quality": [
+      75,
+      95
+    ],
+    "geometric_transform": "none",
+    "version": "photometric-consistency-v1"
+  },
+  "loss": "Original supervised logit-adjusted CE(tau=.5) on clean image + ramped .1 symmetric KL on clean/photometric logits; both views receive gradients",
+  "hyperparameters_predeclared": true,
+  "ema": false,
+  "distillation": false,
+  "original_six_epoch_seconds": 7478.129985091975,
+  "estimated_total_hours_from_original_history": 12.347662481364969,
+  "execution_budget_hours": 18,
+  "walltime_hours": 20,
+  "maximum_concurrent_project_jobs": 1,
+  "gpu_count": 1,
+  "minimum_break_hours": 4,
+  "requeue": false,
+  "dependency": null,
+  "automatic_next_job": false,
+  "automatic_hyperparameter_sweep": false,
+  "warmup_policy": "Both arms reuse only the same verified original frozen-encoder warm-up head. Each LoRA is newly initialized from official StreetCLIP, not the trained baseline.",
+  "fairness": "Same seed, warm-up, initialization, six full epochs, sampling, tau=.5, optimizer, schedule, original clean supervised loss, local training and validation selection. Added consistency costs an extra view.",
+  "evaluation": "Seal both global/local/lambda selections before any new test evaluation; compare paired seed 406, not with three-seed mean as though equivalent",
+  "capacity_probe": {
+    "passed": true,
+    "write_fsync_bytes": 2684354560
+  },
+  "implementation_sha256": {
+    "geofusion/consistency_pipeline.py": "af356a46195baffc21562311cdfbd70af3d5565ed1b1b514ed6ce303c2c2703b",
+    "geofusion/image_consistency.py": "1ddff654fbfae4635c6a773d5017ba2734e97a2c0020a4a4eee3c148b698c48b",
+    "geofusion/osv_adapt.py": "e666f2838044a665a8c55572e9ad06da6eb297b05fa30207fad0c2b0552a0542",
+    "geofusion/geobench_train.py": "214cc876340d4df5586f8b309420707eac0b21ab23871babf7fce5aad270fcaf",
+    "geofusion/streetclip_adapt.py": "fcf0e6adafbdb6f30a630431c60a5ffffcde41329e657feb142e00d079ae6e08",
+    "geofusion/streetclip_views.py": "4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe",
+    "geofusion/streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+    "geobaseline/preprocessing.py": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "changed_at_utc": "2026-12-07T14:53:56.537275+00:00",
+  "policy": {
+    "updated_at_utc": "2026-12-07T14:53:56.537275+00:00",
+    "maximum_job_walltime_hours": 20,
+    "target_runtime_hours": [
+      18,
+      20
+    ],
+    "maximum_concurrent_project_jobs": 1,
+    "automatic_back_to_back_jobs": false,
+    "automatic_requeue_or_resubmission": false,
+    "oversized_pipeline_splitting_to_evade_limit": false,
+    "next_run_requires_user_request": true,
+    "source": "Explicit user instruction on 2026-12-07: keep runs around 18-20h and leave server time for others."
+  },
+  "before": {
+    "311672": "JobId=311672 JobName=phuc_papers_prepare UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=Dependency Dependency=afterany:308698(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=2-23:00:00 TimeMin=N/A SubmitTime=2026-12-07T21:43:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T21:43:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2679340 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=48G,node=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=48G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330/prepare.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc StdErr=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_prepare_311672.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_prepare_311672.out TresPerTask=cpu=4",
+    "311674": "JobId=311674 JobName=phuc_papers_evaluate UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=Dependency Dependency=afterany:311672(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=2-23:00:00 TimeMin=N/A SubmitTime=2026-12-07T21:43:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T21:43:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2679340 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=48G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=48G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330/evaluate.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc StdErr=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_evaluate_311674.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_evaluate_311674.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+    "308696": "JobId=308696 JobName=phuc_lt_full_train UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=RUNNING Reason=None Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=04:42:06 TimeLimit=1-00:00:00 TimeMin=N/A SubmitTime=2026-12-07T16:51:57 EligibleTime=2026-12-07T16:51:57 AccrueTime=2026-12-07T16:51:57 StartTime=2026-12-07T17:11:50 EndTime=2026-12-08T17:11:50 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T17:11:50 Scheduler=Backfill Partition=normal AllocNode:Sid=login01:2305661 ReqNodeList=(null) ExcNodeList=(null) NodeList=h200node01 BatchHost=h200node01 NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003/hpc/run_lt_soups_matched_ablation_35gb.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc Comment=lt_soups_matched_ablations_20261207_164003_full_train  StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+    "308698": "JobId=308698 JobName=phuc_lt_random UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=Dependency Dependency=afterany:308696(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=2-23:00:00 TimeMin=N/A SubmitTime=2026-12-07T16:51:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T16:51:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2305661 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003/hpc/run_lt_soups_matched_ablation_35gb.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc Comment=lt_soups_matched_ablations_20261207_164003_random  StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4"
+  },
+  "actions": [
+    {
+      "command": [
+        "scontrol",
+        "hold",
+        "311674"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scancel",
+        "311674"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scancel",
+        "311672"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "hold",
+        "308698"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=308698",
+        "TimeLimit=20:00:00",
+        "Requeue=0"
+      ],
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=308696",
+        "TimeLimit=20:00:00",
+        "Requeue=0"
+      ],
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "after": {
+    "311672": "JobId=311672 JobName=phuc_papers_prepare UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=CANCELLED Reason=Dependency Dependency=afterany:308698(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=2-23:00:00 TimeMin=N/A SubmitTime=2026-12-07T21:43:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=2026-12-07T21:53:57 EndTime=2026-12-07T21:53:57 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T21:43:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2679340 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=48G,node=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=48G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330/prepare.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc StdErr=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_prepare_311672.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_prepare_311672.out TresPerTask=cpu=4",
+    "311674": "JobId=311674 JobName=phuc_papers_evaluate UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=0 Nice=1000 Account=uit QOS=mig2-35 JobState=CANCELLED Reason=JobHeldUser Dependency=afterany:311672(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=2-23:00:00 TimeMin=N/A SubmitTime=2026-12-07T21:43:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=2026-12-07T21:53:57 EndTime=2026-12-07T21:53:57 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T21:43:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2679340 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=48G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=48G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330/evaluate.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc StdErr=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_evaluate_311674.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/paper_pipelines_20261207_214330_evaluate_311674.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+    "308696": "JobId=308696 JobName=phuc_lt_full_train UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=04:42:06 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-07T16:51:57 EligibleTime=2026-12-07T16:51:57 AccrueTime=2026-12-07T16:51:57 StartTime=2026-12-07T17:11:50 EndTime=2026-12-08T13:11:50 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T17:11:50 Scheduler=Backfill Partition=normal AllocNode:Sid=login01:2305661 ReqNodeList=(null) ExcNodeList=(null) NodeList=h200node01 BatchHost=h200node01 NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003/hpc/run_lt_soups_matched_ablation_35gb.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc Comment=lt_soups_matched_ablations_20261207_164003_full_train  StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+    "308698": "JobId=308698 JobName=phuc_lt_random UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=0 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=JobHeldUser Dependency=afterany:308696(unfulfilled) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-07T16:51:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T16:51:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2305661 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003/hpc/run_lt_soups_matched_ablation_35gb.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc Comment=lt_soups_matched_ablations_20261207_164003_random  StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4"
+  },
+  "queue": "292108_2|gpu.sbatch|PENDING|0:00|(AssocGrpJobsLimit)\n305704_[0%3]|gpu.sbatch|PENDING|0:00|(AssocGrpJobsLimit)\n308698|phuc_lt_random|PENDING|0:00|(JobHeldUser)\n292108_1|gpu.sbatch|RUNNING|2:42:03|h200node02\n308696|phuc_lt_full_train|RUNNING|4:42:06|h200node01\n291834|btt|RUNNING|1-08:28:51|h200node02\n"
+}

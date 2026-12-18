@@ -1,0 +1,158 @@
+[
+  {
+    "path": "artifacts/lt_soups_geolocation_20261201/research_and_implementation.html",
+    "bytes": 12698,
+    "modified_utc": "2026-12-01T10:12:11.907281+00:00",
+    "sha256": "71f14d2094d8cc1cb3e30ef7d120f0ea65a72a553a1483fc0a7a02cf226732b3"
+  },
+  {
+    "path": "output/Bao_cao_NCKH.docx",
+    "bytes": 39401,
+    "modified_utc": "2026-11-08T10:16:39.805971+00:00",
+    "sha256": "c3e862d38a8345c4f54260acfed2a9f6d666f19f40b9bb48fe3a0e5c7c30566b"
+  },
+  {
+    "path": "output/Bao_cao_NCKH_nhan_dien_quoc_gia.docx",
+    "bytes": 38570,
+    "modified_utc": "2026-11-08T09:51:57.459332+00:00",
+    "sha256": "956ce5e06467401274549e45baff3c51fb4066db6f3f22c788c7828203450760"
+  },
+  {
+    "path": "output/foundation_v3_run.md",
+    "bytes": 2255,
+    "modified_utc": "2026-11-06T04:22:00.333622+00:00",
+    "sha256": "651383b54527a7ec1d867933a67c55acc020b8bca362b6c0f742326e45f968dd"
+  },
+  {
+    "path": "output/gated_v2_run.md",
+    "bytes": 1856,
+    "modified_utc": "2026-11-05T15:19:32.758030+00:00",
+    "sha256": "3a529fc96cfef7f51f6dbc7931fffa5a0778f4a516132e3c974652779222050c"
+  },
+  {
+    "path": "output/OSV_ADAPT_67032.md",
+    "bytes": 3075,
+    "modified_utc": "2026-11-20T06:15:30.549435+00:00",
+    "sha256": "b86016130949a58ea7f14cb6948f80ff8368a44b2177d6a13c5276a9f4b2b07d"
+  },
+  {
+    "path": "output/analysis/fusion_job10312_audit/PHAN_TICH_FUSION_JOB10312.md",
+    "bytes": 19666,
+    "modified_utc": "2026-11-05T12:54:43.239176+00:00",
+    "sha256": "561a232dac3b71e56eb85d61d8d81c45d67cfbedf1fed325d097be3f8185c3dd"
+  },
+  {
+    "path": "output/analysis/streetclip_gradcam_20261113_135500/Ket_qua_XAI_LoRA_672.md",
+    "bytes": 7306,
+    "modified_utc": "2026-11-13T09:18:48.644676+00:00",
+    "sha256": "2221d9b4de9b415e48f634ee1057766471f739a8d139224951d425564a5bee3a"
+  },
+  {
+    "path": "output/analysis/streetclip_linear_la_20261113_231849/KET_QUA_JOB_26051.md",
+    "bytes": 2378,
+    "modified_utc": "2026-11-16T17:20:43.637582+00:00",
+    "sha256": "5cb4989a5c41dbb45b645f7b66ddb0bfb855f5198231349519b6a95fcb1ae11e"
+  },
+  {
+    "path": "output/analysis/streetclip_linear_la_rerank_20261119_194450/JOB_65542.md",
+    "bytes": 1711,
+    "modified_utc": "2026-11-19T12:46:08.696373+00:00",
+    "sha256": "365b490ba348b53ee85ddfadc00fe4606f78b1fee1664ea5f03976066a8f1698"
+  },
+  {
+    "path": "output/analysis/streetclip_linear_la_rerank_20261119_194450/KET_QUA_JOB_65542_VA_TRANG_THAI_65755.md",
+    "bytes": 2328,
+    "modified_utc": "2026-11-19T13:12:13.192450+00:00",
+    "sha256": "df2a4237c57fdd796c57c9a68158420d4dc29ebe542afb50b26df9423c3f3e54"
+  },
+  {
+    "path": "output/analysis/streetclip_lora_rerank_20261113_185850/KET_QUA_JOB_23357.md",
+    "bytes": 4769,
+    "modified_utc": "2026-11-13T15:53:52.982413+00:00",
+    "sha256": "bc29df0e7647ece66a37cb55d8e7c5c5b815e351ba1b6c876e6ad01ebb6e4b14"
+  },
+  {
+    "path": "output/analysis/streetclip_xai_rerank_20261119_200509/JOB_65755.md",
+    "bytes": 3018,
+    "modified_utc": "2026-11-19T13:08:01.538886+00:00",
+    "sha256": "257e442e71fafd8b90e111edd69c0fadee398a6762ac1464bf747f6d6768ac7a"
+  },
+  {
+    "path": "output/nckh_cap_nhat/Bao_cao_NCKH.docx",
+    "bytes": 73404,
+    "modified_utc": "2026-11-08T10:48:09.194147+00:00",
+    "sha256": "50374885595d7dfb21973809067ab0066ff457727fe0fb0027753266faa64576"
+  },
+  {
+    "path": "output/nckh_tong_hop_20261113/Bao_cao_NCKH_cap_nhat_20261113.docx",
+    "bytes": 3006686,
+    "modified_utc": "2026-11-12T17:22:21.497094+00:00",
+    "sha256": "fd4b6bfde966a9b1b710e886fae2cc8b571fe950d868e48935112ff604859091"
+  },
+  {
+    "path": "output/results/job_10312/README_KET_QUA.md",
+    "bytes": 3350,
+    "modified_utc": "2026-11-05T12:34:33.995995+00:00",
+    "sha256": "138df86b3aabc2501db63811b6cd01b743a00cd5d0b3b8c66080b2f8bc15928b"
+  },
+  {
+    "path": "output/XAI_StreetCLIP_LoRA672_job20182/streetclip_gradcam_20261113_135500/Ket_qua_XAI_LoRA_672.md",
+    "bytes": 7306,
+    "modified_utc": "2026-11-13T09:18:48+00:00",
+    "sha256": "2221d9b4de9b415e48f634ee1057766471f739a8d139224951d425564a5bee3a"
+  },
+  {
+    "path": "outputs/lt_classifier_control_audit_20261203_140925/results_report.html",
+    "bytes": 5420,
+    "modified_utc": "2026-12-03T07:11:53.728067+00:00",
+    "sha256": "18a9d347c8082473b61002b244c750cccd0c475d794bf2b15f1fa8236c23ffbe"
+  },
+  {
+    "path": "outputs/lt_reranker_retrain_audit_20261203_155825/results_report.html",
+    "bytes": 5601,
+    "modified_utc": "2026-12-03T08:59:59.307358+00:00",
+    "sha256": "f034869bd113067185e08216a4c77450f6c760ca1e9fa9352500f01daf3dcb6c"
+  },
+  {
+    "path": "outputs/lt_soups_237631_implementation_audit_20261203_134014/audit_report.html",
+    "bytes": 12735,
+    "modified_utc": "2026-12-03T06:54:35.569612+00:00",
+    "sha256": "b4941ab5edb3d24d533b2a12510648e6f0be80495db9dc22b7a9a593c2d9b298"
+  },
+  {
+    "path": "outputs/lt_soups_paired_statistics_20261207_163334/statistics_report.html",
+    "bytes": 2453,
+    "modified_utc": "2026-12-07T09:33:34.982562+00:00",
+    "sha256": "0fb073f7a4c9f44bae91982f7da5a83f1673ae6e9bd868299304a7bf340c1883"
+  },
+  {
+    "path": "outputs/lt_soups_three_steps_20261207_165402/report.html",
+    "bytes": 5805,
+    "modified_utc": "2026-12-07T09:54:02.856169+00:00",
+    "sha256": "6c72804dd4bae2e83c8e5f813bf90d0aa604ca48432866ed351b5ac9c29a6384"
+  },
+  {
+    "path": "outputs/lt_soups_three_steps_20261207_165455/report.html",
+    "bytes": 5779,
+    "modified_utc": "2026-12-07T09:54:55.244194+00:00",
+    "sha256": "8188a0836df66e0ce5d44fb131c757c0bdfcb10b8a5c6597f834e7a2497ab8ec"
+  },
+  {
+    "path": "outputs/paper_pipeline_survey_20261207/report.html",
+    "bytes": 28017,
+    "modified_utc": "2026-12-07T16:12:30.231253+00:00",
+    "sha256": "a10dab00ed81718c57aaf57bea0600311da06bc970abf605a6e384f3587ae9d8"
+  },
+  {
+    "path": "analysis/external_osv5m/JOB_66206.md",
+    "bytes": 1792,
+    "modified_utc": "2026-11-19T13:51:24.969295+00:00",
+    "sha256": "a597f381f9a047acb381bc92266ac9f0f4eec307f83b85e116d31963c306f32a"
+  },
+  {
+    "path": "analysis/external_osv5m/TOM_TAT_CHUAN_BI.md",
+    "bytes": 2566,
+    "modified_utc": "2026-11-19T13:48:46.015323+00:00",
+    "sha256": "97ad5457af2f0589d50d9319e130265fd752db3b265762e10adc0f9ce1186af1"
+  }
+]

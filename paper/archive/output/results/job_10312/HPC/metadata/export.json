@@ -1,0 +1,9 @@
+{
+  "job_id": "10312",
+  "exported_at": "2026-11-05T12:28:11.079491+00:00",
+  "server_root": "/datastore/binhvp/phucdt",
+  "raw_images_included": false,
+  "environment_note": "Python package versions are recorded; the Linux virtualenv itself is not copied.",
+  "best_checkpoint_sha256": "0bf91ab6f77cde968410d3b9100a81f7301d37fb5c72a2a0fa02b66f177e12e2",
+  "purpose": "Completed training run, inference weights, evaluation evidence and feature cache."
+}

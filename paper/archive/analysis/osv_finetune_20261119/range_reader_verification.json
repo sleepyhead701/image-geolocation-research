@@ -1,0 +1,24 @@
+{
+  "images": [
+    {
+      "name": "00/181393113831089.jpg",
+      "bytes": 27451,
+      "dimensions": [
+        682,
+        512
+      ],
+      "CRC_verified": true
+    },
+    {
+      "name": "00/346368943791346.jpg",
+      "bytes": 35905,
+      "dimensions": [
+        910,
+        512
+      ],
+      "CRC_verified": true
+    }
+  ],
+  "train_metadata_ready": true,
+  "metadata_bytes": 2915296639
+}

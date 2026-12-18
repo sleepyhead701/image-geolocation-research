@@ -1,0 +1,3 @@
+epoch,phase,train_weighted_loss,val_nll,val_macro_f1_supported,val_top1,val_top3,val_top5,val_evaluated_labels,lr_head,seconds
+1,head,3.083483934402466,4.767883777618408,0.0,0.0,0.0,0.0,2,0.001,10.734111800033133
+2,fine_tune,6.4894187450408936,4.767883777618408,0.0,0.0,0.0,0.0,2,0.0005,18.286114900023676

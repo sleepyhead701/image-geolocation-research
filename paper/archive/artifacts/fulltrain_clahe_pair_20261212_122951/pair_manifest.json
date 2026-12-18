@@ -1,0 +1,20 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_pair_20261212_122951",
+  "output_root": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_clahe_pair_20261212_122951",
+  "minimum_break_seconds": 14400,
+  "previous_job_id": "369707",
+  "authorization": "Explicit user request on 2026-12-12: (3) 65.29% + CLAHE, then (4) uniform dense + CLAHE. Exactly two jobs; one MIG 35GB at a time, at least 4h GPU-free between them, 20h walltime each, no automatic additional jobs or requeue.",
+  "jobs": {
+    "clahe": {
+      "job_id": "379555",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_pair_20261212_122951/run_clahe.sbatch",
+      "comment": "fulltrain_clahe_pair_20261212_122951_clahe"
+    },
+    "uniform_clahe": {
+      "job_id": "379557",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_pair_20261212_122951/run_uniform_clahe.sbatch",
+      "comment": "fulltrain_clahe_pair_20261212_122951_uniform_clahe"
+    }
+  },
+  "automatic_additional_jobs": false
+}

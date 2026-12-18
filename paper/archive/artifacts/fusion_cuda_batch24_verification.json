@@ -1,0 +1,24 @@
+{
+  "purpose": "Full-resolution random-input CUDA AMP smoke update, not a benchmark",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.9.1+cu128",
+  "batch_size": 24,
+  "scene_shape": [
+    3,
+    256,
+    512
+  ],
+  "crop_shape": [
+    4,
+    3,
+    160,
+    160
+  ],
+  "output_shape": [
+    24,
+    124
+  ],
+  "finite_loss": true,
+  "peak_allocated_mib": 3176.52978515625,
+  "seconds": 49.7029999999977
+}

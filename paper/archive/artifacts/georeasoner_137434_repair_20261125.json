@@ -1,0 +1,67 @@
+{
+  "checked_at_utc": "2026-11-25T15:12:40.988012+00:00",
+  "failed_job": "137434",
+  "failed_elapsed": "00:01:51",
+  "error": "LoraConfig.__init__() got an unexpected keyword argument 'loftq_config'",
+  "test_images_evaluated_by_failed_job": 0,
+  "repair": "PEFT 0.6.2 -> 0.7.1; parse both actual released configs before allocating base; test both configs with tiny original Qwen on CPU",
+  "unchanged": [
+    "released checkpoint bytes",
+    "native prompt and generation",
+    "UI mask",
+    "7504 test manifest",
+    "124 output labels",
+    "likelihood ranking recipe"
+  ],
+  "pytest_passed": 23,
+  "replacement_job": "154654",
+  "replacement_submission_status": "154654|PENDING|0:00|(Priority)",
+  "replacement_runs": "/datastore/binhvp/DinhThienPhuc/runs/geopaper_native_20261125_220909",
+  "cpu_evidence": {
+    "release_adapter_probe": {
+      "cpu_only": true,
+      "actual_release_configs_parsed": 2,
+      "original_qwen_tiny_model": true,
+      "uses_real_released_weights": false,
+      "reasoning_load": {
+        "tensor_count": 8,
+        "all_values_verified_after_loading": true,
+        "normalization": "strip_only_repeated_base_model_model_wrapper_prefix",
+        "wrapper_prefix_compatibility_mapping": {}
+      },
+      "location_load": {
+        "tensor_count": 8,
+        "all_values_verified_after_loading": true,
+        "normalization": "strip_only_repeated_base_model_model_wrapper_prefix",
+        "wrapper_prefix_compatibility_mapping": {
+          "base_model.model.transformer.h.0.attn.c_attn.lora_A.weight": "base_model.model.base_model.model.transformer.h.0.attn.c_attn.lora_A.weight",
+          "base_model.model.transformer.h.0.attn.c_attn.lora_B.weight": "base_model.model.base_model.model.transformer.h.0.attn.c_attn.lora_B.weight",
+          "base_model.model.transformer.h.0.attn.c_proj.lora_A.weight": "base_model.model.base_model.model.transformer.h.0.attn.c_proj.lora_A.weight",
+          "base_model.model.transformer.h.0.attn.c_proj.lora_B.weight": "base_model.model.base_model.model.transformer.h.0.attn.c_proj.lora_B.weight",
+          "base_model.model.transformer.h.0.mlp.w1.lora_A.weight": "base_model.model.base_model.model.transformer.h.0.mlp.w1.lora_A.weight",
+          "base_model.model.transformer.h.0.mlp.w1.lora_B.weight": "base_model.model.base_model.model.transformer.h.0.mlp.w1.lora_B.weight",
+          "base_model.model.transformer.h.0.mlp.w2.lora_A.weight": "base_model.model.base_model.model.transformer.h.0.mlp.w2.lora_A.weight",
+          "base_model.model.transformer.h.0.mlp.w2.lora_B.weight": "base_model.model.base_model.model.transformer.h.0.mlp.w2.lora_B.weight"
+        }
+      },
+      "finite_forward": true,
+      "peft": "0.7.1",
+      "transformers": "4.33.0",
+      "torch": "2.6.0+cu124",
+      "full_released_gpu_preflight_still_required": true
+    },
+    "runtime_import": {
+      "cpu_only": true,
+      "model_allocated": false,
+      "torch": "2.6.0+cu124",
+      "transformers": "4.33.0",
+      "original_qwen_class": "QWenLMHeadModel",
+      "tokenizer_loaded": true,
+      "candidate_token_sequences_distinct": 124,
+      "font_sha256": "ca4da082cd970f0c8abaa79f213ddcbc475f7b5afabcb81b385998f9ebfbb53f",
+      "matplotlib": "3.10.7",
+      "full_gpu_preflight_still_required": true,
+      "release_adapter_probe_passed": true
+    }
+  }
+}

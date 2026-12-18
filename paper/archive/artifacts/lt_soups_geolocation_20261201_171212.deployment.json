@@ -1,0 +1,71 @@
+{
+  "submitted_at_utc": "2026-12-01T10:13:27.833500+00:00",
+  "job_id": "237631",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_geolocation_20261201_171212",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212",
+  "dependency_afterok": "234058",
+  "clahe_job_unchanged": true,
+  "clahe_protected_fields": {
+    "Command": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_clahe_recovery_20261201_112323/hpc/run_streetclip_crop_experiment_35gb.sbatch",
+    "WorkDir": "/datastore/binhvp/DinhThienPhuc",
+    "StdOut": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_clahe_recovery_20261201_112323_234058.out",
+    "StdErr": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_clahe_recovery_20261201_112323_234058.err",
+    "TimeLimit": "1-00:00:00",
+    "Nice": "1000",
+    "Dependency": "(null)",
+    "ReqTRES": "cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1"
+  },
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "caps": [
+    64,
+    256,
+    1024
+  ],
+  "members_per_cap": 2,
+  "independent_finetunes": 18,
+  "gpu": "H200 MIG 2g.35gb",
+  "cpus": 4,
+  "memory": "16G",
+  "time_limit": "2-23:00:00",
+  "nice": 1000,
+  "official_commit": "6c028fdf249783590c10abe9158975743b56d20b",
+  "isolated_dependencies": {
+    "path": "/datastore/binhvp/DinhThienPhuc/envs/lt_soups_deps_20261201",
+    "versions": {
+      "numpy": "1.26.4",
+      "torch": "2.9.1+cu128",
+      "scipy": "1.16.3",
+      "sklearn": "1.8.0",
+      "joblib": "1.5.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "wheel_sha256": {
+      "joblib-1.5.2-py3-none-any.whl": "4e1f0bdbb987e6d843c70cf43714cb276623def372df3c22fe5266b2670bc241",
+      "scikit_learn-1.8.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "a0bcfe4d0d14aec44921545fd2af2338c7471de9cb701f1da4c9d85906ab847a",
+      "scipy-1.16.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "72d1717fd3b5e6ec747327ce9bda32d5463f472c9dce9f54499e81fbd50245a1",
+      "threadpoolctl-3.6.0-py3-none-any.whl": "43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb"
+    },
+    "baseline_environment_unchanged": true,
+    "baseline": {
+      "numpy": "1.26.4",
+      "torch": "2.9.1+cu128",
+      "scipy": "1.17.1",
+      "numpy_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/numpy/__init__.py",
+      "torch_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/torch/__init__.py",
+      "scipy_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/scipy/__init__.py"
+    }
+  },
+  "source_snapshot_sha256": "ccb29eb53c779a9b35b27dc4d8db68a6b8d9897e873f42a2b5a4d7617bf5da03",
+  "verified_inputs_sha256": "1b7a1e54687a745dc0a964b4971af215c344c058996ba231024e2f33ba09b3b7",
+  "tests_output": "..................                                                       [100%]\n18 passed in 20.06s",
+  "capacity_write_fsync_bytes": 4294967296,
+  "other_users_jobs_modified": false,
+  "baseline_source_modified": false,
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_geolocation_20261201_171212_237631.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_geolocation_20261201_171212_237631.err",
+  "queue_at_submission": "237631|PENDING|0:00|(AssocGrpJobsLimit)"
+}

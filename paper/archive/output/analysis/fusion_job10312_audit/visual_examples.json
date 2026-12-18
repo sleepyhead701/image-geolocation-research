@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "sign",
+    "relative_path": "United States/canvas_1630047426.jpg",
+    "confidence": 0.9209391474723816
+  },
+  {
+    "kind": "sign",
+    "relative_path": "France/canvas_1629330611.jpg",
+    "confidence": 0.7865208387374878
+  },
+  {
+    "kind": "sign",
+    "relative_path": "Germany/canvas_1630069773.jpg",
+    "confidence": 0.6503048539161682
+  },
+  {
+    "kind": "sign",
+    "relative_path": "Japan/canvas_1629311534.jpg",
+    "confidence": 0.3605918288230896
+  },
+  {
+    "kind": "sign",
+    "relative_path": "Brazil/canvas_1629841039.jpg",
+    "confidence": 0.32910001277923584
+  },
+  {
+    "kind": "sign",
+    "relative_path": "Thailand/canvas_1630137606.jpg",
+    "confidence": 0.26272350549697876
+  },
+  {
+    "kind": "road",
+    "relative_path": "Canada/canvas_1629682285.jpg",
+    "segments": 19
+  },
+  {
+    "kind": "road",
+    "relative_path": "Finland/canvas_1629835620.jpg",
+    "segments": 6
+  },
+  {
+    "kind": "road",
+    "relative_path": "United States/canvas_1629324947.jpg",
+    "segments": 49
+  },
+  {
+    "kind": "road",
+    "relative_path": "Vietnam/canvas_1629418736.jpg",
+    "segments": 3
+  },
+  {
+    "kind": "road",
+    "relative_path": "India/canvas_1629265706.jpg",
+    "segments": 22
+  },
+  {
+    "kind": "road",
+    "relative_path": "Brazil/canvas_1630005359.jpg",
+    "segments": 2
+  }
+]

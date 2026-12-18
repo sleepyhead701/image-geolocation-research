@@ -1,0 +1,33 @@
+{
+  "checked_at_server_local": "2026-12-09T23:25:23.327725+07:00",
+  "job_id": "322883",
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "ended_at_server_local": "2026-12-09T20:20:45",
+  "elapsed": "08:39:14",
+  "arms": {
+    "baseline": {
+      "unique_test_images": 7504,
+      "supported_labels": 111,
+      "recomputed_metrics": {
+        "macro_f1_supported": 0.6418336125276313,
+        "top1_accuracy": 0.8715351812366737,
+        "top5_accuracy": 0.9785447761194029
+      },
+      "matches_report": true,
+      "predictions_sha256": "474cbbef3c0c4034f1981b3e69bf5dc03ad4f66ed103fda294d6477b3c73d245"
+    },
+    "consistency": {
+      "unique_test_images": 7504,
+      "supported_labels": 111,
+      "recomputed_metrics": {
+        "macro_f1_supported": 0.6415364886590829,
+        "top1_accuracy": 0.8714019189765458,
+        "top5_accuracy": 0.9786780383795309
+      },
+      "matches_report": true,
+      "predictions_sha256": "40dfee75c659dba6c4cbdcb5828cc6120710a446cc204502cb257039b696a39c"
+    }
+  },
+  "same_test_paths_and_truth": true
+}

@@ -1,0 +1,16 @@
+{
+  "job_id": "20182",
+  "dependency": null,
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_gradcam_20261113_135500",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_gradcam_20261113_135500",
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_gradcam_20261113_135500_20182.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_gradcam_20261113_135500_20182.err",
+  "gpu": "H200 MIG 2g.35gb",
+  "time_limit": "00:30:00",
+  "methods": [
+    "Grad-CAM class logit",
+    "Grad-CAM contrastive margin",
+    "paired occlusion"
+  ],
+  "checks": "CPU gradient tests on a real tiny CLIP ViT, rectangular mapping, bash and Slurm preflight"
+}

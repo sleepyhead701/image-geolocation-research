@@ -1,0 +1,15 @@
+THU GỌN JOB NGÀY 22/11/2026 THEO YÊU CẦU CHIA SẺ HPC
+
+Đã hủy 28 job của đợt benchmark: 27 job đang chờ, 1 job tải Vicuna mới bắt đầu.
+Giữ 91730 Qwen3-VL-4B và 91734 Qwen3-VL-8B vì đã chạy hơn 15 giờ.
+Ba seed LoRA 672 + rerank và LLaVA-Mistral đã COMPLETED.
+Sau thao tác, đợt này chỉ còn hai job RUNNING và không còn job PENDING.
+Không gửi thêm job và không tự nộp lại 13 cấu hình đối chứng đã hoãn.
+Các job ngoài đợt benchmark không bị tác động. Không xóa code, checkpoint hay dự đoán dở dang.
+
+Phạm vi còn lại: một phương pháp chính LoRA qua ba seed và ba đối chứng:
+Qwen3-VL-4B, Qwen3-VL-8B, LLaVA-NeXT Mistral-7B; cùng 7.504 ảnh test.
+Job báo cáo cũ 92171 đã hủy vì yêu cầu đủ 17 cấu hình không còn phù hợp.
+Chưa có job báo cáo mới. Khi tổng hợp phải ghi rõ phạm vi thu gọn, không nói đã chạy đủ 16 đối chứng.
+Manifest chiến dịch gốc vẫn giữ để tra cứu; chiến dịch thu gọn nằm ở
+analysis/geoguessr_report_20261120/campaign_reduced_20261122.json.

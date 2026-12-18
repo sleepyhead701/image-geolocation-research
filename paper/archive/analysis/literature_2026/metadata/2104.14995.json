@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2104.14995",
+  "url": "https://arxiv.org/abs/2104.14995",
+  "checked_on": "2026-10-20",
+  "title": "Interpretable Semantic Photo Geolocation",
+  "authors": [
+    "Theiner, Jonas",
+    "Mueller-Budack, Eric",
+    "Ewerth, Ralph"
+  ],
+  "first_submission": "2021/04/30",
+  "abstract": "Abstract: Planet-scale photo geolocalization is the complex task of estimating the location depicted in an image solely based on its visual content. Due to the success of convolutional neural networks (CNNs), current approaches achieve super-human performance. However, previous work has exclusively focused on optimizing geolocalization accuracy. Due to the black-box property of deep learning systems, their predictions are difficult to validate for humans. State-of-the-art methods treat the task as a classification problem, where the choice of the classes, that is the partitioning of the world map, is crucial for the performance. In this paper, we present two contributions to improve the interpretability of a geolocalization model: (1) We propose a novel semantic partitioning method which intuitively leads to an improved understanding of the predictions, while achieving state-of-the-art results for geolocational accuracy on benchmark test sets; (2) We introduce a metric to assess the importance of semantic visual concepts for a certain prediction to provide additional interpretable information, which allows for a large-scale analysis of already trained models. Source code and dataset are publicly available.",
+  "history": "Submission history From: Jonas Theiner [ view email ] [v1] Fri, 30 Apr 2021 13:28:18 UTC (16,826 KB) [v2] Wed, 20 Oct 2021 17:49:53 UTC (7,988 KB)",
+  "comments": "Accepted for publication at WACV'22",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

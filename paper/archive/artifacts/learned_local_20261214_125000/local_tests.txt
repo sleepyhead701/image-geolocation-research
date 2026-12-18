@@ -1,0 +1,2 @@
+32 passed in 10.96s
+.venv/Scripts/python.exe -m pytest -q -p no:cacheprovider tests/test_learned_local_evidence.py tests/test_discriminative_local.py tests/test_candidate_study.py

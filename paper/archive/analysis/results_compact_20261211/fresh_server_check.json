@@ -1,0 +1,38 @@
+{
+  "checked_at_utc": "2026-12-11T07:54:44.871034+00:00",
+  "jobs_since_dec10": [
+    {
+      "JobIDRaw": "322256",
+      "JobName": "phuc_lt_recover",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Submit": "2026-12-08T14:51:59",
+      "Start": "2026-12-10T00:30:16",
+      "End": "2026-12-10T05:09:53",
+      "Elapsed": "04:39:37",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948",
+      "SubmitLine": "sbatch --parsable --no-requeue --nice=1000 --job-name=phuc_lt_recover --begin=2026-12-09T17:11:50 --chdir=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948 --output=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_%j.out --error=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_%j.err /datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948/run_recovery.sbatch"
+    },
+    {
+      "JobIDRaw": "352287",
+      "JobName": "phuc_geo_cues",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Submit": "2026-12-10T16:03:12",
+      "Start": "2026-12-10T16:03:26",
+      "End": "2026-12-10T19:34:01",
+      "Elapsed": "03:30:35",
+      "WorkDir": "/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2",
+      "SubmitLine": "sbatch --parsable --no-requeue --time=24:00:00 --begin=2026-12-10T16:03:11 /datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2/hpc/run_geographic_cue_pilot_35gb.sbatch"
+    }
+  ],
+  "audited_metrics_rechecked": 278,
+  "changed_metrics": [],
+  "new_or_modified_result_artifacts_since_report": [],
+  "held_random_current": {
+    "JobId": "308698",
+    "JobState": "PENDING",
+    "Reason": "JobHeldUser"
+  },
+  "read_only": true
+}

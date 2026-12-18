@@ -1,0 +1,77 @@
+{
+  "changed_at_utc": "2026-12-09T04:41:29.970689+00:00",
+  "server_time": "2026-12-09T11:41:29.907106+07:00",
+  "reason": "User explicitly requested job 322883 to run before the LT recovery",
+  "before": {
+    "322883": "JobId=322883 JobName=phuc_consistency UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=BeginTime Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T15:54:23 EligibleTime=2026-12-10T17:11:50 AccrueTime=Unknown StartTime=2026-12-10T17:11:50 EndTime=2026-12-11T13:11:50 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T15:54:23 Scheduler=Main Partition=normal AllocNode:Sid=login01:3839758 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340/run_consistency.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340 StdErr=/datastore/binhvp/DinhThienPhuc/logs/consistency_pilot_20261208_155340_322883.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/consistency_pilot_20261208_155340_322883.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+    "322256": "JobId=322256 JobName=phuc_lt_recover UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=BeginTime Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:51:59 EligibleTime=2026-12-09T17:11:50 AccrueTime=Unknown StartTime=2026-12-09T17:11:50 EndTime=2026-12-10T13:11:50 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:51:59 Scheduler=Main Partition=normal AllocNode:Sid=login01:3745325 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948/run_recovery.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948 StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4"
+  },
+  "actions": [
+    {
+      "command": [
+        "scontrol",
+        "hold",
+        "322256"
+      ],
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=322256",
+        "StartTime=2026-12-10T11:43:29",
+        "TimeLimit=20:00:00",
+        "Requeue=0"
+      ],
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "release",
+        "322256"
+      ],
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=322883",
+        "StartTime=now",
+        "TimeLimit=20:00:00",
+        "Requeue=0"
+      ],
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "minimum_break_hours": 4,
+  "no_new_jobs_submitted": true,
+  "after": {
+    "322883": "JobId=322883 JobName=phuc_consistency UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T15:54:23 EligibleTime=2026-12-09T11:41:30 AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T15:54:23 Scheduler=Main Partition=normal AllocNode:Sid=login01:3839758 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340/run_consistency.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340 StdErr=/datastore/binhvp/DinhThienPhuc/logs/consistency_pilot_20261208_155340_322883.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/consistency_pilot_20261208_155340_322883.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+    "322256": "JobId=322256 JobName=phuc_lt_recover UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:51:59 EligibleTime=2026-12-10T11:43:29 AccrueTime=Unknown StartTime=2026-12-10T11:43:29 EndTime=2026-12-11T07:43:29 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:51:59 Scheduler=Main Partition=normal AllocNode:Sid=login01:3745325 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948/run_recovery.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948 StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4"
+  },
+  "lt_recovery_not_before_server_local": "2026-12-10T11:43:29",
+  "consistency_eligible_now": true,
+  "queue_after": "323268_0|gpu.sbatch|PENDING|0:00|(Resources)\n322256|phuc_lt_recover|PENDING|0:00|(None)\n322883|phuc_consistency|PENDING|0:00|(None)\n322640_0|gpu.sbatch|PENDING|0:00|(ReqNodeNotAvail, May be reserved for other job)\n308698|phuc_lt_random|PENDING|0:00|(JobHeldUser)\n",
+  "verified_running": {
+    "checked_at_server_local": "2026-12-09T11:43:18.979471+07:00",
+    "job_id": "322883",
+    "start_time_server_local": "2026-12-09T11:41:31",
+    "maximum_end_time_server_local": "2026-12-10T07:41:31",
+    "node": "h200node02",
+    "gpu": "1 x 2g.35gb",
+    "minimum_break_verified": true,
+    "lt_recovery_eligible_time": "2026-12-10T11:43:29",
+    "status_receipt": "outputs/job_status_20261209/consistency_start_status.json"
+  }
+}

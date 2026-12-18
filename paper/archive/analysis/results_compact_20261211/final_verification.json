@@ -1,0 +1,28 @@
+{
+  "file": "F:\\geoguessr\\outputs\\tong_hop_ket_qua_20261211\\Tong_hop_ket_qua_GeoGuessr_20261211.xlsx",
+  "sha256": "73ec62c51a107540ff552abeac1f51dddf88bc32b0c1cf071048388cb9d76eb5",
+  "native_roundtrip_sha256_before_final_style_normalization": "4129f5498dd76199102a58ab211b4f027241e0dcded6102b6ef20424cc853e5d",
+  "sheets": [
+    "Tong_hop",
+    "GeoGuessr",
+    "Benchmark_OSV",
+    "Tung_seed",
+    "Jobs_sau_13_11"
+  ],
+  "geo_rows": 47,
+  "same_test_three_seed_rows": 43,
+  "selected_old_milestones": 5,
+  "new_geo_rows_including_pilots": 42,
+  "benchmark_rows": 9,
+  "osv_rows": 4,
+  "physical_seed_or_track_results": 278,
+  "post_cutoff_jobs": 82,
+  "all_61_prior_post_cutoff_summary_rows_represented_without_repeating_reference_copies": true,
+  "all_saved_source_values_and_formula_caches_match": true,
+  "excel_formula_errors": [],
+  "formula_count": 235,
+  "native_excel_roundtrip_and_change_test_passed": true,
+  "server_recheck_utc": "2026-12-11T07:54:44.871034+00:00",
+  "best_three_seed_macro_f1_percent": 65.2875705642734,
+  "best_single_seed_macro_f1_percent": 65.95937126667913
+}

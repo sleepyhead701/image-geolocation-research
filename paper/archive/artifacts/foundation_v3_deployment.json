@@ -1,0 +1,29 @@
+{
+  "stamp": "20261106_112149",
+  "source": "/datastore/binhvp/phucdt/projects/geoguessr_foundation_v3_20261106_112149",
+  "suite": "/datastore/binhvp/phucdt/runs/foundation_v3_20261106_112149",
+  "verified_source_files": 52,
+  "remote_tests": ".......                                                                  [100%]\n7 passed in 5.27s",
+  "source_archive_sha256": "0dd0aa73f0f8ee950483069022dbcc456e004f20e48f8ae8fabbcc51947fb1c6",
+  "slurm_preflight": {
+    "passed": true,
+    "details": "sbatch: Job 10679 to start at 2026-11-17T23:54:08 a using 8 processors on nodes h200node02 in partition normal\n"
+  },
+  "submitted": true,
+  "job_id": "10680",
+  "log_out": "/datastore/binhvp/phucdt/logs/foundation_v3_10680.out",
+  "log_err": "/datastore/binhvp/phucdt/logs/foundation_v3_10680.err",
+  "queue": "10680|PENDING|0:00|(Priority)",
+  "encoders": [
+    "siglip2",
+    "streetclip",
+    "dinov2"
+  ],
+  "num_labels": 124,
+  "planned_training_runs": 45,
+  "encoder_training": "frozen feature extraction; classifier training only",
+  "supersedes_pending_job": "10670",
+  "prototype_xai_enabled": false,
+  "last_observed_state": "PENDING",
+  "reason": "Priority"
+}

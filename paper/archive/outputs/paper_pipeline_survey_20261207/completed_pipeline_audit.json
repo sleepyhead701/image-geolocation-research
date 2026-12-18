@@ -1,0 +1,60 @@
+{
+  "audited_at_utc": "2026-12-07T14:44:19.702412+00:00",
+  "native_and_likelihood": {
+    "native": {
+      "metrics": {
+        "top1_accuracy": 0.6036780383795309,
+        "top5_accuracy": null,
+        "macro_f1_supported": 0.27421219085253146,
+        "macro_f1_1-19": 0.08677248677248676,
+        "macro_f1_20-99": 0.15837318039765205
+      },
+      "samples": 7504,
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/geopaper_native_20261126_145819/georeasoner/native",
+      "predictions_sha256": "a96b4961c024743e0fc05c2e6517d0812bac5704abbfff66624cbca4a3094b1a",
+      "recomputed_from_predictions": true
+    },
+    "likelihood124": {
+      "metrics": {
+        "top1_accuracy": 0.6083422174840085,
+        "top5_accuracy": 0.8676705756929638,
+        "macro_f1_supported": 0.3276133208904378,
+        "macro_f1_1-19": 0.12777777777777777,
+        "macro_f1_20-99": 0.2756772112559589
+      },
+      "samples": 7504,
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/geopaper_native_20261126_145819/georeasoner/likelihood124",
+      "predictions_sha256": "a223dec72d6154365281c6c4931a7126307ac21d4b55e43ad888ca845223b25e",
+      "recomputed_from_predictions": true
+    }
+  },
+  "vlms": {
+    "qwen4": {
+      "samples": 7504,
+      "top1_accuracy": 0.7613272921108742,
+      "top5_accuracy": 0.894589552238806,
+      "macro_f1_supported": 0.3502651537735452,
+      "predictions_sha256": "a5c754af10b97182868fc4ba2c083acdc1621c97d24d0f86db77d0df49e424d9",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen4",
+      "hash_and_full_test_order_verified": true
+    },
+    "qwen8": {
+      "samples": 7504,
+      "top1_accuracy": 0.7280117270788913,
+      "top5_accuracy": 0.8817963752665245,
+      "macro_f1_supported": 0.3477544775066155,
+      "predictions_sha256": "c9da744f88cf7eb5bab84d93f760b6938f17936f703bae90d711d6ff2416db60",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen8",
+      "hash_and_full_test_order_verified": true
+    },
+    "llava_mistral": {
+      "samples": 7504,
+      "top1_accuracy": 0.28624733475479747,
+      "top5_accuracy": 0.4756130063965885,
+      "macro_f1_supported": 0.036743648662302605,
+      "predictions_sha256": "d02463d41cdc7a72da20cdded1b09a43f67f47d4f1bbe1ba42866851fa59087c",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/llava_mistral",
+      "hash_and_full_test_order_verified": true
+    }
+  }
+}

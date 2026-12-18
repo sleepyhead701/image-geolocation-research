@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2204.13861",
+  "url": "https://arxiv.org/abs/2204.13861",
+  "checked_on": "2026-10-20",
+  "title": "Where in the World is this Image? Transformer-based Geo-localization in the Wild",
+  "authors": [
+    "Pramanick, Shraman",
+    "Nowara, Ewa M.",
+    "Gleason, Joshua",
+    "Castillo, Carlos D.",
+    "Chellappa, Rama"
+  ],
+  "first_submission": "2022/04/29",
+  "abstract": "Abstract: Predicting the geographic location (geo-localization) from a single ground-level RGB image taken anywhere in the world is a very challenging problem. The challenges include huge diversity of images due to different environmental scenarios, drastic variation in the appearance of the same location depending on the time of the day, weather, season, and more importantly, the prediction is made from a single image possibly having only a few geo-locating cues. For these reasons, most existing works are restricted to specific cities, imagery, or worldwide landmarks. In this work, we focus on developing an efficient solution to planet-scale single-image geo-localization. To this end, we propose TransLocator, a unified dual-branch transformer network that attends to tiny details over the entire image and produces robust feature representation under extreme appearance variations. TransLocator takes an RGB image and its semantic segmentation map as inputs, interacts between its two parallel branches after each transformer layer, and simultaneously performs geo-localization and scene recognition in a multi-task fashion. We evaluate TransLocator on four benchmark datasets - Im2GPS, Im2GPS3k, YFCC4k, YFCC26k and obtain 5.5%, 14.1%, 4.9%, 9.9% continent-level accuracy improvement over the state-of-the-art. TransLocator is also validated on real-world test images and found to be more effective than previous methods.",
+  "history": "Submission history From: Shraman Pramanick [ view email ] [v1] Fri, 29 Apr 2022 03:27:23 UTC (41,961 KB) [v2] Mon, 25 Jul 2022 05:39:57 UTC (39,745 KB)",
+  "comments": "Accepted in ECCV 2022",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

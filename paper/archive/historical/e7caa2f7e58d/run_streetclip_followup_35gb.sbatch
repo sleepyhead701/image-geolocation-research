@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+#SBATCH --account=uit
+#SBATCH --partition=normal
+#SBATCH --qos=mig2-35
+#SBATCH --gres=gpu:2g.35gb:1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=28G
+#SBATCH --chdir=/datastore/binhvp/phucdt
+
+set -eo pipefail
+source /datastore/binhvp/phucdt/projects/geoguessr/hpc/environment.sh
+: "${GEO_CODE_DIR:?Set the source snapshot}"
+: "${GEO_SUITE_DIR:?Set the output directory}"
+: "${GEO_STAGE:?Set xai or ablation}"
+[[ "$GEO_STAGE" == xai || "$GEO_STAGE" == ablation ]]
+python3 -c 'import os;from pathlib import Path;r=Path("/datastore/binhvp/phucdt");assert all(Path(os.environ[k]).resolve().is_relative_to(r) for k in ("GEO_CODE_DIR","GEO_SUITE_DIR"))'
+output="$GEO_SUITE_DIR/$GEO_STAGE"
+mkdir -p "$output"
+exec 9>"$output/.suite.lock"
+flock -n 9 || { echo 'Stage already running'; exit 1; }
+source "$PHUCDT_ROOT/envs/foundation_v3/bin/activate"
+cd "$GEO_CODE_DIR"
+export PYTHONPATH="$GEO_CODE_DIR${PYTHONPATH:+:$PYTHONPATH}"
+export CUBLAS_WORKSPACE_CONFIG=:4096:8 HF_HUB_DISABLE_XET=1 HF_HUB_DISABLE_PROGRESS_BARS=1
+export TOKENIZERS_PARALLELISM=false MPLBACKEND=Agg
+exec python -m geofusion.streetclip_ablation "$GEO_STAGE" \
+    --foundation "$PHUCDT_ROOT/runs/foundation_v3_20261106_112149" \
+    --foundation-prepared "$GEO_CODE_DIR/artifacts/baseline124" \
+    --prepared "$GEO_CODE_DIR/artifacts/visual_split" \
+    --data-root "$PHUCDT_ROOT/data/compressed_dataset" \
+    --models-root "$PHUCDT_ROOT/models/foundation_v3" --output "$output"

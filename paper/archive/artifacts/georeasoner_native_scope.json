@@ -1,0 +1,20 @@
+{
+  "authorized_models": [
+    "georeasoner"
+  ],
+  "excluded_models": [
+    "gaea",
+    "globe"
+  ],
+  "dataset": "GeoGuessr",
+  "evaluation_split": "fixed test",
+  "test_images": 7504,
+  "full_50k_evaluation": false,
+  "training": false,
+  "tracks": [
+    "native",
+    "likelihood124"
+  ],
+  "purpose": "Compare an author-finetuned geolocation VLM against our StreetCLIP LoRA672 + cosine LA + candidate rerank using identical classification metrics",
+  "user_confirmed_test_scope": true
+}

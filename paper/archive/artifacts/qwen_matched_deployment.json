@@ -1,0 +1,11 @@
+{
+  "job_id": "11926",
+  "source": "/datastore/binhvp/phucdt/projects/geoguessr_qwen_matched_20261108_195900",
+  "suite": "/datastore/binhvp/phucdt/runs/qwen_matched_20261108_195900",
+  "reference_job": "10680",
+  "log_out": "/datastore/binhvp/phucdt/logs/qwen_matched_11926.out",
+  "log_err": "/datastore/binhvp/phucdt/logs/qwen_matched_11926.err",
+  "prefetch_log": "/datastore/binhvp/phucdt/logs/qwen_matched_20261108_195900.prefetch.log",
+  "comparison": "/datastore/binhvp/phucdt/runs/qwen_matched_20261108_195900/comparison.csv",
+  "queue": "11926|PENDING|(ReqNodeNotAvail, May be reserved for other job)"
+}

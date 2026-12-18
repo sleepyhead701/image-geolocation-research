@@ -1,0 +1,37 @@
+{
+  "gaea": {
+    "repo": "ucf-crcv/GAEA-7B",
+    "revision": "09349d6e449ae82dc0a7eec94546eab10d68ab9c",
+    "file": "adapter_model.safetensors",
+    "header_sha256": "0196b94d393b8d1f0763735b680d69935060cc439000d05f631e8514cec75038",
+    "tensor_count_in_header": 392,
+    "dtypes": [
+      "BF16"
+    ],
+    "bytes_read": 52528,
+    "full_weight_payload_verified": false,
+    "visual_tensor_names": []
+  },
+  "globe": {
+    "repo": "globe-project/GLOBE-Qwen2.5VL-7B",
+    "revision": "a8fa84641d7215d1626721b7d2c5a78c163a42cc",
+    "file": "model-00001-of-00004.safetensors",
+    "header_sha256": "512deeb42aaa042b8d39a7931273b98d4b5248a0d8b9c3c1c6de876403691df5",
+    "tensor_count_in_header": 459,
+    "dtypes": [
+      "BF16"
+    ],
+    "bytes_read": 50280,
+    "full_weight_payload_verified": false,
+    "visual_tensor_names": [
+      "visual.blocks.0.attn.proj.bias",
+      "visual.blocks.0.attn.proj.weight",
+      "visual.blocks.0.attn.qkv.bias",
+      "visual.blocks.0.attn.qkv.weight",
+      "visual.blocks.0.mlp.down_proj.bias",
+      "visual.blocks.0.mlp.down_proj.weight",
+      "visual.blocks.0.mlp.gate_proj.bias",
+      "visual.blocks.0.mlp.gate_proj.weight"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{"stage": "uploaded", "path": "/datastore/binhvp/DinhThienPhuc/tmp/lt_soups_matched_ablations_20261207_164003.tar.gz", "sha256": "04ad2a41342122db47ae17c9af9ed014abc2a3e3c1e23d4dcf976d1e84597989", "bytes": 14222}
+{"stage": "uploaded", "path": "/datastore/binhvp/DinhThienPhuc/tmp/lt_soups_matched_ablations_20261207_164003_deploy.py", "sha256": "c52de091a5649cd31cd2d920dffc1630a14e5cb87c99a991653a8a2bedfad0e0", "bytes": 8387}
+Traceback (most recent call last):
+  File "F:\geoguessr\hpc\deploy_lt_soups_matched_ablations.py", line 155, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "F:\geoguessr\hpc\deploy_lt_soups_matched_ablations.py", line 150, in main
+    result=remote_python('import runpy; runpy.run_path('+repr(remote['path'])+',run_name="__main__")',timeout=900)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\geoguessr\hpc\deploy_gated_v2.py", line 27, in remote_python
+    raise RuntimeError(result.stderr.decode('utf-8',errors='replace')+'\n'+result.stdout.decode('utf-8',errors='replace'))
+RuntimeError: Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/datastore/binhvp/DinhThienPhuc/tmp/lt_soups_matched_ablations_20261207_164003_deploy.py", line 78, in <module>
+    for _ in range(capacity//len(block)):stream.write(block)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/cm/local/apps/python312/lib/python3.12/tempfile.py", line 499, in func_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded
+
+

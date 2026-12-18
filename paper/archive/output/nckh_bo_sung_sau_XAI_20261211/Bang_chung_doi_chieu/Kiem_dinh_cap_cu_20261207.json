@@ -1,0 +1,174 @@
+{
+  "replicates": 10000,
+  "random_seed": 20261207,
+  "images": 7504,
+  "visual_groups": 7474,
+  "supported_labels": 111,
+  "seeds_count": 3,
+  "metrics": {
+    "top1_accuracy": {
+      "observed_delta_pp": 0.013326226012796058,
+      "conditional_group_bootstrap_95ci_pp": [
+        -0.23542999289267738,
+        0.266560042649607
+      ],
+      "hierarchical_seed_group_bootstrap_95ci_pp": [
+        -0.626251253606345,
+        0.5331911490269275
+      ],
+      "conditional_bootstrap_fraction_delta_positive": 0.5446,
+      "hierarchical_bootstrap_fraction_delta_positive": 0.5341,
+      "exact_two_sided_seed_signflip_p": 1.0,
+      "per_seed_delta_pp": [
+        -0.613006396588478,
+        0.3331556503198274,
+        0.31982942430703876
+      ]
+    },
+    "top5_accuracy": {
+      "observed_delta_pp": 0.2132196162046925,
+      "conditional_group_bootstrap_95ci_pp": [
+        0.08881753883781401,
+        0.34249736191818136
+      ],
+      "hierarchical_seed_group_bootstrap_95ci_pp": [
+        0.07548409779889974,
+        0.3599040255931718
+      ],
+      "conditional_bootstrap_fraction_delta_positive": 0.9994,
+      "hierarchical_bootstrap_fraction_delta_positive": 0.9977,
+      "exact_two_sided_seed_signflip_p": 0.25,
+      "per_seed_delta_pp": [
+        0.2132196162046962,
+        0.23987206823027352,
+        0.1865671641791078
+      ]
+    },
+    "macro_f1_supported": {
+      "observed_delta_pp": 0.2913198864601433,
+      "conditional_group_bootstrap_95ci_pp": [
+        -0.31595257988092385,
+        0.9440541817314493
+      ],
+      "hierarchical_seed_group_bootstrap_95ci_pp": [
+        -0.7749366224960941,
+        1.2310286436703988
+      ],
+      "conditional_bootstrap_fraction_delta_positive": 0.8264,
+      "hierarchical_bootstrap_fraction_delta_positive": 0.7505,
+      "exact_two_sided_seed_signflip_p": 0.5,
+      "per_seed_delta_pp": [
+        -0.6225285210801901,
+        0.6470212220476501,
+        0.8494669584129699
+      ]
+    },
+    "macro_f1_1-19": {
+      "observed_delta_pp": 0.9060846560846566,
+      "conditional_group_bootstrap_95ci_pp": [
+        -0.9722222222222188,
+        2.8240740740740735
+      ],
+      "hierarchical_seed_group_bootstrap_95ci_pp": [
+        -1.9907407407407374,
+        3.472222222222221
+      ],
+      "conditional_bootstrap_fraction_delta_positive": 0.8089,
+      "hierarchical_bootstrap_fraction_delta_positive": 0.7623,
+      "exact_two_sided_seed_signflip_p": 0.5,
+      "per_seed_delta_pp": [
+        -1.031746031746028,
+        1.388888888888884,
+        2.361111111111114
+      ]
+    },
+    "macro_f1_20-99": {
+      "observed_delta_pp": 0.15598653816766284,
+      "conditional_group_bootstrap_95ci_pp": [
+        -1.132655700117398,
+        1.4772920211492766
+      ],
+      "hierarchical_seed_group_bootstrap_95ci_pp": [
+        -1.4382857844407335,
+        1.8792707226983099
+      ],
+      "conditional_bootstrap_fraction_delta_positive": 0.6121,
+      "hierarchical_bootstrap_fraction_delta_positive": 0.5851,
+      "exact_two_sided_seed_signflip_p": 0.75,
+      "per_seed_delta_pp": [
+        0.5472676418355027,
+        0.0076782481990833595,
+        -0.08698627553159755
+      ]
+    }
+  },
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "observed_metrics": {
+    "baseline": [
+      {
+        "top1_accuracy": 0.8715351812366737,
+        "top5_accuracy": 0.978411513859275,
+        "macro_f1_supported": 0.6418336125276314,
+        "macro_f1_1-19": 0.41765873015873006,
+        "macro_f1_20-99": 0.601091576216938
+      },
+      {
+        "top1_accuracy": 0.8706023454157783,
+        "top5_accuracy": 0.9786780383795309,
+        "macro_f1_supported": 0.6476747233165124,
+        "macro_f1_1-19": 0.4246031746031746,
+        "macro_f1_20-99": 0.6192218456685841
+      },
+      {
+        "top1_accuracy": 0.8703358208955224,
+        "top5_accuracy": 0.9792110874200426,
+        "macro_f1_supported": 0.640319063023683,
+        "macro_f1_1-19": 0.39404761904761904,
+        "macro_f1_20-99": 0.6194858640297183
+      }
+    ],
+    "kmeans": [
+      {
+        "top1_accuracy": 0.865405117270789,
+        "top5_accuracy": 0.980543710021322,
+        "macro_f1_supported": 0.6356083273168295,
+        "macro_f1_1-19": 0.4073412698412698,
+        "macro_f1_20-99": 0.606564252635293
+      },
+      {
+        "top1_accuracy": 0.8739339019189766,
+        "top5_accuracy": 0.9810767590618337,
+        "macro_f1_supported": 0.6541449355369889,
+        "macro_f1_1-19": 0.43849206349206343,
+        "macro_f1_20-99": 0.6192986281505749
+      },
+      {
+        "top1_accuracy": 0.8735341151385928,
+        "top5_accuracy": 0.9810767590618337,
+        "macro_f1_supported": 0.6488137326078127,
+        "macro_f1_1-19": 0.4176587301587302,
+        "macro_f1_20-99": 0.6186160012744023
+      }
+    ]
+  },
+  "input_directory": "F:\\geoguessr\\outputs\\lt_soups_paired_inputs_20261207_162944",
+  "primary_metric": "macro_f1_supported",
+  "test_used_for_training_or_selection": false,
+  "method": "Paired class-stratified visual-group percentile bootstrap; shared draws across methods/seeds",
+  "conditional_inference": "Test-group sampling uncertainty conditional on these three trained seed pairs",
+  "hierarchical_inference": "Sensitivity adding paired seed resampling; only three available seeds",
+  "limitations": [
+    "Bootstrap positive fractions are not p-values.",
+    "Exact seed sign-flip has only 8 assignments; minimum two-sided p is 0.25.",
+    "Class stratification fixes supported labels; singleton groups cannot estimate unseen within-class variability.",
+    "Secondary metric intervals are nominal and not adjusted for multiplicity."
+  ],
+  "sources": [
+    "https://aclanthology.org/P18-1128/",
+    "https://proceedings.mlsys.org/paper_files/paper/2021/hash/0184b0cd3cfb185989f858a1d9f5c1eb-Abstract.html"
+  ]
+}

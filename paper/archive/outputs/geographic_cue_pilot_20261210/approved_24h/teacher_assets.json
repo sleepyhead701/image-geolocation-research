@@ -1,0 +1,6 @@
+{
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v1/hpc/prepare_geographic_cue_assets.py\", line 42, in <module>\n    main()\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v1/hpc/prepare_geographic_cue_assets.py\", line 20, in main\n    setup(c)\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v1/geofusion/geographic_cue_pipeline.py\", line 51, in setup\n    labels, rows, support, summary = verify_split(Path(c['prepared']))\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v1/geofusion/geobench_train.py\", line 43, in verify_split\n    labels, rows, support, summary = load_prepared(prepared)\n                                     ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v1/geobaseline/io.py\", line 44, in load_prepared\n    raise ValueError(\"labels.json changed after preparation.\")\nValueError: labels.json changed after preparation.\n",
+  "cpu_only": true
+}

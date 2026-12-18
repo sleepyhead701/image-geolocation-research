@@ -1,0 +1,252 @@
+{
+  "metadata_only": true,
+  "new_jobs_submitted": 0,
+  "model_inference_calls": 0,
+  "models": {
+    "georeasoner": {
+      "repo": "ling1996/GeoReasoner_Models",
+      "revision": "78f085c66653b1efd623c2f1810aee35cca76611",
+      "gated": false,
+      "assets": {
+        "README.md": "d8d7a46d41a1a37fe4f0a5f637bf55c649310185329127d8a2204632e480be17"
+      },
+      "archives": [
+        {
+          "archive": "train_loc.zip",
+          "size": 177236837,
+          "members": [
+            {
+              "name": "train_loc/",
+              "size": 0
+            },
+            {
+              "name": "train_loc/tokenizer_config.json",
+              "size": 238
+            },
+            {
+              "name": "train_loc/special_tokens_map.json",
+              "size": 35
+            },
+            {
+              "name": "train_loc/qwen.tiktoken",
+              "size": 2561218
+            },
+            {
+              "name": "train_loc/README.md",
+              "size": 5143
+            },
+            {
+              "name": "train_loc/training_args.bin",
+              "size": 6328
+            },
+            {
+              "name": "train_loc/adapter_config.json",
+              "size": 580
+            },
+            {
+              "name": "train_loc/tokenization_qwen.py",
+              "size": 21524
+            },
+            {
+              "name": "train_loc/adapter_model.bin",
+              "size": 224487370
+            },
+            {
+              "name": "train_loc/trainer_state.json",
+              "size": 63148
+            }
+          ],
+          "configs": {
+            "train_loc/adapter_config.json": {
+              "alpha_pattern": {},
+              "auto_mapping": null,
+              "base_model_name_or_path": null,
+              "bias": "none",
+              "fan_in_fan_out": false,
+              "inference_mode": true,
+              "init_lora_weights": true,
+              "layers_pattern": null,
+              "layers_to_transform": null,
+              "loftq_config": {},
+              "lora_alpha": 16,
+              "lora_dropout": 0.05,
+              "megatron_config": null,
+              "megatron_core": "megatron.core",
+              "modules_to_save": null,
+              "peft_type": "LORA",
+              "r": 64,
+              "rank_pattern": {},
+              "revision": null,
+              "target_modules": [
+                "w1",
+                "attn.c_proj",
+                "w2",
+                "c_attn"
+              ],
+              "task_type": "CAUSAL_LM"
+            }
+          },
+          "probe_bytes_read": 1427
+        },
+        {
+          "archive": "train_reason.zip",
+          "size": 416190392,
+          "members": [
+            {
+              "name": "train_reason/",
+              "size": 0
+            },
+            {
+              "name": "train_reason/tokenizer_config.json",
+              "size": 238
+            },
+            {
+              "name": "train_reason/special_tokens_map.json",
+              "size": 35
+            },
+            {
+              "name": "train_reason/qwen.tiktoken",
+              "size": 2561218
+            },
+            {
+              "name": "train_reason/README.md",
+              "size": 88
+            },
+            {
+              "name": "train_reason/training_args.bin",
+              "size": 4664
+            },
+            {
+              "name": "train_reason/adapter_config.json",
+              "size": 515
+            },
+            {
+              "name": "train_reason/tokenization_qwen.py",
+              "size": 21524
+            },
+            {
+              "name": "train_reason/adapter_model.bin",
+              "size": 448878282
+            },
+            {
+              "name": "train_reason/trainer_state.json",
+              "size": 23304
+            }
+          ],
+          "configs": {
+            "train_reason/adapter_config.json": {
+              "auto_mapping": null,
+              "base_model_name_or_path": "/hpc2hdd/home/lli297/jhaidata/projects/llm_models/qwen/Qwen-VL-Chat",
+              "bias": "none",
+              "fan_in_fan_out": false,
+              "inference_mode": true,
+              "init_lora_weights": true,
+              "layers_pattern": null,
+              "layers_to_transform": null,
+              "lora_alpha": 16,
+              "lora_dropout": 0.05,
+              "modules_to_save": null,
+              "peft_type": "LORA",
+              "r": 64,
+              "revision": null,
+              "target_modules": [
+                "c_attn",
+                "attn.c_proj",
+                "w1",
+                "w2"
+              ],
+              "task_type": "CAUSAL_LM"
+            }
+          },
+          "probe_bytes_read": 1466
+        }
+      ],
+      "official_source": {
+        "repo": "lingli1996/GeoReasoner",
+        "revision": "c17450ec6bde852b75b7c11462165c2be7fa9d3e",
+        "files": {
+          "README.md": "d98be6c2d9c2913416d7630f64c60acaa41ec29439c993c4e6160bc65ee061ce",
+          "GeoReasoner/infer.py": "ac084dbf50ba45fedc7ea17064a7f4a7515ce222bc28a50decbbaf62c6f0c4a3"
+        }
+      }
+    },
+    "gaea": {
+      "repo": "ucf-crcv/GAEA-7B",
+      "revision": "09349d6e449ae82dc0a7eec94546eab10d68ab9c",
+      "gated": false,
+      "assets": {
+        "README.md": "18a0c6403ef8c4169eb17f7bb390d8026bfa6716610067b58472c182f3dbfe0d",
+        "adapter_config.json": "bd7fbb384abc6970e520fd66ab11e3d1d7f017de4b7135b6be2d2bd9f1ec5384",
+        "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+        "chat_template.json": "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7",
+        "preprocessor_config.json": "549c158011407dfb750d9ec578047cf76f5bfe365cd0aa069a50137d3f98d9dd",
+        "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+        "tokenizer_config.json": "0a6be425d5d62ec1904deb45e569c809d0973bd39a411452388f268a855e3183"
+      },
+      "official_source": {
+        "repo": "ucf-crcv/GAEA",
+        "revision": "b9f9014de6fad0e2bcee3f36847ebfdb314a885e",
+        "files": {
+          "README.md": "b9c429d876991e23315ac1ff9f33182741059ad00c0d6b24623c8c2254323422",
+          "inference/location_inference.py": "29b73f3fe5b95dcc5e327e91d8200b79a773d5cb477af8f1b5470f6b6c9bacd0"
+        }
+      }
+    },
+    "globe": {
+      "repo": "globe-project/GLOBE-Qwen2.5VL-7B",
+      "revision": "a8fa84641d7215d1626721b7d2c5a78c163a42cc",
+      "gated": false,
+      "assets": {
+        "README.md": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7",
+        "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+        "chat_template.json": "94174d7176c52a7192f96fc34eb2cf23c7c2059d63cdbfadca1586ba89731fb7",
+        "config.json": "b844fdd295d5bc60c696785231cd6dec2b3d6e02ebb050107bd14e6f1a266925",
+        "generation_config.json": "12a853a9c0f468c4bd321e1cf6b0d5929095eb01a078bf47fb2deffec1a4099e",
+        "model.safetensors.index.json": "3067e9b0f35596ff3426a0d0ec8c982a51fa1e110c4fc30dcf3be9ea37409df6",
+        "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+        "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+        "tokenizer_config.json": "c182cc5f590489eba7c5435864b0814fcd9256ef72933f8ccc142116974dbb01",
+        "zero_to_fp32.py": "46497565ccf2b4a8b1f6f18c8341042f3749605a94335c81f69df1bd268af64f"
+      },
+      "official_source": {
+        "repo": "lingli1996/GLOBE",
+        "revision": "cfc439b718c3e63446c3c79d807f9d6932580cb3",
+        "files": {
+          "README.md": "e4a4554101c35bb8dcbd17002c2c83d67988918a3a5b2b699b9ec2e87ec2e6ef",
+          "examples/train/grpo/globe/eval.py": "0c341ed37800b51725c754fabbbbc5477462f03aa015364db7deaffaaed64325"
+        }
+      }
+    },
+    "qwen_legacy_base": {
+      "repo": "Qwen/Qwen-VL-Chat",
+      "revision": "f57cfbd358cb56b710d963669ad1bcfb44cdcdd8",
+      "gated": false,
+      "assets": {
+        "README.md": "8d9a833cc26c999a5a7c8a59f6d9bde78c4d67e2a1d7eacff01d72dbe150a3d2",
+        "config.json": "eec8b5ec5327cd5dc73be369c113e2c041e23ce8745494f7f065637bb1afad60",
+        "configuration_qwen.py": "8d37195dcafd46685204a9c73fdb5ebc2c3670de22ad8b8e488d137baa2850d9",
+        "generation_config.json": "a028b062a358fe7e1ef94b2e4524166a585b94120b2d9348082564bf3030afcc",
+        "modeling_qwen.py": "879c605cd38599134300e0b637e636975baa0574a76c1ce42acbe67d99b56ce0",
+        "pytorch_model.bin.index.json": "ccbcb3ca63c3db298ec0203c543127e1b6f03bf4e4bb986e3348839854cdaa77",
+        "qwen_generation_utils.py": "4d7b323726a0f1a3b96400fff2785f8dd5c5a913d9b612317b0f20c89917b4bd",
+        "tokenization_qwen.py": "e4e5da0023ec29d0fbf6784b1a14fc67424a48b5e19cbd36a049da86c4871d0b",
+        "tokenizer_config.json": "aeec2f5a6010d2529d442f3411b9091fcf26f1e22be09ab7c2c90fb2e225a834",
+        "visual.py": "1392ada917844647f958ee712e195c28217fcec11a957a469ce439917c39cec3"
+      }
+    },
+    "qwen25_base": {
+      "repo": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "gated": false,
+      "assets": {
+        "README.md": "1fa65dbb08bc9ffe0b020409c8686f08b23008c5a68554353305fd2de6f2b81e",
+        "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+        "config.json": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+        "generation_config.json": "0a3aea82869fe29f20dc95ccf3e2bcff380eca1f5ad6447a4a4b37110b08e43e",
+        "model.safetensors.index.json": "73b333b0b16e5286ddba615d2caebcd495cf7e616f52eb217a81781393d79de9",
+        "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+        "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+\subsubsection{Nội dung 3. Kiểm chứng vai trò của vùng cắt trong định vị cấp quốc gia}
+\pp Nhóm đối chiếu điểm bốn vùng gốc với điểm đã lưu rồi cố định mô hình và danh sách ứng viên. Khi thay đổi ngữ cảnh, nhóm dùng khung \(448\times336\) pixel và cùng vùng lõi chiếm 65\% mỗi chiều ảnh gốc. Hai phía so sánh dùng cùng tập ảnh.
+
+\refstepcounter{table}\label{tab:kiemchung}
+\textbf{Bảng \thetable.} Các đối chứng để phân biệt những cách giải thích khác nhau.
+\par\begingroup\small
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}P{32mm} Y P{47mm}@{}}
+\toprule
+\tieu{Yếu tố} & \tieu{Can thiệp trên cùng ảnh} & \tieu{Đại lượng cần kiểm tra}\\
+\midrule
+Độ chi tiết & Thu nhỏ rồi phóng lại vùng lõi, giữ kích thước hiển thị và vị trí. Với vật thể có khung bao, so với vùng nền cùng diện tích. & Thay đổi điểm của nhãn đúng so với đối thủ có điểm cao nhất.\\
+\addlinespace[3pt]
+Phạm vi quan sát & Hiển thị ảnh ở 77\% hoặc 100\% kích thước vừa khung. Ở mỗi tỷ lệ, mở vùng quan sát từ 65\% lên 85\% và 100\% mỗi chiều. & Tác động riêng và tương tác giữa tỷ lệ hiển thị và phạm vi.\\
+\addlinespace[3pt]
+Ngữ cảnh & Giữ nguyên điểm ảnh vùng lõi. Ở hai mức 85\% và 100\%, so sánh phần bao quanh rõ với phần bao quanh làm mờ. & Chi tiết bên ngoài giúp hay cản trở việc xếp hạng.\\
+\addlinespace[3pt]
+Phần đệm & Dùng màu trung bình, màu xám hoặc lặp điểm ảnh ở biên, giữ nguyên phần cảnh. & Độ nhạy với màu và kết cấu ngoài vùng quan sát.\\
+\addlinespace[3pt]
+Vị trí & Dịch cảnh lên trái hoặc xuống phải hai ô lưới mỗi trục, giữ nguyên nội dung. & Mức thay đổi dự đoán khi vị trí tương đối thay đổi.\\
+\addlinespace[3pt]
+Số token ảnh & So sánh xử lý thông thường, chặn chú ý đến ô chỉ có đệm và bỏ hẳn các ô đó sau khi mã hóa vị trí. & Độ lệch điểm giữa chặn và bỏ ô, số token đi qua bộ mã hóa.\\
+\addlinespace[3pt]
+Chi phí & Xen kẽ thứ tự chạy, đồng bộ GPU khi đo và tách thời gian dựng ảnh khỏi thời gian mã hóa. & Mili giây mỗi vùng, số lượt mã hóa và chất lượng dự đoán.\\
+\bottomrule
+\end{tabularx}
+\par\endgroup
+
+Phép thử chính so sánh ngữ cảnh rõ và mờ ở mức bao phủ 85\%, tỷ lệ 0,77. Nếu làm mờ giúp tăng tỷ lệ đúng khi vùng lõi giữ nguyên, kết quả ủng hộ giả thuyết chi tiết xung quanh gây nhiễu. Nhóm kiểm tra lại ở mức 100\%. Việc mở rộng phạm vi cũng làm giảm diện tích đệm, nên riêng phép mở rộng chưa đủ để kết luận về ngữ cảnh.
+
+\ketqua Bảng so sánh ghép cặp và phân bố trọng số chú ý theo vùng để tham khảo.
+
+\subsubsection{Nội dung 4. Đánh giá cách xếp hạng ứng viên trên hai nguồn ảnh}
+\pp Trên GeoGuessr, biến thể học trọng số vùng theo cặp được chọn trên tập xác thực đạt 65,76\% Macro-F1, hơn đối chứng 0,03 điểm phần trăm. Nhóm đề xuất đo độ ổn định của chênh lệch \(\ell_{r,a}-\ell_{r,b}\) giữa hai ứng viên \(a,b\) khi thay ngữ cảnh. Vùng càng hay đổi dấu càng nhận trọng số thấp. Với mỗi ứng viên, nhóm lấy trung bình điểm so sánh với chín đối thủ và dùng kết quả thay cho \(L\). Nhóm đối chiếu với cách gộp theo lớp, trọng số đều và trọng số theo độ lớn chênh lệch. Các hệ số được chọn trên tập xác thực.
+
+Nhóm kiểm tra khả năng lặp lại kết quả trên tập con OSV-5M chia theo không gian (100.000 ảnh huấn luyện, 10.000 xác thực, 10.000 kiểm thử). Trong thí nghiệm mới, nhóm dùng mô hình học riêng trên OSV-5M, xếp hạng lại 10 ứng viên và đặt \(\beta=0\) do chưa có bộ phân loại từ lưới ảnh tương ứng.
+
+\tieu{Đánh giá.} Chỉ số chính là Macro-F1. Nhóm báo cáo thêm Top-1, Top-5 và F1 theo số ảnh nguồn mỗi lớp (1--19, 20--99, 100--499, từ 500). Với chênh lệch Top-1, nhóm tính khoảng tin cậy 95\% bằng cách lấy mẫu lại theo nhóm ảnh, giữ ba lần chạy của mỗi ảnh cùng nhau. Các tập kiểm thử đã dùng trong khảo sát sơ bộ, vì vậy nhóm công bố trước các phép so sánh chính và ghi riêng các phân tích thăm dò.
+
+\ketqua Mã nguồn và báo cáo kết quả định vị cấp quốc gia trên từng bộ dữ liệu, nêu rõ khi nào xếp hạng lại giúp đưa nhãn đúng lên đầu hoặc làm phát sinh lỗi.

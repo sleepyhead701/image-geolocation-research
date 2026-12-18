@@ -1,0 +1,21 @@
+{
+  "group_label_changes": {
+    "1-19": {
+      "supported_labels": 24,
+      "improved": 6,
+      "decreased": 3,
+      "unchanged": 15
+    },
+    "20-99": {
+      "supported_labels": 31,
+      "improved": 21,
+      "decreased": 9,
+      "unchanged": 1
+    }
+  },
+  "mean_std_recomputed": true,
+  "paired_counts_verified": true,
+  "original_checkpoints_unchanged": true,
+  "global_replay_passed_all_seeds": true,
+  "top5_preserved_all_seeds": true
+}

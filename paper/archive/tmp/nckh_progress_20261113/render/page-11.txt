@@ -1,0 +1,35 @@
+Trang11
+6 Rerank Top 5 bằng bốn crop E2
+Rerankdùngclassifiertoànảnhđểtạomộtdanhsáchnămứngviêncốđịnhchomỗiảnh.Mộtlocal
+classifierhọctrênbốncropE2vàbổsungđiểmđểđổithứtựtrongdanhsáchđó.Nhómsohaicách
+gộplocalcócùngsốcrop,kíchthướccrop,sốthamsốhead,khởitạovàngânsáchhuấnluyện.
+Ởcáchtrungbình,nhómlấytrungbìnhbốnembeddingđãchuẩnhóarồiđưaquacosinehead.Ở
+cáchtheoứngviên,cosineheadchấmtừngcropchotừngnhãn,sauđógộpbốnđiểmbằnglog-
+mean-expvớitemperature1.Cáchgộpsauchophépcácứngviênđượchỗtrợbởicáccropkhác
+nhau;đâylàmộtphépgộpmềm,khôngphảichọncứngduynhấtmộtcrop.
+l(c)=log[Σexp(zᵢ(c))/4] S(c)=g(c)+λl(c)
+Localheadđượchọctốiđa60epoch,vớiđiểmtraing(c)+0,5l(c)trênđủ124lớpvàLAτ=0,5trong
+loss.Hệsốsuyluậnλđượcchọntrênvalidationtừ0;0,125;0,25;0,5;0,75;1;1,5,cùngvới
+checkpointepoch.Tạitest,chỉnămứngviêntừglobalđượcxếplại.Haicáchgộpcócácheadđược
+huấnluyệnriêng,nênkếtquảsocáchệthốngđãhọctươngứng.
+Globalvàcáchrerank Top-1 Macro-F1±std F11–19 F120–99
+336×336Toànảnh 77,56 48,34±0,67 24,27 42,50
+336×336Reranktrungbìnhcrop 81,41 54,52±0,93 27,98 51,22
+336×336Reranktheoứngviên 81,45 55,22±0,64 31,45 50,67
+504×224Toànảnh 84,50 57,98±1,71 31,05 55,07
+504×224Reranktrungbìnhcrop 85,60 60,05±0,14 31,80 57,78
+504×224Reranktheoứngviên 85,51 61,10±1,01 37,49 57,34
+Ởglobal336,reranktheoứngviênđạt55,22%Macro-F1,tăng6,87điểmsovớiglobaldùngriêng.
+Khiđổiglobalsangchữnhật504,phươngánnàyđạt61,10%,tăng3,12điểmsovớiglobalchữnhật.
+Reranktrungbìnhcropđạt60,05%Macro-F1vàTop-185,60%,nhỉnhhơnTop-185,51%củacách
+theoứngviên.
+Vớiglobalchữnhật,reranktheoứngviêntăngF1nhóm1–19từ31,05%lên37,49%,cònnhóm20–
+99tăngtừ55,07%lên57,34%.TrungbìnhcropcóF1nhóm20–99caohơn,đạt57,78%,nhưng
+nhómcựchiếmchỉđạt31,80%.Haicáchgộptạorađánhđổigiữacácnhómlớp.
+Top-5giữnguyêntrongtừngbộđốichứng,lầnlượtlà95,20%choglobal336và97,09%choglobal
+chữnhật504.Khinhãnthậtnằmngoàidanhsáchnămứngviên,rerankkhôngthểđưanhãnđótrở
+lại.Cácxácsuấttrongfiledựđoánrerankđượcchuẩnhóatrongnămứngviên,vìvậykhôngdùng
+trựctiếpnhưxácsuấttrênđủ124lớpđểsocalibrationvớimộtclassifierthôngthường.
+Job12409cần46phút20giâyvìtríchđủembeddingbốncroptrướckhitrain.Job12718chỉcần1
+phút2giâyvìtáisửdụngcacheđãkiểmtrahashchotoànbộ49.996ảnhvàthayglobalbằngcache
+chữnhật.Chênhlệchthờigianjobchủyếudotáisửdụngđặctrưng.

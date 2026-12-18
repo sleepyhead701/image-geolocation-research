@@ -1,0 +1,18 @@
+{
+  "raw_images": 49997,
+  "unique_images": 49996,
+  "split_counts": {
+    "train": 34997,
+    "val": 7495,
+    "test": 7504
+  },
+  "num_output_labels": 124,
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "global_cache": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_geometry_20261110_185627/geometry/features/rectangular",
+  "crop_cache": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_rerank_20261110_191445/rerank/features/e2_crops",
+  "feature_cache_reused": true,
+  "subsampled": false,
+  "fit_split": "train",
+  "selection_split": "val",
+  "evaluation_split": "test"
+}

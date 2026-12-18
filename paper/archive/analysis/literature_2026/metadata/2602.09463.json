@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2602.09463",
+  "url": "https://arxiv.org/abs/2602.09463",
+  "checked_on": "2026-10-20",
+  "title": "SpotAgent: Grounding Visual Geo-localization in Large Vision-Language Models through Agentic Reasoning",
+  "authors": [
+    "Jia, Furong",
+    "Dai, Ling",
+    "Deng, Wenjin",
+    "Zhang, Fan",
+    "Hu, Chen",
+    "Jiang, Daxin",
+    "Liu, Yu"
+  ],
+  "first_submission": "2026/02/10",
+  "abstract": "Abstract: Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities in geo-localization, yet they often struggle in real-world scenarios where visual cues are sparse, long-tailed, and highly ambiguous. Previous approaches, bound by internal knowledge, often fail to provide verifiable results, yielding confident but ungrounded predictions when faced with confounded evidence. To address these challenges, we propose SpotAgent, a framework that formalizes geo-localization into an agentic reasoning process that leverages expert-level reasoning to synergize visual interpretation with tool-assisted verification. SpotAgent actively explores and verifies visual cues by leveraging external tools (e.g., web search, maps) through a ReAct diagram. We introduce a 3-stage post-training pipeline starting with a Supervised Fine-Tuning (SFT) stage for basic alignment, followed by an Agentic Cold Start phase utilizing high-quality trajectories synthesized via a Multi-Agent framework, aiming to instill tool-calling expertise. Subsequently, the model's reasoning capabilities are refined through Reinforcement Learning. We propose a Spatially-Aware Dynamic Filtering strategy to enhance the efficiency of the RL stage by prioritizing learnable samples based on spatial difficulty. Extensive experiments on standard benchmarks demonstrate that SpotAgent achieves state-of-the-art performance, effectively mitigating hallucinations while delivering precise and verifiable geo-localization.",
+  "history": "Submission history From: Furong Jia [ view email ] [v1] Tue, 10 Feb 2026 06:57:12 UTC (4,402 KB) [v2] Wed, 11 Feb 2026 03:34:02 UTC (4,402 KB) [v3] Mon, 2 Mar 2026 06:18:27 UTC (4,402 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

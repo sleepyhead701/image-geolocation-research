@@ -1,0 +1,18 @@
+{
+  "epochs": 2,
+  "head_only_epochs": 1,
+  "patience": 2,
+  "batch_size": 4,
+  "num_workers": 0,
+  "crop_size": 160,
+  "lr_head": 0.0005,
+  "lr_crop": 1e-05,
+  "weight_decay": 0.0001,
+  "amp": true,
+  "gradient_clip": 1.0,
+  "gate_bias": -1.5,
+  "max_delta": 2.0,
+  "branch_dropout": 0.1,
+  "correction_l2": 0.001,
+  "deterministic": true
+}

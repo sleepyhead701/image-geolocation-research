@@ -1,0 +1,24 @@
+{
+  "oracle_per_seed": {
+    "406": {
+      "oracle_extra_correct": 0,
+      "top1_upper_gain_percentage_points": 0.0,
+      "correctable_paths": []
+    },
+    "407": {
+      "oracle_extra_correct": 1,
+      "top1_upper_gain_percentage_points": 0.013326226012793176,
+      "correctable_paths": [
+        "Singapore/canvas_1630273795.jpg"
+      ]
+    },
+    "408": {
+      "oracle_extra_correct": 0,
+      "top1_upper_gain_percentage_points": 0.0,
+      "correctable_paths": []
+    }
+  },
+  "oracle_extra_correct_total_three_seeds": 1,
+  "oracle_three_seed_mean_top1_gain_pp": 0.004442075337597726,
+  "scope": "Fixed saved scorer and K in {5,10,20,124}; oracle uses test ground truth for an upper-bound diagnostic, not a deployed method or model-selection result."
+}

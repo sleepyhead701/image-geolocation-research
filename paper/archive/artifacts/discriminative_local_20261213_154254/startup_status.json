@@ -1,0 +1,415 @@
+{
+  "checked_at": "2026-12-13T15:45:07.475034+07:00",
+  "queue": {
+    "JobId": "391711",
+    "JobName": "phuc_local_evidence",
+    "UserId": "binhvp(000000001)",
+    "GroupId": "Domain",
+    "MCS_label": "N/A",
+    "Priority": "1",
+    "Nice": "1000",
+    "Account": "uit",
+    "QOS": "mig2-35",
+    "JobState": "RUNNING",
+    "Reason": "None",
+    "Dependency": "(null)",
+    "Requeue": "0",
+    "Restarts": "0",
+    "BatchFlag": "1",
+    "Reboot": "0",
+    "ExitCode": "0:0",
+    "RunTime": "00:00:23",
+    "TimeLimit": "20:00:00",
+    "TimeMin": "N/A",
+    "SubmitTime": "2026-12-13T15:44:20",
+    "EligibleTime": "2026-12-13T15:44:20",
+    "AccrueTime": "2026-12-13T15:44:20",
+    "StartTime": "2026-12-13T15:44:44",
+    "EndTime": "2026-12-14T11:44:44",
+    "Deadline": "N/A",
+    "SuspendTime": "None",
+    "SecsPreSuspend": "0",
+    "LastSchedEval": "2026-12-13T15:44:44",
+    "Scheduler": "Backfill",
+    "Partition": "normal",
+    "ReqNodeList": "(null)",
+    "ExcNodeList": "(null)",
+    "NodeList": "h200node01",
+    "BatchHost": "h200node01",
+    "NumNodes": "1",
+    "NumCPUs": "4",
+    "NumTasks": "1",
+    "CPUs/Task": "4",
+    "ReqTRES": "cpu=4,mem=16G,node=1",
+    "AllocTRES": "cpu=4,mem=16G,node=1",
+    "Socks/Node": "*",
+    "CoreSpec": "*",
+    "MinCPUsNode": "4",
+    "MinMemoryNode": "16G",
+    "MinTmpDiskNode": "0",
+    "Features": "(null)",
+    "DelayBoot": "00:00:00",
+    "OverSubscribe": "OK",
+    "Contiguous": "0",
+    "Licenses": "(null)",
+    "LicensesAlloc": "(null)",
+    "Network": "(null)",
+    "Command": "/datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254/run_local_evidence.sbatch",
+    "WorkDir": "/datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254",
+    "Comment": "discriminative_local_20261213_154254",
+    "StdErr": "/datastore/binhvp/DinhThienPhuc/logs/discriminative_local_20261213_154254_391711.err",
+    "StdIn": "/dev/null",
+    "StdOut": "/datastore/binhvp/DinhThienPhuc/logs/discriminative_local_20261213_154254_391711.out",
+    "TresPerTask": "cpu=4"
+  },
+  "accounting": [
+    {
+      "JobIDRaw": "391711",
+      "State": "RUNNING",
+      "Start": "2026-12-13T15:44:44",
+      "End": "Unknown",
+      "Elapsed": "00:00:24",
+      "ExitCode": "0:0",
+      "ReqTRES": "cpu=4,mem=16G,node=1"
+    }
+  ],
+  "logs": {
+    "/datastore/binhvp/DinhThienPhuc/logs/discriminative_local_20261213_154254_391711.err": {
+      "bytes": 0,
+      "tail": ""
+    },
+    "/datastore/binhvp/DinhThienPhuc/logs/discriminative_local_20261213_154254_391711.out": {
+      "bytes": 0,
+      "tail": ""
+    }
+  },
+  "files": {
+    "study.json": "{\n  \"root\": \"/datastore/binhvp/DinhThienPhuc\",\n  \"base_run\": \"/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train\",\n  \"uniform_run\": \"/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense\",\n  \"expected_inputs\": {\n    \"406\": {\n      \"inference.pt\": \"31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52\",\n      \"features/global.npy\": \"ab442a120b6e145a8973ef02733ff0afb1eec99d9285c09c2d2c2fd0784c05f6\",\n      \"features/crops.npy\": \"6cce89bcc400548608d716d620a54b0a13b316aad44c2b93f639df336b5aef3a\",\n      \"features/paths.json\": \"f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d\",\n      \"features/complete.json\": \"f3512567837229d525a6f3a4edda63a568c142ba66fd4728c840b23ad9041166\",\n      \"features/spec.json\": \"969a390076f7fbb20511ede659f8d2fa9a2aec51fb2793fe4ecd7ef0c3bf6fdf\",\n      \"training_complete.json\": \"0c8815bffd8d7a9c01632ee3ca437dea63707d4dedef264cb563f392c2f2dce4\",\n      \"ltsoups_rerank/test/metrics.json\": \"04f762c6cb219919291b42045b2e43d386f7912a247f4cb9f4068f06d5ca60e6\",\n      \"ltsoups_rerank/test/predictions.csv\": \"59cf574d23d56301c2129ebc2fe711670b502767045072b1b64e95c2908f812e\"\n    },\n    \"407\": {\n      \"inference.pt\": \"b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a\",\n      \"features/global.npy\": \"aaf0a7a73df57cc4f792d898b0db2a7667034257a632e40aae4d5fbaec16be67\",\n      \"features/crops.npy\": \"2f14848206766d7afe92c255facffe733b39bdcad01dcb810fc462c8151339e9\",\n      \"features/paths.json\": \"f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d\",\n      \"features/complete.json\": \"d9eee6a05a962e4268fda1df4114d8265fe17142776ee0d13e968e5179e7ce0d\",\n      \"features/spec.json\": \"84df2c894b438f1f86316065f5fcca04c06daeb09f2ede8c0d9ebabd99762d94\",\n      \"training_complete.json\": \"d4aacd8ff8519248f2086027a6fee9817d7d56927da061716c46300074436e5e\",\n      \"ltsoups_rerank/test/metrics.json\": \"a31a7a391e1fd85e7735ee4fb8fd292334bf8aa3abb2fd3d52b01439b48f5302\",\n      \"ltsoups_rerank/test/predictions.csv\": \"3c447ddbb0e6a6a3578a1940d3d61a3b472383cac8b4cce69dc9ada8f0e28a3d\"\n    },\n    \"408\": {\n      \"inference.pt\": \"31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae\",\n      \"features/global.npy\": \"2472be7c0b13b7109950b87253b084ae64e1f6559c387da9f330e021f817be9c\",\n      \"features/crops.npy\": \"5235517dbaba88d27da57e3715ebeeb3f825f9d70568821c7ac4c1ac94827d67\",\n      \"features/paths.json\": \"f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d\",\n      \"features/complete.json\": \"67cbc0399810239f378c149ebcd5febdb7db8dad725a6fb2861924851081a083\",\n      \"features/spec.json\": \"5c467611cf69744259ca9ce66c1e1e25434dc412d59084838c3be02541c0a95d\",\n      \"training_complete.json\": \"850c277f636ee1446f321ecb6d483a4c036023eec7ee32d233a110e33aa3e18e\",\n      \"ltsoups_rerank/test/metrics.json\": \"897a5fb1c0aa2c64b48752786cd97a453c37512a85683fecde90d39464e4baf8\",\n      \"ltsoups_rerank/test/predictions.csv\": \"e33bfbca348fa597c321f3cf5b56d50b2dd7d4537e204422e5cbd4fe87020bcf\"\n    }\n  },\n  \"expected_uniform\": {\n    \"406\": {\n      \"inference.pt\": {\n        \"sha256\": \"b9734e38b64f07e6ea8d9d87c0bf20fe4b4156248a5a1d9346572eef6e8b1635\",\n        \"bytes\": 384937\n      },\n      \"auxiliary/best.pt\": {\n        \"sha256\": \"ede0cd15dcad779930edc3a4615b964182a714b3e7fac11ff7999586faccfde2\",\n        \"bytes\": 383401\n      },\n      \"selection_sealed_before_test.json\": {\n        \"sha256\": \"c763ff7f4dc0db7e4841684db3773e1fb25788aaeffe7c3816e14793a0bae9ea\",\n        \"bytes\": 897\n      },\n      \"uniform_dense/test/predictions.csv\": {\n        \"sha256\": \"20953f066c6526dc6c62c9acdef92e5310f59c177e28b64870e5b8d7ed67f72d\",\n        \"bytes\": 1961414\n      },\n      \"uniform_dense/test/metrics.json\": {\n        \"sha256\": \"9003c8352b8704c2f90ecbbacb5462da35cb1f28445bab8b0faa9cb6d2da5708\",\n        \"bytes\": 2432\n      }\n    },\n    \"407\": {\n      \"inference.pt\": {\n        \"sha256\": \"15d920a2a1f43b1fdfa550bbef66a990e02433cb1efd06a4c7ef5f3ff86608fe\",\n        \"bytes\": 384937\n      },\n      \"auxiliary/best.pt\": {\n        \"sha256\": \"6c03b84d2c2e7b977923648c6f9841b442aab63c080d407a1425f1bc776e21ee\",\n        \"bytes\": 383401\n      },\n      \"selection_sealed_before_test.json\": {\n        \"sha256\": \"d9882e8530eda3f0b0a7236ed0f75c76fbf0f92a2c3eec7e55a8fc6b0fb9b8db\",\n        \"bytes\": 895\n      },\n      \"uniform_dense/test/predictions.csv\": {\n        \"sha256\": \"ecae763f63f38e5d818e6a2184086b5f08dc1f8dff5c98134e2e067261f6a32e\",\n        \"bytes\": 1966014\n      },\n      \"uniform_dense/test/metrics.json\": {\n        \"sha256\": \"fabfe93a43bc90d9afa4431e981e59601f4df835e3ceb6133e2cde74c094f7f4\",\n        \"bytes\": 2430\n      }\n    },\n    \"408\": {\n      \"inference.pt\": {\n        \"sha256\": \"60ce44805e36d90383e52bf59a2ebb0658663d497343e6ce1dd50a6f28c594ae\",\n        \"bytes\": 384937\n      },\n      \"auxiliary/best.pt\": {\n        \"sha256\": \"d607f12f60881d0812c7afe18b61cf0ce91b6a90bcc22e6123e18ec480ebf784\",\n        \"bytes\": 383401\n      },\n      \"selection_sealed_before_test.json\": {\n        \"sha256\": \"4d2c17206a1e6aee489af1f7d9750789861446887b2771af74ee836a7bd69ac4\",\n        \"bytes\": 897\n      },\n      \"uniform_dense/test/predictions.csv\": {\n        \"sha256\": \"31118941c6f79400de37b93076263313560047625d719ddedfe401b429375b0a\",\n        \"bytes\": 1961622\n      },\n      \"uniform_dense/test/metrics.json\": {\n        \"sha256\": \"239a327d25cd064941431f00a99605f8bc19ceb7c76df22037c73a483dabb0d3\",\n        \"bytes\": 2434\n      }\n    }\n  },\n  \"models_root\": \"/datastore/binhvp/DinhThienPhuc/models/foundation_v3\",\n  \"study_id\": \"discriminative_local_20261213_154254\",\n  \"output_root\": \"/datastore/binhvp/DinhThienPhuc/runs/discriminative_local_20261213_154254\",\n  \"prepared\": \"/datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254/artifacts/streetclip_visual_split_20261110\",\n  \"candidate_run\": \"/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729\",\n  \"expected_handoff\": {\n    \"seed_406/handoff/val/scores.npz\": \"61f84be91fe6b6fe6a9a0e0e1f35bd0a5924718b9c6795a5d9f96a894dfd94d4\",\n    \"seed_406/handoff/val/complete.json\": \"a4ac8e5165c8224e3f1953f0900eafe8c682cd1f05f3a8e70cb264c83bb4c499\",\n    \"seed_406/handoff/test/scores.npz\": \"bc5089363b3c3efa83778987b107144341acdaa30e7c6d36b88c001f77bdcb90\",\n    \"seed_406/handoff/test/complete.json\": \"e8af0461234921ca85ee0592df058cfa485be5f716b895fdb08e05dea38a5de3\",\n    \"seed_407/handoff/val/scores.npz\": \"750d3fdd13f21a308585b756b237eb9a26eee6f126bb7abe59c60ea72e5e4215\",\n    \"seed_407/handoff/val/complete.json\": \"d0d328d745fe3dc807b60949ed54b172224dfda2f8a8bd9fb037333a8657cbc0\",\n    \"seed_407/handoff/test/scores.npz\": \"ddd46b1d85078ed916ba4b5ee2cffbb425592db463c17e889481732e7ad6f038\",\n    \"seed_407/handoff/test/complete.json\": \"56ec8fe027dd1663d50c1113d464b086a07b835f057a63ecf715429ffc8040d0\",\n    \"seed_408/handoff/val/scores.npz\": \"931e78edf7d51a17805da5cf57af9ddefdf200a581299617c42a6de94737612f\",\n    \"seed_408/handoff/val/complete.json\": \"cf04a263a3a9369e9a54b923d447de5229fce963bff18ad7894245adac816a90\",\n    \"seed_408/handoff/test/scores.npz\": \"de40686eb92f9272a464c09df0822f5526ee52a2ade01e5855b161aac35679c0\",\n    \"seed_408/handoff/test/complete.json\": \"d337074ee850946e1c83dc3e06038f8071b5f5b3da48ff7d98b3f4ace39018e1\"\n  },\n  \"frozen_baseline\": \"/datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254/frozen_baseline.json\",\n  \"frozen_baseline_sha256\": \"3f958f875b4fe84f58ee48be5b5d30a8601ed7ab253194e2fa022c97ac91369a\",\n  \"seeds\": [\n    406,\n    407,\n    408\n  ],\n  \"coefficient_grid\": [\n    0.0,\n    0.125,\n    0.25,\n    0.5,\n    0.75,\n    1.0,\n    1.5\n  ],\n  \"temperature_grid\": [\n    0.1,\n    0.2,\n    0.5,\n    1.0,\n    2.0,\n    5.0,\n    10.0,\n    25.0\n  ],\n  \"authorization\": \"User request on 2026-12-13: read the local-evidence illustration, find related papers, implement and submit hypothesis-testing experiments. Phase 1 E0-E5 runs first without neural attention training, using frozen Top10 baseline/three seeds/cache. This authorizes exactly one CPU-only Slurm study now, no automatic follow-up jobs.\",\n  \"protocol\": \"E0 frozen; E0_retuned matched coefficient control; E1 mean raw logits; E2 max; E3 uniform pair matched to mean by alpha_raw=0.9*gamma; E4 softmax-absolute-difference pair evidence replaces local; E5 adds it to frozen local. Per-seed validation settings; all seeds sealed before test. No encoder/head updates. Final Top5 from frozen global Top10.\",\n  \"baseline_macro_f1_mean\": 0.6572750820143741,\n  \"source_snapshot_sha256\": \"207f0201f5f3b281c3ec9218d1814ddf9b116db92824feb6c446a6a47f7b039c\"\n}\n",
+    "run_local_evidence.sbatch": "#!/bin/bash\n#SBATCH --account=uit\n#SBATCH --partition=normal\n#SBATCH --qos=mig2-35\n#SBATCH --ntasks=1\n#SBATCH --cpus-per-task=4\n#SBATCH --mem=16G\n#SBATCH --time=20:00:00\n#SBATCH --no-requeue\nset -eo pipefail\nsource /datastore/binhvp/DinhThienPhuc/projects/geoguessr/hpc/environment.sh\nset -u\ncd /datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254\nexport PYTHONPATH=/datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254:/datastore/binhvp/DinhThienPhuc/envs/lt_soups_deps_20261201\nexport PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false MPLBACKEND=Agg\nexport CUDA_VISIBLE_DEVICES=\"\" OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4\nexec 9>/datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254/allocation.lock\nflock -n 9\n/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python -u -m geofusion.discriminative_local_job_guard --manifest /datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254/submission.json\ntimeout --signal=TERM --kill-after=60s 18h /datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python -u -m geofusion.discriminative_local_study --config /datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254/study.json\n",
+    "snapshot_sha256.json": "{\n  \"geofusion/streetclip_linear_la.py\": \"e33683bc84c4bf92541331833a50a2c9ee05eb2838fa1b4f7236a77fa9c5a63b\",\n  \"geofusion/streetclip_crop_experiments.py\": \"7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f\",\n  \"geofusion/external_geometry.py\": \"e1d368f9bafacf26b53a3fa87b1167dc736b16ebbe278fd6e66bd42d73d051d2\",\n  \"geofusion/candidate_schedule.py\": \"53c60b9caf68d91a9f5d3582f2efe437506c0b4fb60f186544310d75fe7f9842\",\n  \"geofusion/streetclip_adapt.py\": \"fcf0e6adafbdb6f30a630431c60a5ffffcde41329e657feb142e00d079ae6e08\",\n  \"geofusion/osv_adapt.py\": \"a6a4c8cef1fe3f0b74233f379d0a889a746072a9a2a5a86a8bec21e7702e4a79\",\n  \"geofusion/lt_soups_reranker_retrain.py\": \"589afec9361f462f21c9f6d1499e0a393de4ec6e811c14b42b577c8e14be22b3\",\n  \"geofusion/lt_soups_recovery.py\": \"73edc01a18ff9f1bb09711945d7ca5f25468dfd3d551c81a514ea1263a090b24\",\n  \"geofusion/osv_100k_train.py\": \"4dbbeca12375aa179d8a8fa161a123cf10c3a2e99c648f5d348c73ec8f9f59cb\",\n  \"geofusion/residual_train.py\": \"9fea094e007d6a445e8cd889572bc5647a6c41d5e87dc3ed526c2f8e11dc891f\",\n  \"geofusion/discriminative_local_job_guard.py\": \"7a784523a735866e15da5c413ebaa68c9da594e16c4de37bd696d8a7f85d999c\",\n  \"geofusion/foundation_cache.py\": \"43f181c3de1378e5ccb181a60b7b4c7cebda4f4c2243f616f464c10377bb017b\",\n  \"geofusion/lt_soups_ablations.py\": \"dc82619e64d98dacf5338baf8d22fbf006e788ad573a4715567ec0300830b1ec\",\n  \"geofusion/streetclip_clahe.py\": \"e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa\",\n  \"geofusion/residual_predict.py\": \"c7c165f014f9d2bae6611b6863004cfe6c5416d62717f1f33a6ac824f4f01579\",\n  \"geofusion/prototype_suite.py\": \"d4bca15b48ccae3657d25757c40f3f8165f712335af916cf24074d0706b5a8fb\",\n  \"geofusion/discriminative_local.py\": \"002c951b236eda45046391d66322cee287ff3b38cb3263581cd5056eeb4d2067\",\n  \"geofusion/lt_soups_math.py\": \"e1c1b23a3125cd8b8a69af02b02ea78d15813b4395f2f6c0276dc60153266c7d\",\n  \"geofusion/streetclip_rerank.py\": \"36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8\",\n  \"geofusion/data.py\": \"55d9ad7a44daca083aac931763e1d18f0a0cf07bba91585a078f71bb5fde00f2\",\n  \"geofusion/streetclip_views.py\": \"4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe\",\n  \"geofusion/osv_100k_data.py\": \"960905df677982362e2250bb4b8baada697011e8a428ef121eeb1c597c1cc456\",\n  \"geofusion/streetclip_ablation.py\": \"55bd1c51a880e298a22870e4df1e7a7832145c8f5d4b1e6ac629d305bcabb3e8\",\n  \"geofusion/residual_cache.py\": \"aba550c7cfbae579b08793ac2eb61a9c448890cd5bcd331fd2f2777be07e0b85\",\n  \"geofusion/streetclip_crop_fusion.py\": \"838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408\",\n  \"geofusion/fulltrain_dense_study.py\": \"aeb6680c282459a8971b30f9ec5b32de93d61bb3c663ae5af3adadeac9668f10\",\n  \"geofusion/foundation_predict.py\": \"eb7c70095b8566c107f18e0789071f0ce06be83a046adbebb74f355d041237b2\",\n  \"geofusion/geobench_metrics.py\": \"92e1988ea22d60b0ae91b19889f23b34cb7bc780781d7fc47b2bc0800d706b6a\",\n  \"geofusion/streetclip_xai_regions.py\": \"cf25e61f69cfa51f66ace830c215cb0052918ce07f9a255e84bb85704cef9ba9\",\n  \"geofusion/fulltrain_clahe_schedule.py\": \"dfc79f1700a22a28708354daa86cecbbdfdd5f14a78f4ebd052f4ea132d4d50a\",\n  \"geofusion/lt_soups_suite.py\": \"df91c37312ac568ef19565d5e69b3c9154324ef634ecba4c529d26ac2c34acc2\",\n  \"geofusion/lt_soups_train.py\": \"7a0bcad2efc8efd163bcf1c2542e1bf97c397ae06f2a7b77a0f41ecfa621789e\",\n  \"geofusion/foundation_suite.py\": \"2459a03c4bda455c7675e5880a7e94c3a60ac0bc6d2459641eed70a748ef2689\",\n  \"geofusion/lt_soups_predict.py\": \"da987818f46bd66e037a4e6c58c71b39b67de0f0862c907c2c620bd402ec772d\",\n  \"geofusion/streetclip_extensions.py\": \"9d1468dd471121ca0ba19cca2638b2fa142bb6df93f855f649c568ad690d2884\",\n  \"geofusion/geobench_train.py\": \"214cc876340d4df5586f8b309420707eac0b21ab23871babf7fce5aad270fcaf\",\n  \"geofusion/predict.py\": \"27925553acb0c04a38de5ca7c2a77a2a1513f2881cd46a37138e16a1fcdf89b6\",\n  \"geofusion/streetclip_geometry.py\": \"ece2ef627c5d27aa3e7863719882e3e4a68fa365a62ffb05433e46ae0cbf377f\",\n  \"geofusion/external_dedup.py\": \"b04bf995ce83ff9de312fb701bbe10379cb9613e24cdc6b1c625daa04f137d9f\",\n  \"geofusion/streetclip_clahe_recovery.py\": \"527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135\",\n  \"geofusion/road.py\": \"097c999824a43b36ba0439b58ae2b5293bed8592331c797b0713b688d57b6a8d\",\n  \"geofusion/candidate_study.py\": \"8e62c9ec56b32e1126c6f6eea02a586ca2ac39c1eceb44415e6e4ba06d1b5b27\",\n  \"geofusion/streetclip_gradcam.py\": \"3a9ccbbe9347041c322dcb8ca2d95f54df589dc80965303be3a67ef1b82d53ce\",\n  \"geofusion/fulltrain_dense_features.py\": \"ed0bd621145df53203b6fb87dd1ab94ed0e0662006991358daf8876b63622549\",\n  \"geofusion/train.py\": \"074c82f4ba87a6e05c9a295092c60934f8417a88bf6f19f4cb155bba0f0419c9\",\n  \"geofusion/external_evaluate.py\": \"e9a9e9e57885c42c71b2e732e337808da35bed0cd75e5abc9c5c3d6f0fc3fa41\",\n  \"geofusion/osv_spatial_data.py\": \"a9a804bbc4a8e7717144313bedd2254c18b3fac2f9787b4f393317fb87044f3f\",\n  \"geofusion/osv_range_zip.py\": \"e8b39a3c7fcffb8f651e7997bffa77cd76a689f6624282437a80587eb18bafd1\",\n  \"geofusion/prototype_xai.py\": \"ccf65245eba8a7bae7719a2a4a7ef7f82b97cbd58344589aa5a9c588f8ddfa4c\",\n  \"geofusion/candidate_methods.py\": \"97241e51929d1ecb2253b2723358d58dd820e68ace7ab56d59f35a954d563f19\",\n  \"geofusion/cache.py\": \"88f1b98048c024226aee65515a915a50d7ead65286bb890656722284ed1393de\",\n  \"geofusion/lt_soups_sampling.py\": \"5ca31d32ee680cbc11b3e1531091929bd06def76fda355da984f5f41ada88bdb\",\n  \"geofusion/detector.py\": \"95320005fe80bae1f5ed699c7d92eac74f6e9fc0f1558ce28296aa265e3f4ea1\",\n  \"geofusion/streetclip_linear_la_rerank.py\": \"dbea0ef37eae3ef73fbbdbc354607820dd2d8cb3c4cf4b3de9001db15ed5ccd5\",\n  \"geofusion/discriminative_local_study.py\": \"b69a85c76dd9bffa129a6ed540b5e319a3381d6969efc7e4b4a8eeb97e0998c1\",\n  \"geofusion/lt_soups_classifier_control.py\": \"ead8a627183aa3a77574f29248434451bbd999af86f3304a50a97cf0c70a69ae\",\n  \"geofusion/streetclip_xai_rerank.py\": \"e25cb8fdc7e82d655ce719c4b0d4b4a475a0d4bc0e59d9a87dfeda2cdabafc4b\",\n  \"geofusion/streetclip_lora_rerank.py\": \"ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784\",\n  \"geofusion/__init__.py\": \"30d6f79345232c26213f13e00244638a91eef2c29a63e6be7ed3951dd3c8af62\",\n  \"geofusion/osv_pretrained_train.py\": \"6de9c060960f96b926a366e5f3b46e5793aa0e964ed6c31ba5c25463f201fc05\",\n  \"geofusion/residual_data.py\": \"bf8b9263de835089a5343c273559b41de1d9370ceec707c4acda08c150f3a1d8\",\n  \"geofusion/foundation_train.py\": \"a0f45dab7c5271ed90371d6a2cc80b67ee0d51d0d23c93b37e6ca17dd779b9b7\",\n  \"geofusion/durable_json.py\": \"64348df4fbb7794510001285a07ad6ad9db4ae8572adb3157b40d03d47571edf\",\n  \"geofusion/streetclip_lora_xai.py\": \"1463358a386ee15941a2d6ec77183aca70c49b3be58055c18d0ff6b15c76aa7b\",\n  \"geofusion/model.py\": \"a075ba9fd33ec1353d1752cf17d4a4f68dacc249a6c4cf3056613bb890182ede\",\n  \"geofusion/residual.py\": \"a54389302a3f09f0ca0c70de0e966c30ded246333ec73327fb586f5f022cedd4\",\n  \"geofusion/foundation_backbones.py\": \"d9be41fa9bba0555259ef8d67e7147af559ae2c832352f474dbaa927e0d6cfee\",\n  \"geofusion/residual_suite.py\": \"5ebe1e26eadb688b4f57d6040fa41ee7dfa21c07312f2b5f5c7f7b6f91020472\",\n  \"geofusion/fulltrain_dense_schedule.py\": \"4e54edb01df81de4c9cba08ef1fc3b3b85b9f87fd9f7a6b21f395114f59ba866\",\n  \"geofusion/fulltrain_clahe_study.py\": \"226f9e96eadea747b038dc6975efac5c00d3ff3ee6e4557a2121c1951b55ad56\",\n  \"geofusion/external_osv5m.py\": \"d2fbc66a65f075853049bf92d5daf6cef4d6dcea117a50b2d9e4b428e7e3b21e\",\n  \"geobaseline/vlm_protocol.py\": \"da79734479595711e9ae900fea7b9381b68efdb3134a56cedecf29c674d1ab9c\",\n  \"geobaseline/runtime.py\": \"9b064ba6e4b1e4d2c56a8b26c1a8e82f029ee72073b3d3ac6a3622ba9c3c27c7\",\n  \"geobaseline/qwen_matched.py\": \"bc816baad741a1dfac59eedee49e388eaca4e42e249f036b14d0b6cdc70ac8a1\",\n  \"geobaseline/io.py\": \"a5da3a2a3ce13fd5e0b98430e4d23c5349eb76b2c00d5903876a7556579696ba\",\n  \"geobaseline/data.py\": \"619afad0dff3f8196fefce4eb742bc80287ccca6f9260a9cdafdcd9aa1c24ddc\",\n  \"geobaseline/preprocessing.py\": \"0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b\",\n  \"geobaseline/preview.py\": \"93edf07e793a82582e61f150a519f111fc81577057a01d34d243e31c98af1eea\",\n  \"geobaseline/metrics.py\": \"a0b686b5050439dafd68590ffd86f5025106e42bedb8e06c7394635dcea1c4cf\",\n  \"geobaseline/predict.py\": \"5a33e18a7f33c1f7b039c7f5754f65793acd23ac90d4dd87b9d90216aa3b6332\",\n  \"geobaseline/evaluation.py\": \"2a3cba060204359c69eb020c1c727a8d71823e812c841888467214abccec1175\",\n  \"geobaseline/train.py\": \"a0be4ea7c4de1d41c35fa89a0afb19caa7f36a09d7b3665c326262746fdf5913\",\n  \"geobaseline/bootstrap.py\": \"58ef1b8461d5b7a60050f713777e915cee9115b1e5c6e05c67661eb2fc6b33af\",\n  \"geobaseline/checkpoint_archive.py\": \"fa1f713cd51e77a0b6c0a3f1c47dea14113c42ffc0bfe3dee848db5b68b35239\",\n  \"geobaseline/prepare.py\": \"6b8fd3b1673e723fa920adbf086030819ab12a5d868c520b3f30cb047c4feb84\",\n  \"geobaseline/__init__.py\": \"a6f7153d655581fd560c4ba01ae470754a40966f478dea62d374490371d62281\",\n  \"geobaseline/vlm_benchmark.py\": \"48f1036e06b29652c3949bc8ed42a4c97e6523756852ce3bedad136f31a148e2\",\n  \"geobaseline/model.py\": \"4d14fba9395cfee49827b58af23f40238035e0083bd671f79612db56502ecd8a\",\n  \"geobaseline/resume.py\": \"73c4fc27f3054866dad1192dfbb7f52abb9f64f1bfb1b9911fed1e20108bf5c3\",\n  \"study.json\": \"5399aa3b5284611e3fdb6d0423340161e1fb06413d9e0fd357f6c05cc947611c\",\n  \"frozen_baseline.json\": \"3f958f875b4fe84f58ee48be5b5d30a8601ed7ab253194e2fa022c97ac91369a\",\n  \"hpc/prepare_discriminative_local_remote.py\": \"f80e743d17793e20b9c0331d264c1c510b9149105cf356d6b5c5b0f8170bcaf8\",\n  \"hpc/prepare_fulltrain_dense_pair_remote.py\": \"5d7135fdc73fcdb6be0e076f20e6d7389744741344ab4a8845719f1dd0f51972\",\n  \"run_local_evidence.sbatch\": \"12baf32096be8e4c95806b575242718aca122c96e0e5cbacae29e728f8e0d688\"\n}\n",
+    "frozen_baseline.json": "{\n  \"baseline_id\": \"streetclip_fulltrain_ema_uniform_top10_20261213\",\n  \"status\": \"frozen_current_baseline\",\n  \"authorization\": \"User explicitly requested to finalize the highest current baseline on 2026-12-13\",\n  \"frozen_at_server_local\": \"2026-12-13T12:42:53.205220+07:00\",\n  \"method\": \"Full-train LoRA + EMA + classifier/reranker retraining + uniform dense + global Top10 candidate reranking\",\n  \"reference_job\": \"381644\",\n  \"policy\": \"B1_top10\",\n  \"candidate_count\": 10,\n  \"returned_predictions\": 5,\n  \"score_formula\": \"S = G + local_weight * L + dense_weight * D; global_order(G)[:10], ranked by S\",\n  \"local_pooling\": \"Classwise log-mean-exp across the four E2 crops, temperature 1\",\n  \"dense_pooling\": \"Uniform dense value-path readout on valid patches of the masked 672x294 global image\",\n  \"selection\": \"B1_top10 selected on validation across seeds 406/407/408 before test evaluation\",\n  \"seed_protocol\": \"Three separate models and metrics; mean +/- sample SD, not an ensemble\",\n  \"seeds\": {\n    \"406\": {\n      \"base_checkpoint\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_406/inference.pt\",\n        \"sha256\": \"31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52\"\n      },\n      \"uniform_checkpoint\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_406/inference.pt\",\n        \"sha256\": \"b9734e38b64f07e6ea8d9d87c0bf20fe4b4156248a5a1d9346572eef6e8b1635\"\n      },\n      \"local_weight\": 0.5,\n      \"dense_weight\": 0.75,\n      \"global_head_scale\": 25.0,\n      \"uniform_head_scale\": 25.0,\n      \"metrics\": {\n        \"samples\": 7504,\n        \"num_output_labels\": 124,\n        \"evaluated_labels\": 111,\n        \"label_coverage\": 0.8951612903225806,\n        \"unsupported_labels\": [\n          \"Antarctica\",\n          \"Armenia\",\n          \"Belarus\",\n          \"Gibraltar\",\n          \"Mozambique\",\n          \"Nepal\",\n          \"Pitcairn Islands\",\n          \"Qatar\",\n          \"South Georgia and South Sandwich Islands\",\n          \"South Sudan\",\n          \"Svalbard and Jan Mayen\",\n          \"Tanzania\",\n          \"Venezuela\"\n        ],\n        \"macro_f1_supported\": 0.6539079164823739,\n        \"weighted_f1\": 0.8781810655077735,\n        \"top1_accuracy\": 0.8776652452025586,\n        \"top3_accuracy\": 0.9638859275053305,\n        \"top5_accuracy\": 0.9826759061833689,\n        \"train_majority_label\": \"United States\",\n        \"majority_baseline_accuracy\": 0.24080490405117272,\n        \"cohorts_by_unique_image_count\": {\n          \"1-19\": {\n            \"total_labels\": 37,\n            \"evaluated_labels\": 24,\n            \"samples\": 36,\n            \"macro_f1_supported\": 0.40932539682539676,\n            \"top1_accuracy\": 0.5,\n            \"top3_accuracy\": 0.7222222222222222,\n            \"top5_accuracy\": 0.75\n          },\n          \"20-99\": {\n            \"total_labels\": 31,\n            \"evaluated_labels\": 31,\n            \"samples\": 269,\n            \"macro_f1_supported\": 0.6298961594861378,\n            \"top1_accuracy\": 0.6765799256505576,\n            \"top3_accuracy\": 0.8847583643122676,\n            \"top5_accuracy\": 0.929368029739777\n          },\n          \"100-499\": {\n            \"total_labels\": 33,\n            \"evaluated_labels\": 33,\n            \"samples\": 1040,\n            \"macro_f1_supported\": 0.7003667841448882,\n            \"top1_accuracy\": 0.7355769230769231,\n            \"top3_accuracy\": 0.9144230769230769,\n            \"top5_accuracy\": 0.9596153846153846\n          },\n          \"500+\": {\n            \"total_labels\": 23,\n            \"evaluated_labels\": 23,\n            \"samples\": 6159,\n            \"macro_f1_supported\": 0.8748297558644519,\n            \"top1_accuracy\": 0.9126481571683714,\n            \"top3_accuracy\": 0.9771066731612275,\n            \"top5_accuracy\": 0.9902581587920117\n          }\n        },\n        \"macro_f1_definition\": \"Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.\",\n        \"manifest_sha256\": \"ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68\",\n        \"seed\": 406,\n        \"split\": \"test\",\n        \"prediction_score_type\": \"softmax conditional on the fixed global Top-5\"\n      },\n      \"recomputed_metrics\": {\n        \"top1_accuracy\": 0.8776652452025586,\n        \"top5_accuracy\": 0.9826759061833689,\n        \"macro_f1_supported\": 0.6539079164823739,\n        \"macro_f1_1-19\": 0.4093253968253968,\n        \"macro_f1_20-99\": 0.6298961594861378\n      },\n      \"prediction_csv\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_406/validation_selected/test/predictions.csv\",\n        \"sha256\": \"a66a468f45048056421e0bc4fed47ded120fbaf6500cc85c2544bd3d75d22f33\"\n      },\n      \"metric_json\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_406/validation_selected/test/metrics.json\",\n        \"sha256\": \"9f93fcfad40debde614112f9a22591274b1b03036a169eff8f016e9b7c723bdc\"\n      }\n    },\n    \"407\": {\n      \"base_checkpoint\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_407/inference.pt\",\n        \"sha256\": \"b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a\"\n      },\n      \"uniform_checkpoint\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_407/inference.pt\",\n        \"sha256\": \"15d920a2a1f43b1fdfa550bbef66a990e02433cb1efd06a4c7ef5f3ff86608fe\"\n      },\n      \"local_weight\": 0.75,\n      \"dense_weight\": 1.0,\n      \"global_head_scale\": 25.0,\n      \"uniform_head_scale\": 25.0,\n      \"metrics\": {\n        \"samples\": 7504,\n        \"num_output_labels\": 124,\n        \"evaluated_labels\": 111,\n        \"label_coverage\": 0.8951612903225806,\n        \"unsupported_labels\": [\n          \"Antarctica\",\n          \"Armenia\",\n          \"Belarus\",\n          \"Gibraltar\",\n          \"Mozambique\",\n          \"Nepal\",\n          \"Pitcairn Islands\",\n          \"Qatar\",\n          \"South Georgia and South Sandwich Islands\",\n          \"South Sudan\",\n          \"Svalbard and Jan Mayen\",\n          \"Tanzania\",\n          \"Venezuela\"\n        ],\n        \"macro_f1_supported\": 0.6589663394869664,\n        \"weighted_f1\": 0.8788469575515827,\n        \"top1_accuracy\": 0.8797974413646056,\n        \"top3_accuracy\": 0.9645522388059702,\n        \"top5_accuracy\": 0.9821428571428571,\n        \"train_majority_label\": \"United States\",\n        \"majority_baseline_accuracy\": 0.24080490405117272,\n        \"cohorts_by_unique_image_count\": {\n          \"1-19\": {\n            \"total_labels\": 37,\n            \"evaluated_labels\": 24,\n            \"samples\": 36,\n            \"macro_f1_supported\": 0.4232142857142857,\n            \"top1_accuracy\": 0.5,\n            \"top3_accuracy\": 0.7222222222222222,\n            \"top5_accuracy\": 0.7222222222222222\n          },\n          \"20-99\": {\n            \"total_labels\": 31,\n            \"evaluated_labels\": 31,\n            \"samples\": 269,\n            \"macro_f1_supported\": 0.6369559101955898,\n            \"top1_accuracy\": 0.6617100371747212,\n            \"top3_accuracy\": 0.862453531598513,\n            \"top5_accuracy\": 0.9144981412639405\n          },\n          \"100-499\": {\n            \"total_labels\": 33,\n            \"evaluated_labels\": 33,\n            \"samples\": 1040,\n            \"macro_f1_supported\": 0.7010741600439898,\n            \"top1_accuracy\": 0.7355769230769231,\n            \"top3_accuracy\": 0.9048076923076923,\n            \"top5_accuracy\": 0.9538461538461539\n          },\n          \"500+\": {\n            \"total_labels\": 23,\n            \"evaluated_labels\": 23,\n            \"samples\": 6159,\n            \"macro_f1_supported\": 0.8742191447128459,\n            \"top1_accuracy\": 0.9158954375710343,\n            \"top3_accuracy\": 0.9805163175840234,\n            \"top5_accuracy\": 0.9913947069329436\n          }\n        },\n        \"macro_f1_definition\": \"Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.\",\n        \"manifest_sha256\": \"ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68\",\n        \"seed\": 407,\n        \"split\": \"test\",\n        \"prediction_score_type\": \"softmax conditional on the fixed global Top-5\"\n      },\n      \"recomputed_metrics\": {\n        \"top1_accuracy\": 0.8797974413646056,\n        \"top5_accuracy\": 0.9821428571428571,\n        \"macro_f1_supported\": 0.6589663394869664,\n        \"macro_f1_1-19\": 0.4232142857142857,\n        \"macro_f1_20-99\": 0.63695591019559\n      },\n      \"prediction_csv\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_407/validation_selected/test/predictions.csv\",\n        \"sha256\": \"b10551c9feb5053f34af51f73a3db1d65cfaf16d3984531b68104cffd1109218\"\n      },\n      \"metric_json\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_407/validation_selected/test/metrics.json\",\n        \"sha256\": \"f59f8c26781b736ef463e2e9756159c572189b34e85452c8ce24193f61d37696\"\n      }\n    },\n    \"408\": {\n      \"base_checkpoint\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_408/inference.pt\",\n        \"sha256\": \"31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae\"\n      },\n      \"uniform_checkpoint\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense/seed_408/inference.pt\",\n        \"sha256\": \"60ce44805e36d90383e52bf59a2ebb0658663d497343e6ce1dd50a6f28c594ae\"\n      },\n      \"local_weight\": 0.5,\n      \"dense_weight\": 0.125,\n      \"global_head_scale\": 25.0,\n      \"uniform_head_scale\": 25.0,\n      \"metrics\": {\n        \"samples\": 7504,\n        \"num_output_labels\": 124,\n        \"evaluated_labels\": 111,\n        \"label_coverage\": 0.8951612903225806,\n        \"unsupported_labels\": [\n          \"Antarctica\",\n          \"Armenia\",\n          \"Belarus\",\n          \"Gibraltar\",\n          \"Mozambique\",\n          \"Nepal\",\n          \"Pitcairn Islands\",\n          \"Qatar\",\n          \"South Georgia and South Sandwich Islands\",\n          \"South Sudan\",\n          \"Svalbard and Jan Mayen\",\n          \"Tanzania\",\n          \"Venezuela\"\n        ],\n        \"macro_f1_supported\": 0.658950990073782,\n        \"weighted_f1\": 0.8773863617709163,\n        \"top1_accuracy\": 0.8772654584221748,\n        \"top3_accuracy\": 0.9636194029850746,\n        \"top5_accuracy\": 0.9810767590618337,\n        \"train_majority_label\": \"United States\",\n        \"majority_baseline_accuracy\": 0.24080490405117272,\n        \"cohorts_by_unique_image_count\": {\n          \"1-19\": {\n            \"total_labels\": 37,\n            \"evaluated_labels\": 24,\n            \"samples\": 36,\n            \"macro_f1_supported\": 0.4454365079365079,\n            \"top1_accuracy\": 0.5277777777777778,\n            \"top3_accuracy\": 0.7222222222222222,\n            \"top5_accuracy\": 0.75\n          },\n          \"20-99\": {\n            \"total_labels\": 31,\n            \"evaluated_labels\": 31,\n            \"samples\": 269,\n            \"macro_f1_supported\": 0.6259712586422533,\n            \"top1_accuracy\": 0.6654275092936803,\n            \"top3_accuracy\": 0.8773234200743495,\n            \"top5_accuracy\": 0.929368029739777\n          },\n          \"100-499\": {\n            \"total_labels\": 33,\n            \"evaluated_labels\": 33,\n            \"samples\": 1040,\n            \"macro_f1_supported\": 0.6946593528165327,\n            \"top1_accuracy\": 0.7298076923076923,\n            \"top3_accuracy\": 0.9134615384615384,\n            \"top5_accuracy\": 0.9557692307692308\n          },\n          \"500+\": {\n            \"total_labels\": 23,\n            \"evaluated_labels\": 23,\n            \"samples\": 6159,\n            \"macro_f1_supported\": 0.8749659150807901,\n            \"top1_accuracy\": 0.9134599772690372,\n            \"top3_accuracy\": 0.9772690371813606,\n            \"top5_accuracy\": 0.9889592466309466\n          }\n        },\n        \"macro_f1_definition\": \"Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.\",\n        \"manifest_sha256\": \"ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68\",\n        \"seed\": 408,\n        \"split\": \"test\",\n        \"prediction_score_type\": \"softmax conditional on the fixed global Top-5\"\n      },\n      \"recomputed_metrics\": {\n        \"top1_accuracy\": 0.8772654584221748,\n        \"top5_accuracy\": 0.9810767590618337,\n        \"macro_f1_supported\": 0.658950990073782,\n        \"macro_f1_1-19\": 0.4454365079365079,\n        \"macro_f1_20-99\": 0.6259712586422533\n      },\n      \"prediction_csv\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_408/validation_selected/test/predictions.csv\",\n        \"sha256\": \"171ee87b8ecaadc44e4375ade0d6552da0bc46dccf9b4d907e18762d92e27f52\"\n      },\n      \"metric_json\": {\n        \"path\": \"/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive/seed_408/validation_selected/test/metrics.json\",\n        \"sha256\": \"d7e57595267ddd109fa9db71668e33c75030346376ba181c6bd32d299f9abb9b\"\n      }\n    }\n  },\n  \"dataset\": {\n    \"images\": 49996,\n    \"train\": 34997,\n    \"val\": 7495,\n    \"test\": 7504,\n    \"output_classes\": 124,\n    \"test_supported_classes\": 111,\n    \"manifest_sha256\": \"ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68\",\n    \"prepared_remote\": \"/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/artifacts/streetclip_visual_split_20261110\"\n  },\n  \"test_summary_fraction_units\": {\n    \"variant\": \"B1_top10\",\n    \"runs\": 3,\n    \"test_images\": 7504,\n    \"top1_accuracy_mean\": 0.8782427149964463,\n    \"top1_accuracy_std\": 0.0013611898939272218,\n    \"top5_accuracy_mean\": 0.9819651741293532,\n    \"top5_accuracy_std\": 0.0008142458590895262,\n    \"macro_f1_supported_mean\": 0.6572750820143741,\n    \"macro_f1_supported_std\": 0.0029160609889093314,\n    \"samples_1-19\": 36,\n    \"labels_1-19\": 24,\n    \"macro_f1_1-19_mean\": 0.4259920634920635,\n    \"macro_f1_1-19_std\": 0.01821510701195002,\n    \"samples_20-99\": 269,\n    \"labels_20-99\": 31,\n    \"macro_f1_20-99_mean\": 0.630941109441327,\n    \"macro_f1_20-99_std\": 0.005566379680159445,\n    \"samples_100-499\": 1040,\n    \"labels_100-499\": 33,\n    \"macro_f1_100-499_mean\": 0.6987000990018035,\n    \"macro_f1_100-499_std\": 0.003517217290130553,\n    \"samples_500+\": 6159,\n    \"labels_500+\": 23,\n    \"macro_f1_500+_mean\": 0.8746716052193626,\n    \"macro_f1_500+_std\": 0.0003977124784520871\n  },\n  \"components\": {\n    \"clahe\": false,\n    \"xai_dense\": false,\n    \"ranking_loss\": false,\n    \"adaptive_k\": false\n  },\n  \"global_canvas\": [\n    672,\n    294\n  ],\n  \"crop_canvas\": [\n    336,\n    336\n  ],\n  \"crop_count\": 4,\n  \"mask_ui\": true,\n  \"pretrained\": {\n    \"spec\": {\n      \"repo\": \"geolocal/StreetCLIP\",\n      \"revision\": \"e3561ba2ad9bf14c9efd6b0092607b8497efbfea\",\n      \"weights\": \"pytorch_model.bin\",\n      \"pooling\": \"image_embeds\",\n      \"canvas_size\": 336\n    },\n    \"sha256\": {\n      \"config.json\": \"87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1\",\n      \"preprocessor_config.json\": \"da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a\",\n      \"pytorch_model.bin\": \"cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0\"\n    }\n  },\n  \"source_remote\": \"/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729\",\n  \"results_remote\": \"/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/adaptive\",\n  \"source_files_sha256\": {\n    \"geofusion/streetclip_linear_la.py\": \"e33683bc84c4bf92541331833a50a2c9ee05eb2838fa1b4f7236a77fa9c5a63b\",\n    \"geofusion/streetclip_crop_experiments.py\": \"7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f\",\n    \"geofusion/external_geometry.py\": \"e1d368f9bafacf26b53a3fa87b1167dc736b16ebbe278fd6e66bd42d73d051d2\",\n    \"geofusion/candidate_schedule.py\": \"53c60b9caf68d91a9f5d3582f2efe437506c0b4fb60f186544310d75fe7f9842\",\n    \"geofusion/streetclip_adapt.py\": \"fcf0e6adafbdb6f30a630431c60a5ffffcde41329e657feb142e00d079ae6e08\",\n    \"geofusion/osv_adapt.py\": \"a6a4c8cef1fe3f0b74233f379d0a889a746072a9a2a5a86a8bec21e7702e4a79\",\n    \"geofusion/lt_soups_reranker_retrain.py\": \"589afec9361f462f21c9f6d1499e0a393de4ec6e811c14b42b577c8e14be22b3\",\n    \"geofusion/lt_soups_recovery.py\": \"73edc01a18ff9f1bb09711945d7ca5f25468dfd3d551c81a514ea1263a090b24\",\n    \"geofusion/osv_100k_train.py\": \"4dbbeca12375aa179d8a8fa161a123cf10c3a2e99c648f5d348c73ec8f9f59cb\",\n    \"geofusion/residual_train.py\": \"9fea094e007d6a445e8cd889572bc5647a6c41d5e87dc3ed526c2f8e11dc891f\",\n    \"geofusion/foundation_cache.py\": \"43f181c3de1378e5ccb181a60b7b4c7cebda4f4c2243f616f464c10377bb017b\",\n    \"geofusion/lt_soups_ablations.py\": \"dc82619e64d98dacf5338baf8d22fbf006e788ad573a4715567ec0300830b1ec\",\n    \"geofusion/streetclip_clahe.py\": \"e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa\",\n    \"geofusion/residual_predict.py\": \"c7c165f014f9d2bae6611b6863004cfe6c5416d62717f1f33a6ac824f4f01579\",\n    \"geofusion/prototype_suite.py\": \"d4bca15b48ccae3657d25757c40f3f8165f712335af916cf24074d0706b5a8fb\",\n    \"geofusion/lt_soups_math.py\": \"e1c1b23a3125cd8b8a69af02b02ea78d15813b4395f2f6c0276dc60153266c7d\",\n    \"geofusion/streetclip_rerank.py\": \"36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8\",\n    \"geofusion/data.py\": \"55d9ad7a44daca083aac931763e1d18f0a0cf07bba91585a078f71bb5fde00f2\",\n    \"geofusion/streetclip_views.py\": \"4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe\",\n    \"geofusion/osv_100k_data.py\": \"960905df677982362e2250bb4b8baada697011e8a428ef121eeb1c597c1cc456\",\n    \"geofusion/streetclip_ablation.py\": \"55bd1c51a880e298a22870e4df1e7a7832145c8f5d4b1e6ac629d305bcabb3e8\",\n    \"geofusion/residual_cache.py\": \"aba550c7cfbae579b08793ac2eb61a9c448890cd5bcd331fd2f2777be07e0b85\",\n    \"geofusion/streetclip_crop_fusion.py\": \"838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408\",\n    \"geofusion/fulltrain_dense_study.py\": \"aeb6680c282459a8971b30f9ec5b32de93d61bb3c663ae5af3adadeac9668f10\",\n    \"geofusion/foundation_predict.py\": \"eb7c70095b8566c107f18e0789071f0ce06be83a046adbebb74f355d041237b2\",\n    \"geofusion/geobench_metrics.py\": \"92e1988ea22d60b0ae91b19889f23b34cb7bc780781d7fc47b2bc0800d706b6a\",\n    \"geofusion/streetclip_xai_regions.py\": \"cf25e61f69cfa51f66ace830c215cb0052918ce07f9a255e84bb85704cef9ba9\",\n    \"geofusion/fulltrain_clahe_schedule.py\": \"dfc79f1700a22a28708354daa86cecbbdfdd5f14a78f4ebd052f4ea132d4d50a\",\n    \"geofusion/lt_soups_suite.py\": \"df91c37312ac568ef19565d5e69b3c9154324ef634ecba4c529d26ac2c34acc2\",\n    \"geofusion/lt_soups_train.py\": \"7a0bcad2efc8efd163bcf1c2542e1bf97c397ae06f2a7b77a0f41ecfa621789e\",\n    \"geofusion/foundation_suite.py\": \"2459a03c4bda455c7675e5880a7e94c3a60ac0bc6d2459641eed70a748ef2689\",\n    \"geofusion/lt_soups_predict.py\": \"da987818f46bd66e037a4e6c58c71b39b67de0f0862c907c2c620bd402ec772d\",\n    \"geofusion/streetclip_extensions.py\": \"9d1468dd471121ca0ba19cca2638b2fa142bb6df93f855f649c568ad690d2884\",\n    \"geofusion/geobench_train.py\": \"214cc876340d4df5586f8b309420707eac0b21ab23871babf7fce5aad270fcaf\",\n    \"geofusion/predict.py\": \"27925553acb0c04a38de5ca7c2a77a2a1513f2881cd46a37138e16a1fcdf89b6\",\n    \"geofusion/streetclip_geometry.py\": \"ece2ef627c5d27aa3e7863719882e3e4a68fa365a62ffb05433e46ae0cbf377f\",\n    \"geofusion/external_dedup.py\": \"b04bf995ce83ff9de312fb701bbe10379cb9613e24cdc6b1c625daa04f137d9f\",\n    \"geofusion/streetclip_clahe_recovery.py\": \"527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135\",\n    \"geofusion/road.py\": \"097c999824a43b36ba0439b58ae2b5293bed8592331c797b0713b688d57b6a8d\",\n    \"geofusion/candidate_study.py\": \"8e62c9ec56b32e1126c6f6eea02a586ca2ac39c1eceb44415e6e4ba06d1b5b27\",\n    \"geofusion/streetclip_gradcam.py\": \"3a9ccbbe9347041c322dcb8ca2d95f54df589dc80965303be3a67ef1b82d53ce\",\n    \"geofusion/fulltrain_dense_features.py\": \"ed0bd621145df53203b6fb87dd1ab94ed0e0662006991358daf8876b63622549\",\n    \"geofusion/train.py\": \"074c82f4ba87a6e05c9a295092c60934f8417a88bf6f19f4cb155bba0f0419c9\",\n    \"geofusion/external_evaluate.py\": \"e9a9e9e57885c42c71b2e732e337808da35bed0cd75e5abc9c5c3d6f0fc3fa41\",\n    \"geofusion/osv_spatial_data.py\": \"a9a804bbc4a8e7717144313bedd2254c18b3fac2f9787b4f393317fb87044f3f\",\n    \"geofusion/osv_range_zip.py\": \"e8b39a3c7fcffb8f651e7997bffa77cd76a689f6624282437a80587eb18bafd1\",\n    \"geofusion/prototype_xai.py\": \"ccf65245eba8a7bae7719a2a4a7ef7f82b97cbd58344589aa5a9c588f8ddfa4c\",\n    \"geofusion/candidate_methods.py\": \"97241e51929d1ecb2253b2723358d58dd820e68ace7ab56d59f35a954d563f19\",\n    \"geofusion/cache.py\": \"88f1b98048c024226aee65515a915a50d7ead65286bb890656722284ed1393de\",\n    \"geofusion/lt_soups_sampling.py\": \"5ca31d32ee680cbc11b3e1531091929bd06def76fda355da984f5f41ada88bdb\",\n    \"geofusion/detector.py\": \"95320005fe80bae1f5ed699c7d92eac74f6e9fc0f1558ce28296aa265e3f4ea1\",\n    \"geofusion/streetclip_linear_la_rerank.py\": \"dbea0ef37eae3ef73fbbdbc354607820dd2d8cb3c4cf4b3de9001db15ed5ccd5\",\n    \"geofusion/lt_soups_classifier_control.py\": \"ead8a627183aa3a77574f29248434451bbd999af86f3304a50a97cf0c70a69ae\",\n    \"geofusion/streetclip_xai_rerank.py\": \"e25cb8fdc7e82d655ce719c4b0d4b4a475a0d4bc0e59d9a87dfeda2cdabafc4b\",\n    \"geofusion/streetclip_lora_rerank.py\": \"ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784\",\n    \"geofusion/__init__.py\": \"30d6f79345232c26213f13e00244638a91eef2c29a63e6be7ed3951dd3c8af62\",\n    \"geofusion/osv_pretrained_train.py\": \"6de9c060960f96b926a366e5f3b46e5793aa0e964ed6c31ba5c25463f201fc05\",\n    \"geofusion/residual_data.py\": \"bf8b9263de835089a5343c273559b41de1d9370ceec707c4acda08c150f3a1d8\",\n    \"geofusion/foundation_train.py\": \"a0f45dab7c5271ed90371d6a2cc80b67ee0d51d0d23c93b37e6ca17dd779b9b7\",\n    \"geofusion/durable_json.py\": \"64348df4fbb7794510001285a07ad6ad9db4ae8572adb3157b40d03d47571edf\",\n    \"geofusion/streetclip_lora_xai.py\": \"1463358a386ee15941a2d6ec77183aca70c49b3be58055c18d0ff6b15c76aa7b\",\n    \"geofusion/model.py\": \"a075ba9fd33ec1353d1752cf17d4a4f68dacc249a6c4cf3056613bb890182ede\",\n    \"geofusion/residual.py\": \"a54389302a3f09f0ca0c70de0e966c30ded246333ec73327fb586f5f022cedd4\",\n    \"geofusion/foundation_backbones.py\": \"d9be41fa9bba0555259ef8d67e7147af559ae2c832352f474dbaa927e0d6cfee\",\n    \"geofusion/residual_suite.py\": \"5ebe1e26eadb688b4f57d6040fa41ee7dfa21c07312f2b5f5c7f7b6f91020472\",\n    \"geofusion/fulltrain_dense_schedule.py\": \"4e54edb01df81de4c9cba08ef1fc3b3b85b9f87fd9f7a6b21f395114f59ba866\",\n    \"geofusion/fulltrain_clahe_study.py\": \"226f9e96eadea747b038dc6975efac5c00d3ff3ee6e4557a2121c1951b55ad56\",\n    \"geofusion/external_osv5m.py\": \"d2fbc66a65f075853049bf92d5daf6cef4d6dcea117a50b2d9e4b428e7e3b21e\",\n    \"geobaseline/vlm_protocol.py\": \"da79734479595711e9ae900fea7b9381b68efdb3134a56cedecf29c674d1ab9c\",\n    \"geobaseline/runtime.py\": \"9b064ba6e4b1e4d2c56a8b26c1a8e82f029ee72073b3d3ac6a3622ba9c3c27c7\",\n    \"geobaseline/qwen_matched.py\": \"bc816baad741a1dfac59eedee49e388eaca4e42e249f036b14d0b6cdc70ac8a1\",\n    \"geobaseline/io.py\": \"a5da3a2a3ce13fd5e0b98430e4d23c5349eb76b2c00d5903876a7556579696ba\",\n    \"geobaseline/data.py\": \"619afad0dff3f8196fefce4eb742bc80287ccca6f9260a9cdafdcd9aa1c24ddc\",\n    \"geobaseline/preprocessing.py\": \"0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b\",\n    \"geobaseline/preview.py\": \"93edf07e793a82582e61f150a519f111fc81577057a01d34d243e31c98af1eea\",\n    \"geobaseline/metrics.py\": \"a0b686b5050439dafd68590ffd86f5025106e42bedb8e06c7394635dcea1c4cf\",\n    \"geobaseline/predict.py\": \"5a33e18a7f33c1f7b039c7f5754f65793acd23ac90d4dd87b9d90216aa3b6332\",\n    \"geobaseline/evaluation.py\": \"2a3cba060204359c69eb020c1c727a8d71823e812c841888467214abccec1175\",\n    \"geobaseline/train.py\": \"a0be4ea7c4de1d41c35fa89a0afb19caa7f36a09d7b3665c326262746fdf5913\",\n    \"geobaseline/bootstrap.py\": \"58ef1b8461d5b7a60050f713777e915cee9115b1e5c6e05c67661eb2fc6b33af\",\n    \"geobaseline/checkpoint_archive.py\": \"fa1f713cd51e77a0b6c0a3f1c47dea14113c42ffc0bfe3dee848db5b68b35239\",\n    \"geobaseline/prepare.py\": \"6b8fd3b1673e723fa920adbf086030819ab12a5d868c520b3f30cb047c4feb84\",\n    \"geobaseline/__init__.py\": \"a6f7153d655581fd560c4ba01ae470754a40966f478dea62d374490371d62281\",\n    \"geobaseline/vlm_benchmark.py\": \"48f1036e06b29652c3949bc8ed42a4c97e6523756852ce3bedad136f31a148e2\",\n    \"geobaseline/model.py\": \"4d14fba9395cfee49827b58af23f40238035e0083bd671f79612db56502ecd8a\",\n    \"geobaseline/resume.py\": \"73c4fc27f3054866dad1192dfbb7f52abb9f64f1bfb1b9911fed1e20108bf5c3\"\n  },\n  \"validation_selection_sha256\": \"e9a37664148a4d627849abdbdbd8ef63f06fb557bc48c92087a1e27f41f4c9d1\",\n  \"inference_entrypoints\": [\n    \"geofusion.candidate_methods.global_order\",\n    \"geofusion.candidate_methods.rank_candidates\",\n    \"geofusion.fulltrain_dense_features.dense_readout\",\n    \"geofusion.streetclip_rerank.local_scores\"\n  ],\n  \"independent_audit_local\": \"artifacts/current_baseline_top10_20261213/independent_audit.json\",\n  \"comparison_to_uniform_top5\": {\n    \"macro_f1_delta_percentage_points\": 0.012211141613560628,\n    \"interpretation\": \"Numerically highest in this completed study; the gain is small and statistical significance has not been established\"\n  },\n  \"new_training_or_slurm_jobs_submitted\": false\n}\n"
+  },
+  "complete": null,
+  "selection": {
+    "version": "candidate-discriminative-local-evidence-phase1-v1",
+    "per_method_seed": {
+      "E0_baseline": {
+        "406": {
+          "method": "E0_baseline",
+          "local_weight": 0.5,
+          "dense_weight": 0.75,
+          "temperature": null,
+          "test_used_for_selection": false,
+          "val_macro_f1": 0.7000053093748047,
+          "val_top1": 0.8769846564376251
+        },
+        "407": {
+          "method": "E0_baseline",
+          "local_weight": 0.75,
+          "dense_weight": 1.0,
+          "temperature": null,
+          "test_used_for_selection": false,
+          "val_macro_f1": 0.6992826086269618,
+          "val_top1": 0.8783188792528352
+        },
+        "408": {
+          "method": "E0_baseline",
+          "local_weight": 0.5,
+          "dense_weight": 0.125,
+          "temperature": null,
+          "test_used_for_selection": false,
+          "val_macro_f1": 0.698691821420574,
+          "val_top1": 0.8800533689126084
+        }
+      },
+      "E1_mean": {
+        "406": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": null,
+          "dense_weight": 0.75,
+          "temperature": null,
+          "val_macro_f1": 0.694437831884872,
+          "val_top1": 0.8756504336224149,
+          "val_rare_f1": 0.5947368421052631,
+          "test_used_for_selection": false,
+          "method": "E1_mean",
+          "seed": 406,
+          "seconds": 0.07943481486290693
+        },
+        "407": {
+          "local_weight": 0.75,
+          "raw_pair_coefficient": null,
+          "dense_weight": 1.0,
+          "temperature": null,
+          "val_macro_f1": 0.6975802468801946,
+          "val_top1": 0.8779186124082722,
+          "val_rare_f1": 0.6035087719298244,
+          "test_used_for_selection": false,
+          "method": "E1_mean",
+          "seed": 407,
+          "seconds": 0.07852755300700665
+        },
+        "408": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": null,
+          "dense_weight": 0.0,
+          "temperature": null,
+          "val_macro_f1": 0.6954865671352374,
+          "val_top1": 0.8789859906604403,
+          "val_rare_f1": 0.5982456140350877,
+          "test_used_for_selection": false,
+          "method": "E1_mean",
+          "seed": 408,
+          "seconds": 0.08020836673676968
+        }
+      },
+      "E2_max": {
+        "406": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": null,
+          "dense_weight": 0.75,
+          "temperature": null,
+          "val_macro_f1": 0.6955132338422487,
+          "val_top1": 0.8744496330887258,
+          "val_rare_f1": 0.5947368421052631,
+          "test_used_for_selection": false,
+          "method": "E2_max",
+          "seed": 406,
+          "seconds": 0.07770237792283297
+        },
+        "407": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": null,
+          "dense_weight": 1.0,
+          "temperature": null,
+          "val_macro_f1": 0.7000086558527091,
+          "val_top1": 0.8775183455637091,
+          "val_rare_f1": 0.6035087719298244,
+          "test_used_for_selection": false,
+          "method": "E2_max",
+          "seed": 407,
+          "seconds": 0.07863682461902499
+        },
+        "408": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": null,
+          "dense_weight": 0.125,
+          "temperature": null,
+          "val_macro_f1": 0.6938208556741937,
+          "val_top1": 0.8776517678452301,
+          "val_rare_f1": 0.5982456140350877,
+          "test_used_for_selection": false,
+          "method": "E2_max",
+          "seed": 408,
+          "seconds": 0.07805341761559248
+        }
+      },
+      "E3_pair_uniform": {
+        "406": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": 0.45,
+          "dense_weight": 0.75,
+          "temperature": null,
+          "val_macro_f1": 0.694437831884872,
+          "val_top1": 0.8756504336224149,
+          "val_rare_f1": 0.5947368421052631,
+          "test_used_for_selection": false,
+          "method": "E3_pair_uniform",
+          "seed": 406,
+          "seconds": 0.09376423386856914
+        },
+        "407": {
+          "local_weight": 0.75,
+          "raw_pair_coefficient": 0.675,
+          "dense_weight": 1.0,
+          "temperature": null,
+          "val_macro_f1": 0.6975802468801946,
+          "val_top1": 0.8779186124082722,
+          "val_rare_f1": 0.6035087719298244,
+          "test_used_for_selection": false,
+          "method": "E3_pair_uniform",
+          "seed": 407,
+          "seconds": 0.09720045607537031
+        },
+        "408": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": 0.45,
+          "dense_weight": 0.0,
+          "temperature": null,
+          "val_macro_f1": 0.6954865671352374,
+          "val_top1": 0.8789859906604403,
+          "val_rare_f1": 0.5982456140350877,
+          "test_used_for_selection": false,
+          "method": "E3_pair_uniform",
+          "seed": 408,
+          "seconds": 0.09753997484222054
+        }
+      },
+      "E4_pair_softmax": {
+        "406": {
+          "local_weight": 0.25,
+          "raw_pair_coefficient": 0.225,
+          "dense_weight": 1.0,
+          "temperature": 0.1,
+          "val_macro_f1": 0.6954553963862462,
+          "val_top1": 0.87631754503002,
+          "val_rare_f1": 0.5947368421052631,
+          "test_used_for_selection": false,
+          "method": "E4_pair_softmax",
+          "seed": 406,
+          "seconds": 0.9201624328270555
+        },
+        "407": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": 0.45,
+          "dense_weight": 1.0,
+          "temperature": 2.0,
+          "val_macro_f1": 0.7005952955728734,
+          "val_top1": 0.8779186124082722,
+          "val_rare_f1": 0.6035087719298244,
+          "test_used_for_selection": false,
+          "method": "E4_pair_softmax",
+          "seed": 407,
+          "seconds": 0.9202825003303587
+        },
+        "408": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": 0.45,
+          "dense_weight": 0.125,
+          "temperature": 2.0,
+          "val_macro_f1": 0.6970027316481295,
+          "val_top1": 0.8787191460973983,
+          "val_rare_f1": 0.6035087719298244,
+          "test_used_for_selection": false,
+          "method": "E4_pair_softmax",
+          "seed": 408,
+          "seconds": 0.9504310172051191
+        }
+      },
+      "E5_pair_softmax_plus_lme": {
+        "406": {
+          "local_weight": 0.0,
+          "raw_pair_coefficient": 0.0,
+          "dense_weight": 0.75,
+          "temperature": 25.0,
+          "val_macro_f1": 0.7000053093748047,
+          "val_top1": 0.8769846564376251,
+          "val_rare_f1": 0.5947368421052631,
+          "test_used_for_selection": false,
+          "method": "E5_pair_softmax_plus_lme",
+          "seed": 406,
+          "seconds": 0.9304567719809711
+        },
+        "407": {
+          "local_weight": 0.0,
+          "raw_pair_coefficient": 0.0,
+          "dense_weight": 1.0,
+          "temperature": 25.0,
+          "val_macro_f1": 0.6992826086269618,
+          "val_top1": 0.8783188792528352,
+          "val_rare_f1": 0.6035087719298244,
+          "test_used_for_selection": false,
+          "method": "E5_pair_softmax_plus_lme",
+          "seed": 407,
+          "seconds": 0.9323416259139776
+        },
+        "408": {
+          "local_weight": 0.125,
+          "raw_pair_coefficient": 0.1125,
+          "dense_weight": 0.125,
+          "temperature": 0.2,
+          "val_macro_f1": 0.7009306613024238,
+          "val_top1": 0.8807204803202134,
+          "val_rare_f1": 0.6035087719298244,
+          "test_used_for_selection": false,
+          "method": "E5_pair_softmax_plus_lme",
+          "seed": 408,
+          "seconds": 0.9453985271975398
+        }
+      },
+      "E0_retuned": {
+        "406": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": null,
+          "dense_weight": 0.75,
+          "temperature": null,
+          "val_macro_f1": 0.7000053093748047,
+          "val_top1": 0.8769846564376251,
+          "val_rare_f1": 0.5947368421052631,
+          "test_used_for_selection": false,
+          "method": "E0_retuned",
+          "seed": 406,
+          "seconds": 0.08227280201390386
+        },
+        "407": {
+          "local_weight": 0.75,
+          "raw_pair_coefficient": null,
+          "dense_weight": 1.0,
+          "temperature": null,
+          "val_macro_f1": 0.6992826086269618,
+          "val_top1": 0.8783188792528352,
+          "val_rare_f1": 0.6035087719298244,
+          "test_used_for_selection": false,
+          "method": "E0_retuned",
+          "seed": 407,
+          "seconds": 0.07574417209252715
+        },
+        "408": {
+          "local_weight": 0.5,
+          "raw_pair_coefficient": null,
+          "dense_weight": 0.125,
+          "temperature": null,
+          "val_macro_f1": 0.698691821420574,
+          "val_top1": 0.8800533689126084,
+          "val_rare_f1": 0.5982456140350877,
+          "test_used_for_selection": false,
+          "method": "E0_retuned",
+          "seed": 408,
+          "seconds": 0.07675543613731861
+        }
+      }
+    },
+    "validation_summary": [
+      {
+        "method": "E0_baseline",
+        "val_macro_f1_mean": 0.6993265798074467,
+        "val_top1_mean": 0.8784523015343563
+      },
+      {
+        "method": "E1_mean",
+        "val_macro_f1_mean": 0.695834881966768,
+        "val_top1_mean": 0.8775183455637091
+      },
+      {
+        "method": "E2_max",
+        "val_macro_f1_mean": 0.6964475817897172,
+        "val_top1_mean": 0.8765399154992216
+      },
+      {
+        "method": "E3_pair_uniform",
+        "val_macro_f1_mean": 0.695834881966768,
+        "val_top1_mean": 0.8775183455637091
+      },
+      {
+        "method": "E4_pair_softmax",
+        "val_macro_f1_mean": 0.6976844745357497,
+        "val_top1_mean": 0.8776517678452302
+      },
+      {
+        "method": "E5_pair_softmax_plus_lme",
+        "val_macro_f1_mean": 0.7000728597680634,
+        "val_top1_mean": 0.8786746720035579
+      },
+      {
+        "method": "E0_retuned",
+        "val_macro_f1_mean": 0.6993265798074467,
+        "val_top1_mean": 0.8784523015343563
+      }
+    ],
+    "selected_method": "E5_pair_softmax_plus_lme",
+    "test_used_for_selection": false,
+    "all_three_seeds_sealed": true,
+    "matched_grid_control": "E0_retuned separates coefficient retuning from a new pooling rule",
+    "frozen_baseline_id": "streetclip_fulltrain_ema_uniform_top10_20261213"
+  }
+}

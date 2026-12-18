@@ -1,0 +1,138 @@
+--- PAGE 1 ---
+CS406 • PHÂN LOẠI QUỐC GIA TỪ ẢNH GEOGUESSR 
+BÁO CÁO THỰC NGHIỆM 
+Phân loại quốc gia/vùng lãnh thổ từ ảnh GeoGuessr – CS406 
+I. Tổng quan các phương pháp thực nghiệm 
+Bài toán dự đoán 124 nhãn quốc gia/vùng lãnh thổ từ ảnh GeoGuessr. Các phương pháp dùng cùng 
+phân hoạch dữ liệu cố định và tiền xử l ý; khác nhau chủ yếu ở độ phân giải, cách kết hợp góc nhìn 
+và chiến lược huấn luyện bộ phân loại [1, 2]. Kích thước dưới đây theo thứ tự rộng × cao. 
+Bảng 1. Thiết kế và mục tiêu của các phương pháp 
+Phương 
+pháp Đầu vào và kiến trúc Chiến lược và mục tiêu 
+E1 
+Một ảnh toàn cục 896×384. ConvNeXt-Tiny 
+tiền huấn luyện ImageNet, đặc trưng 768 chiều 
+và Linear 124 lớp. 
+Fine-tune toàn bộ mô hình trên phân bố tự 
+nhiên, CE không trọng số lớp. Thiết lập mốc 
+chuẩn cho các so sánh tiếp theo. 
+E1-HR Giữ ConvNeXt-Tiny và head của thiết kế E1; tăng ảnh toàn cục lên 1344×576. Giữ loss và sampling như E1, khởi tạo độc lập từ cùng trọng số ImageNet. Kiểm tra riêng tác động của việc tăng độ phân giải toàn ảnh. 
+E2 
+Một global 896×384 và 4 local 320×320, cùng 
+một ConvNeXt-Tiny encoder. Nối global với 
+trung bình local thành 1536 chiều, rồi Linear 
+124 lớp. 
+Fine-tune encoder dùng chung với một CE trên 
+đầu ra hợp nhất. Kết hợp bối cảnh toàn cảnh và 
+chi tiết cục bộ; không thêm head local hay 
+attention. 
+E3 
+Dùng đặc trưng cố định từ checkpoint E1 (768 
+chiều) hoặc E2 (1536 chiều); đóng băng 
+backbone và huấn luyện lại Linear để giải 
+quyết vấn đề data imbalance. 
+So sánh natural head retraining với cRT (chọn 
+lớp đồng đều rồi chọn ảnh trong lớp). Mỗi cặp 
+giữ cùng đặc trưng, khởi tạo head và ngân sách 
+để khảo sát ảnh hưởng của sampling. 
+ 
+  
+E1-HR là đối chứng tăng độ phân giải và đã có kết quả validation trên ba seed. E2 và E3 chưa có kết quả chính
+thức; thiết kế dự kiến của E3 chưa phải kết quả thực nghiệm [1, 6].
+Phạm vi báo cáo: kết quả E1 và E1-HR trên validation; không đưa kết quả pilot vào các bảng đánh giá chính
+thức.
+Trang 1 / 4
+--- PAGE 2 ---
+CS406 • PHÂN LOẠI QUỐC GIA TỪ ẢNH GEOGUESSR 
+II. Kết quả thực nghiệm E1 
+E1 dùng 34,997 ảnh train và 7,497 ảnh validation, đầu vào 896×384, fine -tune toàn bộ mô hình 
+trong 8 epoch với 8 lượt validation đầy đủ; không early stopping. Macro -F1 chỉ lấy trung bình trên 
+106 lớp có nhãn thật trong validation [2, 4]. 
+2.1 Learning-rate tuning 
+Bảng 2. Bốn LR thử nghiệm với seed 1001 
+Learning Rate Số epoch Epoch tốt nhất Macro-F1 tốt nhất (%) 
+2.5 × 10^-5 8 8 41.8404 
+5 × 10^-5 8 7 45.1923 
+1 × 10^-4 (chọn) 8 7 45.2488 
+2 × 10^-4 8 7 36.2565 
+ 
+2.2 Kết quả E1 trên 3 final seeds 
+Bảng 3. Metric tại checkpoint được chọn; đơn vị: % 
+Seed 
+Epoch 
+được 
+chọn 
+Macro-F1 Weighted-F1 Top-1 Top-3 Top-5 
+2001 8 44.0540 74.3008 75.4702 89.0890 92.7571 
+3001 7 43.9046 74.1386 75.4835 88.8355 92.5570 
+4001 8 44.8660 74.4453 75.5636 89.0756 92.5170 
+Mean ± Std 44.2748 ± 0.5174 74.2949 ± 0.1534 75.5058 ± 0.0505 89.0000 ± 0.1426 92.6104 ± 0.1286 
+  
+Trang 2 / 4
+--- PAGE 3 ---
+CS406 • PHÂN LOẠI QUỐC GIA TỪ ẢNH GEOGUESSR
+III. Kết quả thực nghiệm E1-HR
+E1-HR dùng 34,997 ảnh train và 7,497 ảnh validation, đầu vào 1344×576, fine-tune toàn bộ mô
+hình trong 8 epoch với 8 lượt validation đầy đủ; không early stopping. Macro-F1 chỉ lấy trung bình
+trên 106 lớp có nhãn thật trong validation [6].
+3.1 Learning-rate tuning
+Bảng 4. Bốn LR thử nghiệm với seed 1001
+Learning Rate Số epoch Epoch tốt nhất Macro-F1 tốt nhất (%)
+2.5 × 10^-5 8 8 45.1715
+5 × 10^-5 (chọn) 8 7 48.1614
+1 × 10^-4 8 7 47.9616
+2 × 10^-4 8 7 36.1063
+3.2 Kết quả E1-HR trên 3 final seeds
+Bảng 5. Metric tại checkpoint được chọn; đơn vị: %
+Seed
+Epoch
+được
+chọn
+Macro-F1 Weighted-F1 Top-1 Top-3 Top-5
+2001 7 46.9210 77.4304 78.5648 91.5033 94.5845
+3001 8 47.0297 77.4309 78.5648 91.2365 94.4244
+4001 8 48.2867 77.5892 78.5514 91.1298 94.3311
+Mean ± Std 47.4125± 0.7590 77.4835± 0.0916 78.5603± 0.0077 91.2898± 0.1924 94.4467± 0.1282
+Mean ± Std là trung bình số học và độ lệch chuẩn mẫu (ddof = 1) trên ba seed, tính trước khi làm tròn; mọi
+metric của mỗi seed lấy từ cùng checkpoint được chọn [6].
+LR được chọn: 5 × 10^-5. Checkpoint được chọn theo validation Macro-F1; chỉ thay khi cải thiện lớn hơn τ =
+1e-6, giữ epoch sớm hơn khi hòa. Giữa các LR, chọn LR nhỏ nhất trong nhóm cách cực đại không quá τ.
+Trạng thái gate: HR-G0, HR-G1, HR-G2, HR-G3a và HR-G3b đều PASS; HR-G2/G3a/G3b theo xác nhận của
+người thực nghiệm ngày 05/11/2026. HR closeout chờ review.
+Kết quả chỉ trên validation; final test vẫn LOCKED và số ảnh test đã mở là 0. Phân hoạch cố định chưa chứng
+minh tính độc lập địa lý/panorama; ba seed chưa đủ để kết luận ý nghĩa thống kê [6].
+Trang 3 / 4
+--- PAGE 4 ---
+CS406 • PHÂN LOẠI QUỐC GIA TỪ ẢNH GEOGUESSR 
+ 
+Nguồn đối chiếu trong dự án 
+[1] docs/master_spec.md — thiết kế E1, E1-HR, E2 và E3. 
+[2] docs/E1/specs.md; docs/E1/e1_numeric_contract_v1.json — giao thức E1 và quy tắc lựa chọn. 
+[3] src/e1/e1_tuning_4lr_8epochs.csv; src/e1/closeout_evidence/selection_v1.json — tuning chính thức. 
+[4] src/e1/e1_final_3seeds_8epochs.csv; src/e1/e1_three_seed_validation_report_v1.json và .md — kết quả ba seed. 
+[5] src/e1/validation_analysis_seed{2001,3001,4001}/; docs/E1/closeout_review.md — phân tích và xác minh 
+train/validation. 
+IV. So sánh tổng hợp các phương pháp
+Bảng tổng hợp điền kết quả chính thức của E1 và E1-HR trên validation. Dấu “-” biểu thị chưa có
+kết quả, không phải điểm bằng 0. E2 và E3 sẽ được bổ sung sau khi hoàn tất train/validation.
+Bảng 6. So sánh trên validation; metric theo Mean ± Std, đơn vị: %
+Thí
+nghiệm
+Phương pháp / đầu
+vào Macro-F1 Weighted-F1 Top-1 Top-3 Top-5
+E1 Baseline: global896×384 44.2748± 0.5174 74.2949± 0.1534 75.5058± 0.0505 89.0000± 0.1426 92.6104± 0.1286
+E1-HR Global độ phân giải cao1344×576 47.4125± 0.7590 77.4835± 0.0916 78.5603± 0.0077 91.2898± 0.1924 94.4467± 0.1282
+E2
+Global 896×384 + 4
+local 320×320; encoder
+dùng chung
+- - - - -
+E3
+Đặc trưng E1/E2 đóng
+băng; natural head
+retraining / cRT
+- - - - -
+[6] docs/E1-HR/specs.md; src/e1hr/tuning-4lr/tuning_report.json;
+src/e1hr/final-report-v1/e1hr_three_seed_validation_report_v1.json và .md;
+src/e1hr/final-report-v1/e1hr_three_seed_validation_report_v1_vs_e1.json.
+Trang 4 / 4

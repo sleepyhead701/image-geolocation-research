@@ -1,0 +1,52 @@
+{
+  "global_config": {
+    "rank": 8,
+    "alpha": 16,
+    "last_blocks": 2,
+    "epochs": 6,
+    "lr_head": 0.0001,
+    "lr_lora": 0.0001,
+    "effective_batch": 32
+  },
+  "initial_head_config": {
+    "epochs": 100,
+    "patience": 101,
+    "batch_size": 512,
+    "image_batch_size": 16,
+    "num_workers": 4,
+    "lr_linear": 0.003,
+    "lr_cosine": 0.001,
+    "weight_decay": 0.0001,
+    "cosine_scale": 25.0,
+    "deterministic": true,
+    "train_sampling": "shuffle"
+  },
+  "initial_head": {
+    "name": "cosine_la_tau05",
+    "kind": "cosine",
+    "loss": "logit_adjusted",
+    "tau": 0.5
+  },
+  "selected_input": {
+    "stage": "resolution672",
+    "variant": "cosine_la_tau05",
+    "macro_f1": 0.6593947551161539,
+    "top1": 0.8613742494996665,
+    "cache": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/resolution672/features",
+    "directory": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/resolution672/cosine_la_tau05",
+    "width": 672,
+    "height": 294
+  },
+  "epoch": 6,
+  "source_spec_keys": [
+    "manifest_sha256",
+    "cache",
+    "initial_checkpoint_sha256",
+    "config",
+    "size",
+    "source_sha256",
+    "method",
+    "seed",
+    "initial_head"
+  ]
+}

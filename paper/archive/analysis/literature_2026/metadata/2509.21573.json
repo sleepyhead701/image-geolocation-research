@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2509.21573",
+  "url": "https://arxiv.org/abs/2509.21573",
+  "checked_on": "2026-10-20",
+  "title": "Enhancing Contrastive Learning for Geolocalization by Discovering Hard Negatives on Semivariograms",
+  "authors": [
+    "Chen, Boyi",
+    "Wang, Zhangyu",
+    "Deuser, Fabian",
+    "Zollner, Johann Maximilian",
+    "Werner, Martin"
+  ],
+  "first_submission": "2025/09/25",
+  "abstract": "Abstract: Accurate and robust image-based geo-localization at a global scale is challenging due to diverse environments, visually ambiguous scenes, and the lack of distinctive landmarks in many regions. While contrastive learning methods show promising performance by aligning features between street-view images and corresponding locations, they neglect the underlying spatial dependency in the geographic space. As a result, they fail to address the issue of false negatives -- image pairs that are both visually and geographically similar but labeled as negatives, and struggle to effectively distinguish hard negatives, which are visually similar but geographically distant. To address this issue, we propose a novel spatially regularized contrastive learning strategy that integrates a semivariogram, which is a geostatistical tool for modeling how spatial correlation changes with distance. We fit the semivariogram by relating the distance of images in feature space to their geographical distance, capturing the expected visual content in a spatial correlation. With the fitted semivariogram, we define the expected visual dissimilarity at a given spatial distance as reference to identify hard negatives and false negatives. We integrate this strategy into GeoCLIP and evaluate it on the OSV5M dataset, demonstrating that explicitly modeling spatial priors improves image-based geo-localization performance, particularly at finer granularity.",
+  "history": "Submission history From: Zhangyu Wang [ view email ] [v1] Thu, 25 Sep 2025 20:53:06 UTC (321 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

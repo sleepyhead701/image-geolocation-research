@@ -1,0 +1,32 @@
+\subsection{B2. Mục tiêu, nội dung, kế hoạch nghiên cứu}
+\subsection{B2.1. Mục tiêu}
+\tieu{Mục tiêu tổng quát.} Xác định điều kiện để các vùng cắt giúp phân biệt những quốc gia dễ nhầm lẫn và xây dựng cách kết hợp thông tin cục bộ với toàn cảnh khi xếp hạng ứng viên.
+
+\tieu{Mục tiêu cụ thể}
+\begin{enumerate}
+\item Đếm số lỗi được sửa và phát sinh khi thêm hoặc bỏ vùng cắt, theo cặp quốc gia và nhóm lớp có số ảnh khác nhau.
+\item Tách tác động của độ chi tiết và ngữ cảnh khỏi ảnh hưởng của phần đệm, vị trí và số phần tử ảnh mà bộ mã hóa xử lý.
+\item So sánh cách chọn vùng theo cặp ứng viên với cách gộp theo lớp về Macro-F1, tỷ lệ dự đoán đúng và thời gian suy luận.
+\end{enumerate}
+
+\subsection{B2.2. Nội dung và phương pháp nghiên cứu}
+\subsubsection{Nội dung 1. Chuẩn hóa dữ liệu và tái lập mô hình đối chứng}
+\pp Sau khi loại một bản sao trùng hoàn toàn, bộ ảnh chụp màn hình GeoGuessr còn 49.996 ảnh thuộc 124 nhãn. Tập huấn luyện, xác thực và kiểm thử lần lượt gồm 34.997, 7.495 và 7.504 ảnh. Các ảnh gần trùng đã phát hiện nằm cùng tập. Cách chia này chưa bảo đảm độc lập về địa điểm.
+
+Nhóm che giao diện trước khi cắt ảnh. Mô hình đối chứng dùng StreetCLIP tinh chỉnh bằng LoRA~\cite{lora} với điểm số điều chỉnh theo tần suất lớp~\cite{logit}. Sau khi lấy trung bình trượt hàm mũ của trọng số LoRA, nhóm học lại các bộ phân loại và cố định mô hình để khảo sát đầu vào.
+
+\ketqua Danh sách ảnh có mã kiểm tra, cấu hình tiền xử lý và bảng dự đoán có thể đối chiếu với từng lần chạy trong Bảng~\ref{tab:nen}.
+
+\subsubsection{Nội dung 2. Đo đóng góp của từng vùng đối với quyết định xếp hạng}
+\pp Toàn ảnh cho điểm \(G\) và danh sách \(C\) gồm 10 ứng viên. Từ cùng lượt mã hóa, nhóm lấy trung bình đặc trưng các mảnh ảnh hợp lệ trên lưới để tính điểm \(D\). Bốn vùng góc, mỗi vùng bao phủ 65\% chiều rộng và 65\% chiều cao ảnh gốc, cho điểm \(\ell_{r,c}\) của vùng \(r\) đối với nhãn \(c\). Hình~\ref{fig:mo-hinh} mô tả cách kết hợp ba nguồn điểm.
+
+\input{so-do}
+
+Với mỗi \(c\in C\), mô hình đối chứng gộp điểm theo lớp và tính điểm xếp hạng
+\[
+ L(c)=\log\!\left(\frac{1}{4}\sum_{r=1}^{4}\exp(\ell_{r,c})\right),
+ \qquad S(c)=G(c)+\lambda L(c)+\beta D(c).
+\]
+Nhóm cố định \(C\) và các hệ số \(\lambda,\beta\) đã chọn trên tập xác thực. Với nhãn đang dẫn đầu, nhóm bỏ một hoặc hai vùng có điểm cao nhất cho nhãn đó, rồi so với bỏ vùng điểm thấp nhất và trung bình mọi cách bỏ cùng số vùng. Mẫu số trong logarit đổi thành số vùng còn lại. Việc chọn vùng để bỏ không dùng nhãn đúng.
+
+\ketqua Bảng thay đổi thứ hạng và số lượt dự đoán chuyển từ sai sang đúng hoặc ngược lại khi bỏ vùng.

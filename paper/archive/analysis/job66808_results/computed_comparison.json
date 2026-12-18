@@ -1,0 +1,280 @@
+{
+  "comparison": [
+    {
+      "metric": "Top-1",
+      "old_mean_pct": 87.07800284292821,
+      "old_std_pp": 0.0780845585965156,
+      "osv_mean_pct": 55.08237153393038,
+      "osv_std_pp": 0.1655870369714483,
+      "delta_pp": -31.99563130899784,
+      "rerank_vs_global_pp": -0.5048449148348455
+    },
+    {
+      "metric": "Top-5",
+      "old_mean_pct": 97.87668798862829,
+      "old_std_pp": 0.04071229295447328,
+      "osv_mean_pct": 81.86668901553246,
+      "osv_std_pp": 0.03202718907771079,
+      "delta_pp": -16.00999897309583,
+      "rerank_vs_global_pp": 0.0
+    },
+    {
+      "metric": "Macro-F1",
+      "old_mean_pct": 64.31823491865656,
+      "old_std_pp": 0.3799317990251275,
+      "osv_mean_pct": 28.122205887858588,
+      "osv_std_pp": 0.11804263389564632,
+      "delta_pp": -36.19602903079797,
+      "rerank_vs_global_pp": 0.20620458620739246
+    },
+    {
+      "metric": "F1 1-19",
+      "old_mean_pct": 41.210317460317455,
+      "old_std_pp": 1.601744804815387,
+      "osv_mean_pct": 13.66354411329263,
+      "osv_std_pp": 0.24433637350906906,
+      "delta_pp": -27.54677334702483,
+      "rerank_vs_global_pp": 0.8630288329546987
+    },
+    {
+      "metric": "F1 20-99",
+      "old_mean_pct": 61.326397241892394,
+      "old_std_pp": 1.0266415369250812,
+      "osv_mean_pct": 20.490343353627598,
+      "osv_std_pp": 0.028621212916999143,
+      "delta_pp": -40.8360538882648,
+      "rerank_vs_global_pp": 1.1276910301637995
+    }
+  ],
+  "common_supported_labels_f1_full_confusion": {
+    "all": {
+      "labels": 104,
+      "old_mean_pct": 64.56615030313878,
+      "osv_mean_pct": 30.55585832046173,
+      "delta_pp": -34.010291982677046
+    },
+    "1-19": {
+      "labels": 17,
+      "old_mean_pct": 33.21195144724556,
+      "osv_mean_pct": 20.897185114447556,
+      "delta_pp": -12.314766332798008
+    },
+    "20-99": {
+      "labels": 31,
+      "old_mean_pct": 61.326397241892394,
+      "osv_mean_pct": 20.490343353627598,
+      "delta_pp": -40.8360538882648
+    }
+  },
+  "rare_class_examples_by_support": [
+    {
+      "label": "China",
+      "original_unique_images": 13,
+      "old_test_samples": 2,
+      "osv_test_samples": 4370,
+      "osv_f1_pct": 35.88970876230029,
+      "old_f1_pct": 50.0
+    },
+    {
+      "label": "Mozambique",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 1870,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Tanzania",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 1599,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Madagascar",
+      "original_unique_images": 13,
+      "old_test_samples": 2,
+      "osv_test_samples": 1478,
+      "osv_f1_pct": 24.42632581271309,
+      "old_f1_pct": 100.0
+    },
+    {
+      "label": "Pakistan",
+      "original_unique_images": 19,
+      "old_test_samples": 3,
+      "osv_test_samples": 1351,
+      "osv_f1_pct": 57.30940449306367,
+      "old_f1_pct": 85.71428571428571
+    },
+    {
+      "label": "Vietnam",
+      "original_unique_images": 15,
+      "old_test_samples": 2,
+      "osv_test_samples": 1084,
+      "osv_f1_pct": 14.189975154322584,
+      "old_f1_pct": 66.66666666666666
+    },
+    {
+      "label": "Belarus",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 1055,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Myanmar",
+      "original_unique_images": 2,
+      "old_test_samples": 1,
+      "osv_test_samples": 1042,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "Iraq",
+      "original_unique_images": 2,
+      "old_test_samples": 1,
+      "osv_test_samples": 410,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "Paraguay",
+      "original_unique_images": 2,
+      "old_test_samples": 1,
+      "osv_test_samples": 404,
+      "osv_f1_pct": 0.1606425702811245,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "Lebanon",
+      "original_unique_images": 8,
+      "old_test_samples": 1,
+      "osv_test_samples": 249,
+      "osv_f1_pct": 10.104458289576257,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "Nepal",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 245,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Greenland",
+      "original_unique_images": 11,
+      "old_test_samples": 2,
+      "osv_test_samples": 213,
+      "osv_f1_pct": 78.6628625109288,
+      "old_f1_pct": 93.33333333333333
+    },
+    {
+      "label": "Venezuela",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 203,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Curacao",
+      "original_unique_images": 9,
+      "old_test_samples": 1,
+      "osv_test_samples": 133,
+      "osv_f1_pct": 53.28933192710282,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "Bermuda",
+      "original_unique_images": 3,
+      "old_test_samples": 1,
+      "osv_test_samples": 98,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "South Sudan",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 80,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Faroe Islands",
+      "original_unique_images": 9,
+      "old_test_samples": 1,
+      "osv_test_samples": 76,
+      "osv_f1_pct": 38.40058960647196,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "Armenia",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 61,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Svalbard and Jan Mayen",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 39,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Qatar",
+      "original_unique_images": 1,
+      "old_test_samples": 0,
+      "osv_test_samples": 31,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": null
+    },
+    {
+      "label": "Aland",
+      "original_unique_images": 9,
+      "old_test_samples": 1,
+      "osv_test_samples": 19,
+      "osv_f1_pct": 3.3333333333333335,
+      "old_f1_pct": 66.66666666666666
+    },
+    {
+      "label": "Martinique",
+      "original_unique_images": 2,
+      "old_test_samples": 1,
+      "osv_test_samples": 18,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "US Virgin Islands",
+      "original_unique_images": 6,
+      "old_test_samples": 1,
+      "osv_test_samples": 13,
+      "osv_f1_pct": 25.09157509157509,
+      "old_f1_pct": 0.0
+    },
+    {
+      "label": "Jersey",
+      "original_unique_images": 12,
+      "old_test_samples": 2,
+      "osv_test_samples": 8,
+      "osv_f1_pct": 0.0,
+      "old_f1_pct": 55.55555555555556
+    },
+    {
+      "label": "Isle of Man",
+      "original_unique_images": 11,
+      "old_test_samples": 2,
+      "osv_test_samples": 6,
+      "osv_f1_pct": 14.393939393939394,
+      "old_f1_pct": 46.666666666666664
+    }
+  ],
+  "cohorts_are_original_unique_image_count": true
+}

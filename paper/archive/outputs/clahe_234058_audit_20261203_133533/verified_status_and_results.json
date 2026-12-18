@@ -1,0 +1,1175 @@
+{
+  "checked_at_utc": "2026-12-03T06:35:27.973396+00:00",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "jobs": [
+    {
+      "method": "clahe",
+      "job_id": "234058",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_clahe_recovery_20261201_112323",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_clahe_recovery_20261201_112323_234058.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_clahe_recovery_20261201_112323_234058.err",
+      "output_exists": true,
+      "complete": true,
+      "validation_selection": {
+        "test_used_for_selection": false,
+        "per_seed": [
+          {
+            "seed": 406,
+            "variant": "original_crops_retrained",
+            "epoch": 55,
+            "weight": 0.75,
+            "val_macro_f1": 0.6855677373454544,
+            "val_top1": 0.8716477651767846,
+            "trainable_parameters": 95232
+          },
+          {
+            "seed": 406,
+            "variant": "clahe_crops",
+            "epoch": 37,
+            "weight": 0.5,
+            "val_macro_f1": 0.6811930023997811,
+            "val_top1": 0.8705803869246164,
+            "trainable_parameters": 95232
+          },
+          {
+            "seed": 407,
+            "variant": "original_crops_retrained",
+            "epoch": 24,
+            "weight": 0.5,
+            "val_macro_f1": 0.6872592574197315,
+            "val_top1": 0.8724482988659106,
+            "trainable_parameters": 95232
+          },
+          {
+            "seed": 407,
+            "variant": "clahe_crops",
+            "epoch": 24,
+            "weight": 0.5,
+            "val_macro_f1": 0.689926180582108,
+            "val_top1": 0.8716477651767846,
+            "trainable_parameters": 95232
+          },
+          {
+            "seed": 408,
+            "variant": "original_crops_retrained",
+            "epoch": 23,
+            "weight": 0.5,
+            "val_macro_f1": 0.6884585508270954,
+            "val_top1": 0.8716477651767846,
+            "trainable_parameters": 95232
+          },
+          {
+            "seed": 408,
+            "variant": "clahe_crops",
+            "epoch": 44,
+            "weight": 0.5,
+            "val_macro_f1": 0.6840899314660184,
+            "val_top1": 0.8719146097398266,
+            "trainable_parameters": 95232
+          }
+        ],
+        "method": "clahe",
+        "variant_chosen_by_validation": "original_crops_retrained"
+      },
+      "completion_checks": {
+        "original_inputs_unchanged": true,
+        "global_replay_passed": null,
+        "baseline_replay_passed": true,
+        "top5_preserved": true,
+        "local_head_training_runs": null,
+        "training_runs": 6,
+        "variant_chosen_by_validation": "original_crops_retrained"
+      },
+      "complete_sha256": "0bbbbfbf4f33710e535c71c49a4a79fb1fe1226608fd5c2eca833f40ba4a97d9",
+      "summary_csv": [
+        {
+          "variant": "baseline_release_6433",
+          "runs": "3",
+          "test_images": "7504",
+          "top1_accuracy_mean": "0.8708244491826581",
+          "top1_accuracy_std": "0.0006297728713022746",
+          "top5_accuracy_mean": "0.9787668798862829",
+          "top5_accuracy_std": "0.0004071229295447328",
+          "macro_f1_supported_mean": "0.643275799622609",
+          "macro_f1_supported_std": "0.003884116669020988",
+          "samples_1-19": "36",
+          "labels_1-19": "24",
+          "macro_f1_1-19_mean": "0.4121031746031746",
+          "macro_f1_1-19_std": "0.01601744804815387",
+          "samples_20-99": "269",
+          "labels_20-99": "31",
+          "macro_f1_20-99_mean": "0.6132664286384134",
+          "macro_f1_20-99_std": "0.010544557839818803",
+          "samples_100-499": "1040",
+          "labels_100-499": "33",
+          "macro_f1_100-499_mean": "0.681955063277409",
+          "macro_f1_100-499_std": "0.0020177102128691995",
+          "samples_500+": "6159",
+          "labels_500+": "23",
+          "macro_f1_500+_mean": "0.8694504865951339",
+          "macro_f1_500+_std": "0.0008448997337238704"
+        },
+        {
+          "variant": "original_crops_retrained",
+          "runs": "3",
+          "test_images": "7504",
+          "top1_accuracy_mean": "0.8708244491826581",
+          "top1_accuracy_std": "0.0006297728713022746",
+          "top5_accuracy_mean": "0.9787668798862829",
+          "top5_accuracy_std": "0.0004071229295447328",
+          "macro_f1_supported_mean": "0.643275799622609",
+          "macro_f1_supported_std": "0.003884116669020988",
+          "samples_1-19": "36",
+          "labels_1-19": "24",
+          "macro_f1_1-19_mean": "0.4121031746031746",
+          "macro_f1_1-19_std": "0.01601744804815387",
+          "samples_20-99": "269",
+          "labels_20-99": "31",
+          "macro_f1_20-99_mean": "0.6132664286384134",
+          "macro_f1_20-99_std": "0.010544557839818803",
+          "samples_100-499": "1040",
+          "labels_100-499": "33",
+          "macro_f1_100-499_mean": "0.681955063277409",
+          "macro_f1_100-499_std": "0.0020177102128691995",
+          "samples_500+": "6159",
+          "labels_500+": "23",
+          "macro_f1_500+_mean": "0.8694504865951339",
+          "macro_f1_500+_std": "0.0008448997337238704"
+        },
+        {
+          "variant": "clahe_crops",
+          "runs": "3",
+          "test_images": "7504",
+          "top1_accuracy_mean": "0.8718017057569296",
+          "top1_accuracy_std": "0.0016212053652180367",
+          "top5_accuracy_mean": "0.9787668798862829",
+          "top5_accuracy_std": "0.0004071229295447328",
+          "macro_f1_supported_mean": "0.6449662409145072",
+          "macro_f1_supported_std": "0.004986634136687281",
+          "samples_1-19": "36",
+          "labels_1-19": "24",
+          "macro_f1_1-19_mean": "0.4088624338624338",
+          "macro_f1_1-19_std": "0.005613127617121342",
+          "samples_20-99": "269",
+          "labels_20-99": "31",
+          "macro_f1_20-99_mean": "0.6169342299312178",
+          "macro_f1_20-99_std": "0.008254663522533784",
+          "samples_100-499": "1040",
+          "labels_100-499": "33",
+          "macro_f1_100-499_mean": "0.6865787888737497",
+          "macro_f1_100-499_std": "0.004840821009792743",
+          "samples_500+": "6159",
+          "labels_500+": "23",
+          "macro_f1_500+_mean": "0.8694127464395823",
+          "macro_f1_500+_std": "0.0007266455980004499"
+        }
+      ],
+      "training_progress": [
+        {
+          "path": "train/clahe_crops/seed_406/validation_history.csv",
+          "last": {
+            "epoch": "60",
+            "weight": "0.5",
+            "val_macro_f1": "0.6789221855115791",
+            "val_top1": "0.8708472314876584"
+          }
+        },
+        {
+          "path": "train/clahe_crops/seed_407/validation_history.csv",
+          "last": {
+            "epoch": "60",
+            "weight": "0.5",
+            "val_macro_f1": "0.686767184314199",
+            "val_top1": "0.8728485657104736"
+          }
+        },
+        {
+          "path": "train/clahe_crops/seed_408/validation_history.csv",
+          "last": {
+            "epoch": "60",
+            "weight": "0.5",
+            "val_macro_f1": "0.6817115528736211",
+            "val_top1": "0.8716477651767846"
+          }
+        },
+        {
+          "path": "train/original_crops_retrained/seed_406/validation_history.csv",
+          "last": {
+            "epoch": "60",
+            "weight": "0.75",
+            "val_macro_f1": "0.6848471596517339",
+            "val_top1": "0.8717811874583056"
+          }
+        },
+        {
+          "path": "train/original_crops_retrained/seed_407/validation_history.csv",
+          "last": {
+            "epoch": "60",
+            "weight": "0.75",
+            "val_macro_f1": "0.6851393198407134",
+            "val_top1": "0.8731154102735157"
+          }
+        },
+        {
+          "path": "train/original_crops_retrained/seed_408/validation_history.csv",
+          "last": {
+            "epoch": "60",
+            "weight": "0.5",
+            "val_macro_f1": "0.6855731975593016",
+            "val_top1": "0.8733822548365577"
+          }
+        }
+      ],
+      "cache_progress": {
+        "clahe_features/seed_407/progress.json": {
+          "completed": 49996,
+          "fingerprint": "77e7ac3de5594d571a3d2a5a1a17c84bdda7b938d21d232467d1b4a73574c751"
+        },
+        "clahe_features/seed_408/progress.json": {
+          "completed": 49996,
+          "fingerprint": "66fb7cc371a72dfe3e77752828a1766aaefbfa2a7ab744cb6de73531a73a113a"
+        }
+      },
+      "audited_results": {
+        "baseline_release_6433": {
+          "per_seed": [
+            {
+              "seed": 406,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.8715351812366737,
+                "top5_accuracy": 0.978411513859275,
+                "macro_f1_supported": 0.6418336125276313,
+                "macro_f1_1-19": 0.4176587301587301,
+                "macro_f1_20-99": 0.601091576216938
+              },
+              "predictions_sha256": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967",
+              "metrics_sha256": "8de4c603bf8692e5b5b6c010ab4c20f628624e30d243e11a03fe2d890773df95"
+            },
+            {
+              "seed": 407,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.8706023454157783,
+                "top5_accuracy": 0.9786780383795309,
+                "macro_f1_supported": 0.6476747233165122,
+                "macro_f1_1-19": 0.4246031746031746,
+                "macro_f1_20-99": 0.6192218456685841
+              },
+              "predictions_sha256": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778",
+              "metrics_sha256": "2a6c06866222946694e089bdf43c2e6923dc0175f43beb6fe9a8a9a41d101eac"
+            },
+            {
+              "seed": 408,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.8703358208955224,
+                "top5_accuracy": 0.9792110874200426,
+                "macro_f1_supported": 0.6403190630236831,
+                "macro_f1_1-19": 0.39404761904761904,
+                "macro_f1_20-99": 0.6194858640297182
+              },
+              "predictions_sha256": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376",
+              "metrics_sha256": "e012176b2da2cde24026b6c97983cfccc6268f3a287c013d362e27b4be14eda2"
+            }
+          ],
+          "runs": 3,
+          "statistics": {
+            "top1_accuracy": {
+              "mean": 0.8708244491826581,
+              "std": 0.0006297728713022746,
+              "delta_vs_release_pp": 0.0
+            },
+            "top5_accuracy": {
+              "mean": 0.9787668798862829,
+              "std": 0.0004071229295447328,
+              "delta_vs_release_pp": 0.0
+            },
+            "macro_f1_supported": {
+              "mean": 0.6432757996226088,
+              "std": 0.0038841166690208404,
+              "delta_vs_release_pp": 0.0
+            },
+            "macro_f1_1-19": {
+              "mean": 0.4121031746031746,
+              "std": 0.01601744804815388,
+              "delta_vs_release_pp": 0.0
+            },
+            "macro_f1_20-99": {
+              "mean": 0.6132664286384134,
+              "std": 0.01054455783981877,
+              "delta_vs_release_pp": 0.0
+            }
+          }
+        },
+        "clahe_crops": {
+          "per_seed": [
+            {
+              "seed": 406,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.872867803837953,
+                "top5_accuracy": 0.978411513859275,
+                "macro_f1_supported": 0.649026103631506,
+                "macro_f1_1-19": 0.4121031746031746,
+                "macro_f1_20-99": 0.6233647243234383
+              },
+              "predictions_sha256": "5ec10e71b371dcc9a16d6568a8329f8d9ab167a24b80ea5710a66ea3f01d9d27",
+              "metrics_sha256": "bbccc013d98dfe56f3616c54244935466e2e8340077ab95e22ea2b1950849533"
+            },
+            {
+              "seed": 407,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.8699360341151386,
+                "top5_accuracy": 0.9786780383795309,
+                "macro_f1_supported": 0.6394001172461187,
+                "macro_f1_1-19": 0.4023809523809524,
+                "macro_f1_20-99": 0.6076258697151509
+              },
+              "predictions_sha256": "0eac89b43245b5f8f3023b65eb8aa5e7c39c2724f95c026195467a3f6f98a28d",
+              "metrics_sha256": "4cdbd0e65caea7e02a9b336a10b7df9734a3b39cb5f6f753783cb1d8940923db"
+            },
+            {
+              "seed": 408,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.8726012793176973,
+                "top5_accuracy": 0.9792110874200426,
+                "macro_f1_supported": 0.6464725018658967,
+                "macro_f1_1-19": 0.4121031746031746,
+                "macro_f1_20-99": 0.6198120957550642
+              },
+              "predictions_sha256": "d925482d278c7b1deda89c1020ec69d0a6a08ccdf927fe0c042e08fcc17e9673",
+              "metrics_sha256": "eaaa60955d897476fae072eebc641dc3cafde448f469debd1cbb401b52a371b8"
+            }
+          ],
+          "runs": 3,
+          "statistics": {
+            "top1_accuracy": {
+              "mean": 0.8718017057569296,
+              "std": 0.0016212053652180367,
+              "delta_vs_release_pp": 0.09772565742715011
+            },
+            "top5_accuracy": {
+              "mean": 0.9787668798862829,
+              "std": 0.0004071229295447328,
+              "delta_vs_release_pp": 0.0
+            },
+            "macro_f1_supported": {
+              "mean": 0.6449662409145072,
+              "std": 0.004986634136687432,
+              "delta_vs_release_pp": 0.16904412918983258
+            },
+            "macro_f1_1-19": {
+              "mean": 0.40886243386243387,
+              "std": 0.005613127617121342,
+              "delta_vs_release_pp": -0.3240740740740711
+            },
+            "macro_f1_20-99": {
+              "mean": 0.6169342299312178,
+              "std": 0.008254663522533784,
+              "delta_vs_release_pp": 0.3667801292804418
+            }
+          }
+        },
+        "original_crops_retrained": {
+          "per_seed": [
+            {
+              "seed": 406,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.8715351812366737,
+                "top5_accuracy": 0.978411513859275,
+                "macro_f1_supported": 0.6418336125276313,
+                "macro_f1_1-19": 0.4176587301587301,
+                "macro_f1_20-99": 0.601091576216938
+              },
+              "predictions_sha256": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967",
+              "metrics_sha256": "725ca137fa51ad7c0f385513c210544501c84b34f05f947d5b8d5ed169eb04f1"
+            },
+            {
+              "seed": 407,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.8706023454157783,
+                "top5_accuracy": 0.9786780383795309,
+                "macro_f1_supported": 0.6476747233165122,
+                "macro_f1_1-19": 0.4246031746031746,
+                "macro_f1_20-99": 0.6192218456685841
+              },
+              "predictions_sha256": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778",
+              "metrics_sha256": "7df0484063a98009b976d665f270de602b641f052ffd7025c7b153a4132e8e98"
+            },
+            {
+              "seed": 408,
+              "samples": 7504,
+              "supported_labels": 111,
+              "metrics": {
+                "top1_accuracy": 0.8703358208955224,
+                "top5_accuracy": 0.9792110874200426,
+                "macro_f1_supported": 0.6403190630236831,
+                "macro_f1_1-19": 0.39404761904761904,
+                "macro_f1_20-99": 0.6194858640297182
+              },
+              "predictions_sha256": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376",
+              "metrics_sha256": "9fc58d62d036c3d5b121fbe253b5c98a0d9612231f735bc4f0ecc4450dde5edf"
+            }
+          ],
+          "runs": 3,
+          "statistics": {
+            "top1_accuracy": {
+              "mean": 0.8708244491826581,
+              "std": 0.0006297728713022746,
+              "delta_vs_release_pp": 0.0
+            },
+            "top5_accuracy": {
+              "mean": 0.9787668798862829,
+              "std": 0.0004071229295447328,
+              "delta_vs_release_pp": 0.0
+            },
+            "macro_f1_supported": {
+              "mean": 0.6432757996226088,
+              "std": 0.0038841166690208404,
+              "delta_vs_release_pp": 0.0
+            },
+            "macro_f1_1-19": {
+              "mean": 0.4121031746031746,
+              "std": 0.01601744804815388,
+              "delta_vs_release_pp": 0.0
+            },
+            "macro_f1_20-99": {
+              "mean": 0.6132664286384134,
+              "std": 0.01054455783981877,
+              "delta_vs_release_pp": 0.0
+            }
+          }
+        }
+      },
+      "log_tail": "08, 'completed': 27208, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 28008, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 28808, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 29608, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 30408, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 31208, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 32008, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 32808, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 33608, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 34408, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 35208, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 36008, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 36808, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 37608, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 38408, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 39208, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 40008, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 40808, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 41608, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 42408, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 43208, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 44008, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 44808, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 45608, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 46408, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 47208, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 48008, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 48808, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 49608, 'total': 49996}\n{'stage': 'clahe_features', 'seed': 408, 'completed': 49996, 'total': 49996}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 1, \"weight\": 0.25, \"val_macro_f1\": 0.6691086606097316, \"val_top1\": 0.8681787858572382}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 10, \"weight\": 0.5, \"val_macro_f1\": 0.6758160322101444, \"val_top1\": 0.8709806537691794}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 20, \"weight\": 0.5, \"val_macro_f1\": 0.6804987636180785, \"val_top1\": 0.8712474983322215}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 30, \"weight\": 0.5, \"val_macro_f1\": 0.685905145371933, \"val_top1\": 0.8721814543028685}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 40, \"weight\": 0.5, \"val_macro_f1\": 0.6830107218684268, \"val_top1\": 0.8729819879919947}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 50, \"weight\": 0.5, \"val_macro_f1\": 0.686287167224645, \"val_top1\": 0.8740493662441627}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 60, \"weight\": 0.5, \"val_macro_f1\": 0.6855731975593016, \"val_top1\": 0.8733822548365577}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 1, \"weight\": 0.0, \"val_macro_f1\": 0.6651360965710084, \"val_top1\": 0.866177451634423}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 10, \"weight\": 0.5, \"val_macro_f1\": 0.678041358580688, \"val_top1\": 0.8707138092061374}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 20, \"weight\": 0.25, \"val_macro_f1\": 0.6718822454677562, \"val_top1\": 0.8700466977985324}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 30, \"weight\": 0.5, \"val_macro_f1\": 0.6778664539593559, \"val_top1\": 0.8701801200800534}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 40, \"weight\": 0.5, \"val_macro_f1\": 0.6793141051299978, \"val_top1\": 0.8700466977985324}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 50, \"weight\": 0.5, \"val_macro_f1\": 0.6816683774784821, \"val_top1\": 0.8715143428952635}\n{\"stage\": \"classwise_head\", \"seed\": 408, \"epoch\": 60, \"weight\": 0.5, \"val_macro_f1\": 0.6817115528736211, \"val_top1\": 0.8716477651767846}\n{'stage': 'validation_sealed', 'test_used_for_selection': False, 'per_seed': [{'seed': 406, 'variant': 'original_crops_retrained', 'epoch': 55, 'weight': 0.75, 'val_macro_f1': 0.6855677373454544, 'val_top1': 0.8716477651767846, 'trainable_parameters': 95232}, {'seed': 406, 'variant': 'clahe_crops', 'epoch': 37, 'weight': 0.5, 'val_macro_f1': 0.6811930023997811, 'val_top1': 0.8705803869246164, 'trainable_parameters': 95232}, {'seed': 407, 'variant': 'original_crops_retrained', 'epoch': 24, 'weight': 0.5, 'val_macro_f1': 0.6872592574197315, 'val_top1': 0.8724482988659106, 'trainable_parameters': 95232}, {'seed': 407, 'variant': 'clahe_crops', 'epoch': 24, 'weight': 0.5, 'val_macro_f1': 0.689926180582108, 'val_top1': 0.8716477651767846, 'trainable_parameters': 95232}, {'seed': 408, 'variant': 'original_crops_retrained', 'epoch': 23, 'weight': 0.5, 'val_macro_f1': 0.6884585508270954, 'val_top1': 0.8716477651767846, 'trainable_parameters': 95232}, {'seed': 408, 'variant': 'clahe_crops', 'epoch': 44, 'weight': 0.5, 'val_macro_f1': 0.6840899314660184, 'val_top1': 0.8719146097398266, 'trainable_parameters': 95232}], 'method': 'clahe', 'variant_chosen_by_validation': 'original_crops_retrained'}\n{'stage': 'complete', 'method': 'clahe', 'results': [{'variant': 'baseline_release_6433', 'runs': 3, 'test_images': 7504, 'top1_accuracy_mean': 0.8708244491826581, 'top1_accuracy_std': 0.0006297728713022746, 'top5_accuracy_mean': 0.9787668798862829, 'top5_accuracy_std': 0.0004071229295447328, 'macro_f1_supported_mean': 0.643275799622609, 'macro_f1_supported_std': 0.003884116669020988, 'samples_1-19': 36, 'labels_1-19': 24, 'macro_f1_1-19_mean': 0.4121031746031746, 'macro_f1_1-19_std': 0.01601744804815387, 'samples_20-99': 269, 'labels_20-99': 31, 'macro_f1_20-99_mean': 0.6132664286384134, 'macro_f1_20-99_std': 0.010544557839818803, 'samples_100-499': 1040, 'labels_100-499': 33, 'macro_f1_100-499_mean': 0.681955063277409, 'macro_f1_100-499_std': 0.0020177102128691995, 'samples_500+': 6159, 'labels_500+': 23, 'macro_f1_500+_mean': 0.8694504865951339, 'macro_f1_500+_std': 0.0008448997337238704}, {'variant': 'original_crops_retrained', 'runs': 3, 'test_images': 7504, 'top1_accuracy_mean': 0.8708244491826581, 'top1_accuracy_std': 0.0006297728713022746, 'top5_accuracy_mean': 0.9787668798862829, 'top5_accuracy_std': 0.0004071229295447328, 'macro_f1_supported_mean': 0.643275799622609, 'macro_f1_supported_std': 0.003884116669020988, 'samples_1-19': 36, 'labels_1-19': 24, 'macro_f1_1-19_mean': 0.4121031746031746, 'macro_f1_1-19_std': 0.01601744804815387, 'samples_20-99': 269, 'labels_20-99': 31, 'macro_f1_20-99_mean': 0.6132664286384134, 'macro_f1_20-99_std': 0.010544557839818803, 'samples_100-499': 1040, 'labels_100-499': 33, 'macro_f1_100-499_mean': 0.681955063277409, 'macro_f1_100-499_std': 0.0020177102128691995, 'samples_500+': 6159, 'labels_500+': 23, 'macro_f1_500+_mean': 0.8694504865951339, 'macro_f1_500+_std': 0.0008448997337238704}, {'variant': 'clahe_crops', 'runs': 3, 'test_images': 7504, 'top1_accuracy_mean': 0.8718017057569296, 'top1_accuracy_std': 0.0016212053652180367, 'top5_accuracy_mean': 0.9787668798862829, 'top5_accuracy_std': 0.0004071229295447328, 'macro_f1_supported_mean': 0.6449662409145072, 'macro_f1_supported_std': 0.004986634136687281, 'samples_1-19': 36, 'labels_1-19': 24, 'macro_f1_1-19_mean': 0.4088624338624338, 'macro_f1_1-19_std': 0.005613127617121342, 'samples_20-99': 269, 'labels_20-99': 31, 'macro_f1_20-99_mean': 0.6169342299312178, 'macro_f1_20-99_std': 0.008254663522533784, 'samples_100-499': 1040, 'labels_100-499': 33, 'macro_f1_100-499_mean': 0.6865787888737497, 'macro_f1_100-499_std': 0.004840821009792743, 'samples_500+': 6159, 'labels_500+': 23, 'macro_f1_500+_mean': 0.8694127464395823, 'macro_f1_500+_std': 0.0007266455980004499}]}\n",
+      "error_log_tail": ""
+    }
+  ],
+  "queue": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "slurm_load_jobs error: Invalid job id specified"
+  },
+  "accounting": {
+    "returncode": 0,
+    "stdout": "234058|phuc_clahe_resume|COMPLETED|03:09:06|0:0|2026-12-02T03:58:56|2026-12-02T07:08:02|h200node01",
+    "stderr": ""
+  },
+  "baseline": {
+    "per_seed": [
+      {
+        "seed": 406,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.8715351812366737,
+          "top5_accuracy": 0.978411513859275,
+          "macro_f1_supported": 0.6418336125276313,
+          "macro_f1_1-19": 0.4176587301587301,
+          "macro_f1_20-99": 0.601091576216938
+        },
+        "predictions_sha256": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967",
+        "metrics_sha256": "b49b53bd518fdf44536d63a5edfc896abb30dcda1e1d896a98022ac149641953"
+      },
+      {
+        "seed": 407,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.8706023454157783,
+          "top5_accuracy": 0.9786780383795309,
+          "macro_f1_supported": 0.6476747233165122,
+          "macro_f1_1-19": 0.4246031746031746,
+          "macro_f1_20-99": 0.6192218456685841
+        },
+        "predictions_sha256": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778",
+        "metrics_sha256": "9545d72f18ee8b9fa7faf56e560aef0fd483f895c07c66865d82a617e76c1cd3"
+      },
+      {
+        "seed": 408,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.8703358208955224,
+          "top5_accuracy": 0.9792110874200426,
+          "macro_f1_supported": 0.6403190630236831,
+          "macro_f1_1-19": 0.39404761904761904,
+          "macro_f1_20-99": 0.6194858640297182
+        },
+        "predictions_sha256": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376",
+        "metrics_sha256": "8c291d0cb0aae0c56de9d4231baec5808c1ecc45fec08464e596c6de2c3b9074"
+      }
+    ],
+    "statistics": {
+      "top1_accuracy": {
+        "mean": 0.8708244491826581,
+        "std": 0.0006297728713022746
+      },
+      "top5_accuracy": {
+        "mean": 0.9787668798862829,
+        "std": 0.0004071229295447328
+      },
+      "macro_f1_supported": {
+        "mean": 0.6432757996226088,
+        "std": 0.0038841166690208404
+      },
+      "macro_f1_1-19": {
+        "mean": 0.4121031746031746,
+        "std": 0.01601744804815388
+      },
+      "macro_f1_20-99": {
+        "mean": 0.6132664286384134,
+        "std": 0.01054455783981877
+      }
+    }
+  },
+  "reused_seed_406": {
+    "path": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_clahe/clahe_features/seed_406/crops.npy",
+    "seed": 406,
+    "images": 49996,
+    "bytes": 614350976,
+    "fingerprint": "b212d86339a2f06a685d8f6c8914cf22cc02a7c88f90f27bf5f56fe4f12c8c46",
+    "sha256": "37142dc13db54a3886bdd166ccfa5975363bb9e0dcfe2a8324f7091ebaf607ca",
+    "read_only": true,
+    "reextracted": false,
+    "metadata_sha256": {
+      "spec.json": "ca08788d97de7994318beb008551b3f6fa2e1b6ffc04bfef6850767d78203cc7",
+      "complete.json": "f332c055872ce44ac4e1752f49cd4f8b32ae38fb242f41728d787ecd7303110a"
+    },
+    "feature_hash_rechecked": true
+  },
+  "head_completion": [
+    {
+      "seed": 406,
+      "variant": "original_crops_retrained",
+      "complete": true,
+      "metadata": {
+        "spec": {
+          "seed": 406,
+          "config": {
+            "epochs": 60,
+            "batch_size": 512,
+            "lr": 0.001,
+            "weight_decay": 0.0001,
+            "eta_min": 1e-05,
+            "train_weight": 0.5,
+            "tau": 0.5,
+            "method": "classwise"
+          },
+          "weights": [
+            0.0,
+            0.125,
+            0.25,
+            0.5,
+            0.75,
+            1.0,
+            1.5
+          ],
+          "provenance": {
+            "baseline": {
+              "bundle_sha256": "13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700",
+              "global_sha256": "c317884f0ea052dde983c5299d47a019f549e1869d8542c1220109f21bc4c1d7",
+              "local_sha256": "747fcfb14d27866ab2080a5b5b5a564625855ba2929abdc46bd938e4d7223c5c",
+              "cache_fingerprint": "e0486643eba35c4e2e486c415f82544dcffd6f1fbd27c31473fc069a95b1135e",
+              "features_sha256": {
+                "global.npy": "507ccb5cfd6b23c897330f90ada07f2a059df35afd186dc08e4fe3f5d0924964",
+                "crops.npy": "2ef86741d2c49dc1fc758d6323dd1a9745d390a94f31d6d2a4ff3062c288c9ed",
+                "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+              },
+              "native_weights": {
+                "spec": {
+                  "repo": "geolocal/StreetCLIP",
+                  "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                  "weights": "pytorch_model.bin",
+                  "pooling": "image_embeds",
+                  "canvas_size": 336
+                },
+                "sha256": {
+                  "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                  "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                  "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                }
+              },
+              "reference_sha256": {
+                "metrics.json": "b49b53bd518fdf44536d63a5edfc896abb30dcda1e1d896a98022ac149641953",
+                "predictions.csv": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967"
+              }
+            },
+            "source_sha256": {
+              "streetclip_crop_experiments.py": "7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f",
+              "streetclip_clahe.py": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+              "streetclip_crop_fusion.py": "838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408",
+              "streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+              "streetclip_rerank.py": "36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8",
+              "streetclip_clahe_recovery.py": "527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135"
+            },
+            "variant": "original_crops_retrained"
+          },
+          "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+        },
+        "epoch": 55,
+        "weight": 0.75,
+        "val_macro_f1": 0.6855677373454544,
+        "val_top1": 0.8716477651767846,
+        "checkpoint_sha256": "1dff5463a646c5505444f3eb2a8c48e234d29dbf932d2f4af3c510efba00d848"
+      },
+      "best_checkpoint_hash_rechecked": true
+    },
+    {
+      "seed": 407,
+      "variant": "original_crops_retrained",
+      "complete": true,
+      "metadata": {
+        "spec": {
+          "seed": 407,
+          "config": {
+            "epochs": 60,
+            "batch_size": 512,
+            "lr": 0.001,
+            "weight_decay": 0.0001,
+            "eta_min": 1e-05,
+            "train_weight": 0.5,
+            "tau": 0.5,
+            "method": "classwise"
+          },
+          "weights": [
+            0.0,
+            0.125,
+            0.25,
+            0.5,
+            0.75,
+            1.0,
+            1.5
+          ],
+          "provenance": {
+            "baseline": {
+              "bundle_sha256": "ec7ea65a00cec7528db1d2df9236a493f52ab109fd1ca7f1be788987cd804e15",
+              "global_sha256": "39a220af4f2a1f8016e61f0ef93cb2e4d2b548d8587013061181476ae3c3805e",
+              "local_sha256": "abfbfb4af89da28de3f1cacf2bfd7cd6ecf7127770699f31b888541ed5837300",
+              "cache_fingerprint": "b09f673ff6546086bb8e311ed6b08697b515231a4e96c86a695ad0eb49ed3c22",
+              "features_sha256": {
+                "global.npy": "0df4ccc04c5996c9cf4a778f2ab7f8b37d76ba2e4b15d61b50dfbde602b7f0fc",
+                "crops.npy": "ab7e51d847b8433033db1889e3a00f14cea6ad4c22c7adc3ea4c4e49ef190fcb",
+                "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+              },
+              "native_weights": {
+                "spec": {
+                  "repo": "geolocal/StreetCLIP",
+                  "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                  "weights": "pytorch_model.bin",
+                  "pooling": "image_embeds",
+                  "canvas_size": 336
+                },
+                "sha256": {
+                  "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                  "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                  "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                }
+              },
+              "reference_sha256": {
+                "metrics.json": "9545d72f18ee8b9fa7faf56e560aef0fd483f895c07c66865d82a617e76c1cd3",
+                "predictions.csv": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778"
+              }
+            },
+            "source_sha256": {
+              "streetclip_crop_experiments.py": "7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f",
+              "streetclip_clahe.py": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+              "streetclip_crop_fusion.py": "838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408",
+              "streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+              "streetclip_rerank.py": "36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8",
+              "streetclip_clahe_recovery.py": "527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135"
+            },
+            "variant": "original_crops_retrained"
+          },
+          "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+        },
+        "epoch": 24,
+        "weight": 0.5,
+        "val_macro_f1": 0.6872592574197315,
+        "val_top1": 0.8724482988659106,
+        "checkpoint_sha256": "c5eb0ff51977753243f10b03649b1da0803cadc07941462db44cec5b72235a4f"
+      },
+      "best_checkpoint_hash_rechecked": true
+    },
+    {
+      "seed": 408,
+      "variant": "original_crops_retrained",
+      "complete": true,
+      "metadata": {
+        "spec": {
+          "seed": 408,
+          "config": {
+            "epochs": 60,
+            "batch_size": 512,
+            "lr": 0.001,
+            "weight_decay": 0.0001,
+            "eta_min": 1e-05,
+            "train_weight": 0.5,
+            "tau": 0.5,
+            "method": "classwise"
+          },
+          "weights": [
+            0.0,
+            0.125,
+            0.25,
+            0.5,
+            0.75,
+            1.0,
+            1.5
+          ],
+          "provenance": {
+            "baseline": {
+              "bundle_sha256": "c519a711aee85a776a0da0dfdeb16ced8c6eedbc0e9b779bdf43d9367ed96487",
+              "global_sha256": "131acafa4a8103731df5990dac9a8b0f52e6754877744b62f11fcf5a5f6add47",
+              "local_sha256": "a661f6e389aa77dc949320143859826a271a72dc0b02d24a7f614964cab20cac",
+              "cache_fingerprint": "fc0152a0d78a7e94158e3b36309fed61f10dac3ae2deede693b9892418444473",
+              "features_sha256": {
+                "global.npy": "51fae41cd2ca5ae8e23d65b635a93bdd7a150009aa9a8fba91e978e19637ec49",
+                "crops.npy": "569894377cc6457205eb1a7ad2ac197847a1bbaa1c05768ff743403a76426fc9",
+                "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+              },
+              "native_weights": {
+                "spec": {
+                  "repo": "geolocal/StreetCLIP",
+                  "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                  "weights": "pytorch_model.bin",
+                  "pooling": "image_embeds",
+                  "canvas_size": 336
+                },
+                "sha256": {
+                  "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                  "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                  "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                }
+              },
+              "reference_sha256": {
+                "metrics.json": "8c291d0cb0aae0c56de9d4231baec5808c1ecc45fec08464e596c6de2c3b9074",
+                "predictions.csv": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376"
+              }
+            },
+            "source_sha256": {
+              "streetclip_crop_experiments.py": "7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f",
+              "streetclip_clahe.py": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+              "streetclip_crop_fusion.py": "838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408",
+              "streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+              "streetclip_rerank.py": "36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8",
+              "streetclip_clahe_recovery.py": "527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135"
+            },
+            "variant": "original_crops_retrained"
+          },
+          "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+        },
+        "epoch": 23,
+        "weight": 0.5,
+        "val_macro_f1": 0.6884585508270954,
+        "val_top1": 0.8716477651767846,
+        "checkpoint_sha256": "07297ba2e7b9e7d1a633e2cf08c44d1188ae19d2628a6718be2062571ff8b430"
+      },
+      "best_checkpoint_hash_rechecked": true
+    },
+    {
+      "seed": 406,
+      "variant": "clahe_crops",
+      "complete": true,
+      "metadata": {
+        "spec": {
+          "seed": 406,
+          "config": {
+            "epochs": 60,
+            "batch_size": 512,
+            "lr": 0.001,
+            "weight_decay": 0.0001,
+            "eta_min": 1e-05,
+            "train_weight": 0.5,
+            "tau": 0.5,
+            "method": "classwise"
+          },
+          "weights": [
+            0.0,
+            0.125,
+            0.25,
+            0.5,
+            0.75,
+            1.0,
+            1.5
+          ],
+          "provenance": {
+            "baseline": {
+              "bundle_sha256": "13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700",
+              "global_sha256": "c317884f0ea052dde983c5299d47a019f549e1869d8542c1220109f21bc4c1d7",
+              "local_sha256": "747fcfb14d27866ab2080a5b5b5a564625855ba2929abdc46bd938e4d7223c5c",
+              "cache_fingerprint": "e0486643eba35c4e2e486c415f82544dcffd6f1fbd27c31473fc069a95b1135e",
+              "features_sha256": {
+                "global.npy": "507ccb5cfd6b23c897330f90ada07f2a059df35afd186dc08e4fe3f5d0924964",
+                "crops.npy": "2ef86741d2c49dc1fc758d6323dd1a9745d390a94f31d6d2a4ff3062c288c9ed",
+                "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+              },
+              "native_weights": {
+                "spec": {
+                  "repo": "geolocal/StreetCLIP",
+                  "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                  "weights": "pytorch_model.bin",
+                  "pooling": "image_embeds",
+                  "canvas_size": 336
+                },
+                "sha256": {
+                  "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                  "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                  "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                }
+              },
+              "reference_sha256": {
+                "metrics.json": "b49b53bd518fdf44536d63a5edfc896abb30dcda1e1d896a98022ac149641953",
+                "predictions.csv": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967"
+              }
+            },
+            "source_sha256": {
+              "streetclip_crop_experiments.py": "7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f",
+              "streetclip_clahe.py": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+              "streetclip_crop_fusion.py": "838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408",
+              "streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+              "streetclip_rerank.py": "36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8",
+              "streetclip_clahe_recovery.py": "527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135"
+            },
+            "variant": "clahe_crops",
+            "clahe_cache": {
+              "spec": {
+                "provenance": {
+                  "seed": 406,
+                  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+                  "bundle_sha256": "13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700",
+                  "global_sha256": "c317884f0ea052dde983c5299d47a019f549e1869d8542c1220109f21bc4c1d7",
+                  "local_sha256": "747fcfb14d27866ab2080a5b5b5a564625855ba2929abdc46bd938e4d7223c5c",
+                  "cache_fingerprint": "e0486643eba35c4e2e486c415f82544dcffd6f1fbd27c31473fc069a95b1135e",
+                  "features_sha256": {
+                    "global.npy": "507ccb5cfd6b23c897330f90ada07f2a059df35afd186dc08e4fe3f5d0924964",
+                    "crops.npy": "2ef86741d2c49dc1fc758d6323dd1a9745d390a94f31d6d2a4ff3062c288c9ed",
+                    "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+                  },
+                  "native_weights": {
+                    "spec": {
+                      "repo": "geolocal/StreetCLIP",
+                      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                      "weights": "pytorch_model.bin",
+                      "pooling": "image_embeds",
+                      "canvas_size": 336
+                    },
+                    "sha256": {
+                      "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                      "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                      "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                    }
+                  },
+                  "reference_sha256": {
+                    "metrics.json": "b49b53bd518fdf44536d63a5edfc896abb30dcda1e1d896a98022ac149641953",
+                    "predictions.csv": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967"
+                  }
+                },
+                "config": {
+                  "clip_limit": 2.0,
+                  "tile_grid": [
+                    8,
+                    8
+                  ],
+                  "luminance_blend": 0.5,
+                  "color_space": "OpenCV RGB-Lab; modify L only before inverse conversion",
+                  "ui": "Mask once before crop; restore original masked pixels after conversion",
+                  "padding": "CLAHE before 336x336 letterbox, so no padding in histograms"
+                },
+                "opencv": "4.10.0",
+                "paths_sha256": "b4af72dd1c09e826f774875ffed80da34f3a283e50fd10b51546d415a9b0bd52",
+                "source_sha256": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+                "views_sha256": "4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe",
+                "masking_sha256": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b"
+              },
+              "fingerprint": "b212d86339a2f06a685d8f6c8914cf22cc02a7c88f90f27bf5f56fe4f12c8c46",
+              "images": 49996,
+              "sha256": "37142dc13db54a3886bdd166ccfa5975363bb9e0dcfe2a8324f7091ebaf607ca"
+            }
+          },
+          "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+        },
+        "epoch": 37,
+        "weight": 0.5,
+        "val_macro_f1": 0.6811930023997811,
+        "val_top1": 0.8705803869246164,
+        "checkpoint_sha256": "994d6b7c4b49d2184a5de04ef6c6d42f13aaab4c016f5d6a3e5a472fac6d21bb"
+      },
+      "best_checkpoint_hash_rechecked": true
+    },
+    {
+      "seed": 407,
+      "variant": "clahe_crops",
+      "complete": true,
+      "metadata": {
+        "spec": {
+          "seed": 407,
+          "config": {
+            "epochs": 60,
+            "batch_size": 512,
+            "lr": 0.001,
+            "weight_decay": 0.0001,
+            "eta_min": 1e-05,
+            "train_weight": 0.5,
+            "tau": 0.5,
+            "method": "classwise"
+          },
+          "weights": [
+            0.0,
+            0.125,
+            0.25,
+            0.5,
+            0.75,
+            1.0,
+            1.5
+          ],
+          "provenance": {
+            "baseline": {
+              "bundle_sha256": "ec7ea65a00cec7528db1d2df9236a493f52ab109fd1ca7f1be788987cd804e15",
+              "global_sha256": "39a220af4f2a1f8016e61f0ef93cb2e4d2b548d8587013061181476ae3c3805e",
+              "local_sha256": "abfbfb4af89da28de3f1cacf2bfd7cd6ecf7127770699f31b888541ed5837300",
+              "cache_fingerprint": "b09f673ff6546086bb8e311ed6b08697b515231a4e96c86a695ad0eb49ed3c22",
+              "features_sha256": {
+                "global.npy": "0df4ccc04c5996c9cf4a778f2ab7f8b37d76ba2e4b15d61b50dfbde602b7f0fc",
+                "crops.npy": "ab7e51d847b8433033db1889e3a00f14cea6ad4c22c7adc3ea4c4e49ef190fcb",
+                "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+              },
+              "native_weights": {
+                "spec": {
+                  "repo": "geolocal/StreetCLIP",
+                  "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                  "weights": "pytorch_model.bin",
+                  "pooling": "image_embeds",
+                  "canvas_size": 336
+                },
+                "sha256": {
+                  "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                  "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                  "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                }
+              },
+              "reference_sha256": {
+                "metrics.json": "9545d72f18ee8b9fa7faf56e560aef0fd483f895c07c66865d82a617e76c1cd3",
+                "predictions.csv": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778"
+              }
+            },
+            "source_sha256": {
+              "streetclip_crop_experiments.py": "7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f",
+              "streetclip_clahe.py": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+              "streetclip_crop_fusion.py": "838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408",
+              "streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+              "streetclip_rerank.py": "36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8",
+              "streetclip_clahe_recovery.py": "527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135"
+            },
+            "variant": "clahe_crops",
+            "clahe_cache": {
+              "spec": {
+                "provenance": {
+                  "seed": 407,
+                  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+                  "bundle_sha256": "ec7ea65a00cec7528db1d2df9236a493f52ab109fd1ca7f1be788987cd804e15",
+                  "global_sha256": "39a220af4f2a1f8016e61f0ef93cb2e4d2b548d8587013061181476ae3c3805e",
+                  "local_sha256": "abfbfb4af89da28de3f1cacf2bfd7cd6ecf7127770699f31b888541ed5837300",
+                  "cache_fingerprint": "b09f673ff6546086bb8e311ed6b08697b515231a4e96c86a695ad0eb49ed3c22",
+                  "features_sha256": {
+                    "global.npy": "0df4ccc04c5996c9cf4a778f2ab7f8b37d76ba2e4b15d61b50dfbde602b7f0fc",
+                    "crops.npy": "ab7e51d847b8433033db1889e3a00f14cea6ad4c22c7adc3ea4c4e49ef190fcb",
+                    "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+                  },
+                  "native_weights": {
+                    "spec": {
+                      "repo": "geolocal/StreetCLIP",
+                      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                      "weights": "pytorch_model.bin",
+                      "pooling": "image_embeds",
+                      "canvas_size": 336
+                    },
+                    "sha256": {
+                      "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                      "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                      "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                    }
+                  },
+                  "reference_sha256": {
+                    "metrics.json": "9545d72f18ee8b9fa7faf56e560aef0fd483f895c07c66865d82a617e76c1cd3",
+                    "predictions.csv": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778"
+                  }
+                },
+                "config": {
+                  "clip_limit": 2.0,
+                  "tile_grid": [
+                    8,
+                    8
+                  ],
+                  "luminance_blend": 0.5,
+                  "color_space": "OpenCV RGB-Lab; modify L only before inverse conversion",
+                  "ui": "Mask once before crop; restore original masked pixels after conversion",
+                  "padding": "CLAHE before 336x336 letterbox, so no padding in histograms"
+                },
+                "opencv": "4.10.0",
+                "paths_sha256": "b4af72dd1c09e826f774875ffed80da34f3a283e50fd10b51546d415a9b0bd52",
+                "source_sha256": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+                "views_sha256": "4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe",
+                "masking_sha256": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b"
+              },
+              "fingerprint": "77e7ac3de5594d571a3d2a5a1a17c84bdda7b938d21d232467d1b4a73574c751",
+              "images": 49996,
+              "sha256": "6fdffac22b323ec20ded7b5f3f8aa26f74314378e43aa735e3456cc03e580821"
+            }
+          },
+          "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+        },
+        "epoch": 24,
+        "weight": 0.5,
+        "val_macro_f1": 0.689926180582108,
+        "val_top1": 0.8716477651767846,
+        "checkpoint_sha256": "f0e5ac8f2a03d6383dfa05c8d81c92d28fa62b44e7a4b8b2321182be085599de"
+      },
+      "best_checkpoint_hash_rechecked": true
+    },
+    {
+      "seed": 408,
+      "variant": "clahe_crops",
+      "complete": true,
+      "metadata": {
+        "spec": {
+          "seed": 408,
+          "config": {
+            "epochs": 60,
+            "batch_size": 512,
+            "lr": 0.001,
+            "weight_decay": 0.0001,
+            "eta_min": 1e-05,
+            "train_weight": 0.5,
+            "tau": 0.5,
+            "method": "classwise"
+          },
+          "weights": [
+            0.0,
+            0.125,
+            0.25,
+            0.5,
+            0.75,
+            1.0,
+            1.5
+          ],
+          "provenance": {
+            "baseline": {
+              "bundle_sha256": "c519a711aee85a776a0da0dfdeb16ced8c6eedbc0e9b779bdf43d9367ed96487",
+              "global_sha256": "131acafa4a8103731df5990dac9a8b0f52e6754877744b62f11fcf5a5f6add47",
+              "local_sha256": "a661f6e389aa77dc949320143859826a271a72dc0b02d24a7f614964cab20cac",
+              "cache_fingerprint": "fc0152a0d78a7e94158e3b36309fed61f10dac3ae2deede693b9892418444473",
+              "features_sha256": {
+                "global.npy": "51fae41cd2ca5ae8e23d65b635a93bdd7a150009aa9a8fba91e978e19637ec49",
+                "crops.npy": "569894377cc6457205eb1a7ad2ac197847a1bbaa1c05768ff743403a76426fc9",
+                "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+              },
+              "native_weights": {
+                "spec": {
+                  "repo": "geolocal/StreetCLIP",
+                  "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                  "weights": "pytorch_model.bin",
+                  "pooling": "image_embeds",
+                  "canvas_size": 336
+                },
+                "sha256": {
+                  "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                  "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                  "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                }
+              },
+              "reference_sha256": {
+                "metrics.json": "8c291d0cb0aae0c56de9d4231baec5808c1ecc45fec08464e596c6de2c3b9074",
+                "predictions.csv": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376"
+              }
+            },
+            "source_sha256": {
+              "streetclip_crop_experiments.py": "7ac6395e4a2501877c488128ecafff884e5a961946b5f8dad8226977503f5a6f",
+              "streetclip_clahe.py": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+              "streetclip_crop_fusion.py": "838fa1ec9eb7b64390e9384a33129c2fccce583b3d6dde24cd16e112dc008408",
+              "streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+              "streetclip_rerank.py": "36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8",
+              "streetclip_clahe_recovery.py": "527ff549a24d9880d2f90b4e0ed3c75aab18a63d0c6f00f04dcf6324bf0d7135"
+            },
+            "variant": "clahe_crops",
+            "clahe_cache": {
+              "spec": {
+                "provenance": {
+                  "seed": 408,
+                  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+                  "bundle_sha256": "c519a711aee85a776a0da0dfdeb16ced8c6eedbc0e9b779bdf43d9367ed96487",
+                  "global_sha256": "131acafa4a8103731df5990dac9a8b0f52e6754877744b62f11fcf5a5f6add47",
+                  "local_sha256": "a661f6e389aa77dc949320143859826a271a72dc0b02d24a7f614964cab20cac",
+                  "cache_fingerprint": "fc0152a0d78a7e94158e3b36309fed61f10dac3ae2deede693b9892418444473",
+                  "features_sha256": {
+                    "global.npy": "51fae41cd2ca5ae8e23d65b635a93bdd7a150009aa9a8fba91e978e19637ec49",
+                    "crops.npy": "569894377cc6457205eb1a7ad2ac197847a1bbaa1c05768ff743403a76426fc9",
+                    "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+                  },
+                  "native_weights": {
+                    "spec": {
+                      "repo": "geolocal/StreetCLIP",
+                      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                      "weights": "pytorch_model.bin",
+                      "pooling": "image_embeds",
+                      "canvas_size": 336
+                    },
+                    "sha256": {
+                      "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+                      "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+                      "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+                    }
+                  },
+                  "reference_sha256": {
+                    "metrics.json": "8c291d0cb0aae0c56de9d4231baec5808c1ecc45fec08464e596c6de2c3b9074",
+                    "predictions.csv": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376"
+                  }
+                },
+                "config": {
+                  "clip_limit": 2.0,
+                  "tile_grid": [
+                    8,
+                    8
+                  ],
+                  "luminance_blend": 0.5,
+                  "color_space": "OpenCV RGB-Lab; modify L only before inverse conversion",
+                  "ui": "Mask once before crop; restore original masked pixels after conversion",
+                  "padding": "CLAHE before 336x336 letterbox, so no padding in histograms"
+                },
+                "opencv": "4.10.0",
+                "paths_sha256": "b4af72dd1c09e826f774875ffed80da34f3a283e50fd10b51546d415a9b0bd52",
+                "source_sha256": "e44ed646856dcc082c5c29d96385fbba8b97b2d99dbb71f03edc85f3c1b519aa",
+                "views_sha256": "4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe",
+                "masking_sha256": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b"
+              },
+              "fingerprint": "66fb7cc371a72dfe3e77752828a1766aaefbfa2a7ab744cb6de73531a73a113a",
+              "images": 49996,
+              "sha256": "cf8527b4f8e547c6a27ec88746a979a6d8bc669d4309752382ccf8f81cbc55af"
+            }
+          },
+          "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+        },
+        "epoch": 44,
+        "weight": 0.5,
+        "val_macro_f1": 0.6840899314660184,
+        "val_top1": 0.8719146097398266,
+        "checkpoint_sha256": "6b923b20f68f0a5ff023e79c61db9092fc8361a7a34aac81d60f180f54888765"
+      },
+      "best_checkpoint_hash_rechecked": true
+    }
+  ]
+}

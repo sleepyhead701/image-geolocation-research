@@ -1,0 +1,40 @@
+NHẬT KÝ TRIỂN KHAI BENCHMARK GEOGUESSR
+
+Phương pháp chính theo lựa chọn của bạn: StreetCLIP + LoRA 672x294 + cosine LA tau=0.5 + rerank Top-5 theo ứng viên.
+Mốc lịch sử trong workbook 17/11: Macro-F1 64,32%. Không tự đổi sang cấu hình khác.
+Dùng đầy đủ 34.997 train, 7.495 validation và 7.504 test của split theo nhóm ảnh thị giác; tổng 49.996 ảnh duy nhất, 124 nhãn đầu ra.
+Khởi tạo encoder từ StreetCLIP gốc; học mới head, LoRA và reranker qua ba seed 406/407/408.
+Không huấn luyện trên test. Mọi run cũ được giữ nguyên.
+
+16 đối chứng: chín VLM trong benchmark EarthVision 2026; GLOBE, GAEA, GeoCLIP, PLONK, StreetCLIP zero-shot, SigLIP 2 và DINOv2.
+Khảo sát lưu 50 paper, có ghi chú cơ chế và điều kiện áp dụng cho 29 paper gần phương pháp.
+Đã đạt 27 kiểm thử; gồm kiểm thử luồng tổng hợp đủ 17 cấu hình, resume, metrics, prediction audit, processor và adapter.
+Đã kiểm tra môi trường, ba InternVL trên meta tensors, cùng ánh xạ đủ 392 tensor GAEA.
+
+Các việc bổ sung trong lần tiếp tục này:
+- Sửa bộ tổng hợp đọc đúng complete.json riêng của từng seed.
+- Tính lại cả năm chỉ số từ file dự đoán từng ảnh, đối chiếu nhãn thật từ manifest; yêu cầu đủ 7.504 ảnh duy nhất.
+- Hai seed đã hoàn tất đều khớp đủ năm chỉ số; checkpoint xuất ra khớp từng tensor LoRA, hai head và lambda đã huấn luyện.
+- Thêm sơ đồ pipeline và giải thích rõ giới hạn Top-5, logit adjustment, crop và các đối chứng khác điều kiện pretraining.
+- Phát hiện fast processor Qwen bỏ qua max_pixels: sửa size.longest_edge và kiểm tra image grid trước từng ảnh.
+- Chỉ thay Qwen 91726 bằng 94874; dự đoán dở dang cũ vẫn lưu, không trộn với run mới. Ba job LoRA 91668/91670/91672 không bị ngắt.
+
+Trạng thái ghi nhận tại 2026-11-21T12:59:36.216697+00:00:
+Thứ tự chỉ số dưới đây: Top-1, Top-5, Macro-F1, F1 nhóm 1–19, F1 nhóm 20–99.
+Seed 406: 87.15%, 97.84%, 64.18%, 41.77%, 60.11%
+Seed 407: 87.06%, 97.87%, 64.77%, 42.46%, 61.92%
+Chưa có trung bình đủ ba seed và chưa có bảng benchmark cuối.
+Xem trạng thái chi tiết trong analysis/geoguessr_report_20261120/current_run_snapshot.json.
+
+Job 92171 chờ các job đánh giá hợp lệ, kiểm tra 23 checkpoint thuộc 17 cấu hình rồi mới xuất báo cáo HTML tự chứa.
+Đường dẫn báo cáo khi hoàn tất: /datastore/binhvp/DinhThienPhuc/runs/geobench_report_20261121_151350/Bao_cao_GeoGuessr_benchmark.html
+Toàn bộ code, dữ liệu và môi trường mới trên HPC nằm trong /datastore/binhvp/DinhThienPhuc.
+Các dòng log osv_lora là tên trainer tái sử dụng; các job này đọc GeoGuessr data/compressed_dataset.
+VLM lưu dự đoán từng ảnh; các worker có cơ chế tự requeue trước giới hạn Slurm và tiếp tục từ nhật ký đúng protocol.
+
+Lấy báo cáo và checkpoint sau khi job báo cáo hoàn tất:
+.venv/Scripts/python.exe hpc/fetch_geobench_report.py
+Bản Word chỉ được dựng từ báo cáo hoàn tất, rồi render và kiểm tra dàn trang trước khi giao.
+
+Kiểm tra các job của đợt này:
+squeue -j 91668,91670,91672,94874,91730,91734,91738,91742,91746,91750,91785,91789,91793,91969,91847,91851,91875,91879,91883,92171 -o "%.10i %.28j %.12T %.12M %R"

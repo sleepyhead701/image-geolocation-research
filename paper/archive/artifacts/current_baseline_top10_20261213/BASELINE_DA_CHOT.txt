@@ -1,0 +1,35 @@
+BASELINE HIỆN TẠI ĐÃ CHỐT — 13/12/2026
+
+ID: streetclip_fulltrain_ema_uniform_top10_20261213
+Phương pháp: StreetCLIP + LoRA toàn train + EMA + học lại classifier/reranker
+             + uniform dense + chọn ứng viên global Top-10, trả về Top-5.
+Job nguồn: 381644, policy B1_top10 được chọn bằng validation trước khi chấm test.
+
+KẾT QUẢ TEST (%, trung bình ± SD mẫu, ba seed 406/407/408):
+Top-1:                 87,8243 ± 0,1361
+Top-5:                 98,1965 ± 0,0814
+Macro-F1:              65,7275 ± 0,2916
+F1 nhóm 1–19:          42,5992 ± 1,8215
+F1 nhóm 20–99:         63,0941 ± 0,5566
+
+Dữ liệu: 34.997 train / 7.495 validation / 7.504 test; 124 đầu ra,
+111 lớp có support test. Ba mô hình chạy riêng; điểm trên không phải ensemble.
+
+Điểm kết hợp: S = G + lambda*L + beta*D.
+Giữ 10 ứng viên theo G; xếp lại bằng S và trả về 5 dự đoán cuối cùng.
+Seed 406: lambda=0,5;  beta=0,75.
+Seed 407: lambda=0,75; beta=1,0.
+Seed 408: lambda=0,5;  beta=0,125.
+L dùng classwise pooling trên bốn crop E2; D dùng uniform dense.
+CLAHE, ranking loss, XAI dense và adaptive K không thuộc baseline này.
+
+Đã tính lại độc lập 22.512 dòng dự đoán, kiểm tra đúng test/nhãn,
+Top-1/Top-5/Macro-F1/hai nhóm hiếm, mean/SD và checksum checkpoint.
+Mức tăng so với uniform dense + Top-5 là 0,0122 điểm Macro-F1;
+đây là kết quả trung bình cao nhất đã xác nhận trong các cấu hình đã tổng hợp,
+chưa có kết luận về ý nghĩa thống kê của chênh lệch nhỏ này.
+
+Cấu hình chuẩn: F:/geoguessr/configs/current_best_baseline.json
+Bản đóng băng: baseline_manifest.json cùng thư mục với tệp này.
+Bằng chứng tính lại: independent_audit.json cùng thư mục.
+Dùng ID và cấu hình trên làm đối chứng cho các thí nghiệm tiếp theo.

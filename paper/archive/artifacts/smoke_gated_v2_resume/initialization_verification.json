@@ -1,0 +1,6 @@
+{
+  "exact_logits_match": true,
+  "max_abs_difference": 0.0,
+  "baseline_frozen": true,
+  "baseline_signature": "5dd5dd4af89a9a89afe50a259cc3d32d4c485317941c1f998591e38d29e3819a"
+}

@@ -1,0 +1,5 @@
+model,status,top1_accuracy_pct,top5_accuracy_pct,macro_f1_supported_pct,macro_f1_1-19_pct,macro_f1_20-99_pct
+StreetCLIP LoRA672 cosineLA rerank (mean 3 seeds),completed,87.08244491826581,97.87668798862829,64.3275799622609,41.210317460317455,61.32664286384134
+georeasoner,not_run_or_incomplete,,,,,
+gaea,not_run_or_incomplete,,,,,
+globe,not_run_or_incomplete,,,,,

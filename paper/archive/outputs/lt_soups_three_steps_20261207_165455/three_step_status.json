@@ -1,0 +1,661 @@
+{
+  "checked_at_utc": "2026-12-07T09:54:32.245292+00:00",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "statistics": {
+    "replicates": 10000,
+    "random_seed": 20261207,
+    "images": 7504,
+    "visual_groups": 7474,
+    "supported_labels": 111,
+    "seeds_count": 3,
+    "metrics": {
+      "top1_accuracy": {
+        "observed_delta_pp": 0.013326226012796058,
+        "conditional_group_bootstrap_95ci_pp": [
+          -0.23542999289267738,
+          0.266560042649607
+        ],
+        "hierarchical_seed_group_bootstrap_95ci_pp": [
+          -0.626251253606345,
+          0.5331911490269275
+        ],
+        "conditional_bootstrap_fraction_delta_positive": 0.5446,
+        "hierarchical_bootstrap_fraction_delta_positive": 0.5341,
+        "exact_two_sided_seed_signflip_p": 1.0,
+        "per_seed_delta_pp": [
+          -0.613006396588478,
+          0.3331556503198274,
+          0.31982942430703876
+        ]
+      },
+      "top5_accuracy": {
+        "observed_delta_pp": 0.2132196162046925,
+        "conditional_group_bootstrap_95ci_pp": [
+          0.08881753883781401,
+          0.34249736191818136
+        ],
+        "hierarchical_seed_group_bootstrap_95ci_pp": [
+          0.07548409779889974,
+          0.3599040255931718
+        ],
+        "conditional_bootstrap_fraction_delta_positive": 0.9994,
+        "hierarchical_bootstrap_fraction_delta_positive": 0.9977,
+        "exact_two_sided_seed_signflip_p": 0.25,
+        "per_seed_delta_pp": [
+          0.2132196162046962,
+          0.23987206823027352,
+          0.1865671641791078
+        ]
+      },
+      "macro_f1_supported": {
+        "observed_delta_pp": 0.2913198864601433,
+        "conditional_group_bootstrap_95ci_pp": [
+          -0.31595257988092385,
+          0.9440541817314493
+        ],
+        "hierarchical_seed_group_bootstrap_95ci_pp": [
+          -0.7749366224960941,
+          1.2310286436703988
+        ],
+        "conditional_bootstrap_fraction_delta_positive": 0.8264,
+        "hierarchical_bootstrap_fraction_delta_positive": 0.7505,
+        "exact_two_sided_seed_signflip_p": 0.5,
+        "per_seed_delta_pp": [
+          -0.6225285210801901,
+          0.6470212220476501,
+          0.8494669584129699
+        ]
+      },
+      "macro_f1_1-19": {
+        "observed_delta_pp": 0.9060846560846566,
+        "conditional_group_bootstrap_95ci_pp": [
+          -0.9722222222222188,
+          2.8240740740740735
+        ],
+        "hierarchical_seed_group_bootstrap_95ci_pp": [
+          -1.9907407407407374,
+          3.472222222222221
+        ],
+        "conditional_bootstrap_fraction_delta_positive": 0.8089,
+        "hierarchical_bootstrap_fraction_delta_positive": 0.7623,
+        "exact_two_sided_seed_signflip_p": 0.5,
+        "per_seed_delta_pp": [
+          -1.031746031746028,
+          1.388888888888884,
+          2.361111111111114
+        ]
+      },
+      "macro_f1_20-99": {
+        "observed_delta_pp": 0.15598653816766284,
+        "conditional_group_bootstrap_95ci_pp": [
+          -1.132655700117398,
+          1.4772920211492766
+        ],
+        "hierarchical_seed_group_bootstrap_95ci_pp": [
+          -1.4382857844407335,
+          1.8792707226983099
+        ],
+        "conditional_bootstrap_fraction_delta_positive": 0.6121,
+        "hierarchical_bootstrap_fraction_delta_positive": 0.5851,
+        "exact_two_sided_seed_signflip_p": 0.75,
+        "per_seed_delta_pp": [
+          0.5472676418355027,
+          0.0076782481990833595,
+          -0.08698627553159755
+        ]
+      }
+    },
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "observed_metrics": {
+      "baseline": [
+        {
+          "top1_accuracy": 0.8715351812366737,
+          "top5_accuracy": 0.978411513859275,
+          "macro_f1_supported": 0.6418336125276314,
+          "macro_f1_1-19": 0.41765873015873006,
+          "macro_f1_20-99": 0.601091576216938
+        },
+        {
+          "top1_accuracy": 0.8706023454157783,
+          "top5_accuracy": 0.9786780383795309,
+          "macro_f1_supported": 0.6476747233165124,
+          "macro_f1_1-19": 0.4246031746031746,
+          "macro_f1_20-99": 0.6192218456685841
+        },
+        {
+          "top1_accuracy": 0.8703358208955224,
+          "top5_accuracy": 0.9792110874200426,
+          "macro_f1_supported": 0.640319063023683,
+          "macro_f1_1-19": 0.39404761904761904,
+          "macro_f1_20-99": 0.6194858640297183
+        }
+      ],
+      "kmeans": [
+        {
+          "top1_accuracy": 0.865405117270789,
+          "top5_accuracy": 0.980543710021322,
+          "macro_f1_supported": 0.6356083273168295,
+          "macro_f1_1-19": 0.4073412698412698,
+          "macro_f1_20-99": 0.606564252635293
+        },
+        {
+          "top1_accuracy": 0.8739339019189766,
+          "top5_accuracy": 0.9810767590618337,
+          "macro_f1_supported": 0.6541449355369889,
+          "macro_f1_1-19": 0.43849206349206343,
+          "macro_f1_20-99": 0.6192986281505749
+        },
+        {
+          "top1_accuracy": 0.8735341151385928,
+          "top5_accuracy": 0.9810767590618337,
+          "macro_f1_supported": 0.6488137326078127,
+          "macro_f1_1-19": 0.4176587301587302,
+          "macro_f1_20-99": 0.6186160012744023
+        }
+      ]
+    },
+    "input_directory": "F:\\geoguessr\\outputs\\lt_soups_paired_inputs_20261207_162944",
+    "primary_metric": "macro_f1_supported",
+    "test_used_for_training_or_selection": false,
+    "method": "Paired class-stratified visual-group percentile bootstrap; shared draws across methods/seeds",
+    "conditional_inference": "Test-group sampling uncertainty conditional on these three trained seed pairs",
+    "hierarchical_inference": "Sensitivity adding paired seed resampling; only three available seeds",
+    "limitations": [
+      "Bootstrap positive fractions are not p-values.",
+      "Exact seed sign-flip has only 8 assignments; minimum two-sided p is 0.25.",
+      "Class stratification fixes supported labels; singleton groups cannot estimate unseen within-class variability.",
+      "Secondary metric intervals are nominal and not adjusted for multiplicity."
+    ],
+    "sources": [
+      "https://aclanthology.org/P18-1128/",
+      "https://proceedings.mlsys.org/paper_files/paper/2021/hash/0184b0cd3cfb185989f858a1d9f5c1eb-Abstract.html"
+    ]
+  },
+  "baseline": {
+    "per_seed": [
+      {
+        "seed": 406,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.8715351812366737,
+          "top5_accuracy": 0.978411513859275,
+          "macro_f1_supported": 0.6418336125276313,
+          "macro_f1_1-19": 0.4176587301587301,
+          "macro_f1_20-99": 0.601091576216938
+        },
+        "predictions_sha256": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967",
+        "metrics_sha256": "b49b53bd518fdf44536d63a5edfc896abb30dcda1e1d896a98022ac149641953"
+      },
+      {
+        "seed": 407,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.8706023454157783,
+          "top5_accuracy": 0.9786780383795309,
+          "macro_f1_supported": 0.6476747233165122,
+          "macro_f1_1-19": 0.4246031746031746,
+          "macro_f1_20-99": 0.6192218456685841
+        },
+        "predictions_sha256": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778",
+        "metrics_sha256": "9545d72f18ee8b9fa7faf56e560aef0fd483f895c07c66865d82a617e76c1cd3"
+      },
+      {
+        "seed": 408,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.8703358208955224,
+          "top5_accuracy": 0.9792110874200426,
+          "macro_f1_supported": 0.6403190630236831,
+          "macro_f1_1-19": 0.39404761904761904,
+          "macro_f1_20-99": 0.6194858640297182
+        },
+        "predictions_sha256": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376",
+        "metrics_sha256": "8c291d0cb0aae0c56de9d4231baec5808c1ecc45fec08464e596c6de2c3b9074"
+      }
+    ],
+    "runs": 3,
+    "statistics": {
+      "top1_accuracy": {
+        "mean": 0.8708244491826581,
+        "std": 0.0006297728713022746
+      },
+      "top5_accuracy": {
+        "mean": 0.9787668798862829,
+        "std": 0.0004071229295447328
+      },
+      "macro_f1_supported": {
+        "mean": 0.6432757996226088,
+        "std": 0.0038841166690208404
+      },
+      "macro_f1_1-19": {
+        "mean": 0.4121031746031746,
+        "std": 0.01601744804815388
+      },
+      "macro_f1_20-99": {
+        "mean": 0.6132664286384134,
+        "std": 0.01054455783981877
+      }
+    }
+  },
+  "kmeans_reference": {
+    "per_seed": [
+      {
+        "seed": 406,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.865405117270789,
+          "top5_accuracy": 0.980543710021322,
+          "macro_f1_supported": 0.6356083273168297,
+          "macro_f1_1-19": 0.40734126984126984,
+          "macro_f1_20-99": 0.606564252635293
+        },
+        "predictions_sha256": "2b395c71544c838cb395083fde1f9edd046f895be7d8c199cbb78e822002dd1e",
+        "metrics_sha256": "e12240acab0696ad81569f85d204878ec5cdcd198c3421395a264159fed8ded8"
+      },
+      {
+        "seed": 407,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.8739339019189766,
+          "top5_accuracy": 0.9810767590618337,
+          "macro_f1_supported": 0.6541449355369888,
+          "macro_f1_1-19": 0.4384920634920635,
+          "macro_f1_20-99": 0.619298628150575
+        },
+        "predictions_sha256": "3f47fc3d47b32c0486811a29e41e2749db4e99b045fd96bd500001e08ec4dd87",
+        "metrics_sha256": "a36816449bdd57de97fd76b34bf1e0a8d124aa67f048aba2b710e0b9aab544ae"
+      },
+      {
+        "seed": 408,
+        "samples": 7504,
+        "supported_labels": 111,
+        "metrics": {
+          "top1_accuracy": 0.8735341151385928,
+          "top5_accuracy": 0.9810767590618337,
+          "macro_f1_supported": 0.6488137326078128,
+          "macro_f1_1-19": 0.4176587301587302,
+          "macro_f1_20-99": 0.6186160012744023
+        },
+        "predictions_sha256": "c75fe5feda3feb5862ca66ef79e40cddc36b5a98dc7eefb6ee2b9fc380c7d728",
+        "metrics_sha256": "6219fd6de8f474ac0b444228683056c3e28918dccb7d5208a41e590372a38d47"
+      }
+    ],
+    "runs": 3,
+    "statistics": {
+      "top1_accuracy": {
+        "mean": 0.8709577114427861,
+        "std": 0.004812840522665906
+      },
+      "top5_accuracy": {
+        "mean": 0.9808990760483298,
+        "std": 0.00030775600703067705
+      },
+      "macro_f1_supported": {
+        "mean": 0.6461889984872105,
+        "std": 0.00954297558310868
+      },
+      "macro_f1_1-19": {
+        "mean": 0.4211640211640212,
+        "std": 0.01586846826390033
+      },
+      "macro_f1_20-99": {
+        "mean": 0.6148262940200901,
+        "std": 0.007163273745020031
+      }
+    }
+  },
+  "jobs": [
+    {
+      "method": "full_train",
+      "kind": "full_train",
+      "job_id": "308696",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train",
+      "submitted_at_utc": "2026-12-07T09:51:56.688697+00:00",
+      "time_limit": "1-00:00:00",
+      "dependency_afterany": null,
+      "seeds": [
+        {
+          "seed": 406,
+          "members": [
+            {
+              "cap": 8407,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            }
+          ],
+          "training_complete": false,
+          "cache_complete": false,
+          "classifier_complete": false,
+          "local_complete": false
+        },
+        {
+          "seed": 407,
+          "members": [
+            {
+              "cap": 8407,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            }
+          ],
+          "training_complete": false,
+          "cache_complete": false,
+          "classifier_complete": false,
+          "local_complete": false
+        },
+        {
+          "seed": 408,
+          "members": [
+            {
+              "cap": 8407,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            }
+          ],
+          "training_complete": false,
+          "cache_complete": false,
+          "classifier_complete": false,
+          "local_complete": false
+        }
+      ],
+      "independent_finetunes": 3,
+      "gpu": "H200 MIG 2g.35gb",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.err",
+      "queue": "308696|PENDING|0:00|(Priority)",
+      "complete": false,
+      "training_progress": [],
+      "audited_results": {}
+    },
+    {
+      "method": "random",
+      "kind": "random",
+      "job_id": "308698",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_random",
+      "submitted_at_utc": "2026-12-07T09:51:56.723091+00:00",
+      "time_limit": "2-23:00:00",
+      "dependency_afterany": "308696",
+      "seeds": [
+        {
+          "seed": 406,
+          "members": [
+            {
+              "cap": 64,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 64,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 256,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 256,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 1024,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 1024,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            }
+          ],
+          "training_complete": false,
+          "cache_complete": false,
+          "classifier_complete": false,
+          "local_complete": false
+        },
+        {
+          "seed": 407,
+          "members": [
+            {
+              "cap": 64,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 64,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 256,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 256,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 1024,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 1024,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            }
+          ],
+          "training_complete": false,
+          "cache_complete": false,
+          "classifier_complete": false,
+          "local_complete": false
+        },
+        {
+          "seed": 408,
+          "members": [
+            {
+              "cap": 64,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 64,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 256,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 256,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 1024,
+              "branch": 0,
+              "warmup_complete": false,
+              "finetune_complete": false
+            },
+            {
+              "cap": 1024,
+              "branch": 1,
+              "warmup_complete": false,
+              "finetune_complete": false
+            }
+          ],
+          "training_complete": false,
+          "cache_complete": false,
+          "classifier_complete": false,
+          "local_complete": false
+        }
+      ],
+      "independent_finetunes": 18,
+      "gpu": "H200 MIG 2g.35gb",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.err",
+      "queue": "308698|PENDING|0:00|(Dependency)",
+      "complete": false,
+      "training_progress": [],
+      "audited_results": {}
+    }
+  ],
+  "queue": {
+    "returncode": 0,
+    "stdout": "308696|phuc_lt_full_train|PENDING|0:00|(Priority)\n308698|phuc_lt_random|PENDING|0:00|(Dependency)",
+    "stderr": ""
+  },
+  "accounting": {
+    "returncode": 0,
+    "stdout": "308696|phuc_lt_full_train|PENDING|00:00:00|0:0|Unknown|Unknown|None assigned\n308698|phuc_lt_random|PENDING|00:00:00|0:0|Unknown|Unknown|None assigned",
+    "stderr": ""
+  },
+  "all_controls_complete": false,
+  "protocol": {
+    "train": 34997,
+    "validation": 7495,
+    "test": 7504,
+    "classes": 124,
+    "supported_test_labels": 111,
+    "warmup_epochs": 100,
+    "warmup_tau": 1.0,
+    "finetune_epochs": 6,
+    "finetune_tau": 1.0,
+    "finetune_ema_decay": 0.99,
+    "classifier_epochs": 100,
+    "classifier_tau": 0.5,
+    "classifier_ema_decay": 0.99,
+    "local_epochs": 60,
+    "local_tau": 0.5,
+    "lambda_grid": [
+      0,
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1,
+      1.5
+    ],
+    "selection": "Validation Macro-F1 then Top-1; local ties prefer lower lambda and earlier epoch",
+    "test_used_for_selection": false,
+    "single_full_train_models": 3,
+    "random_subset_models": 18,
+    "random_only_config_change_vs_kmeans": "sampling",
+    "full_train_merge": "One member, old_weight=0; identity, no ensemble or anchor shrinkage",
+    "compute_note": "Random and K-Means share training budgets. Single full-train is a whole-pipeline control, not a compute-matched isolation of averaging alone.",
+    "cohorts": "Unique image count per class across the original dataset; F1 includes all false positives"
+  },
+  "deployment": {
+    "stamp": "20261207_164003",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003",
+    "prepared": true,
+    "jobs": [
+      {
+        "kind": "full_train",
+        "job_id": "308696",
+        "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003",
+        "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train",
+        "submitted_at_utc": "2026-12-07T09:51:56.688697+00:00",
+        "time_limit": "1-00:00:00",
+        "dependency_afterany": null,
+        "seeds": [
+          406,
+          407,
+          408
+        ],
+        "independent_finetunes": 3,
+        "gpu": "H200 MIG 2g.35gb",
+        "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.out",
+        "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.err",
+        "queue": "308696|PENDING|0:00|(Priority)"
+      },
+      {
+        "kind": "random",
+        "job_id": "308698",
+        "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003",
+        "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_random",
+        "submitted_at_utc": "2026-12-07T09:51:56.723091+00:00",
+        "time_limit": "2-23:00:00",
+        "dependency_afterany": "308696",
+        "seeds": [
+          406,
+          407,
+          408
+        ],
+        "independent_finetunes": 18,
+        "gpu": "H200 MIG 2g.35gb",
+        "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.out",
+        "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.err",
+        "queue": "308698|PENDING|0:00|(Dependency)"
+      }
+    ],
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "reference_job_id": "254421",
+    "gpu_policy": "One MIG at a time; random afterany full_train",
+    "preflight_tests": "...........                                                              [100%]\n11 passed in 28.13s",
+    "capacity_write_fsync_bytes": 6442450944,
+    "source_snapshot_sha256": "54365ae0b8e20e1798a227eb8e0be2219b69a98fcc3c33416e75a8788868ff36",
+    "verified_inputs_sha256": "40fd510a0807f87e158b07d05521c87b8ac4d03bc02ae2be2e089eaba31833e5",
+    "old_artifacts_modified": false,
+    "other_jobs_modified": false,
+    "resume_deployer": {
+      "path": "/datastore/binhvp/DinhThienPhuc/tmp/lt_soups_matched_ablations_20261207_164003_resume_deploy.py",
+      "sha256": "0d5d94f9df42893d5f5baff172ab44e834bbc6f01200d757893adebb2271f754",
+      "bytes": 9555
+    }
+  },
+  "input_proofs": {
+    "outputs\\lt_soups_matched_ablations_audit_20261207_165433\\verified_status_and_results.json": {
+      "sha256": "59298d5d53473fa7d1a13669d0d21a9477a50724990f0ff75496045423734ae2"
+    },
+    "outputs\\lt_soups_paired_statistics_20261207_163334\\paired_statistics.json": {
+      "sha256": "497a0c770520b0ba1f9bae07d6218746958d260dfbe7a82dda8b33f6fabc2263"
+    },
+    "artifacts\\lt_soups_matched_ablations_20261207_164003.deployment.json": {
+      "sha256": "d47fa50ba14818cc04ddfb0114da3407a76f506f29e11434dda1e55705c7333c"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "old_manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "external_prepared_sha256": "01c44345470736906afa191208cd5cc3512810e336a28f7132727aa712e62c0c",
+  "model_inputs": {
+    "406": {
+      "adapter_sha256": "1187580fc75e9c4782711e1ea23affed3bc7a6a949f91730e176f88fe061069c",
+      "local_sha256": "3689e7b41cb8b12950484f4a4bdf73aa319c46e7a969c196c1689a5554b13687",
+      "old_lambda": 0.75,
+      "cache_fingerprint": "5578be0af01da0920afbd275bdea487f69ebbcdeab07f0f6835ef3921696e800",
+      "feature_sha256": {
+        "global.npy": "f016df7b2a1806de4644976254d1afd62f5191d27b9da800704feaa372bc5b51",
+        "crops.npy": "a45cff6e0adc33333c7ce94cf99d69a85b822b51abf472a72c513264b1da6e6b",
+        "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+      },
+      "reference_metrics_sha256": "6718d29a670fffcbe0237d031f2ef351e81a4db086360964f100cfa48c6406fc",
+      "reference_predictions_sha256": "1c1f74711c1762d5b3236f8c4459f1b1e1d231c30de3e9bf319a15d60711f4a3"
+    },
+    "407": {
+      "adapter_sha256": "00e4b057688114a0a4f07cd68c6fb698b4da4bfe1765d9573da3270c2892f1a9",
+      "local_sha256": "30a4b7d5590c609d7970b76499ea9a141344dfcd664053c81180eccf223e8a09",
+      "old_lambda": 0.5,
+      "cache_fingerprint": "0addcb0bc5093ef07856133b8a39ec0ab57cc9514f39c0c189e0d7bddf920522",
+      "feature_sha256": {
+        "global.npy": "1d739a3338ee88b3d62be1e633f0ea5994a0743a268a6e79aeb5eb43d108fd20",
+        "crops.npy": "5de177ebc8308fa820255fc5c5a85d9ba1e921606fc87ccbc7fa5ed276597ada",
+        "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+      },
+      "reference_metrics_sha256": "81474ad536b3811e90a137a79b002a6e7aa20c03d827f1604309cb3beeb64851",
+      "reference_predictions_sha256": "773bfff66588c10d1d0a92bd84e2ddd28755ea740489db9c9ad63827a5640035"
+    },
+    "408": {
+      "adapter_sha256": "0218cbfad1b4ea10da3ab80bc26c15a581fc16aa73ca727280bb5dfafae58ee8",
+      "local_sha256": "81b217901e10f811359c0a967a2b6165b2d55dd71fa7e36c53ec5cc01c22a05e",
+      "old_lambda": 0.5,
+      "cache_fingerprint": "ec11d4818ac02a12eca25f5b6942714bbef7e7a91c00f5ebfb2cf965dd58cbd5",
+      "feature_sha256": {
+        "global.npy": "68c4eea28fb8f8d6dd35b92f81d7a82f06e17c7099d08b639389509adda0f919",
+        "crops.npy": "73a65d54ee004893932617e67924b325b83a15f55dac7f48bf5c9a3587f0f8bd",
+        "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+      },
+      "reference_metrics_sha256": "8364f8681f0644e5286e0486104e281187c0ca7a381a61b627cd1a6b01b1d0ed",
+      "reference_predictions_sha256": "e693f83c0582f373e5b9806fb1306ba3aa2060d23a23679d95a54ae465de1c62"
+    }
+  },
+  "sources": {
+    "external_evaluate.py": "e9a9e9e57885c42c71b2e732e337808da35bed0cd75e5abc9c5c3d6f0fc3fa41",
+    "external_geometry.py": "e1d368f9bafacf26b53a3fa87b1167dc736b16ebbe278fd6e66bd42d73d051d2",
+    "external_dedup.py": "b04bf995ce83ff9de312fb701bbe10379cb9613e24cdc6b1c625daa04f137d9f",
+    "streetclip_views.py": "4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe"
+  },
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "policy": "fixed-ui-plus-footer",
+  "repo_revision": "cff33609b56b54d8743b7ee7a416eb8433e9a681",
+  "frozen_reference_job": "23357",
+  "frozen_reference_macro_f1": 0.6431823491865656,
+  "evaluation_only": true,
+  "training": false,
+  "external_validation_or_selection": false,
+  "output_classes": 124,
+  "geotag_redaction": "Bottom 14/224 of original image height, BEFORE global/crops",
+  "geometric_audit": {
+    "seed": 406,
+    "cosine_min": 0.98,
+    "neighbors": 5,
+    "sift_ratio": 0.7,
+    "min_matches": 40,
+    "min_inliers": 30,
+    "min_inlier_ratio": 0.7,
+    "min_both_image_coverage": 0.25,
+    "max_median_error": 2.0
+  },
+  "cohorts": "Original 124-class unique-image-count groups; never regroup by OSV image frequency",
+  "limitations": [
+    "Geographic/panorama overlap with old data cannot be verified without old GPS.",
+    "Perceptual/geometry checks cannot prove absence of every possible transformed duplicate.",
+    "Undisclosed foundation-model pretraining data cannot be audited."
+  ]
+}

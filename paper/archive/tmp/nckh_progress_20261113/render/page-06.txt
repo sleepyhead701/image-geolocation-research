@@ -1,0 +1,12 @@
+Trang6
+Môhìnhvàthiếtlập Runs Top-1(%) Top-5(%) Macro-F1(%)
+StreetCLIPcosine_la_tau05 3 76,88 94,87 48,19
+Qwenđạt63,50%Top-1,82,88%Top-5và23,27%Macro-F1.SovớiStreetCLIPcosineLAtrêncùng
+split,mứcchênhlà−13,38;−11,99và−24,93điểmphầntrăm.Phépsonàychobiếthiệuquảhaihệ
+thốngtrongthiếtlậpđãchạy.StreetCLIPđãhọcnhãncủadataset,cònQwenđượchỏizero-shot;đầu
+vào,tiềnhuấnluyệnvàcáchsinhnhãncũngkhác.
+Logghinhận0mẫusaischemavà148tênquốcgiangoàitậpnhãntrongcáccâutrảlời;cáctên
+khônghợplệđượcxửlýtheobộđánhgiá.Saisốđịnhdạngchỉgiảithíchmộtphầnhạnchế.Mộtdiễn
+giảicóthểlàheadhọccógiámsátthíchnghitốthơnvới124nhãnvàphânbốảnhcủabộdữliệu,
+trongkhiQwenphảisinhdanhsáchdựđoántừtrithứctổngquát.Chưacóđốichứnghuấnluyện
+Qwenhoặcphânrãlỗithịgiácvàlỗisinhnhãnđểxácđịnhnguyênnhânnhânquả.

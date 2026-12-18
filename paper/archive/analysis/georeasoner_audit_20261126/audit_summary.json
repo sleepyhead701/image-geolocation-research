@@ -1,0 +1,176 @@
+{
+  "previous_completed_job": "154654",
+  "new_job": "162968",
+  "new_runs": "/datastore/binhvp/DinhThienPhuc/runs/geopaper_native_20261126_145819",
+  "common_test_images": 7504,
+  "new_loading_mode": "paper_stacked_named",
+  "author_verified_composition": false,
+  "reason_for_reconstruction": "The paper describes stacked LoRAs; literal released infer.py overwrites the reasoning adapter in the pinned PEFT runtime. The public training code does not fully resolve checkpoint lineage.",
+  "image_query_template": "released_checkpoint",
+  "country_parser": "field_prefix_v1",
+  "released_weights_and_native_question_unchanged": true,
+  "regression_tests_passed": 39,
+  "status_at_submission": {
+    "queue": "162968|RUNNING|12:52|h200node01",
+    "cpu_probe": {
+      "stacked_adapter_probe_passed": true,
+      "stacked_layer_matches_additive_equation": true,
+      "stacked_equation_max_abs_error": 0.0,
+      "both_adapters_contribute": true,
+      "stacked_finite_forward": true
+    },
+    "namespace_probe": {
+      "both_adapters_preserved": true,
+      "literal_equals_location_only_max_abs_error": 0.0
+    },
+    "runtime_import": {
+      "cpu_only": true,
+      "model_allocated": false,
+      "torch": "2.6.0+cu124",
+      "transformers": "4.33.0",
+      "original_qwen_class": "QWenLMHeadModel",
+      "tokenizer_loaded": true,
+      "candidate_token_sequences_distinct": 124,
+      "font_sha256": "ca4da082cd970f0c8abaa79f213ddcbc475f7b5afabcb81b385998f9ebfbb53f",
+      "matplotlib": "3.10.7",
+      "full_gpu_preflight_still_required": true,
+      "release_adapter_probe_passed": true,
+      "stacked_adapter_probe_passed": true,
+      "config_sha256": "d3adfc490fe6369955d4c3aa1c5546c53f3c09e3eb27b7593bbd5adc1a675e20",
+      "released_vocab_matches_base": true,
+      "image_query_template": "released_checkpoint"
+    }
+  },
+  "parser_only_reanalysis": {
+    "source_job": "154654",
+    "samples": 7504,
+    "same_saved_predictions": true,
+    "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "predictions_sha256": "0b8ee0e07a4b7eaf65f861597920082e087f3d96b300fe333c9b5cbaa1fff474",
+    "parser": "field_prefix_v1",
+    "parser_source_sha256": "7e73ad7abe8f5ad51d616a63173536619cd1be79af594141530a0ad676e9b2aa",
+    "strict_metrics": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "top1_accuracy": 0.48267590618336886,
+      "top5_accuracy": null,
+      "macro_f1_supported": 0.2482657649766953,
+      "invalid_top1_samples": 1868,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "samples": 36,
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "macro_f1_supported": 0.0872848200312989,
+          "top1_accuracy": 0.1388888888888889
+        },
+        "20-99": {
+          "samples": 269,
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "macro_f1_supported": 0.12370944467718661,
+          "top1_accuracy": 0.10408921933085502
+        },
+        "100-499": {
+          "samples": 1040,
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "macro_f1_supported": 0.28759120453816905,
+          "top1_accuracy": 0.3298076923076923
+        },
+        "500+": {
+          "samples": 6159,
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "macro_f1_supported": 0.5277026824743324,
+          "top1_accuracy": 0.5270336093521676
+        }
+      },
+      "track": "native",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "normalization": "fixed_aliases",
+      "country_parser": "strict_object",
+      "top5_status": "not_provided_by_original_pipeline"
+    },
+    "recovered_metrics": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "top1_accuracy": 0.5123933901918977,
+      "top5_accuracy": null,
+      "macro_f1_supported": 0.25817603981024745,
+      "invalid_top1_samples": 1520,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "samples": 36,
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "macro_f1_supported": 0.08713991769547325,
+          "top1_accuracy": 0.1388888888888889
+        },
+        "20-99": {
+          "samples": 269,
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "macro_f1_supported": 0.13292603453893775,
+          "top1_accuracy": 0.11152416356877323
+        },
+        "100-499": {
+          "samples": 1040,
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "macro_f1_supported": 0.2992343136501829,
+          "top1_accuracy": 0.35096153846153844
+        },
+        "500+": {
+          "samples": 6159,
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "macro_f1_supported": 0.5465540423079563,
+          "top1_accuracy": 0.5593440493586621
+        }
+      },
+      "track": "native",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "normalization": "fixed_aliases",
+      "country_parser": "field_prefix_v1",
+      "top5_status": "not_provided_by_original_pipeline"
+    },
+    "changes": {
+      "changed": 446,
+      "newly_valid": 397,
+      "previously_valid_changed": 49,
+      "changed_to_correct": 233,
+      "changed_from_correct": 10
+    },
+    "examples": [
+      {
+        "old_id": -1,
+        "new_id": 114,
+        "output": "{'country': 'Turkey', 'city': 'Istanbul', 'reasons': ['The image shows a winding road in a mountainous area, which is a common feature of Istanbul's Black Sea coast.']}"
+      },
+      {
+        "old_id": 94,
+        "new_id": -1,
+        "output": "{'country': '{'country': 'Russia', 'city': 'Moscow', 'reasons': ['The image shows a road with a sky background.']}','city': 'Moscow','country': 'Russia'}"
+      },
+      {
+        "old_id": 94,
+        "new_id": -1,
+        "output": "{'country': '{'country': 'Russia', 'city': 'Moscow', 'reasons': ['The image shows a red car driving on a street, which is a common sight in Russia. Additionally, the presence of a large white building and trees lining the street also suggest a European city, but it could be in Russia due to the red car.']}'}"
+      },
+      {
+        "old_id": -1,
+        "new_id": 120,
+        "output": "{'country': 'United States', 'city': 'LosAngeles', 'reasons': ['The road is empty, which is typical for Los Angeles during non-peak hours.', 'There is a truck on the road, which is common in Los Angeles due to the city's importance as a commercial hub.', 'The sky is blue with white clouds, which is typical for the climate in Southern California.']}"
+      }
+    ]
+  },
+  "cancelled_initial_job": "162965",
+  "cancellation_reason": "Align image-query formatting to released checkpoints before continuing the long run",
+  "sources": {
+    "paper": "https://arxiv.org/html/2406.18572v1",
+    "infer": "https://github.com/lingli1996/GeoReasoner/blob/c17450ec6bde852b75b7c11462165c2be7fa9d3e/GeoReasoner/infer.py"
+  }
+}

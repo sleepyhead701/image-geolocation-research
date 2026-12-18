@@ -1,0 +1,13 @@
+{
+  "source_training_files_unchanged": true,
+  "training_submitted": false,
+  "validation_samples": 7497,
+  "test_accuracy_recomputed_in_previous_export": true,
+  "existing_unit_tests": {
+    "command": ".venv/Scripts/python.exe -m pytest -q tests/test_fusion.py",
+    "passed": 5,
+    "failed": 0,
+    "elapsed_seconds": 21.35
+  },
+  "checkpoint_sha256": "0bf91ab6f77cde968410d3b9100a81f7301d37fb5c72a2a0fa02b66f177e12e2"
+}

@@ -1,0 +1,23 @@
+{
+  "changes": [
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652",
+      "old": "764a29c1126d74b6261904ef7f07b67dfa0a7f9581c23d9dcaf7bc7a617b64dd",
+      "new": "052d7fc99eb48886107e217330ee82477595f1225a2d14b05fb3b47768300d77",
+      "budget_seconds": 216000
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143954",
+      "old": "6dffadd6767a51c9ad736ffcba8ba1debfc057f59fc56dd84b5d2ed819533158",
+      "new": "92d966a3dd21c4c9f760a6587b436e2dc6a21334fac866b1ebf1182366888b56",
+      "budget_seconds": 216000
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_145455",
+      "old": "74b39ab598fa0c7eac0cc9974f0bb102b300958efb0c2011bacbcd5de5d33d56",
+      "new": "35d0d379c81e8c867c74d759379b65368e1aaf982873107aae550a79d15f747b",
+      "budget_seconds": 216000
+    }
+  ],
+  "policy": "Keep same Slurm job IDs and dependency graph; resume original journal"
+}

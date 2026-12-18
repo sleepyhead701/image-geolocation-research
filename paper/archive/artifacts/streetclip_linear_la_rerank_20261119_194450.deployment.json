@@ -1,0 +1,31 @@
+{
+  "job_id": "65542",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_linear_la_rerank_20261119_194450",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450",
+  "gpu": "H200 MIG 2g.35gb",
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_linear_la_rerank_20261119_194450_65542.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_linear_la_rerank_20261119_194450_65542.err",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "taus": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "local_head_training_runs": 12,
+  "time_limit": "04:00:00",
+  "reference_job": "23357",
+  "reference_macro_f1_mean": 0.6431823491865656,
+  "selection": "Validation-only tau/epoch/lambda, sealed before test",
+  "full_split": {
+    "train": 34997,
+    "val": 7495,
+    "test": 7504
+  },
+  "feature_extraction": "Reuses immutable LoRA672 global and 4-crop caches; no encoder training",
+  "checks": "Tests, interruption resume, LA gradients, validation tau selection, replay, cache/head checksums, bash and Slurm preflight"
+}

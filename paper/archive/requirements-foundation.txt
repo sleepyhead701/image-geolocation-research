@@ -1,0 +1,18 @@
+# Installed in a separate overlay environment; existing Fusion environment stays unchanged.
+transformers==4.57.1
+huggingface-hub==0.36.0
+tokenizers==0.22.1
+safetensors==0.6.2
+hf-xet==1.2.0
+fsspec==2025.9.0
+regex==2025.9.18
+packaging==25.0
+filelock==3.20.0
+requests==2.32.5
+tqdm==4.67.1
+PyYAML==6.0.3
+typing_extensions==4.15.0
+certifi==2025.10.5
+charset-normalizer==3.4.4
+idna==3.11
+urllib3==2.5.0

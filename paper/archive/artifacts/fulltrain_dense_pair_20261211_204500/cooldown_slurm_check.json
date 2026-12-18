@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-12-11T13:34:31.772041+00:00",
+  "second_job": "369707",
+  "initial_not_before_server_local": "2026-12-12T00:39:31",
+  "slurm_delayed_begin_update_verified": true,
+  "eligible_time_observed": "2026-12-12T00:39:31",
+  "job_state": "PENDING",
+  "reason": "JobHeldUser",
+  "afterok_dependency": "afterok:369705(unfulfilled)",
+  "release_still_requires_first_success": true
+}

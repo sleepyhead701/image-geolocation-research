@@ -1,0 +1,142 @@
+{
+  "checked_at": "2026-12-03T13:54:35.567021+07:00",
+  "job_id": "237631",
+  "verdict": "NEEDS DISCUSSION",
+  "confidence": {
+    "mechanical_parity": "HIGH",
+    "causal_attribution": "MEDIUM"
+  },
+  "confirmed_arithmetic_bug": false,
+  "findings": [
+    {
+      "priority": "P2",
+      "type": "experimental_confound",
+      "title": "Chưa tách ảnh hưởng của τ=1 khỏi LT-Soups",
+      "location": "configs/lt_soups_geolocation.json:10",
+      "evidence": "Warm-up, LoRA và cRT đều dùng τ=1, trong khi baseline dùng τ=0,5; đối chứng frozen-head cũ và kiểm tra validation mới đều chỉ ra vấn đề cân bằng classifier.",
+      "certainty": "Đã xác minh thay đổi cấu hình và kết quả; chưa cô lập nhân quả bằng retraining giữ mọi yếu tố khác cố định.",
+      "recommendation": "Đầu tiên học lại chỉ classifier với τ=0,5 trên cache merged hiện có; giữ seed, khởi tạo, EMA, lịch học và backbone cố định. Dùng output mới và validation để chọn."
+    },
+    {
+      "priority": "P2",
+      "type": "paper_adaptation",
+      "title": "Khởi tạo head khác paper; soup còn chứa thành phần head ngẫu nhiên",
+      "location": "geofusion/lt_soups_suite.py:141",
+      "evidence": "Paper/official dùng text feature để khởi tạo head. Bản hiện tại dùng anchor ngẫu nhiên chung, warm-up riêng từng subset rồi merge cả head. Phần anchor còn lại là λ³: 34,3% ở seed 406, 2,7% ở seed 407/408.",
+      "certainty": "Đã xác minh khác biệt; bỏ riêng thành phần random trên validation không cải thiện Macro-F1 một cách nhất quán, nên không quy đây là nguyên nhân chính.",
+      "recommendation": "Nếu cần nhánh sát paper, thêm text initialization làm một đối chứng riêng, giữ nguyên nhánh baseline-compatible và checkpoint cũ."
+    },
+    {
+      "priority": "P2",
+      "type": "sampling_design",
+      "title": "Ba mức imbalance không có nhánh gần cân bằng",
+      "location": "configs/lt_soups_geolocation.json:4",
+      "evidence": "Cap 64/256/1024 tương ứng ρ=64/256/1024 vì train có lớp một ảnh. Paper bắt đầu chuỗi ở ρ=1. K-Means là thay đổi theo yêu cầu người dùng; chưa có training đối chứng Random tương ứng.",
+      "certainty": "Khác biệt thiết kế đã xác minh; chưa chứng minh thay cap hay Random sẽ tăng điểm.",
+      "recommendation": "Sau khi kiểm soát classifier/loss, khảo sát ba cap có mức đầu cân bằng hơn; chọn bằng validation, giữ đủ 124 lớp và split cũ."
+    },
+    {
+      "priority": "P2",
+      "type": "optimization_design",
+      "title": "cRT chạy đủ nhưng validation chọn sớm; lịch học khác official",
+      "location": "geofusion/lt_soups_train.py:63",
+      "evidence": "cRT dùng LR 1e-3, batch 512, cosine theo epoch, không warm-up; official dùng lịch theo step có warm-up. Đã train 100 epoch nhưng chọn 0/23/1. Seed 406 giữ nguyên merged head vì không epoch nào cải thiện validation.",
+      "certainty": "Lịch và các epoch đã xác minh. Không khẳng định chỉ giảm LR sẽ sửa được vấn đề.",
+      "recommendation": "Dùng đối chứng classifier-only trên cache cũ để tách τ và LR/EMA; không ép chọn epoch 100 hoặc chọn checkpoint bằng test."
+    }
+  ],
+  "official_commit": "6c028fdf249783590c10abe9158975743b56d20b",
+  "paper_sha256": "c48b23e78709a52a350613a320ffb88cbaf4249ef44e74294817383df3619f24",
+  "local_matches_executed_source": {
+    "geofusion/lt_soups_math.py": true,
+    "geofusion/lt_soups_train.py": true,
+    "geofusion/lt_soups_sampling.py": true,
+    "geofusion/lt_soups_suite.py": true,
+    "geofusion/lt_soups_predict.py": true,
+    "geofusion/foundation_train.py": true,
+    "geofusion/streetclip_adapt.py": true,
+    "geofusion/streetclip_lora_rerank.py": true,
+    "geofusion/streetclip_rerank.py": true,
+    "geofusion/streetclip_views.py": true,
+    "geofusion/foundation_cache.py": true,
+    "configs/lt_soups_geolocation.json": true,
+    "hpc/run_lt_soups_geolocation_35gb.sbatch": true
+  },
+  "validation_diagnostic_means": {
+    "baseline_head_baseline_features": {
+      "top1_accuracy": 0.8663998221036247,
+      "top5_accuracy": 0.9813653546808984,
+      "macro_f1_supported": 0.6660774822499942
+    },
+    "baseline_head_soup_features": {
+      "top1_accuracy": 0.8627529464087169,
+      "top5_accuracy": 0.9800311318656882,
+      "macro_f1_supported": 0.6596452530336261
+    },
+    "soup_head_baseline_features": {
+      "top1_accuracy": 0.8301979097175894,
+      "top5_accuracy": 0.9714921058483433,
+      "macro_f1_supported": 0.6241819709507642
+    },
+    "soup_head_pretrained_features": {
+      "top1_accuracy": 0.8061374249499667,
+      "top5_accuracy": 0.9610851678897042,
+      "macro_f1_supported": 0.5891002962824704
+    },
+    "merged_head_soup_features": {
+      "top1_accuracy": 0.8206804536357571,
+      "top5_accuracy": 0.96842339337336,
+      "macro_f1_supported": 0.6060025956125246
+    },
+    "soup_selected_classifier_raw": {
+      "top1_accuracy": 0.8212141427618412,
+      "top5_accuracy": 0.9688236602179231,
+      "macro_f1_supported": 0.6117430952314794
+    },
+    "diagnostic_add_half_logprior": {
+      "top1_accuracy": 0.867244829886591,
+      "top5_accuracy": 0.9822993106515455,
+      "macro_f1_supported": 0.6669475756406255
+    },
+    "diagnostic_remove_random_head_anchor": {
+      "top1_accuracy": 0.8233044251723372,
+      "top5_accuracy": 0.9690905047809651,
+      "macro_f1_supported": 0.6055858574136096
+    },
+    "classifier_last_raw": {
+      "top1_accuracy": 0.8163219924394041,
+      "top5_accuracy": 0.9658438959306204,
+      "macro_f1_supported": 0.5983301972127942
+    },
+    "classifier_last_ema": {
+      "top1_accuracy": 0.8173893706915721,
+      "top5_accuracy": 0.96579942183678,
+      "macro_f1_supported": 0.6003410667819542
+    },
+    "baseline_full_train_warmup_pretrained": {
+      "top1_accuracy": 0.8613742494996665,
+      "top5_accuracy": 0.9804313987102513,
+      "macro_f1_supported": 0.6593947551161539
+    }
+  },
+  "old_frozen_validation_controls": {
+    "cosine_la_tau05": 0.6593947551161539,
+    "cosine_la_tau1": 0.5594613629255722
+  },
+  "merge_max_abs_error": 1.4901161193847656e-08,
+  "classifier_chosen_epochs": {
+    "406": 0,
+    "407": 23,
+    "408": 1
+  },
+  "protected_checkpoints_unchanged": 90,
+  "new_training_jobs_submitted": 0,
+  "new_test_policy_evaluations": 0,
+  "tests": "9 passed",
+  "limits": [
+    "Head swapping is a diagnostic, not a matched training ablation.",
+    "Adding 0.5 log prior at inference is not equivalent to retraining with tau=0.5.",
+    "Validation diagnostic scores are not new test benchmark results.",
+    "Paper main results use full fine-tuning; LoRA adaptation was explicitly requested by the user."
+  ]
+}

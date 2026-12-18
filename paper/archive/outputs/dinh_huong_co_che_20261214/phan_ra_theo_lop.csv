@@ -1,0 +1,1115 @@
+﻿comparison,label,test_support,delta_f1_pp,contribution_macro_pp,fixed_across_3_seeds,harmed_across_3_seeds
+G_to_GL5,Aland,1,0.0,0.0,0,0
+G_to_GL5,Albania,6,1.535088,0.01383,3,0
+G_to_GL5,American Samoa,2,-8.888889,-0.08008,0,0
+G_to_GL5,Andorra,2,-5.555556,-0.05005,0,0
+G_to_GL5,Argentina,102,1.632347,0.014706,12,12
+G_to_GL5,Australia,255,0.847632,0.007636,11,6
+G_to_GL5,Austria,52,-0.797095,-0.007181,5,3
+G_to_GL5,Bangladesh,16,0.0,0.0,0,0
+G_to_GL5,Belgium,33,-5.917042,-0.053307,3,10
+G_to_GL5,Bermuda,1,0.0,0.0,0,0
+G_to_GL5,Bhutan,3,6.349206,0.0572,0,0
+G_to_GL5,Bolivia,17,-0.557696,-0.005024,3,2
+G_to_GL5,Botswana,22,0.947028,0.008532,1,3
+G_to_GL5,Brazil,350,-0.230593,-0.002077,21,12
+G_to_GL5,Bulgaria,33,1.0358,0.009332,2,2
+G_to_GL5,Cambodia,18,7.494134,0.067515,3,0
+G_to_GL5,Canada,208,0.647626,0.005834,8,2
+G_to_GL5,Chile,49,2.452206,0.022092,3,1
+G_to_GL5,China,2,15.555556,0.14014,0,0
+G_to_GL5,Colombia,38,0.219433,0.001977,5,5
+G_to_GL5,Costa Rica,4,4.680135,0.042163,0,0
+G_to_GL5,Croatia,19,6.029236,0.054317,3,0
+G_to_GL5,Curacao,1,0.0,0.0,0,0
+G_to_GL5,Czechia,39,-4.207726,-0.037907,9,11
+G_to_GL5,Denmark,30,-5.384843,-0.048512,3,10
+G_to_GL5,Dominican Republic,3,0.0,0.0,0,0
+G_to_GL5,Ecuador,14,-1.142857,-0.010296,1,1
+G_to_GL5,Egypt,4,0.0,0.0,0,0
+G_to_GL5,Estonia,15,3.894611,0.035087,3,0
+G_to_GL5,Eswatini,9,-6.363636,-0.05733,0,2
+G_to_GL5,Faroe Islands,1,0.0,0.0,0,0
+G_to_GL5,Finland,157,1.01939,0.009184,14,1
+G_to_GL5,France,535,-0.267601,-0.002411,15,21
+G_to_GL5,Germany,104,-0.618545,-0.005572,4,5
+G_to_GL5,Ghana,16,4.872252,0.043894,2,0
+G_to_GL5,Greece,37,4.021417,0.036229,6,1
+G_to_GL5,Greenland,2,13.333333,0.12012,0,0
+G_to_GL5,Guam,1,0.0,0.0,0,0
+G_to_GL5,Guatemala,12,-6.364672,-0.057339,2,5
+G_to_GL5,Hong Kong,10,3.118908,0.028098,0,0
+G_to_GL5,Hungary,25,2.064759,0.018601,3,2
+G_to_GL5,Iceland,8,5.833333,0.052553,0,0
+G_to_GL5,India,24,2.275928,0.020504,2,2
+G_to_GL5,Indonesia,43,-3.023748,-0.027241,1,4
+G_to_GL5,Iraq,1,0.0,0.0,0,0
+G_to_GL5,Ireland,43,1.133326,0.01021,1,3
+G_to_GL5,Isle of Man,2,23.809524,0.2145,0,0
+G_to_GL5,Israel,49,-0.901496,-0.008122,3,3
+G_to_GL5,Italy,118,2.091255,0.01884,7,10
+G_to_GL5,Japan,574,0.170888,0.00154,6,7
+G_to_GL5,Jersey,2,-5.714286,-0.05148,0,3
+G_to_GL5,Jordan,13,3.439153,0.030983,1,0
+G_to_GL5,Kenya,20,3.788231,0.034128,0,0
+G_to_GL5,Kyrgyzstan,11,2.898551,0.026113,0,0
+G_to_GL5,Laos,9,0.108225,0.000975,0,2
+G_to_GL5,Latvia,18,2.930038,0.026397,1,0
+G_to_GL5,Lebanon,1,0.0,0.0,0,0
+G_to_GL5,Lesotho,10,10.144928,0.091396,3,0
+G_to_GL5,Lithuania,21,-3.706745,-0.033394,0,5
+G_to_GL5,Luxembourg,4,7.222222,0.065065,0,0
+G_to_GL5,Macao,2,11.111111,0.1001,0,0
+G_to_GL5,Madagascar,2,0.0,0.0,0,0
+G_to_GL5,Malaysia,63,0.392765,0.003538,1,2
+G_to_GL5,Malta,10,0.0,0.0,0,0
+G_to_GL5,Martinique,1,0.0,0.0,0,0
+G_to_GL5,Mexico,136,-0.123766,-0.001115,7,9
+G_to_GL5,Monaco,1,0.0,0.0,0,0
+G_to_GL5,Mongolia,12,7.030647,0.063339,0,0
+G_to_GL5,Montenegro,5,-1.932609,-0.017411,0,3
+G_to_GL5,Myanmar,1,0.0,0.0,0,0
+G_to_GL5,Netherlands,87,0.869948,0.007837,1,0
+G_to_GL5,New Zealand,83,0.627144,0.00565,3,0
+G_to_GL5,Nigeria,18,-0.983345,-0.008859,2,0
+G_to_GL5,North Macedonia,5,-10.30303,-0.09282,0,0
+G_to_GL5,Northern Mariana Islands,2,0.0,0.0,0,0
+G_to_GL5,Norway,101,0.239536,0.002158,1,2
+G_to_GL5,Pakistan,3,0.0,0.0,0,0
+G_to_GL5,Palestine,7,-7.142857,-0.06435,0,2
+G_to_GL5,Paraguay,1,0.0,0.0,0,0
+G_to_GL5,Peru,41,1.136526,0.010239,1,2
+G_to_GL5,Philippines,32,-4.267555,-0.038446,0,4
+G_to_GL5,Poland,130,-1.694958,-0.01527,2,2
+G_to_GL5,Portugal,36,-0.589621,-0.005312,4,1
+G_to_GL5,Puerto Rico,7,-5.128205,-0.0462,2,3
+G_to_GL5,Reunion,4,8.148148,0.073407,0,1
+G_to_GL5,Romania,52,0.5835,0.005257,7,6
+G_to_GL5,Russia,264,0.462546,0.004167,26,19
+G_to_GL5,San Marino,1,0.0,0.0,0,0
+G_to_GL5,Senegal,11,3.557312,0.032048,0,0
+G_to_GL5,Serbia,9,10.039683,0.090448,2,0
+G_to_GL5,Singapore,106,0.047029,0.000424,7,3
+G_to_GL5,Slovakia,16,-3.159041,-0.02846,0,2
+G_to_GL5,Slovenia,10,-9.299517,-0.083779,0,1
+G_to_GL5,South Africa,177,0.580184,0.005227,10,2
+G_to_GL5,South Korea,36,-1.146597,-0.01033,2,1
+G_to_GL5,Spain,161,-0.979828,-0.008827,9,13
+G_to_GL5,Sri Lanka,13,-0.738916,-0.006657,0,0
+G_to_GL5,Sweden,109,0.85301,0.007685,7,5
+G_to_GL5,Switzerland,26,1.348003,0.012144,2,0
+G_to_GL5,Taiwan,82,1.045105,0.009415,8,0
+G_to_GL5,Thailand,141,-1.818806,-0.016386,3,6
+G_to_GL5,Tunisia,13,2.380952,0.02145,1,0
+G_to_GL5,Turkey,41,0.454972,0.004099,1,3
+G_to_GL5,US Virgin Islands,1,0.0,0.0,0,0
+G_to_GL5,Uganda,8,0.0,0.0,0,0
+G_to_GL5,Ukraine,17,4.233254,0.038137,2,0
+G_to_GL5,United Arab Emirates,11,0.0,0.0,0,0
+G_to_GL5,United Kingdom,372,0.584308,0.005264,26,10
+G_to_GL5,United States,1807,0.226647,0.002042,32,14
+G_to_GL5,Uruguay,9,0.905859,0.008161,3,2
+G_to_GL5,Vietnam,2,11.111111,0.1001,0,0
+GL5_to_GLD5,Aland,1,11.111111,0.1001,0,0
+GL5_to_GLD5,Albania,6,7.343195,0.066155,1,0
+GL5_to_GLD5,American Samoa,2,8.888889,0.08008,0,0
+GL5_to_GLD5,Andorra,2,5.555556,0.05005,0,0
+GL5_to_GLD5,Argentina,102,-1.167319,-0.010516,3,2
+GL5_to_GLD5,Australia,255,-0.352179,-0.003173,0,6
+GL5_to_GLD5,Austria,52,0.34044,0.003067,2,2
+GL5_to_GLD5,Bangladesh,16,0.0,0.0,0,0
+GL5_to_GLD5,Belgium,33,1.7382,0.015659,1,2
+GL5_to_GLD5,Bermuda,1,0.0,0.0,0,0
+GL5_to_GLD5,Bhutan,3,0.0,0.0,0,0
+GL5_to_GLD5,Bolivia,17,0.350078,0.003154,1,1
+GL5_to_GLD5,Botswana,22,1.932367,0.017409,1,1
+GL5_to_GLD5,Brazil,350,0.467577,0.004212,15,1
+GL5_to_GLD5,Bulgaria,33,2.151695,0.019385,2,1
+GL5_to_GLD5,Cambodia,18,1.072125,0.009659,0,0
+GL5_to_GLD5,Canada,208,0.169259,0.001525,0,14
+GL5_to_GLD5,Chile,49,1.378745,0.012421,2,3
+GL5_to_GLD5,China,2,11.111111,0.1001,0,0
+GL5_to_GLD5,Colombia,38,4.368588,0.039357,3,1
+GL5_to_GLD5,Costa Rica,4,4.89418,0.044092,0,0
+GL5_to_GLD5,Croatia,19,-1.017777,-0.009169,1,0
+GL5_to_GLD5,Curacao,1,0.0,0.0,0,0
+GL5_to_GLD5,Czechia,39,-0.103205,-0.00093,2,5
+GL5_to_GLD5,Denmark,30,1.299545,0.011708,2,0
+GL5_to_GLD5,Dominican Republic,3,2.222222,0.02002,0,0
+GL5_to_GLD5,Ecuador,14,2.403727,0.021655,1,1
+GL5_to_GLD5,Egypt,4,0.0,0.0,0,0
+GL5_to_GLD5,Estonia,15,1.212121,0.01092,0,1
+GL5_to_GLD5,Eswatini,9,6.547619,0.058988,0,0
+GL5_to_GLD5,Faroe Islands,1,0.0,0.0,0,0
+GL5_to_GLD5,Finland,157,-0.035372,-0.000319,1,5
+GL5_to_GLD5,France,535,0.1815,0.001635,17,6
+GL5_to_GLD5,Germany,104,1.335456,0.012031,2,2
+GL5_to_GLD5,Ghana,16,0.0,0.0,0,0
+GL5_to_GLD5,Greece,37,0.976836,0.0088,0,0
+GL5_to_GLD5,Greenland,2,0.0,0.0,0,0
+GL5_to_GLD5,Guam,1,-66.666667,-0.600601,0,2
+GL5_to_GLD5,Guatemala,12,-1.201465,-0.010824,0,1
+GL5_to_GLD5,Hong Kong,10,1.559454,0.014049,0,0
+GL5_to_GLD5,Hungary,25,-1.546816,-0.013935,2,2
+GL5_to_GLD5,Iceland,8,0.0,0.0,0,0
+GL5_to_GLD5,India,24,0.044595,0.000402,0,0
+GL5_to_GLD5,Indonesia,43,1.436221,0.012939,2,1
+GL5_to_GLD5,Iraq,1,0.0,0.0,0,0
+GL5_to_GLD5,Ireland,43,-1.126124,-0.010145,0,5
+GL5_to_GLD5,Isle of Man,2,0.0,0.0,0,0
+GL5_to_GLD5,Israel,49,0.45476,0.004097,0,2
+GL5_to_GLD5,Italy,118,-0.167085,-0.001505,5,1
+GL5_to_GLD5,Japan,574,0.121243,0.001092,9,2
+GL5_to_GLD5,Jersey,2,0.0,0.0,0,0
+GL5_to_GLD5,Jordan,13,0.0,0.0,0,0
+GL5_to_GLD5,Kenya,20,0.0,0.0,0,0
+GL5_to_GLD5,Kyrgyzstan,11,0.0,0.0,0,0
+GL5_to_GLD5,Laos,9,5.326558,0.047987,3,0
+GL5_to_GLD5,Latvia,18,4.035367,0.036355,1,0
+GL5_to_GLD5,Lebanon,1,0.0,0.0,0,0
+GL5_to_GLD5,Lesotho,10,0.0,0.0,0,0
+GL5_to_GLD5,Lithuania,21,6.351457,0.05722,5,0
+GL5_to_GLD5,Luxembourg,4,6.349206,0.0572,0,0
+GL5_to_GLD5,Macao,2,0.0,0.0,0,0
+GL5_to_GLD5,Madagascar,2,0.0,0.0,0,0
+GL5_to_GLD5,Malaysia,63,0.072896,0.000657,2,1
+GL5_to_GLD5,Malta,10,0.0,0.0,0,0
+GL5_to_GLD5,Martinique,1,0.0,0.0,0,0
+GL5_to_GLD5,Mexico,136,1.002955,0.009036,12,7
+GL5_to_GLD5,Monaco,1,0.0,0.0,0,0
+GL5_to_GLD5,Mongolia,12,-0.083571,-0.000753,0,0
+GL5_to_GLD5,Montenegro,5,3.333333,0.03003,0,0
+GL5_to_GLD5,Myanmar,1,0.0,0.0,0,0
+GL5_to_GLD5,Netherlands,87,-0.468088,-0.004217,0,3
+GL5_to_GLD5,New Zealand,83,-0.179236,-0.001615,0,0
+GL5_to_GLD5,Nigeria,18,1.925546,0.017347,0,0
+GL5_to_GLD5,North Macedonia,5,-1.548822,-0.013953,0,1
+GL5_to_GLD5,Northern Mariana Islands,2,0.0,0.0,0,0
+GL5_to_GLD5,Norway,101,0.480285,0.004327,2,1
+GL5_to_GLD5,Pakistan,3,0.0,0.0,0,0
+GL5_to_GLD5,Palestine,7,4.603175,0.04147,2,0
+GL5_to_GLD5,Paraguay,1,0.0,0.0,0,0
+GL5_to_GLD5,Peru,41,-0.042478,-0.000383,2,0
+GL5_to_GLD5,Philippines,32,0.054545,0.000491,4,1
+GL5_to_GLD5,Poland,130,0.198599,0.001789,3,3
+GL5_to_GLD5,Portugal,36,-1.443841,-0.013008,1,3
+GL5_to_GLD5,Puerto Rico,7,1.190476,0.010725,1,0
+GL5_to_GLD5,Reunion,4,-0.925926,-0.008342,0,1
+GL5_to_GLD5,Romania,52,1.239303,0.011165,11,3
+GL5_to_GLD5,Russia,264,0.868038,0.00782,15,1
+GL5_to_GLD5,San Marino,1,0.0,0.0,0,0
+GL5_to_GLD5,Senegal,11,-1.185771,-0.010683,0,0
+GL5_to_GLD5,Serbia,9,-3.055556,-0.027528,0,1
+GL5_to_GLD5,Singapore,106,0.469477,0.00423,3,1
+GL5_to_GLD5,Slovakia,16,1.811002,0.016315,1,0
+GL5_to_GLD5,Slovenia,10,-1.010101,-0.0091,0,1
+GL5_to_GLD5,South Africa,177,0.012136,0.000109,5,0
+GL5_to_GLD5,South Korea,36,0.806632,0.007267,0,0
+GL5_to_GLD5,Spain,161,-0.366552,-0.003302,6,7
+GL5_to_GLD5,Sri Lanka,13,0.0,0.0,0,0
+GL5_to_GLD5,Sweden,109,-0.036498,-0.000329,6,2
+GL5_to_GLD5,Switzerland,26,0.019186,0.000173,0,0
+GL5_to_GLD5,Taiwan,82,1.311145,0.011812,2,0
+GL5_to_GLD5,Thailand,141,1.038795,0.009359,2,1
+GL5_to_GLD5,Tunisia,13,1.80624,0.016272,0,0
+GL5_to_GLD5,Turkey,41,1.330737,0.011989,4,2
+GL5_to_GLD5,US Virgin Islands,1,0.0,0.0,0,0
+GL5_to_GLD5,Uganda,8,2.205882,0.019873,1,0
+GL5_to_GLD5,Ukraine,17,0.999881,0.009008,1,3
+GL5_to_GLD5,United Arab Emirates,11,0.0,0.0,0,0
+GL5_to_GLD5,United Kingdom,372,-0.368935,-0.003324,7,4
+GL5_to_GLD5,United States,1807,0.065759,0.000592,26,3
+GL5_to_GLD5,Uruguay,9,0.0,0.0,0,0
+GL5_to_GLD5,Vietnam,2,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Aland,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Albania,6,2.729045,0.024586,1,0
+geoguessr_E6_pair_crop,American Samoa,2,6.666667,0.06006,0,0
+geoguessr_E6_pair_crop,Andorra,2,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Argentina,102,-0.017125,-0.000154,6,4
+geoguessr_E6_pair_crop,Australia,255,-0.007147,-6.4e-05,0,1
+geoguessr_E6_pair_crop,Austria,52,0.611621,0.00551,1,0
+geoguessr_E6_pair_crop,Bangladesh,16,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Belgium,33,0.623886,0.005621,1,1
+geoguessr_E6_pair_crop,Bermuda,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Bhutan,3,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Bolivia,17,0.915751,0.00825,1,0
+geoguessr_E6_pair_crop,Botswana,22,1.047056,0.009433,1,0
+geoguessr_E6_pair_crop,Brazil,350,-0.053309,-0.00048,4,5
+geoguessr_E6_pair_crop,Bulgaria,33,0.042413,0.000382,1,1
+geoguessr_E6_pair_crop,Cambodia,18,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Canada,208,-0.045609,-0.000411,1,4
+geoguessr_E6_pair_crop,Chile,49,-0.213838,-0.001926,2,2
+geoguessr_E6_pair_crop,China,2,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Colombia,38,0.080535,0.000726,1,1
+geoguessr_E6_pair_crop,Costa Rica,4,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Croatia,19,-2.410735,-0.021718,0,1
+geoguessr_E6_pair_crop,Curacao,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Czechia,39,-0.382143,-0.003443,1,2
+geoguessr_E6_pair_crop,Denmark,30,2.991084,0.026947,4,0
+geoguessr_E6_pair_crop,Dominican Republic,3,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Ecuador,14,-1.231884,-0.011098,0,1
+geoguessr_E6_pair_crop,Egypt,4,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Estonia,15,-1.283525,-0.011563,1,2
+geoguessr_E6_pair_crop,Eswatini,9,-2.314815,-0.020854,0,0
+geoguessr_E6_pair_crop,Faroe Islands,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Finland,157,-0.319302,-0.002877,0,2
+geoguessr_E6_pair_crop,France,535,-0.023685,-0.000213,11,10
+geoguessr_E6_pair_crop,Germany,104,-0.156678,-0.001412,2,2
+geoguessr_E6_pair_crop,Ghana,16,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Greece,37,-0.564565,-0.005086,1,2
+geoguessr_E6_pair_crop,Greenland,2,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Guam,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Guatemala,12,1.677019,0.015108,2,1
+geoguessr_E6_pair_crop,Hong Kong,10,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Hungary,25,0.81539,0.007346,1,1
+geoguessr_E6_pair_crop,Iceland,8,0.0,0.0,0,0
+geoguessr_E6_pair_crop,India,24,0.875421,0.007887,1,0
+geoguessr_E6_pair_crop,Indonesia,43,0.0,0.0,1,1
+geoguessr_E6_pair_crop,Iraq,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Ireland,43,-1.249236,-0.011254,0,3
+geoguessr_E6_pair_crop,Isle of Man,2,5.555556,0.05005,0,0
+geoguessr_E6_pair_crop,Israel,49,0.082412,0.000742,1,0
+geoguessr_E6_pair_crop,Italy,118,0.187198,0.001686,3,2
+geoguessr_E6_pair_crop,Japan,574,-0.172802,-0.001557,0,2
+geoguessr_E6_pair_crop,Jersey,2,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Jordan,13,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Kenya,20,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Kyrgyzstan,11,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Laos,9,-1.623188,-0.014623,0,0
+geoguessr_E6_pair_crop,Latvia,18,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Lebanon,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Lesotho,10,-1.875902,-0.0169,0,1
+geoguessr_E6_pair_crop,Lithuania,21,-0.793651,-0.00715,0,1
+geoguessr_E6_pair_crop,Luxembourg,4,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Macao,2,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Madagascar,2,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Malaysia,63,0.436205,0.00393,0,0
+geoguessr_E6_pair_crop,Malta,10,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Martinique,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Mexico,136,-0.51835,-0.00467,2,4
+geoguessr_E6_pair_crop,Monaco,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Mongolia,12,1.128205,0.010164,0,0
+geoguessr_E6_pair_crop,Montenegro,5,1.515152,0.01365,0,0
+geoguessr_E6_pair_crop,Myanmar,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Netherlands,87,0.636679,0.005736,3,0
+geoguessr_E6_pair_crop,New Zealand,83,0.356411,0.003211,0,0
+geoguessr_E6_pair_crop,Nigeria,18,0.711238,0.006408,0,0
+geoguessr_E6_pair_crop,North Macedonia,5,-1.818182,-0.01638,0,0
+geoguessr_E6_pair_crop,Northern Mariana Islands,2,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Norway,101,-0.044432,-0.0004,0,1
+geoguessr_E6_pair_crop,Pakistan,3,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Palestine,7,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Paraguay,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Peru,41,0.010288,9.3e-05,0,0
+geoguessr_E6_pair_crop,Philippines,32,-0.938967,-0.008459,0,1
+geoguessr_E6_pair_crop,Poland,130,-0.63883,-0.005755,4,5
+geoguessr_E6_pair_crop,Portugal,36,0.698021,0.006288,1,1
+geoguessr_E6_pair_crop,Puerto Rico,7,1.666667,0.015015,0,0
+geoguessr_E6_pair_crop,Reunion,4,-5.291005,-0.047667,0,1
+geoguessr_E6_pair_crop,Romania,52,0.201395,0.001814,2,2
+geoguessr_E6_pair_crop,Russia,264,0.144819,0.001305,5,3
+geoguessr_E6_pair_crop,San Marino,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Senegal,11,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Serbia,9,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Singapore,106,-0.003055,-2.8e-05,1,1
+geoguessr_E6_pair_crop,Slovakia,16,-1.742203,-0.015696,0,1
+geoguessr_E6_pair_crop,Slovenia,10,5.555556,0.05005,2,0
+geoguessr_E6_pair_crop,South Africa,177,-0.00109,-1e-05,2,2
+geoguessr_E6_pair_crop,South Korea,36,-0.507357,-0.004571,0,1
+geoguessr_E6_pair_crop,Spain,161,0.359718,0.003241,4,1
+geoguessr_E6_pair_crop,Sri Lanka,13,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Sweden,109,0.0,0.0,2,2
+geoguessr_E6_pair_crop,Switzerland,26,0.685622,0.006177,1,0
+geoguessr_E6_pair_crop,Taiwan,82,-0.178675,-0.00161,1,1
+geoguessr_E6_pair_crop,Thailand,141,0.304674,0.002745,2,2
+geoguessr_E6_pair_crop,Tunisia,13,-0.90312,-0.008136,0,0
+geoguessr_E6_pair_crop,Turkey,41,0.747863,0.006738,1,1
+geoguessr_E6_pair_crop,US Virgin Islands,1,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Uganda,8,0.0,0.0,0,0
+geoguessr_E6_pair_crop,Ukraine,17,-0.925211,-0.008335,0,1
+geoguessr_E6_pair_crop,United Arab Emirates,11,0.0,0.0,0,0
+geoguessr_E6_pair_crop,United Kingdom,372,-0.218811,-0.001971,4,6
+geoguessr_E6_pair_crop,United States,1807,-0.007048,-6.3e-05,8,4
+geoguessr_E6_pair_crop,Uruguay,9,-2.339181,-0.021074,0,1
+geoguessr_E6_pair_crop,Vietnam,2,-5.555556,-0.05005,0,0
+geoguessr_E7_global_context,Aland,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Albania,6,2.729045,0.024586,1,0
+geoguessr_E7_global_context,American Samoa,2,6.666667,0.06006,0,0
+geoguessr_E7_global_context,Andorra,2,0.0,0.0,0,0
+geoguessr_E7_global_context,Argentina,102,0.03574,0.000322,6,3
+geoguessr_E7_global_context,Australia,255,-0.007147,-6.4e-05,0,1
+geoguessr_E7_global_context,Austria,52,0.611621,0.00551,1,0
+geoguessr_E7_global_context,Bangladesh,16,0.0,0.0,0,0
+geoguessr_E7_global_context,Belgium,33,0.623886,0.005621,1,1
+geoguessr_E7_global_context,Bermuda,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Bhutan,3,0.0,0.0,0,0
+geoguessr_E7_global_context,Bolivia,17,1.302898,0.011738,1,0
+geoguessr_E7_global_context,Botswana,22,1.047056,0.009433,1,0
+geoguessr_E7_global_context,Brazil,350,-0.053309,-0.00048,4,5
+geoguessr_E7_global_context,Bulgaria,33,0.042413,0.000382,1,1
+geoguessr_E7_global_context,Cambodia,18,0.0,0.0,0,0
+geoguessr_E7_global_context,Canada,208,-0.045609,-0.000411,1,4
+geoguessr_E7_global_context,Chile,49,0.274563,0.002474,2,1
+geoguessr_E7_global_context,China,2,0.0,0.0,0,0
+geoguessr_E7_global_context,Colombia,38,0.534933,0.004819,1,1
+geoguessr_E7_global_context,Costa Rica,4,0.0,0.0,0,0
+geoguessr_E7_global_context,Croatia,19,-2.410735,-0.021718,0,1
+geoguessr_E7_global_context,Curacao,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Czechia,39,-0.187401,-0.001688,1,2
+geoguessr_E7_global_context,Denmark,30,2.991084,0.026947,4,0
+geoguessr_E7_global_context,Dominican Republic,3,0.0,0.0,0,0
+geoguessr_E7_global_context,Ecuador,14,-1.231884,-0.011098,0,1
+geoguessr_E7_global_context,Egypt,4,0.0,0.0,0,0
+geoguessr_E7_global_context,Estonia,15,-1.283525,-0.011563,1,2
+geoguessr_E7_global_context,Eswatini,9,-2.314815,-0.020854,0,0
+geoguessr_E7_global_context,Faroe Islands,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Finland,157,-0.319302,-0.002877,0,2
+geoguessr_E7_global_context,France,535,0.010717,9.7e-05,11,9
+geoguessr_E7_global_context,Germany,104,-0.156678,-0.001412,2,2
+geoguessr_E7_global_context,Ghana,16,0.0,0.0,0,0
+geoguessr_E7_global_context,Greece,37,0.0,0.0,1,1
+geoguessr_E7_global_context,Greenland,2,0.0,0.0,0,0
+geoguessr_E7_global_context,Guam,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Guatemala,12,1.677019,0.015108,2,1
+geoguessr_E7_global_context,Hong Kong,10,0.0,0.0,0,0
+geoguessr_E7_global_context,Hungary,25,1.250764,0.011268,1,1
+geoguessr_E7_global_context,Iceland,8,0.0,0.0,0,0
+geoguessr_E7_global_context,India,24,0.875421,0.007887,1,0
+geoguessr_E7_global_context,Indonesia,43,0.0,0.0,1,1
+geoguessr_E7_global_context,Iraq,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Ireland,43,-1.249236,-0.011254,0,3
+geoguessr_E7_global_context,Isle of Man,2,0.0,0.0,0,0
+geoguessr_E7_global_context,Israel,49,0.082412,0.000742,1,0
+geoguessr_E7_global_context,Italy,118,0.187198,0.001686,3,2
+geoguessr_E7_global_context,Japan,574,-0.144396,-0.001301,0,2
+geoguessr_E7_global_context,Jersey,2,0.0,0.0,0,0
+geoguessr_E7_global_context,Jordan,13,0.0,0.0,0,0
+geoguessr_E7_global_context,Kenya,20,0.0,0.0,0,0
+geoguessr_E7_global_context,Kyrgyzstan,11,0.0,0.0,0,0
+geoguessr_E7_global_context,Laos,9,-1.623188,-0.014623,0,0
+geoguessr_E7_global_context,Latvia,18,0.0,0.0,0,0
+geoguessr_E7_global_context,Lebanon,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Lesotho,10,-1.875902,-0.0169,0,1
+geoguessr_E7_global_context,Lithuania,21,-0.793651,-0.00715,0,1
+geoguessr_E7_global_context,Luxembourg,4,0.0,0.0,0,0
+geoguessr_E7_global_context,Macao,2,0.0,0.0,0,0
+geoguessr_E7_global_context,Madagascar,2,0.0,0.0,0,0
+geoguessr_E7_global_context,Malaysia,63,0.436205,0.00393,0,0
+geoguessr_E7_global_context,Malta,10,0.0,0.0,0,0
+geoguessr_E7_global_context,Martinique,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Mexico,136,-0.616883,-0.005558,2,4
+geoguessr_E7_global_context,Monaco,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Mongolia,12,1.128205,0.010164,0,0
+geoguessr_E7_global_context,Montenegro,5,1.515152,0.01365,0,0
+geoguessr_E7_global_context,Myanmar,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Netherlands,87,0.636679,0.005736,3,0
+geoguessr_E7_global_context,New Zealand,83,0.356411,0.003211,0,0
+geoguessr_E7_global_context,Nigeria,18,0.0,0.0,0,0
+geoguessr_E7_global_context,North Macedonia,5,-1.818182,-0.01638,0,0
+geoguessr_E7_global_context,Northern Mariana Islands,2,0.0,0.0,0,0
+geoguessr_E7_global_context,Norway,101,-0.044432,-0.0004,0,1
+geoguessr_E7_global_context,Pakistan,3,0.0,0.0,0,0
+geoguessr_E7_global_context,Palestine,7,0.0,0.0,0,0
+geoguessr_E7_global_context,Paraguay,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Peru,41,0.010288,9.3e-05,0,0
+geoguessr_E7_global_context,Philippines,32,-0.938967,-0.008459,0,1
+geoguessr_E7_global_context,Poland,130,-0.486247,-0.004381,4,4
+geoguessr_E7_global_context,Portugal,36,0.698021,0.006288,1,1
+geoguessr_E7_global_context,Puerto Rico,7,1.666667,0.015015,0,0
+geoguessr_E7_global_context,Reunion,4,-5.291005,-0.047667,0,1
+geoguessr_E7_global_context,Romania,52,0.201395,0.001814,2,2
+geoguessr_E7_global_context,Russia,264,0.217133,0.001956,5,2
+geoguessr_E7_global_context,San Marino,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Senegal,11,0.0,0.0,0,0
+geoguessr_E7_global_context,Serbia,9,0.0,0.0,0,0
+geoguessr_E7_global_context,Singapore,106,-0.003055,-2.8e-05,1,1
+geoguessr_E7_global_context,Slovakia,16,-1.742203,-0.015696,0,1
+geoguessr_E7_global_context,Slovenia,10,5.555556,0.05005,2,0
+geoguessr_E7_global_context,South Africa,177,-0.00109,-1e-05,2,2
+geoguessr_E7_global_context,South Korea,36,-0.507357,-0.004571,0,1
+geoguessr_E7_global_context,Spain,161,0.359718,0.003241,4,1
+geoguessr_E7_global_context,Sri Lanka,13,0.0,0.0,0,0
+geoguessr_E7_global_context,Sweden,109,0.0,0.0,2,2
+geoguessr_E7_global_context,Switzerland,26,0.0,0.0,0,0
+geoguessr_E7_global_context,Taiwan,82,-0.178675,-0.00161,1,1
+geoguessr_E7_global_context,Thailand,141,0.304674,0.002745,2,2
+geoguessr_E7_global_context,Tunisia,13,-0.90312,-0.008136,0,0
+geoguessr_E7_global_context,Turkey,41,0.259463,0.002338,0,1
+geoguessr_E7_global_context,US Virgin Islands,1,0.0,0.0,0,0
+geoguessr_E7_global_context,Uganda,8,-2.205882,-0.019873,0,1
+geoguessr_E7_global_context,Ukraine,17,-0.925211,-0.008335,0,1
+geoguessr_E7_global_context,United Arab Emirates,11,0.0,0.0,0,0
+geoguessr_E7_global_context,United Kingdom,372,-0.308296,-0.002777,4,7
+geoguessr_E7_global_context,United States,1807,-0.007048,-6.3e-05,8,4
+geoguessr_E7_global_context,Uruguay,9,-1.685587,-0.015185,0,1
+geoguessr_E7_global_context,Vietnam,2,-5.555556,-0.05005,0,0
+geoguessr_E8_candidate_embedding,Aland,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Albania,6,2.729045,0.024586,1,0
+geoguessr_E8_candidate_embedding,American Samoa,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Andorra,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Argentina,102,0.232933,0.002098,5,1
+geoguessr_E8_candidate_embedding,Australia,255,-0.007147,-6.4e-05,0,1
+geoguessr_E8_candidate_embedding,Austria,52,0.625281,0.005633,1,0
+geoguessr_E8_candidate_embedding,Bangladesh,16,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Belgium,33,0.950226,0.008561,1,1
+geoguessr_E8_candidate_embedding,Bermuda,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Bhutan,3,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Bolivia,17,1.282051,0.01155,2,0
+geoguessr_E8_candidate_embedding,Botswana,22,1.575597,0.014195,1,0
+geoguessr_E8_candidate_embedding,Brazil,350,-0.24279,-0.002187,0,3
+geoguessr_E8_candidate_embedding,Bulgaria,33,-0.347222,-0.003128,1,1
+geoguessr_E8_candidate_embedding,Cambodia,18,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Canada,208,0.099709,0.000898,0,3
+geoguessr_E8_candidate_embedding,Chile,49,0.03585,0.000323,1,1
+geoguessr_E8_candidate_embedding,China,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Colombia,38,0.534933,0.004819,1,1
+geoguessr_E8_candidate_embedding,Costa Rica,4,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Croatia,19,-1.021846,-0.009206,0,1
+geoguessr_E8_candidate_embedding,Curacao,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Czechia,39,0.261317,0.002354,1,1
+geoguessr_E8_candidate_embedding,Denmark,30,1.935874,0.01744,2,0
+geoguessr_E8_candidate_embedding,Dominican Republic,3,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Ecuador,14,-2.140975,-0.019288,0,1
+geoguessr_E8_candidate_embedding,Egypt,4,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Estonia,15,-2.222222,-0.02002,0,1
+geoguessr_E8_candidate_embedding,Eswatini,9,-1.22549,-0.01104,0,0
+geoguessr_E8_candidate_embedding,Faroe Islands,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Finland,157,0.172456,0.001554,0,0
+geoguessr_E8_candidate_embedding,France,535,0.261247,0.002354,10,5
+geoguessr_E8_candidate_embedding,Germany,104,-0.156826,-0.001413,0,0
+geoguessr_E8_candidate_embedding,Ghana,16,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Greece,37,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Greenland,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Guam,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Guatemala,12,0.952381,0.00858,1,0
+geoguessr_E8_candidate_embedding,Hong Kong,10,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Hungary,25,1.333333,0.012012,1,0
+geoguessr_E8_candidate_embedding,Iceland,8,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,India,24,0.875421,0.007887,1,0
+geoguessr_E8_candidate_embedding,Indonesia,43,-0.468541,-0.004221,0,1
+geoguessr_E8_candidate_embedding,Iraq,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Ireland,43,-0.394535,-0.003554,0,2
+geoguessr_E8_candidate_embedding,Isle of Man,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Israel,49,-0.673401,-0.006067,0,1
+geoguessr_E8_candidate_embedding,Italy,118,0.365085,0.003289,2,0
+geoguessr_E8_candidate_embedding,Japan,574,-0.086425,-0.000779,0,1
+geoguessr_E8_candidate_embedding,Jersey,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Jordan,13,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Kenya,20,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Kyrgyzstan,11,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Laos,9,-1.623188,-0.014623,0,0
+geoguessr_E8_candidate_embedding,Latvia,18,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Lebanon,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Lesotho,10,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Lithuania,21,-1.130351,-0.010183,0,1
+geoguessr_E8_candidate_embedding,Luxembourg,4,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Macao,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Madagascar,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Malaysia,63,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Malta,10,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Martinique,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Mexico,136,-0.738961,-0.006657,0,4
+geoguessr_E8_candidate_embedding,Monaco,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Mongolia,12,1.128205,0.010164,0,0
+geoguessr_E8_candidate_embedding,Montenegro,5,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Myanmar,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Netherlands,87,0.424309,0.003823,2,0
+geoguessr_E8_candidate_embedding,New Zealand,83,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Nigeria,18,0.711238,0.006408,0,0
+geoguessr_E8_candidate_embedding,North Macedonia,5,-1.818182,-0.01638,0,0
+geoguessr_E8_candidate_embedding,Northern Mariana Islands,2,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Norway,101,-0.044432,-0.0004,0,1
+geoguessr_E8_candidate_embedding,Pakistan,3,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Palestine,7,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Paraguay,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Peru,41,0.010288,9.3e-05,0,0
+geoguessr_E8_candidate_embedding,Philippines,32,-0.938967,-0.008459,0,1
+geoguessr_E8_candidate_embedding,Poland,130,-0.601518,-0.005419,1,3
+geoguessr_E8_candidate_embedding,Portugal,36,-1.128463,-0.010166,0,2
+geoguessr_E8_candidate_embedding,Puerto Rico,7,1.666667,0.015015,0,0
+geoguessr_E8_candidate_embedding,Reunion,4,-5.291005,-0.047667,0,1
+geoguessr_E8_candidate_embedding,Romania,52,0.201395,0.001814,1,1
+geoguessr_E8_candidate_embedding,Russia,264,-0.038294,-0.000345,2,1
+geoguessr_E8_candidate_embedding,San Marino,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Senegal,11,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Serbia,9,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Singapore,106,-0.003055,-2.8e-05,1,1
+geoguessr_E8_candidate_embedding,Slovakia,16,-2.100626,-0.018925,0,1
+geoguessr_E8_candidate_embedding,Slovenia,10,2.0,0.018018,1,0
+geoguessr_E8_candidate_embedding,South Africa,177,-0.168117,-0.001515,1,1
+geoguessr_E8_candidate_embedding,South Korea,36,-0.507357,-0.004571,0,1
+geoguessr_E8_candidate_embedding,Spain,161,0.119244,0.001074,1,0
+geoguessr_E8_candidate_embedding,Sri Lanka,13,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Sweden,109,0.304295,0.002741,2,0
+geoguessr_E8_candidate_embedding,Switzerland,26,0.451977,0.004072,0,0
+geoguessr_E8_candidate_embedding,Taiwan,82,0.034807,0.000314,1,0
+geoguessr_E8_candidate_embedding,Thailand,141,0.067426,0.000607,0,1
+geoguessr_E8_candidate_embedding,Tunisia,13,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Turkey,41,0.747863,0.006738,1,1
+geoguessr_E8_candidate_embedding,US Virgin Islands,1,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Uganda,8,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,Ukraine,17,-0.421009,-0.003793,0,1
+geoguessr_E8_candidate_embedding,United Arab Emirates,11,0.0,0.0,0,0
+geoguessr_E8_candidate_embedding,United Kingdom,372,-0.173555,-0.001564,2,3
+geoguessr_E8_candidate_embedding,United States,1807,0.039374,0.000355,7,0
+geoguessr_E8_candidate_embedding,Uruguay,9,-1.031992,-0.009297,0,1
+geoguessr_E8_candidate_embedding,Vietnam,2,0.0,0.0,0,0
+geoguessr_E9_full,Aland,1,0.0,0.0,0,0
+geoguessr_E9_full,Albania,6,2.729045,0.024586,1,0
+geoguessr_E9_full,American Samoa,2,6.666667,0.06006,0,0
+geoguessr_E9_full,Andorra,2,0.0,0.0,0,0
+geoguessr_E9_full,Argentina,102,-0.017125,-0.000154,7,5
+geoguessr_E9_full,Australia,255,-0.007147,-6.4e-05,0,1
+geoguessr_E9_full,Austria,52,0.611621,0.00551,1,0
+geoguessr_E9_full,Bangladesh,16,0.0,0.0,0,0
+geoguessr_E9_full,Belgium,33,0.623886,0.005621,1,1
+geoguessr_E9_full,Bermuda,1,0.0,0.0,0,0
+geoguessr_E9_full,Bhutan,3,0.0,0.0,0,0
+geoguessr_E9_full,Bolivia,17,2.586595,0.023303,1,0
+geoguessr_E9_full,Botswana,22,1.047056,0.009433,1,0
+geoguessr_E9_full,Brazil,350,0.051082,0.00046,4,3
+geoguessr_E9_full,Bulgaria,33,0.731516,0.00659,2,1
+geoguessr_E9_full,Cambodia,18,0.0,0.0,0,0
+geoguessr_E9_full,Canada,208,0.113164,0.001019,1,3
+geoguessr_E9_full,Chile,49,0.515493,0.004644,3,1
+geoguessr_E9_full,China,2,0.0,0.0,0,0
+geoguessr_E9_full,Colombia,38,0.080535,0.000726,1,1
+geoguessr_E9_full,Costa Rica,4,0.0,0.0,0,0
+geoguessr_E9_full,Croatia,19,-1.893939,-0.017063,0,1
+geoguessr_E9_full,Curacao,1,0.0,0.0,0,0
+geoguessr_E9_full,Czechia,39,0.502657,0.004528,2,2
+geoguessr_E9_full,Denmark,30,2.991084,0.026947,4,0
+geoguessr_E9_full,Dominican Republic,3,0.0,0.0,0,0
+geoguessr_E9_full,Ecuador,14,-3.86693,-0.034837,0,2
+geoguessr_E9_full,Egypt,4,0.0,0.0,0,0
+geoguessr_E9_full,Estonia,15,0.125448,0.00113,1,1
+geoguessr_E9_full,Eswatini,9,-2.314815,-0.020854,0,0
+geoguessr_E9_full,Faroe Islands,1,0.0,0.0,0,0
+geoguessr_E9_full,Finland,157,-0.117282,-0.001057,1,2
+geoguessr_E9_full,France,535,-0.092388,-0.000832,10,11
+geoguessr_E9_full,Germany,104,-0.156678,-0.001412,2,2
+geoguessr_E9_full,Ghana,16,0.0,0.0,0,0
+geoguessr_E9_full,Greece,37,0.0,0.0,1,1
+geoguessr_E9_full,Greenland,2,0.0,0.0,0,0
+geoguessr_E9_full,Guam,1,0.0,0.0,0,0
+geoguessr_E9_full,Guatemala,12,2.467532,0.02223,2,1
+geoguessr_E9_full,Hong Kong,10,0.0,0.0,0,0
+geoguessr_E9_full,Hungary,25,-0.005123,-4.6e-05,1,1
+geoguessr_E9_full,Iceland,8,0.0,0.0,0,0
+geoguessr_E9_full,India,24,0.295711,0.002664,1,0
+geoguessr_E9_full,Indonesia,43,-0.141743,-0.001277,1,2
+geoguessr_E9_full,Iraq,1,0.0,0.0,0,0
+geoguessr_E9_full,Ireland,43,-1.249236,-0.011254,0,3
+geoguessr_E9_full,Isle of Man,2,0.0,0.0,0,0
+geoguessr_E9_full,Israel,49,0.378708,0.003412,1,0
+geoguessr_E9_full,Italy,118,0.072119,0.00065,3,2
+geoguessr_E9_full,Japan,574,-0.172802,-0.001557,1,3
+geoguessr_E9_full,Jersey,2,0.0,0.0,0,0
+geoguessr_E9_full,Jordan,13,0.0,0.0,0,0
+geoguessr_E9_full,Kenya,20,0.0,0.0,0,0
+geoguessr_E9_full,Kyrgyzstan,11,0.0,0.0,0,0
+geoguessr_E9_full,Laos,9,-1.623188,-0.014623,0,0
+geoguessr_E9_full,Latvia,18,2.25641,0.020328,1,0
+geoguessr_E9_full,Lebanon,1,0.0,0.0,0,0
+geoguessr_E9_full,Lesotho,10,-1.875902,-0.0169,0,1
+geoguessr_E9_full,Lithuania,21,-0.793651,-0.00715,0,1
+geoguessr_E9_full,Luxembourg,4,0.0,0.0,0,0
+geoguessr_E9_full,Macao,2,0.0,0.0,0,0
+geoguessr_E9_full,Madagascar,2,0.0,0.0,0,0
+geoguessr_E9_full,Malaysia,63,-0.869765,-0.007836,0,0
+geoguessr_E9_full,Malta,10,0.0,0.0,0,0
+geoguessr_E9_full,Martinique,1,0.0,0.0,0,0
+geoguessr_E9_full,Mexico,136,-0.458253,-0.004128,3,4
+geoguessr_E9_full,Monaco,1,0.0,0.0,0,0
+geoguessr_E9_full,Mongolia,12,1.128205,0.010164,0,0
+geoguessr_E9_full,Montenegro,5,1.515152,0.01365,0,0
+geoguessr_E9_full,Myanmar,1,0.0,0.0,0,0
+geoguessr_E9_full,Netherlands,87,0.636679,0.005736,3,0
+geoguessr_E9_full,New Zealand,83,0.356411,0.003211,0,0
+geoguessr_E9_full,Nigeria,18,0.711238,0.006408,0,0
+geoguessr_E9_full,North Macedonia,5,-1.818182,-0.01638,0,0
+geoguessr_E9_full,Northern Mariana Islands,2,0.0,0.0,0,0
+geoguessr_E9_full,Norway,101,-0.044432,-0.0004,0,1
+geoguessr_E9_full,Pakistan,3,0.0,0.0,0,0
+geoguessr_E9_full,Palestine,7,0.0,0.0,0,0
+geoguessr_E9_full,Paraguay,1,0.0,0.0,0,0
+geoguessr_E9_full,Peru,41,0.288066,0.002595,0,0
+geoguessr_E9_full,Philippines,32,-0.938967,-0.008459,0,1
+geoguessr_E9_full,Poland,130,-0.175315,-0.001579,4,2
+geoguessr_E9_full,Portugal,36,0.698021,0.006288,1,1
+geoguessr_E9_full,Puerto Rico,7,1.666667,0.015015,0,0
+geoguessr_E9_full,Reunion,4,-3.703704,-0.033367,0,1
+geoguessr_E9_full,Romania,52,0.406293,0.00366,2,2
+geoguessr_E9_full,Russia,264,-0.057601,-0.000519,5,5
+geoguessr_E9_full,San Marino,1,0.0,0.0,0,0
+geoguessr_E9_full,Senegal,11,0.0,0.0,0,0
+geoguessr_E9_full,Serbia,9,0.0,0.0,0,0
+geoguessr_E9_full,Singapore,106,-0.649456,-0.005851,0,4
+geoguessr_E9_full,Slovakia,16,-1.157407,-0.010427,0,1
+geoguessr_E9_full,Slovenia,10,5.555556,0.05005,2,0
+geoguessr_E9_full,South Africa,177,0.082892,0.000747,2,2
+geoguessr_E9_full,South Korea,36,0.418569,0.003771,1,1
+geoguessr_E9_full,Spain,161,0.157812,0.001422,4,2
+geoguessr_E9_full,Sri Lanka,13,0.0,0.0,0,0
+geoguessr_E9_full,Sweden,109,0.311526,0.002807,3,2
+geoguessr_E9_full,Switzerland,26,-0.463803,-0.004178,0,0
+geoguessr_E9_full,Taiwan,82,-0.394477,-0.003554,1,2
+geoguessr_E9_full,Thailand,141,0.067426,0.000607,2,3
+geoguessr_E9_full,Tunisia,13,-0.90312,-0.008136,0,0
+geoguessr_E9_full,Turkey,41,0.259463,0.002338,0,1
+geoguessr_E9_full,US Virgin Islands,1,0.0,0.0,0,0
+geoguessr_E9_full,Uganda,8,0.0,0.0,0,0
+geoguessr_E9_full,Ukraine,17,-0.925211,-0.008335,0,1
+geoguessr_E9_full,United Arab Emirates,11,0.0,0.0,0,0
+geoguessr_E9_full,United Kingdom,372,-0.265839,-0.002395,3,6
+geoguessr_E9_full,United States,1807,0.001938,1.7e-05,8,4
+geoguessr_E9_full,Uruguay,9,-2.339181,-0.021074,0,1
+geoguessr_E9_full,Vietnam,2,-5.555556,-0.05005,0,0
+geoguessr_E10_selective,Aland,1,0.0,0.0,0,0
+geoguessr_E10_selective,Albania,6,2.729045,0.024586,1,0
+geoguessr_E10_selective,American Samoa,2,6.666667,0.06006,0,0
+geoguessr_E10_selective,Andorra,2,0.0,0.0,0,0
+geoguessr_E10_selective,Argentina,102,-0.017125,-0.000154,7,5
+geoguessr_E10_selective,Australia,255,-0.007147,-6.4e-05,0,1
+geoguessr_E10_selective,Austria,52,0.611621,0.00551,1,0
+geoguessr_E10_selective,Bangladesh,16,0.0,0.0,0,0
+geoguessr_E10_selective,Belgium,33,0.623886,0.005621,1,1
+geoguessr_E10_selective,Bermuda,1,0.0,0.0,0,0
+geoguessr_E10_selective,Bhutan,3,0.0,0.0,0,0
+geoguessr_E10_selective,Bolivia,17,2.586595,0.023303,1,0
+geoguessr_E10_selective,Botswana,22,1.047056,0.009433,1,0
+geoguessr_E10_selective,Brazil,350,0.051082,0.00046,4,3
+geoguessr_E10_selective,Bulgaria,33,0.731516,0.00659,2,1
+geoguessr_E10_selective,Cambodia,18,0.0,0.0,0,0
+geoguessr_E10_selective,Canada,208,0.113164,0.001019,1,3
+geoguessr_E10_selective,Chile,49,0.515493,0.004644,3,1
+geoguessr_E10_selective,China,2,0.0,0.0,0,0
+geoguessr_E10_selective,Colombia,38,0.080535,0.000726,1,1
+geoguessr_E10_selective,Costa Rica,4,0.0,0.0,0,0
+geoguessr_E10_selective,Croatia,19,-1.893939,-0.017063,0,1
+geoguessr_E10_selective,Curacao,1,0.0,0.0,0,0
+geoguessr_E10_selective,Czechia,39,0.502657,0.004528,2,2
+geoguessr_E10_selective,Denmark,30,2.991084,0.026947,4,0
+geoguessr_E10_selective,Dominican Republic,3,0.0,0.0,0,0
+geoguessr_E10_selective,Ecuador,14,-3.86693,-0.034837,0,2
+geoguessr_E10_selective,Egypt,4,0.0,0.0,0,0
+geoguessr_E10_selective,Estonia,15,0.125448,0.00113,1,1
+geoguessr_E10_selective,Eswatini,9,-2.314815,-0.020854,0,0
+geoguessr_E10_selective,Faroe Islands,1,0.0,0.0,0,0
+geoguessr_E10_selective,Finland,157,-0.117282,-0.001057,1,2
+geoguessr_E10_selective,France,535,-0.092388,-0.000832,10,11
+geoguessr_E10_selective,Germany,104,-0.156678,-0.001412,2,2
+geoguessr_E10_selective,Ghana,16,0.0,0.0,0,0
+geoguessr_E10_selective,Greece,37,0.0,0.0,1,1
+geoguessr_E10_selective,Greenland,2,0.0,0.0,0,0
+geoguessr_E10_selective,Guam,1,0.0,0.0,0,0
+geoguessr_E10_selective,Guatemala,12,2.467532,0.02223,2,1
+geoguessr_E10_selective,Hong Kong,10,0.0,0.0,0,0
+geoguessr_E10_selective,Hungary,25,-0.005123,-4.6e-05,1,1
+geoguessr_E10_selective,Iceland,8,0.0,0.0,0,0
+geoguessr_E10_selective,India,24,0.295711,0.002664,1,0
+geoguessr_E10_selective,Indonesia,43,-0.141743,-0.001277,1,2
+geoguessr_E10_selective,Iraq,1,0.0,0.0,0,0
+geoguessr_E10_selective,Ireland,43,-1.550193,-0.013966,0,3
+geoguessr_E10_selective,Isle of Man,2,0.0,0.0,0,0
+geoguessr_E10_selective,Israel,49,0.378708,0.003412,1,0
+geoguessr_E10_selective,Italy,118,0.072119,0.00065,3,2
+geoguessr_E10_selective,Japan,574,-0.144348,-0.0013,1,3
+geoguessr_E10_selective,Jersey,2,0.0,0.0,0,0
+geoguessr_E10_selective,Jordan,13,0.0,0.0,0,0
+geoguessr_E10_selective,Kenya,20,0.0,0.0,0,0
+geoguessr_E10_selective,Kyrgyzstan,11,0.0,0.0,0,0
+geoguessr_E10_selective,Laos,9,-1.623188,-0.014623,0,0
+geoguessr_E10_selective,Latvia,18,2.25641,0.020328,1,0
+geoguessr_E10_selective,Lebanon,1,0.0,0.0,0,0
+geoguessr_E10_selective,Lesotho,10,-1.875902,-0.0169,0,1
+geoguessr_E10_selective,Lithuania,21,-0.793651,-0.00715,0,1
+geoguessr_E10_selective,Luxembourg,4,0.0,0.0,0,0
+geoguessr_E10_selective,Macao,2,0.0,0.0,0,0
+geoguessr_E10_selective,Madagascar,2,0.0,0.0,0,0
+geoguessr_E10_selective,Malaysia,63,-0.869765,-0.007836,0,0
+geoguessr_E10_selective,Malta,10,0.0,0.0,0,0
+geoguessr_E10_selective,Martinique,1,0.0,0.0,0,0
+geoguessr_E10_selective,Mexico,136,-0.458253,-0.004128,3,4
+geoguessr_E10_selective,Monaco,1,0.0,0.0,0,0
+geoguessr_E10_selective,Mongolia,12,1.128205,0.010164,0,0
+geoguessr_E10_selective,Montenegro,5,1.515152,0.01365,0,0
+geoguessr_E10_selective,Myanmar,1,0.0,0.0,0,0
+geoguessr_E10_selective,Netherlands,87,0.636679,0.005736,3,0
+geoguessr_E10_selective,New Zealand,83,0.356411,0.003211,0,0
+geoguessr_E10_selective,Nigeria,18,0.711238,0.006408,0,0
+geoguessr_E10_selective,North Macedonia,5,-1.818182,-0.01638,0,0
+geoguessr_E10_selective,Northern Mariana Islands,2,0.0,0.0,0,0
+geoguessr_E10_selective,Norway,101,-0.044432,-0.0004,0,1
+geoguessr_E10_selective,Pakistan,3,0.0,0.0,0,0
+geoguessr_E10_selective,Palestine,7,0.0,0.0,0,0
+geoguessr_E10_selective,Paraguay,1,0.0,0.0,0,0
+geoguessr_E10_selective,Peru,41,0.288066,0.002595,0,0
+geoguessr_E10_selective,Philippines,32,-0.938967,-0.008459,0,1
+geoguessr_E10_selective,Poland,130,-0.07957,-0.000717,4,2
+geoguessr_E10_selective,Portugal,36,0.698021,0.006288,1,1
+geoguessr_E10_selective,Puerto Rico,7,1.666667,0.015015,0,0
+geoguessr_E10_selective,Reunion,4,-3.703704,-0.033367,0,1
+geoguessr_E10_selective,Romania,52,0.406293,0.00366,2,2
+geoguessr_E10_selective,Russia,264,0.01587,0.000143,5,4
+geoguessr_E10_selective,San Marino,1,0.0,0.0,0,0
+geoguessr_E10_selective,Senegal,11,0.0,0.0,0,0
+geoguessr_E10_selective,Serbia,9,0.0,0.0,0,0
+geoguessr_E10_selective,Singapore,106,-0.649456,-0.005851,0,4
+geoguessr_E10_selective,Slovakia,16,-1.157407,-0.010427,0,1
+geoguessr_E10_selective,Slovenia,10,5.555556,0.05005,2,0
+geoguessr_E10_selective,South Africa,177,0.082892,0.000747,2,2
+geoguessr_E10_selective,South Korea,36,0.418569,0.003771,1,1
+geoguessr_E10_selective,Spain,161,0.239597,0.002159,4,2
+geoguessr_E10_selective,Sri Lanka,13,0.0,0.0,0,0
+geoguessr_E10_selective,Sweden,109,0.311526,0.002807,3,2
+geoguessr_E10_selective,Switzerland,26,-0.463803,-0.004178,0,0
+geoguessr_E10_selective,Taiwan,82,-0.178675,-0.00161,1,1
+geoguessr_E10_selective,Thailand,141,0.067426,0.000607,2,3
+geoguessr_E10_selective,Tunisia,13,-0.90312,-0.008136,0,0
+geoguessr_E10_selective,Turkey,41,0.259463,0.002338,0,1
+geoguessr_E10_selective,US Virgin Islands,1,0.0,0.0,0,0
+geoguessr_E10_selective,Uganda,8,0.0,0.0,0,0
+geoguessr_E10_selective,Ukraine,17,-0.925211,-0.008335,0,1
+geoguessr_E10_selective,United Arab Emirates,11,0.0,0.0,0,0
+geoguessr_E10_selective,United Kingdom,372,-0.265839,-0.002395,3,6
+geoguessr_E10_selective,United States,1807,0.001938,1.7e-05,8,4
+geoguessr_E10_selective,Uruguay,9,-2.339181,-0.021074,0,1
+geoguessr_E10_selective,Vietnam,2,-5.555556,-0.05005,0,0
+geoguessr_E9_uniform_gate_control,Aland,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Albania,6,-4.1724,-0.037589,0,2
+geoguessr_E9_uniform_gate_control,American Samoa,2,11.111111,0.1001,0,0
+geoguessr_E9_uniform_gate_control,Andorra,2,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Argentina,102,0.363285,0.003273,6,2
+geoguessr_E9_uniform_gate_control,Australia,255,-0.064389,-0.00058,1,1
+geoguessr_E9_uniform_gate_control,Austria,52,1.751419,0.015779,2,0
+geoguessr_E9_uniform_gate_control,Bangladesh,16,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Belgium,33,-0.614979,-0.00554,1,1
+geoguessr_E9_uniform_gate_control,Bermuda,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Bhutan,3,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Bolivia,17,0.404858,0.003647,1,1
+geoguessr_E9_uniform_gate_control,Botswana,22,0.02521,0.000227,1,1
+geoguessr_E9_uniform_gate_control,Brazil,350,-0.153392,-0.001382,4,7
+geoguessr_E9_uniform_gate_control,Bulgaria,33,1.092886,0.009846,2,1
+geoguessr_E9_uniform_gate_control,Cambodia,18,-1.072125,-0.009659,0,0
+geoguessr_E9_uniform_gate_control,Canada,208,0.530529,0.00478,4,3
+geoguessr_E9_uniform_gate_control,Chile,49,-0.018769,-0.000169,3,3
+geoguessr_E9_uniform_gate_control,China,2,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Colombia,38,1.011823,0.009116,2,1
+geoguessr_E9_uniform_gate_control,Costa Rica,4,-1.587302,-0.0143,0,0
+geoguessr_E9_uniform_gate_control,Croatia,19,-2.90404,-0.026163,0,1
+geoguessr_E9_uniform_gate_control,Curacao,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Czechia,39,-0.163343,-0.001472,2,3
+geoguessr_E9_uniform_gate_control,Denmark,30,2.280702,0.020547,4,1
+geoguessr_E9_uniform_gate_control,Dominican Republic,3,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Ecuador,14,-1.708075,-0.015388,0,1
+geoguessr_E9_uniform_gate_control,Egypt,4,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Estonia,15,0.45977,0.004142,1,1
+geoguessr_E9_uniform_gate_control,Eswatini,9,-0.865801,-0.0078,0,0
+geoguessr_E9_uniform_gate_control,Faroe Islands,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Finland,157,-0.404139,-0.003641,0,2
+geoguessr_E9_uniform_gate_control,France,535,-0.082485,-0.000743,11,15
+geoguessr_E9_uniform_gate_control,Germany,104,0.202773,0.001827,3,1
+geoguessr_E9_uniform_gate_control,Ghana,16,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Greece,37,0.104988,0.000946,1,2
+geoguessr_E9_uniform_gate_control,Greenland,2,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Guam,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Guatemala,12,-2.777778,-0.025025,1,3
+geoguessr_E9_uniform_gate_control,Hong Kong,10,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Hungary,25,-0.9101,-0.008199,0,1
+geoguessr_E9_uniform_gate_control,Iceland,8,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,India,24,-0.316206,-0.002849,1,0
+geoguessr_E9_uniform_gate_control,Indonesia,43,-0.793651,-0.00715,1,2
+geoguessr_E9_uniform_gate_control,Iraq,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Ireland,43,-1.550193,-0.013966,0,3
+geoguessr_E9_uniform_gate_control,Isle of Man,2,5.555556,0.05005,0,0
+geoguessr_E9_uniform_gate_control,Israel,49,0.37037,0.003337,2,1
+geoguessr_E9_uniform_gate_control,Italy,118,-0.519314,-0.004679,5,3
+geoguessr_E9_uniform_gate_control,Japan,574,-0.11711,-0.001055,0,3
+geoguessr_E9_uniform_gate_control,Jersey,2,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Jordan,13,-0.970018,-0.008739,0,0
+geoguessr_E9_uniform_gate_control,Kenya,20,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Kyrgyzstan,11,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Laos,9,1.086957,0.009792,0,0
+geoguessr_E9_uniform_gate_control,Latvia,18,-2.641026,-0.023793,0,1
+geoguessr_E9_uniform_gate_control,Lebanon,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Lesotho,10,-3.751804,-0.0338,0,2
+geoguessr_E9_uniform_gate_control,Lithuania,21,-0.37037,-0.003337,1,1
+geoguessr_E9_uniform_gate_control,Luxembourg,4,-6.349206,-0.0572,0,0
+geoguessr_E9_uniform_gate_control,Macao,2,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Madagascar,2,-11.111111,-0.1001,0,1
+geoguessr_E9_uniform_gate_control,Malaysia,63,0.064103,0.000578,1,0
+geoguessr_E9_uniform_gate_control,Malta,10,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Martinique,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Mexico,136,-0.473441,-0.004265,4,2
+geoguessr_E9_uniform_gate_control,Monaco,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Mongolia,12,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Montenegro,5,-0.952381,-0.00858,0,0
+geoguessr_E9_uniform_gate_control,Myanmar,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Netherlands,87,0.258364,0.002328,2,0
+geoguessr_E9_uniform_gate_control,New Zealand,83,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Nigeria,18,-1.090564,-0.009825,0,1
+geoguessr_E9_uniform_gate_control,North Macedonia,5,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Northern Mariana Islands,2,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Norway,101,-0.044432,-0.0004,0,1
+geoguessr_E9_uniform_gate_control,Pakistan,3,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Palestine,7,1.269841,0.01144,0,0
+geoguessr_E9_uniform_gate_control,Paraguay,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Peru,41,-0.555308,-0.005003,1,1
+geoguessr_E9_uniform_gate_control,Philippines,32,-0.156035,-0.001406,0,1
+geoguessr_E9_uniform_gate_control,Poland,130,0.518074,0.004667,6,2
+geoguessr_E9_uniform_gate_control,Portugal,36,0.698021,0.006288,1,1
+geoguessr_E9_uniform_gate_control,Puerto Rico,7,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Reunion,4,1.851852,0.016683,0,0
+geoguessr_E9_uniform_gate_control,Romania,52,-0.495402,-0.004463,3,4
+geoguessr_E9_uniform_gate_control,Russia,264,0.034231,0.000308,5,3
+geoguessr_E9_uniform_gate_control,San Marino,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Senegal,11,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Serbia,9,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Singapore,106,-0.49893,-0.004495,0,4
+geoguessr_E9_uniform_gate_control,Slovakia,16,0.727236,0.006552,0,0
+geoguessr_E9_uniform_gate_control,Slovenia,10,7.323232,0.065975,2,0
+geoguessr_E9_uniform_gate_control,South Africa,177,0.166668,0.001502,2,2
+geoguessr_E9_uniform_gate_control,South Korea,36,-0.090038,-0.000811,0,1
+geoguessr_E9_uniform_gate_control,Spain,161,-0.091095,-0.000821,6,2
+geoguessr_E9_uniform_gate_control,Sri Lanka,13,0.093755,0.000845,0,0
+geoguessr_E9_uniform_gate_control,Sweden,109,0.311526,0.002807,3,2
+geoguessr_E9_uniform_gate_control,Switzerland,26,-0.630744,-0.005682,0,1
+geoguessr_E9_uniform_gate_control,Taiwan,82,-0.214107,-0.001929,1,2
+geoguessr_E9_uniform_gate_control,Thailand,141,0.67569,0.006087,4,2
+geoguessr_E9_uniform_gate_control,Tunisia,13,-0.90312,-0.008136,0,0
+geoguessr_E9_uniform_gate_control,Turkey,41,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,US Virgin Islands,1,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,Uganda,8,-2.205882,-0.019873,0,1
+geoguessr_E9_uniform_gate_control,Ukraine,17,2.015966,0.018162,0,0
+geoguessr_E9_uniform_gate_control,United Arab Emirates,11,0.0,0.0,0,0
+geoguessr_E9_uniform_gate_control,United Kingdom,372,-0.218811,-0.001971,3,5
+geoguessr_E9_uniform_gate_control,United States,1807,0.037813,0.000341,11,7
+geoguessr_E9_uniform_gate_control,Uruguay,9,2.753411,0.024806,1,1
+geoguessr_E9_uniform_gate_control,Vietnam,2,-5.555556,-0.05005,0,0
+OSV_nat,Aland,19,6.476572,0.057315,0,5
+OSV_nat,Albania,87,5.982314,0.052941,29,20
+OSV_nat,Argentina,100,5.013746,0.044369,46,17
+OSV_nat,Armenia,61,11.726407,0.103774,33,0
+OSV_nat,Australia,100,5.486011,0.048549,3,3
+OSV_nat,Austria,100,4.982473,0.044093,33,13
+OSV_nat,Bangladesh,100,3.605023,0.031903,17,9
+OSV_nat,Belarus,100,6.507075,0.057585,36,8
+OSV_nat,Belgium,100,3.487301,0.030861,39,11
+OSV_nat,Bermuda,98,-2.618873,-0.023176,12,24
+OSV_nat,Bhutan,83,-5.402244,-0.047807,23,44
+OSV_nat,Bolivia,100,4.35195,0.038513,26,7
+OSV_nat,Botswana,100,7.311452,0.064703,2,10
+OSV_nat,Brazil,100,2.163912,0.01915,24,9
+OSV_nat,Bulgaria,100,2.253072,0.019939,36,23
+OSV_nat,Cambodia,100,4.965837,0.043945,38,11
+OSV_nat,Canada,100,3.332934,0.029495,8,6
+OSV_nat,Chile,100,19.791654,0.175147,72,1
+OSV_nat,China,100,2.239029,0.019814,19,4
+OSV_nat,Colombia,100,5.549981,0.049115,24,9
+OSV_nat,Costa Rica,100,4.60405,0.040744,19,23
+OSV_nat,Croatia,101,1.234438,0.010924,36,21
+OSV_nat,Curacao,100,7.465211,0.066064,19,4
+OSV_nat,Czechia,100,4.866895,0.04307,38,24
+OSV_nat,Denmark,100,6.318799,0.055919,21,13
+OSV_nat,Dominican Republic,100,1.939638,0.017165,25,4
+OSV_nat,Ecuador,100,7.530068,0.066638,39,7
+OSV_nat,Egypt,100,9.485268,0.08394,18,5
+OSV_nat,Estonia,100,6.457047,0.057142,39,19
+OSV_nat,Eswatini,34,-10.229992,-0.090531,7,32
+OSV_nat,Faroe Islands,76,7.843745,0.069414,12,0
+OSV_nat,Finland,100,2.388159,0.021134,17,14
+OSV_nat,France,100,10.796006,0.09554,42,1
+OSV_nat,Germany,100,1.27485,0.011282,31,31
+OSV_nat,Ghana,100,3.542903,0.031353,25,9
+OSV_nat,Greece,100,6.240463,0.055225,20,6
+OSV_nat,Greenland,100,1.960501,0.01735,25,16
+OSV_nat,Guatemala,100,13.952685,0.123475,67,7
+OSV_nat,Hong Kong,18,1.354442,0.011986,0,4
+OSV_nat,Hungary,100,2.177693,0.019272,22,22
+OSV_nat,Iceland,101,4.609509,0.040792,8,0
+OSV_nat,India,100,-2.489115,-0.022028,15,5
+OSV_nat,Indonesia,100,3.829656,0.033891,27,10
+OSV_nat,Iraq,100,7.923534,0.07012,29,13
+OSV_nat,Ireland,100,6.906141,0.061116,21,1
+OSV_nat,Isle of Man,6,12.631976,0.111787,3,0
+OSV_nat,Israel,100,-1.982141,-0.017541,30,26
+OSV_nat,Italy,100,11.157276,0.098737,52,6
+OSV_nat,Japan,100,6.542501,0.057898,23,3
+OSV_nat,Jersey,8,13.72549,0.121465,3,0
+OSV_nat,Jordan,100,5.918328,0.052375,30,13
+OSV_nat,Kenya,100,7.154365,0.063313,22,10
+OSV_nat,Kyrgyzstan,100,12.035392,0.106508,33,3
+OSV_nat,Laos,100,2.682978,0.023743,15,26
+OSV_nat,Latvia,100,3.70123,0.032754,19,17
+OSV_nat,Lebanon,100,6.749149,0.059727,31,7
+OSV_nat,Lesotho,100,4.786847,0.042361,8,15
+OSV_nat,Lithuania,100,5.759654,0.05097,42,10
+OSV_nat,Luxembourg,15,1.127451,0.009977,0,6
+OSV_nat,Madagascar,100,7.792902,0.068964,25,11
+OSV_nat,Malaysia,100,2.504218,0.022161,13,14
+OSV_nat,Malta,23,7.424348,0.065702,3,0
+OSV_nat,Martinique,18,9.199022,0.081407,6,0
+OSV_nat,Mexico,100,2.473831,0.021892,22,19
+OSV_nat,Mongolia,100,2.868813,0.025388,3,11
+OSV_nat,Montenegro,78,5.431516,0.048067,18,11
+OSV_nat,Mozambique,100,4.560826,0.040361,17,6
+OSV_nat,Myanmar,100,1.333833,0.011804,26,32
+OSV_nat,Nepal,100,2.489051,0.022027,22,22
+OSV_nat,Netherlands,100,-1.310074,-0.011594,6,25
+OSV_nat,New Zealand,101,9.062898,0.080203,27,10
+OSV_nat,Nigeria,100,14.862578,0.131527,64,11
+OSV_nat,North Macedonia,59,1.820867,0.016114,10,4
+OSV_nat,Norway,100,4.384613,0.038802,19,2
+OSV_nat,Pakistan,101,6.617803,0.058565,5,2
+OSV_nat,Palestine,100,-1.91813,-0.016975,6,4
+OSV_nat,Paraguay,100,0.724647,0.006413,27,20
+OSV_nat,Peru,100,11.708644,0.103616,48,9
+OSV_nat,Philippines,100,6.12231,0.05418,30,6
+OSV_nat,Poland,100,3.241848,0.028689,33,10
+OSV_nat,Portugal,100,7.289043,0.064505,30,14
+OSV_nat,Puerto Rico,86,6.409169,0.056718,20,11
+OSV_nat,Qatar,31,26.55222,0.234975,26,2
+OSV_nat,Reunion,41,5.763807,0.051007,16,3
+OSV_nat,Romania,100,0.74011,0.00655,29,22
+OSV_nat,Russia,100,8.579187,0.075922,31,13
+OSV_nat,Senegal,100,5.597695,0.049537,19,7
+OSV_nat,Serbia,100,3.975858,0.035185,37,24
+OSV_nat,Singapore,11,-7.010878,-0.062043,0,3
+OSV_nat,Slovakia,100,10.818941,0.095743,42,13
+OSV_nat,Slovenia,73,2.822137,0.024975,11,17
+OSV_nat,South Africa,100,1.815558,0.016067,34,11
+OSV_nat,South Korea,100,1.903239,0.016843,18,14
+OSV_nat,South Sudan,80,-25.865416,-0.228897,2,66
+OSV_nat,Spain,100,5.387416,0.047676,17,13
+OSV_nat,Sri Lanka,100,1.762703,0.015599,19,7
+OSV_nat,Svalbard and Jan Mayen,39,7.272848,0.064361,0,0
+OSV_nat,Sweden,100,4.04513,0.035798,41,16
+OSV_nat,Switzerland,100,1.882671,0.016661,31,21
+OSV_nat,Taiwan,100,1.586598,0.014041,25,11
+OSV_nat,Tanzania,100,15.808158,0.139895,64,3
+OSV_nat,Thailand,100,4.008021,0.035469,23,4
+OSV_nat,Tunisia,100,3.851956,0.034088,26,9
+OSV_nat,Turkey,100,1.062974,0.009407,25,17
+OSV_nat,US Virgin Islands,13,0.490196,0.004338,0,0
+OSV_nat,Uganda,101,2.641963,0.02338,17,4
+OSV_nat,Ukraine,46,12.835932,0.113592,19,2
+OSV_nat,United Arab Emirates,91,2.82077,0.024963,11,4
+OSV_nat,United Kingdom,100,7.495065,0.066328,20,8
+OSV_nat,United States,101,2.272453,0.02011,17,18
+OSV_nat,Uruguay,100,7.33115,0.064877,25,2
+OSV_nat,Venezuela,100,-1.647785,-0.014582,18,21
+OSV_nat,Vietnam,100,14.698391,0.130074,48,3
+OSV_ext,Aland,19,-6.666667,-0.058997,0,2
+OSV_ext,Albania,87,-1.302599,-0.011527,3,6
+OSV_ext,Argentina,100,0.264113,0.002337,13,2
+OSV_ext,Armenia,61,0.0,0.0,0,0
+OSV_ext,Australia,100,4.019742,0.035573,3,0
+OSV_ext,Austria,100,2.029805,0.017963,16,11
+OSV_ext,Bangladesh,100,2.963587,0.026226,9,15
+OSV_ext,Belarus,100,-1.257862,-0.011132,0,2
+OSV_ext,Belgium,100,-3.728398,-0.032995,7,22
+OSV_ext,Bermuda,98,-2.020202,-0.017878,0,3
+OSV_ext,Bhutan,83,-1.539381,-0.013623,4,31
+OSV_ext,Bolivia,100,-0.300417,-0.002659,3,6
+OSV_ext,Botswana,100,-23.496664,-0.207935,0,81
+OSV_ext,Brazil,100,-1.377705,-0.012192,19,3
+OSV_ext,Bulgaria,100,-1.18389,-0.010477,22,0
+OSV_ext,Cambodia,100,-0.531903,-0.004707,4,8
+OSV_ext,Canada,100,-0.956839,-0.008468,5,12
+OSV_ext,Chile,100,-2.324561,-0.020571,7,25
+OSV_ext,China,100,1.099708,0.009732,8,4
+OSV_ext,Colombia,100,-0.332523,-0.002943,15,15
+OSV_ext,Costa Rica,100,4.360381,0.038587,16,5
+OSV_ext,Croatia,101,2.596343,0.022976,15,9
+OSV_ext,Curacao,100,-1.339421,-0.011853,6,12
+OSV_ext,Czechia,100,0.877607,0.007766,28,8
+OSV_ext,Denmark,100,-5.694766,-0.050396,33,2
+OSV_ext,Dominican Republic,100,-5.732288,-0.050728,0,12
+OSV_ext,Ecuador,100,-8.903563,-0.078793,0,15
+OSV_ext,Egypt,100,2.551102,0.022576,6,2
+OSV_ext,Estonia,100,0.088985,0.000787,0,0
+OSV_ext,Eswatini,34,0.647249,0.005728,1,0
+OSV_ext,Faroe Islands,76,2.031912,0.017982,2,37
+OSV_ext,Finland,100,-12.41182,-0.109839,1,57
+OSV_ext,France,100,-0.169967,-0.001504,20,6
+OSV_ext,Germany,100,0.75062,0.006643,5,7
+OSV_ext,Ghana,100,0.701964,0.006212,4,21
+OSV_ext,Greece,100,2.020854,0.017884,9,12
+OSV_ext,Greenland,100,0.87732,0.007764,10,36
+OSV_ext,Guatemala,100,-5.046952,-0.044663,0,11
+OSV_ext,Hong Kong,18,7.692308,0.068074,5,1
+OSV_ext,Hungary,100,-8.00496,-0.07084,0,50
+OSV_ext,Iceland,101,-3.809382,-0.033711,22,31
+OSV_ext,India,100,-3.383012,-0.029938,20,6
+OSV_ext,Indonesia,100,-6.793218,-0.060117,13,13
+OSV_ext,Iraq,100,0.0,0.0,0,0
+OSV_ext,Ireland,100,-0.100378,-0.000888,1,25
+OSV_ext,Isle of Man,6,-15.925926,-0.140937,0,3
+OSV_ext,Israel,100,0.254214,0.00225,20,10
+OSV_ext,Italy,100,1.010479,0.008942,8,27
+OSV_ext,Japan,100,3.082977,0.027283,5,14
+OSV_ext,Jersey,8,0.0,0.0,0,0
+OSV_ext,Jordan,100,0.83441,0.007384,12,17
+OSV_ext,Kenya,100,3.101937,0.027451,0,14
+OSV_ext,Kyrgyzstan,100,3.360597,0.02974,10,3
+OSV_ext,Laos,100,-0.023505,-0.000208,0,0
+OSV_ext,Latvia,100,-2.928501,-0.025916,9,16
+OSV_ext,Lebanon,100,-3.656503,-0.032358,6,13
+OSV_ext,Lesotho,100,-1.464209,-0.012958,12,16
+OSV_ext,Lithuania,100,3.415208,0.030223,9,0
+OSV_ext,Luxembourg,15,0.0,0.0,0,0
+OSV_ext,Madagascar,100,3.354148,0.029683,32,16
+OSV_ext,Malaysia,100,-6.418031,-0.056797,7,7
+OSV_ext,Malta,23,2.274027,0.020124,1,5
+OSV_ext,Martinique,18,0.0,0.0,0,0
+OSV_ext,Mexico,100,-1.019803,-0.009025,17,15
+OSV_ext,Mongolia,100,0.782581,0.006925,3,10
+OSV_ext,Montenegro,78,-0.584712,-0.005174,0,1
+OSV_ext,Mozambique,100,0.0,0.0,0,0
+OSV_ext,Myanmar,100,0.0,0.0,0,0
+OSV_ext,Nepal,100,0.0,0.0,0,0
+OSV_ext,Netherlands,100,3.29175,0.029131,9,8
+OSV_ext,New Zealand,101,-2.90621,-0.025719,15,0
+OSV_ext,Nigeria,100,0.611915,0.005415,9,2
+OSV_ext,North Macedonia,59,3.970773,0.03514,5,1
+OSV_ext,Norway,100,-4.331293,-0.03833,12,4
+OSV_ext,Pakistan,101,-2.364752,-0.020927,4,7
+OSV_ext,Palestine,100,4.598256,0.040693,14,7
+OSV_ext,Paraguay,100,-3.199749,-0.028316,0,5
+OSV_ext,Peru,100,-0.076031,-0.000673,11,11
+OSV_ext,Philippines,100,-2.686237,-0.023772,5,34
+OSV_ext,Poland,100,-11.139958,-0.098584,1,25
+OSV_ext,Portugal,100,0.375546,0.003323,9,17
+OSV_ext,Puerto Rico,86,3.577635,0.03166,9,16
+OSV_ext,Qatar,31,0.0,0.0,0,0
+OSV_ext,Reunion,41,-16.004271,-0.141631,0,34
+OSV_ext,Romania,100,11.819277,0.104595,31,0
+OSV_ext,Russia,100,-0.241374,-0.002136,3,24
+OSV_ext,Senegal,100,3.971876,0.035149,14,6
+OSV_ext,Serbia,100,-6.21424,-0.054993,2,14
+OSV_ext,Singapore,11,0.0,0.0,0,0
+OSV_ext,Slovakia,100,-1.226151,-0.010851,0,2
+OSV_ext,Slovenia,73,-1.42016,-0.012568,0,2
+OSV_ext,South Africa,100,-0.515817,-0.004565,13,21
+OSV_ext,South Korea,100,-0.566757,-0.005016,0,11
+OSV_ext,South Sudan,80,0.0,0.0,0,0
+OSV_ext,Spain,100,-4.358565,-0.038571,45,0
+OSV_ext,Sri Lanka,100,-3.718345,-0.032906,0,35
+OSV_ext,Svalbard and Jan Mayen,39,0.0,0.0,0,0
+OSV_ext,Sweden,100,-0.158244,-0.0014,21,4
+OSV_ext,Switzerland,100,-0.188546,-0.001669,3,21
+OSV_ext,Taiwan,100,1.767949,0.015646,19,8
+OSV_ext,Tanzania,100,0.0,0.0,0,0
+OSV_ext,Thailand,100,0.753016,0.006664,1,23
+OSV_ext,Tunisia,100,-2.546263,-0.022533,5,18
+OSV_ext,Turkey,100,3.606717,0.031918,12,6
+OSV_ext,US Virgin Islands,13,7.819741,0.069201,9,0
+OSV_ext,Uganda,101,2.095526,0.018544,29,16
+OSV_ext,Ukraine,46,-2.943511,-0.026049,0,3
+OSV_ext,United Arab Emirates,91,6.033636,0.053395,3,6
+OSV_ext,United Kingdom,100,1.009093,0.00893,19,6
+OSV_ext,United States,101,-2.803163,-0.024807,15,0
+OSV_ext,Uruguay,100,1.281682,0.011342,5,3
+OSV_ext,Venezuela,100,0.0,0.0,0,0
+OSV_ext,Vietnam,100,5.592375,0.04949,9,0

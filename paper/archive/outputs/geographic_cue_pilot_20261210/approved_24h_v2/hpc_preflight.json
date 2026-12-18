@@ -1,0 +1,12 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geographic_cue_pilot_20261210_review_v2",
+  "verified_files": 124,
+  "archive_sha256": "11224f52a215faa37fbd8c5bcf1b9bbb9f26600ffb3d735c0be7d336f8e3cfce",
+  "setup_returncode": 0,
+  "setup_stdout": "{\"labels\": 124, \"images\": 49996, \"split_counts\": {\"train\": 34997, \"val\": 7495, \"test\": 7504}, \"manifest_sha256\": \"ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68\", \"warmup_dimension\": 768, \"native\": \"/datastore/binhvp/DinhThienPhuc/models/foundation_v3/streetclip_e3561ba2ad9b\", \"baseline_retraining\": false, \"protected_reference_hashes\": {\"baseline\": {\"test/metrics.json\": \"b49b53bd518fdf44536d63a5edfc896abb30dcda1e1d896a98022ac149641953\", \"test/predictions.csv\": \"702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967\", \"inference.pt\": \"13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700\", \"warmup/best.pt\": \"3849b8314cb5fcd4255a4917ca8c170ebb7d004269a18b5cc9bf6dc5f6085d2b\", \"warmup/training_complete.json\": \"0e21bcc5beaf5d85c8cfc2f1018b31b31ff313480403ed21f78159c6b21cfb7f\", \"plan.json\": \"a17778e681d589b941a40a1fbf8769d66fab3f10c5d26490d3041979cc6a71ca\"}, \"secondary_reference\": {\"test/metrics.json\": \"7d05e80d50a4740b8e61cdeaf28a94da6c2adee26a5cbda0f1a1b3b105ca0813\", \"test/predictions.csv\": \"474cbbef3c0c4034f1981b3e69bf5dc03ad4f66ed103fda294d6477b3c73d245\", \"inference.pt\": \"51c40d994286a12236d223999b8a9577d996760d8819702dc7b58c1a3fd79219\"}}}\n",
+  "setup_stderr": "",
+  "slurm_test_only_returncode": 0,
+  "slurm_test_only": "sbatch: Job 352195 to start at 2026-12-30T05:00:48 a using 4 processors on nodes h200node01 in partition normal\n",
+  "submitted": false
+}

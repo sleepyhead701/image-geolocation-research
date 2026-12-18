@@ -1,0 +1,16 @@
+{
+  "predictions": 7502,
+  "supported_test_labels": 111,
+  "independently_recomputed": {
+    "top1_accuracy": 0.5899760063982938,
+    "top3_accuracy": 0.788989602772594,
+    "top5_accuracy": 0.8559050919754732,
+    "macro_f1_supported": 0.2722207778065874,
+    "weighted_f1": 0.5827192815291455
+  },
+  "checkpoint_epochs_human": {
+    "best": 9,
+    "last": 14
+  },
+  "verified": true
+}

@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2605.00912",
+  "url": "https://arxiv.org/abs/2605.00912",
+  "checked_on": "2026-10-20",
+  "title": "Object-Level Explanations for Image Geolocation Models: a GeoGuessr use-case",
+  "authors": [
+    "Durrieu, Emilie",
+    "Hurter, Christophe",
+    "Muller, Philippe",
+    "Boutin, Victor"
+  ],
+  "first_submission": "2026/04/29",
+  "abstract": "Abstract: When humans play geolocation games such as GeoGuessr, they rely on concrete visual cues, such as road markings, vegetation, or architectural details, to infer where an image was captured. Whether image geolocation models rely on similar object-level evidence remains difficult to determine, as attribution methods like Grad-CAM typically highlight diffuse regions rather than coherent visual entities, making it difficult to link model predictions to specific objects or perceptible patterns. In this work, we propose an object-centric analysis pipeline to investigate the visual evidence used by geolocation models. Starting from attribution maps, we extract salient regions and segment them into object-like elements. We evaluate their predictive relevance through deletion and insertion tests, comparing attributionguided crops to randomly selected regions with similar coverage. Experiments on a three-country benchmark show that attribution-guided crops consistently retain more information for the model's prediction than random crops. These results suggest that attribution maps can be decomposed into interpretable, perceptible elements, providing a step toward object-level analysis of geolocation models.",
+  "history": "Submission history From: Christophe Hurter [ view email ] [v1] Wed, 29 Apr 2026 09:44:02 UTC (9,820 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

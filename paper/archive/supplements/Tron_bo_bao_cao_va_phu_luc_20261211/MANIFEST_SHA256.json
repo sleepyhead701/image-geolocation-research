@@ -1,0 +1,467 @@
+[
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/Kiem_dinh_cap_cu_20261207.json",
+    "bytes": 5973,
+    "sha256": "497a0c770520b0ba1f9bae07d6218746958d260dfbe7a82dda8b33f6fabc2263"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/Metric_va_tong_hop_goc_HPC.json",
+    "bytes": 943862,
+    "sha256": "3270d89a0befe9786767b426b9dcd4b5d001c6a9bc9c8e36b07b67469c3edc63"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/aggregate_summary_audit.json",
+    "bytes": 44832,
+    "sha256": "2b80feb7400b4acc3c2ea3b3fb1a5095d6df9bd386cf07ee97355b48d1da885d"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/extended_report_catalog.json",
+    "bytes": 8593,
+    "sha256": "2ffad02baf2099cad9dcb3ba700789088bb37933a11bd2e46f09ccd912754273"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/independent_osv_audit.json",
+    "bytes": 14044,
+    "sha256": "28d71cb849f02dc336e9f0a236dc9d2daa88bacb7ded7b6117fb002eba6f968c"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/independent_prediction_audit.json",
+    "bytes": 291487,
+    "sha256": "9affb24e33f672c8a37746c5f3e3bd2a387787777e1618dcaa4531ee8d8ff0f5"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/new_paired_statistics.json",
+    "bytes": 11641,
+    "sha256": "9693d528cf8cf08e314f6974fadcd18d66fe7717bd51b1e643264ea911b16212"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/paired_inputs_index.json",
+    "bytes": 5029,
+    "sha256": "719ca13864065c590cba9d8f4d4951671a9dbc77d233c9f6981aaf2d66963dfc"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/report_coverage.json",
+    "bytes": 1072,
+    "sha256": "ab2b1040dbc85ce57991de2753ef2d4fdc77c2b5e85c2a052ad48e505570a69e"
+  },
+  {
+    "path_in_zip": "Bang_chung_doi_chieu/scoped_jobs.json",
+    "bytes": 90486,
+    "sha256": "2017ac93a5d0a96a77c1ca950378655144a0fc7443f0859c1e398709a7eb9d6f"
+  },
+  {
+    "path_in_zip": "Bao_cao_NCKH_bo_sung_sau_XAI_20261211.docx",
+    "bytes": 1304552,
+    "sha256": "4db1231bf322eaa5240d1d5256d73e51feae2615416798ab5fc2fc3e04824c0a"
+  },
+  {
+    "path_in_zip": "Bao_cao_NCKH_bo_sung_sau_XAI_20261211.pdf",
+    "bytes": 744642,
+    "sha256": "0def3b24ce46b12ec808f13f2e8df1e70edaae8025cc874e754d46a96e2856dc"
+  },
+  {
+    "path_in_zip": "Chi_tiet_tung_seed_va_ban_du_doan.csv",
+    "bytes": 108514,
+    "sha256": "b1b717c56a71e368e12ce2839ca5212a381618d3cd7ee3bf570e5bd4a109e278"
+  },
+  {
+    "path_in_zip": "DOC_TOI_TRUOC.txt",
+    "bytes": 3091,
+    "sha256": "3f33c268f30d70c36a3f23a293cb7563199bee0c82f79e660dbc97e7616ce35c"
+  },
+  {
+    "path_in_zip": "Danh_muc_bao_cao_va_nguon.csv",
+    "bytes": 5507,
+    "sha256": "d4f6419825979b5ed9750e75fd0b90e1750806391fffaede8207aba73c52b225"
+  },
+  {
+    "path_in_zip": "Danh_muc_tat_ca_job.csv",
+    "bytes": 66941,
+    "sha256": "d772f5d3e6592eb4f232b39e20c5875255d9cbdeac10cf289b57751338579a02"
+  },
+  {
+    "path_in_zip": "Khao_sat_27_nhom_cong_trinh.csv",
+    "bytes": 66142,
+    "sha256": "bf578f916f5b454666b4c30e0b4c475a1d5ec2f92d1af6d574e564eccfd7671a"
+  },
+  {
+    "path_in_zip": "Kiem_chung_pham_vi_bao_cao.json",
+    "bytes": 1072,
+    "sha256": "ab2b1040dbc85ce57991de2753ef2d4fdc77c2b5e85c2a052ad48e505570a69e"
+  },
+  {
+    "path_in_zip": "Kiem_tra_cuoi_cung.json",
+    "bytes": 1611,
+    "sha256": "70ebcf09bbcce119b796fb066830008631b18c67eb73f8b431808c2f046d76e6"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/cues_vs_release_seed406_bootstrap.npz",
+    "bytes": 215344,
+    "sha256": "51810e437eec365278c1a40f26803f78d35bc0062735476257780bfd9da90f59"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/full_train_vs_kmeans_bootstrap.npz",
+    "bytes": 573852,
+    "sha256": "aaf028a6da39c446a02e178fe9d88558439cc38f1548e3cd744af3a7ea5640de"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/full_train_vs_release_bootstrap.npz",
+    "bytes": 566770,
+    "sha256": "df5acefdb33ee47448241fe676c3af3202545cf7b2ebf4f7ff338fb3a1fde002"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/new_paired_statistics.json",
+    "bytes": 11641,
+    "sha256": "9693d528cf8cf08e314f6974fadcd18d66fe7717bd51b1e643264ea911b16212"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/consistency_pilot_20261208_155340/baseline/test/metrics.json",
+    "bytes": 2257,
+    "sha256": "7d05e80d50a4740b8e61cdeaf28a94da6c2adee26a5cbda0f1a1b3b105ca0813"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/consistency_pilot_20261208_155340/baseline/test/predictions.csv",
+    "bytes": 1967081,
+    "sha256": "474cbbef3c0c4034f1981b3e69bf5dc03ad4f66ed103fda294d6477b3c73d245"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/consistency_pilot_20261208_155340/consistency/test/metrics.json",
+    "bytes": 2257,
+    "sha256": "7cd8e4e0704d24750d632b854c3d31afa2d0289f8bdc726e0c0fe5dd0d1b78f5"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/consistency_pilot_20261208_155340/consistency/test/predictions.csv",
+    "bytes": 1966900,
+    "sha256": "40dfee75c659dba6c4cbdcb5828cc6120710a446cc204502cb257039b696a39c"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/geobench_20261121_143145/ours/seed_406/test/metrics.json",
+    "bytes": 2429,
+    "sha256": "b49b53bd518fdf44536d63a5edfc896abb30dcda1e1d896a98022ac149641953"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/geobench_20261121_143145/ours/seed_406/test/predictions.csv",
+    "bytes": 1966920,
+    "sha256": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/geobench_20261121_143145/ours/seed_407/test/metrics.json",
+    "bytes": 2442,
+    "sha256": "9545d72f18ee8b9fa7faf56e560aef0fd483f895c07c66865d82a617e76c1cd3"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/geobench_20261121_143145/ours/seed_407/test/predictions.csv",
+    "bytes": 1964702,
+    "sha256": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/geobench_20261121_143145/ours/seed_408/test/metrics.json",
+    "bytes": 2441,
+    "sha256": "8c291d0cb0aae0c56de9d4231baec5808c1ecc45fec08464e596c6de2c3b9074"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/geobench_20261121_143145/ours/seed_408/test/predictions.csv",
+    "bytes": 1964791,
+    "sha256": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/geographic_cue_pilot_20261210_review_v2/geographic_cues/test/metrics.json",
+    "bytes": 2267,
+    "sha256": "ff4fd3b34fa8ce9131179efece8fe26bcb0acdd8b4d62416cd107d91fb66a5c2"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/geographic_cue_pilot_20261210_review_v2/geographic_cues/test/predictions.csv",
+    "bytes": 1966681,
+    "sha256": "6e60b82a9801654e85031d9efc8c6ecc06213457edf6dceaa1353698f5b46fb4"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_matched_ablations_20261207_164003_full_train/seed_406/ltsoups_rerank/test/metrics.json",
+    "bytes": 2268,
+    "sha256": "04f762c6cb219919291b42045b2e43d386f7912a247f4cb9f4068f06d5ca60e6"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_matched_ablations_20261207_164003_full_train/seed_406/ltsoups_rerank/test/predictions.csv",
+    "bytes": 1959442,
+    "sha256": "59cf574d23d56301c2129ebc2fe711670b502767045072b1b64e95c2908f812e"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_matched_ablations_20261207_164003_full_train/seed_407/ltsoups_rerank/test/metrics.json",
+    "bytes": 2254,
+    "sha256": "a31a7a391e1fd85e7735ee4fb8fd292334bf8aa3abb2fd3d52b01439b48f5302"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_matched_ablations_20261207_164003_full_train/seed_407/ltsoups_rerank/test/predictions.csv",
+    "bytes": 1963105,
+    "sha256": "3c447ddbb0e6a6a3578a1940d3d61a3b472383cac8b4cce69dc9ada8f0e28a3d"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_matched_ablations_20261207_164003_full_train/seed_408/ltsoups_rerank/test/metrics.json",
+    "bytes": 2268,
+    "sha256": "897a5fb1c0aa2c64b48752786cd97a453c37512a85683fecde90d39464e4baf8"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_matched_ablations_20261207_164003_full_train/seed_408/ltsoups_rerank/test/predictions.csv",
+    "bytes": 1961243,
+    "sha256": "e33bfbca348fa597c321f3cf5b56d50b2dd7d4537e204422e5cbd4fe87020bcf"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_tau05_reranker_20261203_155325/seed_406/classifier_tau05_retrained_rerank/test/metrics.json",
+    "bytes": 2242,
+    "sha256": "e12240acab0696ad81569f85d204878ec5cdcd198c3421395a264159fed8ded8"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_tau05_reranker_20261203_155325/seed_406/classifier_tau05_retrained_rerank/test/predictions.csv",
+    "bytes": 1962513,
+    "sha256": "2b395c71544c838cb395083fde1f9edd046f895be7d8c199cbb78e822002dd1e"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_tau05_reranker_20261203_155325/seed_407/classifier_tau05_retrained_rerank/test/metrics.json",
+    "bytes": 2266,
+    "sha256": "a36816449bdd57de97fd76b34bf1e0a8d124aa67f048aba2b710e0b9aab544ae"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_tau05_reranker_20261203_155325/seed_407/classifier_tau05_retrained_rerank/test/predictions.csv",
+    "bytes": 1958874,
+    "sha256": "3f47fc3d47b32c0486811a29e41e2749db4e99b045fd96bd500001e08ec4dd87"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_tau05_reranker_20261203_155325/seed_408/classifier_tau05_retrained_rerank/test/metrics.json",
+    "bytes": 2256,
+    "sha256": "6219fd6de8f474ac0b444228683056c3e28918dccb7d5208a41e590372a38d47"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs/lt_soups_tau05_reranker_20261203_155325/seed_408/classifier_tau05_retrained_rerank/test/predictions.csv",
+    "bytes": 1955222,
+    "sha256": "c75fe5feda3feb5862ca66ef79e40cddc36b5a98dc7eefb6ee2b9fc380c7d728"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_inputs_index.json",
+    "bytes": 5029,
+    "sha256": "719ca13864065c590cba9d8f4d4951671a9dbc77d233c9f6981aaf2d66963dfc"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/analysis/report_after_xai_20261211/paired_report_analysis.py",
+    "bytes": 3429,
+    "sha256": "8dd0d5c4d1a5ded9396439147fd866e2da1a56d71ace4eea789400ba46744175"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/artifacts/streetclip_visual_split_20261110/class_support.csv",
+    "bytes": 6310,
+    "sha256": "13cd2906356a796178c45c2188a994195c8578d4c9fc0162df9d947b9edce946"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/artifacts/streetclip_visual_split_20261110/labels.json",
+    "bytes": 1927,
+    "sha256": "5f7e8f5810e9ac8c43c1c22b2e4febe2e7a6174629b9031d3e943fce511832aa"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/artifacts/streetclip_visual_split_20261110/manifest.csv",
+    "bytes": 7519663,
+    "sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/artifacts/streetclip_visual_split_20261110/summary.json",
+    "bytes": 1230,
+    "sha256": "527deebf4c77c3b29513e774d72000e347225b0b443342aa3f7889bbf5b6133d"
+  },
+  {
+    "path_in_zip": "Tai_lap_CPU/geofusion/paired_prediction_statistics.py",
+    "bytes": 4454,
+    "sha256": "1097e828c982b3082a5991792d07482c6afe2af19c25cb683850fd997c5cbc22"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/BAN_GIAO_NGU_CANH_GEOGUESSR_20261130.md",
+    "bytes": 139416,
+    "sha256": "3abf88acb2aa763eacc8364889172743c941d32e5a3ee14f8207ad81e221fa49"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/EXTERNAL_OSV5M_EVALUATION.md",
+    "bytes": 9421,
+    "sha256": "979018a4b8a84271373959352f9b18bbf11264b9bed343aca5e611799a10967c"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/GEOPAPER_NATIVE_20261124.md",
+    "bytes": 10311,
+    "sha256": "542e1e4b7ca1299b9c6455bd689690fe7de7abf7a98cf0bc216b5b4b10678144"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/GRADCAM_STREETCLIP.md",
+    "bytes": 2356,
+    "sha256": "e863552c21bf260c67bd4f5047e104c689f5170d66573286881847acab1f3fb0"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/OSV_ADAPT_FINETUNE.md",
+    "bytes": 11337,
+    "sha256": "8265d862eccf8d6e691bfc44d12bcf95172f416de9a2badb4d8a94e43ad3df80"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/OSV_BEST_SETTINGS_20261122.md",
+    "bytes": 5080,
+    "sha256": "3d9638351abd9f4405a4a5c0ce13ae9211d1c5656e571a74d9a55c990f667aac"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/STREETCLIP_CLAHE_CROP_FUSION_20261130.md",
+    "bytes": 3784,
+    "sha256": "44965a85ca6922f93935633c9052dbbc5328d3c41606ddf3e12af4dca0c92a11"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/STREETCLIP_LINEAR_CE_RERANK.md",
+    "bytes": 2799,
+    "sha256": "7f65183a5099500a2ecf112705e973c5c50b16fd4e01f1bb58db36f142258e66"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/STREETCLIP_LINEAR_LA_RERANK.md",
+    "bytes": 3399,
+    "sha256": "211617ac51fcd8486e63ac261fdcb505488d5f55174698769f19024cbe30e1c2"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/STREETCLIP_LORA_RERANK.md",
+    "bytes": 3437,
+    "sha256": "c0984f423f3a7ef2673bc1678d45e38495237623bd91be56798d8ab19256b59b"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/STREETCLIP_NEXT_EXPERIMENTS.md",
+    "bytes": 2290,
+    "sha256": "73c0a630e5193e057910d39bcb0bf4972309863ba6f198150ebbd27974e68102"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/STREETCLIP_XAI_RESEARCH.md",
+    "bytes": 9372,
+    "sha256": "01f15a772418d83f262b3f3b7c400703e5bd02e211624b38da599ae451167dab"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/analysis/external_osv5m/JOB_66206.md",
+    "bytes": 1792,
+    "sha256": "a597f381f9a047acb381bc92266ac9f0f4eec307f83b85e116d31963c306f32a"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/analysis/external_osv5m/TOM_TAT_CHUAN_BI.md",
+    "bytes": 2566,
+    "sha256": "97ad5457af2f0589d50d9319e130265fd752db3b265762e10adc0f9ce1186af1"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/artifacts/lt_soups_geolocation_20261201/research_and_implementation.html",
+    "bytes": 12698,
+    "sha256": "71f14d2094d8cc1cb3e30ef7d120f0ea65a72a553a1483fc0a7a02cf226732b3"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/Bao_cao_NCKH.docx",
+    "bytes": 39401,
+    "sha256": "c3e862d38a8345c4f54260acfed2a9f6d666f19f40b9bb48fe3a0e5c7c30566b"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/Bao_cao_NCKH_nhan_dien_quoc_gia.docx",
+    "bytes": 38570,
+    "sha256": "956ce5e06467401274549e45baff3c51fb4066db6f3f22c788c7828203450760"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/OSV_ADAPT_67032.md",
+    "bytes": 3075,
+    "sha256": "b86016130949a58ea7f14cb6948f80ff8368a44b2177d6a13c5276a9f4b2b07d"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/XAI_StreetCLIP_LoRA672_job20182/streetclip_gradcam_20261113_135500/Ket_qua_XAI_LoRA_672.md",
+    "bytes": 7306,
+    "sha256": "2221d9b4de9b415e48f634ee1057766471f739a8d139224951d425564a5bee3a"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/analysis/fusion_job10312_audit/PHAN_TICH_FUSION_JOB10312.md",
+    "bytes": 19666,
+    "sha256": "561a232dac3b71e56eb85d61d8d81c45d67cfbedf1fed325d097be3f8185c3dd"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/analysis/streetclip_gradcam_20261113_135500/Ket_qua_XAI_LoRA_672.md",
+    "bytes": 7306,
+    "sha256": "2221d9b4de9b415e48f634ee1057766471f739a8d139224951d425564a5bee3a"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/analysis/streetclip_linear_la_20261113_231849/KET_QUA_JOB_26051.md",
+    "bytes": 2378,
+    "sha256": "5cb4989a5c41dbb45b645f7b66ddb0bfb855f5198231349519b6a95fcb1ae11e"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/analysis/streetclip_linear_la_rerank_20261119_194450/JOB_65542.md",
+    "bytes": 1711,
+    "sha256": "365b490ba348b53ee85ddfadc00fe4606f78b1fee1664ea5f03976066a8f1698"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/analysis/streetclip_linear_la_rerank_20261119_194450/KET_QUA_JOB_65542_VA_TRANG_THAI_65755.md",
+    "bytes": 2328,
+    "sha256": "df2a4237c57fdd796c57c9a68158420d4dc29ebe542afb50b26df9423c3f3e54"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/analysis/streetclip_lora_rerank_20261113_185850/KET_QUA_JOB_23357.md",
+    "bytes": 4769,
+    "sha256": "bc29df0e7647ece66a37cb55d8e7c5c5b815e351ba1b6c876e6ad01ebb6e4b14"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/analysis/streetclip_xai_rerank_20261119_200509/JOB_65755.md",
+    "bytes": 3018,
+    "sha256": "257e442e71fafd8b90e111edd69c0fadee398a6762ac1464bf747f6d6768ac7a"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/foundation_v3_run.md",
+    "bytes": 2255,
+    "sha256": "651383b54527a7ec1d867933a67c55acc020b8bca362b6c0f742326e45f968dd"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/gated_v2_run.md",
+    "bytes": 1856,
+    "sha256": "3a529fc96cfef7f51f6dbc7931fffa5a0778f4a516132e3c974652779222050c"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/nckh_cap_nhat/Bao_cao_NCKH.docx",
+    "bytes": 73404,
+    "sha256": "50374885595d7dfb21973809067ab0066ff457727fe0fb0027753266faa64576"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/nckh_tong_hop_20261113/Bao_cao_NCKH_cap_nhat_20261113.docx",
+    "bytes": 3006686,
+    "sha256": "fd4b6bfde966a9b1b710e886fae2cc8b571fe950d868e48935112ff604859091"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/output/results/job_10312/README_KET_QUA.md",
+    "bytes": 3350,
+    "sha256": "138df86b3aabc2501db63811b6cd01b743a00cd5d0b3b8c66080b2f8bc15928b"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/outputs/lt_classifier_control_audit_20261203_140925/results_report.html",
+    "bytes": 5420,
+    "sha256": "18a9d347c8082473b61002b244c750cccd0c475d794bf2b15f1fa8236c23ffbe"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/outputs/lt_reranker_retrain_audit_20261203_155825/results_report.html",
+    "bytes": 5601,
+    "sha256": "f034869bd113067185e08216a4c77450f6c760ca1e9fa9352500f01daf3dcb6c"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/outputs/lt_soups_237631_implementation_audit_20261203_134014/audit_report.html",
+    "bytes": 12735,
+    "sha256": "b4941ab5edb3d24d533b2a12510648e6f0be80495db9dc22b7a9a593c2d9b298"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/outputs/lt_soups_paired_statistics_20261207_163334/statistics_report.html",
+    "bytes": 2453,
+    "sha256": "0fb073f7a4c9f44bae91982f7da5a83f1673ae6e9bd868299304a7bf340c1883"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/outputs/lt_soups_three_steps_20261207_165402/report.html",
+    "bytes": 5805,
+    "sha256": "6c72804dd4bae2e83c8e5f813bf90d0aa604ca48432866ed351b5ac9c29a6384"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/outputs/lt_soups_three_steps_20261207_165455/report.html",
+    "bytes": 5779,
+    "sha256": "8188a0836df66e0ce5d44fb131c757c0bdfcb10b8a5c6597f834e7a2497ab8ec"
+  },
+  {
+    "path_in_zip": "Tai_lieu_goc/outputs/paper_pipeline_survey_20261207/report.html",
+    "bytes": 28017,
+    "sha256": "a10dab00ed81718c57aaf57bea0600311da06bc970abf605a6e384f3587ae9d8"
+  },
+  {
+    "path_in_zip": "Tat_ca_bien_the_va_nam_chi_so.csv",
+    "bytes": 29966,
+    "sha256": "a9575b413da38088cff5abc8509b51f9be88c36a5903bbd8e6cef0613088c663"
+  }
+]

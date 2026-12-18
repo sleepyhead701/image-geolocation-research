@@ -1,0 +1,245 @@
+{
+  "repository": {
+    "url": "https://github.com/Fahim17/EarthVision26_55",
+    "sha": "a9c3dbfd822eb929dcf94c6d4d97fb6aeab371de",
+    "default_branch": "main",
+    "files": [
+      "README.md",
+      "figs/eval_results.png",
+      "figs/overview.png",
+      "figs/table7.png",
+      "index.html"
+    ],
+    "inference_or_environment_files": []
+  },
+  "models": [
+    {
+      "model": "qwen4",
+      "released_dtype": null,
+      "token_lengths_retokenized": {
+        "min": 13,
+        "median": 15.0,
+        "p99": 20.0,
+        "max": 25,
+        "at_least_125_tokens": 0,
+        "limitation": "Decoded text retokenization is not proof of EOS; generated token IDs were not saved"
+      },
+      "invalid_schema": 0,
+      "invalid_top1": 0,
+      "paper_parser_all_five_scores_unchanged": true,
+      "unique_top1_predictions": 78,
+      "top1_prediction_counts": [
+        [
+          "United States",
+          2069
+        ],
+        [
+          "United Kingdom",
+          582
+        ],
+        [
+          "Japan",
+          553
+        ],
+        [
+          "France",
+          540
+        ],
+        [
+          "Brazil",
+          365
+        ],
+        [
+          "Australia",
+          273
+        ],
+        [
+          "Russia",
+          267
+        ],
+        [
+          "Spain",
+          239
+        ]
+      ],
+      "native_processor_validation_probe": {
+        "split": "val",
+        "relative_path": "Aland/canvas_1629586212.jpg",
+        "original_width_height": [
+          1536,
+          662
+        ],
+        "native_input_shapes": {
+          "pixel_values": [
+            4032,
+            1536
+          ],
+          "image_grid_thw": [
+            1,
+            3
+          ]
+        },
+        "native_image_grid_thw": [
+          [
+            1,
+            42,
+            96
+          ]
+        ],
+        "native_resized_pixels": 1032192,
+        "native_exceeds_run_pixel_cap": true
+      }
+    },
+    {
+      "model": "qwen8",
+      "released_dtype": null,
+      "token_lengths_retokenized": {
+        "min": 13,
+        "median": 18.0,
+        "p99": 23.0,
+        "max": 28,
+        "at_least_125_tokens": 0,
+        "limitation": "Decoded text retokenization is not proof of EOS; generated token IDs were not saved"
+      },
+      "invalid_schema": 1,
+      "invalid_top1": 1,
+      "paper_parser_all_five_scores_unchanged": true,
+      "unique_top1_predictions": 80,
+      "top1_prediction_counts": [
+        [
+          "United States",
+          2003
+        ],
+        [
+          "Japan",
+          569
+        ],
+        [
+          "United Kingdom",
+          533
+        ],
+        [
+          "France",
+          498
+        ],
+        [
+          "Brazil",
+          413
+        ],
+        [
+          "Australia",
+          309
+        ],
+        [
+          "Germany",
+          253
+        ],
+        [
+          "Spain",
+          246
+        ]
+      ],
+      "native_processor_validation_probe": {
+        "split": "val",
+        "relative_path": "Aland/canvas_1629586212.jpg",
+        "original_width_height": [
+          1536,
+          662
+        ],
+        "native_input_shapes": {
+          "pixel_values": [
+            4032,
+            1536
+          ],
+          "image_grid_thw": [
+            1,
+            3
+          ]
+        },
+        "native_image_grid_thw": [
+          [
+            1,
+            42,
+            96
+          ]
+        ],
+        "native_resized_pixels": 1032192,
+        "native_exceeds_run_pixel_cap": true
+      }
+    },
+    {
+      "model": "llava_mistral",
+      "released_dtype": "float16",
+      "token_lengths_retokenized": {
+        "min": 23,
+        "median": 30.0,
+        "p99": 40.0,
+        "max": 45,
+        "at_least_125_tokens": 0,
+        "limitation": "Decoded text retokenization is not proof of EOS; generated token IDs were not saved"
+      },
+      "invalid_schema": 0,
+      "invalid_top1": 0,
+      "paper_parser_all_five_scores_unchanged": true,
+      "unique_top1_predictions": 29,
+      "top1_prediction_counts": [
+        [
+          "United Kingdom",
+          3950
+        ],
+        [
+          "United States",
+          1905
+        ],
+        [
+          "Denmark",
+          1088
+        ],
+        [
+          "Finland",
+          189
+        ],
+        [
+          "France",
+          109
+        ],
+        [
+          "Japan",
+          91
+        ],
+        [
+          "Australia",
+          46
+        ],
+        [
+          "Spain",
+          30
+        ]
+      ],
+      "native_processor_validation_probe": {
+        "split": "val",
+        "relative_path": "Aland/canvas_1629586212.jpg",
+        "original_width_height": [
+          1536,
+          662
+        ],
+        "native_input_shapes": {
+          "pixel_values": [
+            1,
+            4,
+            3,
+            336,
+            336
+          ],
+          "image_sizes": [
+            1,
+            2
+          ]
+        },
+        "native_image_grid_thw": null
+      }
+    }
+  ],
+  "new_slurm_jobs_submitted": 0,
+  "gpu_inference_calls": 0
+}

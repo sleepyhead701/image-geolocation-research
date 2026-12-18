@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2601.23064",
+  "url": "https://arxiv.org/abs/2601.23064",
+  "checked_on": "2026-10-20",
+  "title": "HierLoc: Hyperbolic Entity Embeddings for Hierarchical Visual Geolocation",
+  "authors": [
+    "Gadi, Hari Krishna",
+    "Matos, Daniel",
+    "Luo, Hongyi",
+    "Liu, Lu",
+    "Wang, Yongliang",
+    "Zhang, Yanfeng",
+    "Meng, Liqiu"
+  ],
+  "first_submission": "2026/01/30",
+  "abstract": "Abstract: Visual geolocalization, the task of predicting where an image was taken, remains challenging due to global scale, visual ambiguity, and the inherently hierarchical structure of geography. Existing paradigms rely on either large-scale retrieval, which requires storing a large number of image embeddings, grid-based classifiers that ignore geographic continuity, or generative models that diffuse over space but struggle with fine detail. We introduce an entity-centric formulation of geolocation that replaces image-to-image retrieval with a compact hierarchy of geographic entities embedded in Hyperbolic space. Images are aligned directly to country, region, subregion, and city entities through Geo-Weighted Hyperbolic contrastive learning by directly incorporating haversine distance into the contrastive objective. This hierarchical design enables interpretable predictions and efficient inference with 240k entity embeddings instead of over 5 million image embeddings on the OSV5M benchmark, on which our method establishes a new state-of-the-art performance. Compared to the current methods in the literature, it reduces mean geodesic error by 19.5\\%, while improving the fine-grained subregion accuracy by 43%. These results demonstrate that geometry-aware hierarchical embeddings provide a scalable and conceptually new alternative for global image geolocation.",
+  "history": "Submission history From: Hari Krishna Gadi [ view email ] [v1] Fri, 30 Jan 2026 15:16:07 UTC (6,420 KB) [v2] Mon, 2 Mar 2026 12:59:35 UTC (8,164 KB)",
+  "comments": "This is camera ready version of the paper accepted to ICLR 2026 (poster)",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

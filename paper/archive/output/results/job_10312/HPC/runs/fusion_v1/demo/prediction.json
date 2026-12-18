@@ -1,0 +1,58 @@
+{
+  "top5": [
+    {
+      "label": "Thailand",
+      "score": 0.7858356237411499
+    },
+    {
+      "label": "India",
+      "score": 0.11915061622858047
+    },
+    {
+      "label": "Taiwan",
+      "score": 0.03016146831214428
+    },
+    {
+      "label": "Nigeria",
+      "score": 0.02285894751548767
+    },
+    {
+      "label": "Cambodia",
+      "score": 0.011540986597537994
+    }
+  ],
+  "sign_boxes_xyxy_normalized": [],
+  "sign_confidence": [],
+  "road_cues": {
+    "all_white_density": 0.042279619723558426,
+    "all_yellow_density": 0.27967435121536255,
+    "all_edge_density": 0.0678832083940506,
+    "left_white_density": 0.006571087054908276,
+    "left_yellow_density": 0.32571685314178467,
+    "left_edge_density": 0.2293906807899475,
+    "center_white_density": 0.016840703785419464,
+    "center_yellow_density": 0.27687346935272217,
+    "center_edge_density": 0.04007985442876816,
+    "right_white_density": 0.12068597972393036,
+    "right_yellow_density": 0.2526629865169525,
+    "right_edge_density": 0.010545376688241959,
+    "line_angle_0": 0.0,
+    "line_angle_1": 0.0,
+    "line_angle_2": 0.17997798323631287,
+    "line_angle_3": 0.3096759021282196,
+    "line_angle_4": 0.3345668613910675,
+    "line_angle_5": 0.01921417936682701,
+    "line_angle_6": 0.13498404622077942,
+    "line_angle_7": 0.021581025794148445,
+    "line_length_density": 0.03725125640630722,
+    "line_count_scaled": 0.4699999988079071,
+    "left_slanted_fraction": 0.1702127605676651,
+    "right_slanted_fraction": 0.12765957415103912,
+    "horizontal_fraction": 0.6808510422706604,
+    "vertical_fraction": 0.021276595070958138,
+    "white_yellow_ratio": 0.13132193684577942,
+    "marking_found": 1.0,
+    "roi_fraction": 0.17392578721046448
+  },
+  "note": "Softmax scores are not calibrated confidence; road masks are heuristic candidates."
+}

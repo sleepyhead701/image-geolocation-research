@@ -1,0 +1,8 @@
+{
+  "python": "3.12.5",
+  "torch": "2.9.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "baseline_signature": "5dd5dd4af89a9a89afe50a259cc3d32d4c485317941c1f998591e38d29e3819a",
+  "baseline_checkpoint_epoch": 14,
+  "smoke_run": true
+}

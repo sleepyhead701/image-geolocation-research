@@ -1,0 +1,29 @@
+{
+  "checked_at_utc": "2026-12-07T15:54:32.856276+00:00",
+  "queue": "311897|phuc_streetclip_zs|PENDING|(BeginTime)\n305704_0|gpu.sbatch|PENDING|(AssocGrpJobsLimit)\n308698|phuc_lt_random|PENDING|(JobHeldUser)\n292108_2|gpu.sbatch|RUNNING|h200node02\n308696|phuc_lt_full_train|RUNNING|h200node01\n291834|btt|RUNNING|h200node02\n",
+  "logs": {},
+  "assets": {
+    "/datastore/binhvp/DinhThienPhuc/models/geobench/gaea_09349d6e449a": [
+      {
+        "name": "adapter_config.json",
+        "bytes": 3460
+      },
+      {
+        "name": "adapter_model.safetensors",
+        "bytes": 80792880
+      }
+    ]
+  },
+  "envs": {
+    "geobench_gps": {
+      "rc": 0,
+      "out": "{\"torch\": true, \"transformers\": true, \"qwen_vl_utils\": false, \"peft\": false, \"accelerate\": true, \"geoopt\": true, \"shapely\": true, \"torchdiffeq\": true, \"hydra\": false, \"diffusers\": false, \"timm\": true, \"einops\": true, \"av\": false}\n",
+      "err": ""
+    },
+    "geobench_peft": {
+      "rc": 0,
+      "out": "{\"torch\": true, \"transformers\": true, \"qwen_vl_utils\": false, \"peft\": true, \"accelerate\": true, \"geoopt\": false, \"shapely\": false, \"torchdiffeq\": false, \"hydra\": false, \"diffusers\": false, \"timm\": false, \"einops\": true, \"av\": false}\n",
+      "err": ""
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "root": "/datastore/binhvp/DinhThienPhuc",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/crop_contribution_20261214_141600",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/crop_contribution_20261214_141600",
+  "archive": "/datastore/binhvp/DinhThienPhuc/tmp/crop_contribution_20261214_141600.tar.gz",
+  "files": {
+    "geofusion/crop_contribution_study.py": "0c6f73f984f07ad6141dc4c0d4db3feda34da1cc7348339554a90c7ea1a27dc0",
+    "tests/test_crop_contribution_study.py": "1da0a7401e5f6daca74b3a78f410f4932bef80c24bbdda112d4e4acfee87d041"
+  }
+}

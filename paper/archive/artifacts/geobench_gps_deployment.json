@@ -1,0 +1,47 @@
+{
+  "name": "geobench_gps_20261121_144522",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_gps_20261121_144522",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_gps_20261121_144522",
+  "specs": [
+    {
+      "key": "geoclip",
+      "official_repo": "VicenteVivan/geo-clip",
+      "official_revision": "38cf5e389eaae9d95b0bb6b9ce20217d1f1aa998",
+      "weights": {
+        "repo": "openai/clip-vit-large-patch14",
+        "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+      },
+      "geometry_sha256": "57da82be755f4afccd8f3b14251bb2752f5df1395f47d2d86f817470c4a48862",
+      "gps_samples": null,
+      "flow_steps": null,
+      "paper": "2309.16020"
+    },
+    {
+      "key": "plonk",
+      "official_repo": "nicolas-dufour/plonk",
+      "official_revision": "76d46410910c9dfec9e19ed371450ebc7051cdf3",
+      "weights": {
+        "repo": "nicolas-dufour/PLONK_OSV_5M",
+        "revision": "e23229f4dd91d52560e8827f5bb2c68257fa162f"
+      },
+      "geometry_sha256": "57da82be755f4afccd8f3b14251bb2752f5df1395f47d2d86f817470c4a48862",
+      "gps_samples": 64,
+      "flow_steps": 80,
+      "paper": "2412.06781"
+    }
+  ],
+  "jobs": [
+    {
+      "model": "geoclip",
+      "download_job": "91845",
+      "evaluate_job": "91847",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_gps_20261121_144522/geoclip"
+    },
+    {
+      "model": "plonk",
+      "download_job": "91849",
+      "evaluate_job": "91851",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_gps_20261121_144522/plonk"
+    }
+  ]
+}

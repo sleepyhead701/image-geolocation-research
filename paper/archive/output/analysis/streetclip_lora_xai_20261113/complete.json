@@ -1,0 +1,47 @@
+{
+  "checkpoint": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/adapt_selected/lora/seed_407/best.pt",
+  "checkpoint_sha256": "00e4b057688114a0a4f07cd68c6fb698b4da4bfe1765d9573da3270c2892f1a9",
+  "checkpoint_epoch": 6,
+  "selected_seed": 407,
+  "validation_candidates": [
+    {
+      "seed": 406,
+      "macro_f1": 0.6645217005232861,
+      "top1": 0.866177451634423
+    },
+    {
+      "seed": 407,
+      "macro_f1": 0.6692404605373105,
+      "top1": 0.8669779853235491
+    },
+    {
+      "seed": 408,
+      "macro_f1": 0.6652226739107325,
+      "top1": 0.8660440293529019
+    }
+  ],
+  "seed_selection": "Maximum validation Macro-F1 then Top-1 then lower seed",
+  "baseline_checkpoint_sha256": "bbad1d0a3c2e38ddaaf2a41b788f36997e1ca55d0a576f0b96ffea37afc2afe6",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "canvas_width_height": [
+    672,
+    294
+  ],
+  "grid": [
+    4,
+    6
+  ],
+  "random_masks_per_case": 16,
+  "case_selection_seed": 406,
+  "method": "Direct input occlusion with fixed original top1-versus-runnerup margin",
+  "source_sha256": "1463358a386ee15941a2d6ec77183aca70c49b3be58055c18d0ff6b15c76aa7b",
+  "gpu": "NVIDIA H200 MIG 2g.35gb",
+  "scope": "Illustrative XAI for one validation-selected seed; not a new test score",
+  "cases": 16,
+  "stratified_cases": 12,
+  "outcome_selected_cases": 4,
+  "stratified_lora_mean_top3_joint_drop": 1.6885743339856465,
+  "stratified_lora_mean_random_joint_drop": -0.011985152959823608,
+  "prediction_reproduction_passed": true,
+  "limitation": "Descriptive mask sensitivity on a small illustrative subset, not independent faithfulness validation."
+}

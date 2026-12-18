@@ -1,0 +1,25 @@
+{
+  "cutoff_utc": "2026-12-10T17:36:18.788787+00:00",
+  "baseline_report": "output/nckh_tong_hop_20261113/Bao_cao_NCKH_cap_nhat_20261113.docx",
+  "scope": "Work after the 13-Nov report, whose results ended at 12-Nov; retained earlier rows are explicitly comparators.",
+  "job_count": 82,
+  "job_states": {
+    "COMPLETED": 33,
+    "OUT_OF_MEMORY": 1,
+    "CANCELLED": 41,
+    "FAILED": 6,
+    "PENDING": 1
+  },
+  "physical_geoguessr_metric_files_audited": 266,
+  "physical_osv_metric_files_audited": 12,
+  "all_prediction_audits_passed": true,
+  "unique_geoguessr_prediction_file_hashes": 223,
+  "unique_geoguessr_rankings": 202,
+  "post_cutoff_physical_prediction_records_in_csv": 173,
+  "post_cutoff_summary_rows_including_reference_copies": 61,
+  "reports_and_method_notes_catalogued": 38,
+  "project_conversation_sources": 4,
+  "project_messages_extracted": 664,
+  "new_gpu_jobs_submitted_for_report": 0,
+  "warning": "Metric files, copied reference rows, seed repetitions, Slurm jobs and distinct experiments are different counting units."
+}

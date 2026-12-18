@@ -1,0 +1,63 @@
+{
+  "stamp": "20261207_164003",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003",
+  "prepared": true,
+  "jobs": [
+    {
+      "kind": "full_train",
+      "job_id": "308696",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train",
+      "submitted_at_utc": "2026-12-07T09:51:56.688697+00:00",
+      "time_limit": "1-00:00:00",
+      "dependency_afterany": null,
+      "seeds": [
+        406,
+        407,
+        408
+      ],
+      "independent_finetunes": 3,
+      "gpu": "H200 MIG 2g.35gb",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_full_train_308696.err",
+      "queue": "308696|PENDING|0:00|(Priority)"
+    },
+    {
+      "kind": "random",
+      "job_id": "308698",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_random",
+      "submitted_at_utc": "2026-12-07T09:51:56.723091+00:00",
+      "time_limit": "2-23:00:00",
+      "dependency_afterany": "308696",
+      "seeds": [
+        406,
+        407,
+        408
+      ],
+      "independent_finetunes": 18,
+      "gpu": "H200 MIG 2g.35gb",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.err",
+      "queue": "308698|PENDING|0:00|(Dependency)"
+    }
+  ],
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "reference_job_id": "254421",
+  "gpu_policy": "One MIG at a time; random afterany full_train",
+  "preflight_tests": "...........                                                              [100%]\n11 passed in 28.13s",
+  "capacity_write_fsync_bytes": 6442450944,
+  "source_snapshot_sha256": "54365ae0b8e20e1798a227eb8e0be2219b69a98fcc3c33416e75a8788868ff36",
+  "verified_inputs_sha256": "40fd510a0807f87e158b07d05521c87b8ac4d03bc02ae2be2e089eaba31833e5",
+  "old_artifacts_modified": false,
+  "other_jobs_modified": false,
+  "resume_deployer": {
+    "path": "/datastore/binhvp/DinhThienPhuc/tmp/lt_soups_matched_ablations_20261207_164003_resume_deploy.py",
+    "sha256": "0d5d94f9df42893d5f5baff172ab44e834bbc6f01200d757893adebb2271f754",
+    "bytes": 9555
+  }
+}

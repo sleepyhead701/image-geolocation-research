@@ -1,0 +1,29 @@
+Trang15
+deterministic;seedvàhashđượclưuđểtruyvết,cònkhảnănglặplạibittuyệtđốicầnmộtđốichứng
+deterministicriêng.
+8 2 Kết quả adaptation trên ba seed
+Độphângiảivàphươngán Top-1 Macro-F1±std F11–19 F120–99
+504×224Checkpointtrướcadaptation 84,50 57,98±1,71 31,05 55,07
+504×224Huấnluyệntiếphead 84,57 57,93±1,80 29,75 55,30
+504×224LoRAvàhead 85,24 60,50±0,44 34,12 58,39
+672×294Checkpointtrướcadaptation 86,23 59,79±0,13 29,72 57,26
+672×294Huấnluyệntiếphead 86,23 59,79±0,13 29,72 57,26
+672×294LoRAvàhead 86,48 62,09±0,26 37,63 57,64
+LoRA504tăngMacro-F1từ57,98%lên60,50%,tăng2,52điểm,cònhead-onlyđạt57,93%.Nhóm
+20–99ảnhđạt58,39%,caohơncảrerank504vàLoRA672trongnhữngcấuhìnhđốichiếuchính.
+Cấuhình504LoRAvẫncóMacro-F1tổngthểthấphơnrerank504theoứngviên0,60điểm.
+LoRA672tăngMacro-F1từ59,79%lên62,09%,tăng2,31điểm.Top-1tăngtừ86,23%lên86,48%.
+F1nhóm1–19tăngmạnhtừ29,72%lên37,63%;nhóm20–99tăngtừ57,26%lên57,64%.Head-only
+ở672chọnepoch0chocảbaseed,saukhiđãchạyđủsáuepoch,nêngiữđúngkếtquảcheckpoint
+khởiđầu.
+Kíchthước Seed Epochchọn Top-1 Macro-F1 F11–19
+504×224 406 4 85,37 61,01 36,60
+504×224 407 6 85,21 60,26 32,35
+504×224 408 6 85,15 60,24 33,42
+672×294 406 6 86,42 61,82 37,14
+672×294 407 6 86,57 62,33 38,15
+672×294 408 6 86,45 62,13 37,60
+BaseedLoRA672đạtMacro-F161,82%;62,33%;62,13%,đềuchọnepoch6theovalidation.Kết
+quảchothấycảithiệnởcảbalầnhuấnluyệntrêncùngsplit.Việccheckpointtốtnhấtnằmởepoch
+cuốitạocơsởđểthửngânsáchdàihơnởnghiêncứutiếptheo,vớilịchLRvàđốichứngđượcchốt
+trướckhimởtest.

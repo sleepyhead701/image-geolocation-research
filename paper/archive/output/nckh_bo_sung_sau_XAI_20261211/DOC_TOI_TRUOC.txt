@@ -1,0 +1,38 @@
+﻿BÁO CÁO BỔ SUNG SAU XAI — CHỐT 11/12/2026
+
+Mở PDF để đọc/in; mở DOCX để chỉnh sửa. Hai bản cùng nội dung, 29 trang.
+Bản gốc xác định mốc là báo cáo tổng hợp ngày 13/11/2026 (nội dung chốt 12/11).
+Báo cáo mới chỉ bổ sung công việc sau mốc; kết quả cũ được giữ làm đối chứng.
+Nguồn trạng thái HPC chốt 00:36 ngày 11/12/2026, giờ Việt Nam/UTC+7.
+
+Các bảng CSV dùng UTF-8 BOM, mở được bằng Excel. Điểm lưu dưới dạng tỷ lệ
+0–1, chưa làm tròn; trong Word/PDF đã đổi sang phần trăm. Chênh lệch trong
+báo cáo dùng điểm phần trăm. Độ lệch chuẩn là độ lệch chuẩn mẫu giữa seed.
+
+- Danh_muc_tat_ca_job.csv: đủ 82 job đã xác minh thuộc dự án, kể cả chuẩn bị,
+  lỗi, hủy, phục hồi và hold. Có thời gian, exit, tài nguyên, WorkDir/SubmitLine.
+- Tat_ca_bien_the_va_nam_chi_so.csv: 61 hàng tổng hợp, gồm các đối chứng được
+  dẫn lại; đã kiểm tra cả 5 mean và sample SD từ dự đoán từng seed.
+- Chi_tiet_tung_seed_va_ban_du_doan.csv: 173 bản kết quả sau mốc cùng hash.
+- Danh_muc_bao_cao_va_nguon.csv: 38 báo cáo/ghi chép, đường dẫn và SHA256.
+- Khao_sat_27_nhom_cong_trinh.csv: nguồn, ý tưởng, điều kiện tái lập và trạng
+  thái thực sự của từng nhóm bài. Chưa chạy không có nghĩa là accuracy 0%.
+- Bang_chung_doi_chieu/: kiểm toán dự đoán, metric/summary gốc được chọn từ
+  snapshot HPC, Slurm chỉ thuộc dự án, và phân tích paired bootstrap mới/cũ.
+- Kiem_tra_cuoi_cung.json: số lượng đã kiểm, hash của Word/PDF, xác nhận đã
+  xem toàn bộ trang xuất bản và báo cáo gốc không bị sửa.
+
+Trong ZIP còn có Tai_lieu_goc/ chứa nguyên bản 38 tài liệu trong danh mục;
+Tai_lap_CPU/ chứa dự đoán đã lưu của các so sánh mới, manifest, code bootstrap
+và các mảng bootstrap đã tính. Không chứa ảnh dataset hay trọng số mô hình.
+Muốn tái lập phân tích CPU: giải nén ZIP, cd Tai_lap_CPU, dùng Python có NumPy,
+chạy python analysis/report_after_xai_20261211/paired_report_analysis.py.
+Lệnh chỉ phân tích các dự đoán đã lưu, không huấn luyện hoặc gọi GPU/server.
+Các khoảng tin cậy là phân tích hậu kiểm trên development test đã được xem;
+không thay thế một tập kiểm chứng độc lập hay đo được mọi biến động seed.
+
+Số job, tệp metric, hàng tham chiếu, lần lặp seed và số thí nghiệm huấn luyện
+độc lập là các đơn vị đếm khác nhau. Không cộng các bản sao thành kết quả mới.
+Báo cáo đã đối chiếu dự đoán với 266 tệp metric GeoGuessr và 12 tệp OSV;
+tất cả khớp. Lịch sử chỉ gồm bốn nguồn hội thoại dự án truy cập được.
+Việc lập báo cáo không nộp GPU job mới và không thay đổi hàng đợi Slurm.

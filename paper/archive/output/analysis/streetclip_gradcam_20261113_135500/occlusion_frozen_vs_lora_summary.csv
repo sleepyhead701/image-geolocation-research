@@ -1,0 +1,17 @@
+case,group,selection,query,true_label,frozen_prediction,lora_prediction,lora_top3_joint_margin_drop,lora_random_mean_margin_drop
+1,1-19,stratified_before_predictions,Martinique/canvas_1630014096.jpg,Martinique,Brazil,Costa Rica,0.9882678985595703,0.13275012373924255
+2,1-19,stratified_before_predictions,Andorra/canvas_1629768327.jpg,Andorra,Spain,Spain,0.3279905319213867,-0.36953818798065186
+3,1-19,stratified_before_predictions,Madagascar/canvas_1630017983.jpg,Madagascar,Madagascar,Madagascar,1.5604705810546875,0.1239280104637146
+4,20-99,stratified_before_predictions,Serbia/canvas_1630047502.jpg,Serbia,Poland,Poland,2.4541571140289307,0.4155399203300476
+5,20-99,stratified_before_predictions,Iceland/canvas_1630282406.jpg,Iceland,Canada,United States,2.432358741760254,-0.5995429158210754
+6,20-99,stratified_before_predictions,Slovenia/canvas_1630106170.jpg,Slovenia,Slovakia,Slovenia,1.0177326202392578,0.0692528486251831
+7,100-499,stratified_before_predictions,Philippines/canvas_1630210878.jpg,Philippines,Philippines,Philippines,1.7707629203796387,0.28575924038887024
+8,100-499,stratified_before_predictions,Greece/canvas_1629567109.jpg,Greece,Greece,Greece,1.5374565124511719,-0.23490536212921143
+9,100-499,stratified_before_predictions,Peru/canvas_1629682100.jpg,Peru,Senegal,Senegal,0.8209538459777832,-0.4884473383426666
+10,500+,stratified_before_predictions,Norway/canvas_1629747279.jpg,Norway,Norway,Norway,1.3138818740844727,0.020977407693862915
+11,500+,stratified_before_predictions,Sweden/canvas_1629522354.jpg,Sweden,Sweden,Sweden,1.0205116271972656,-0.11845916509628296
+12,500+,stratified_before_predictions,Australia/canvas_1630303061.jpg,Australia,Australia,Australia,5.01834774017334,0.618863582611084
+13,rare_fixed,selected_by_outcome,Madagascar/canvas_1629421630.jpg,Madagascar,Bhutan,Madagascar,-0.17177438735961914,-2.0083603858947754
+14,rare_harmed,selected_by_outcome,China/canvas_1629482473.jpg,China,China,Mongolia,1.20505952835083,0.43283745646476746
+15,any_fixed,selected_by_outcome,Sweden/canvas_1629619946.jpg,Sweden,Finland,Sweden,1.4544405937194824,0.5707327127456665
+16,any_harmed,selected_by_outcome,Mexico/canvas_1629785634.jpg,Mexico,Mexico,Ecuador,3.6727397441864014,1.2948579788208008

@@ -1,0 +1,10 @@
+{
+  "remote_archive": "/datastore/binhvp/phucdt/exports/GeoFusion_Job10312_HPC_results.zip",
+  "bytes": 147659993,
+  "sha256": "0d7a4d560b6c836da3f98248def8261e7cd6a0d533a686804680ebfa8a9aefdf",
+  "file_count": 106,
+  "sacct": "JobIDRaw|JobName|State|ExitCode|Start|End|Elapsed|NodeList|ReqTRES\n10312|phucdt_geofusion35|COMPLETED|0:0|2026-11-05T15:57:01|2026-11-05T17:50:16|01:53:15|h200node01|billing=2,cpu=8,gres/gpu:2g.35gb=1,gres/gpu=1,mem=32G,node=1\n10312.batch|batch|COMPLETED|0:0|2026-11-05T15:57:01|2026-11-05T17:50:16|01:53:15|h200node01|\n",
+  "local_archive": "F:\\geoguessr\\output\\results\\job_10312\\GeoFusion_Job10312_HPC_results.zip",
+  "extracted_to": "F:\\geoguessr\\output\\results\\job_10312\\HPC",
+  "verified_files": 105
+}

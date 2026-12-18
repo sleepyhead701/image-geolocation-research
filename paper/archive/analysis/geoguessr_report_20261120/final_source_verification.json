@@ -1,0 +1,6 @@
+{
+  "report_sha256": "d079b4fe508afb0f23d3a7e964201083c19bb81d7fcfb1ead4c9c446c680de44",
+  "globe_max_new_tokens": 128,
+  "source_verified": true,
+  "status": "91668|geo_best_406|COMPLETED|0:0|03:07:53\n91670|geo_best_407|COMPLETED|0:0|03:09:59\n91672|geo_best_408|RUNNING|0:0|02:19:21\n91744|geo_globe_dow|PENDING|0:0|00:00:00\n91746|geo_globe_eva|PENDING|0:0|00:00:00\n92171|geo_final_report|PENDING|0:0|00:00:00\n94874|geo_qwen2_eva|PENDING|0:0|00:00:00\n"
+}

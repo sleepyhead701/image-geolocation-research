@@ -1,0 +1,92 @@
+{
+  "job_id": "162968",
+  "squeue": {
+    "returncode": 0,
+    "stdout": "162968|RUNNING|18:06:21|h200node01",
+    "stderr": ""
+  },
+  "sacct": {
+    "returncode": 0,
+    "stdout": "JobID|JobName|State|Elapsed|Start|End|ExitCode|MaxRSS|NodeList\n162968|phuc_geo_native|RUNNING|18:06:21|2026-11-26T15:01:30|Unknown|0:0||h200node01\n162968.batch|batch|RUNNING|18:06:21|2026-11-26T15:01:30|Unknown|0:0||h200node01",
+    "stderr": ""
+  },
+  "results": {
+    "georeasoner/native/metrics.json": {
+      "samples": 7504,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "top1_accuracy": 0.6036780383795309,
+      "top5_accuracy": null,
+      "macro_f1_supported": 0.27421219085253146,
+      "invalid_top1_samples": 25,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "samples": 36,
+          "total_labels": 37,
+          "evaluated_labels": 24,
+          "macro_f1_supported": 0.08677248677248676,
+          "top1_accuracy": 0.1111111111111111
+        },
+        "20-99": {
+          "samples": 269,
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "macro_f1_supported": 0.15837318039765205,
+          "top1_accuracy": 0.13011152416356878
+        },
+        "100-499": {
+          "samples": 1040,
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "macro_f1_supported": 0.3162640342211614,
+          "top1_accuracy": 0.39807692307692305
+        },
+        "500+": {
+          "samples": 6159,
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "macro_f1_supported": 0.5655970339332942,
+          "top1_accuracy": 0.6619581100828057
+        }
+      },
+      "track": "native",
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "normalization": "fixed_aliases",
+      "country_parser": "field_prefix_v1",
+      "top5_status": "not_provided_by_original_pipeline"
+    },
+    "georeasoner/native/complete.json": {
+      "samples": 7504,
+      "metrics": {
+        "top1_accuracy": 0.6036780383795309,
+        "top5_accuracy": null,
+        "macro_f1_supported": 0.27421219085253146,
+        "macro_f1_1-19": 0.08677248677248676,
+        "macro_f1_20-99": 0.15837318039765205
+      },
+      "predictions_sha256": "a96b4961c024743e0fc05c2e6517d0812bac5704abbfff66624cbca4a3094b1a"
+    },
+    "georeasoner/validation/likelihood124/preflight_complete.json": {
+      "validation_samples": 2,
+      "test_samples": 0,
+      "plan_hash": "acb68b11921780d024499453fbfd34e28ffb3191a5fb2b6bdd3aa02643b1c912",
+      "guard_fingerprint": "7650cf2b20ae423f7f9764a886191d64ac582906110a1efc591b99e4191a697b",
+      "classification_scores_not_reported": true
+    },
+    "georeasoner/validation/native/preflight_complete.json": {
+      "validation_samples": 2,
+      "test_samples": 0,
+      "plan_hash": "10adf00b1e5dd5d8fc7a2c5294dd86da4a1e604ae38d842c9c0faa263925147a",
+      "guard_fingerprint": "e8a9f0d2a92fa51ee24f97903d8d2f792789802808253c133b9588cf9bd364dc",
+      "classification_scores_not_reported": true
+    }
+  },
+  "prediction_counts": {
+    "georeasoner/likelihood124/predictions.jsonl": 3699,
+    "georeasoner/native/predictions.jsonl": 7504,
+    "georeasoner/validation/likelihood124/predictions.jsonl": 2,
+    "georeasoner/validation/native/predictions.jsonl": 2
+  },
+  "stdout_tail": "done\": 3225, \"total\": 7504, \"session_seconds\": 24587.85541275004}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3250, \"total\": 7504, \"session_seconds\": 24780.010913077043}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3275, \"total\": 7504, \"session_seconds\": 24973.27465614886}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3300, \"total\": 7504, \"session_seconds\": 25165.475111825857}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3325, \"total\": 7504, \"session_seconds\": 25357.326347067952}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3350, \"total\": 7504, \"session_seconds\": 25549.712655365933}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3375, \"total\": 7504, \"session_seconds\": 25742.04934152495}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3400, \"total\": 7504, \"session_seconds\": 25934.333505312912}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3425, \"total\": 7504, \"session_seconds\": 26126.75309359189}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3450, \"total\": 7504, \"session_seconds\": 26318.785276653012}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3475, \"total\": 7504, \"session_seconds\": 26511.117515828926}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3500, \"total\": 7504, \"session_seconds\": 26704.334848545026}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3525, \"total\": 7504, \"session_seconds\": 26898.73310032906}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3550, \"total\": 7504, \"session_seconds\": 27092.862945565023}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3575, \"total\": 7504, \"session_seconds\": 27287.85949519789}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3600, \"total\": 7504, \"session_seconds\": 27480.695976564893}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3625, \"total\": 7504, \"session_seconds\": 27673.38626715704}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3650, \"total\": 7504, \"session_seconds\": 27866.57564647193}\n{\"model\": \"georeasoner\", \"track\": \"likelihood124\", \"done\": 3675, \"total\": 7504, \"session_seconds\": 28059.32436555298}\n",
+  "stderr_tail": "ds:  40%|████      | 4/10 [00:06<00:09,  1.60s/it]\rLoading checkpoint shards:  50%|█████     | 5/10 [00:08<00:07,  1.59s/it]\rLoading checkpoint shards:  60%|██████    | 6/10 [00:09<00:06,  1.55s/it]\rLoading checkpoint shards:  70%|███████   | 7/10 [00:11<00:04,  1.53s/it]\rLoading checkpoint shards:  80%|████████  | 8/10 [00:12<00:03,  1.51s/it]\rLoading checkpoint shards:  90%|█████████ | 9/10 [00:13<00:01,  1.38s/it]\rLoading checkpoint shards: 100%|██████████| 10/10 [00:14<00:00,  1.37s/it]\rLoading checkpoint shards: 100%|██████████| 10/10 [00:14<00:00,  1.49s/it]\n/datastore/binhvp/DinhThienPhuc/envs/geopaper_legacy/lib/python3.11/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\n  torch.utils._pytree._register_pytree_node(\nThe model is automatically converting to bf16 for faster inference. If you want to disable the automatic precision, please manually add bf16/fp16/fp32=True to \"AutoModelForCausalLM.from_pretrained\".\n\rLoading checkpoint shards:   0%|          | 0/10 [00:00<?, ?it/s]\rLoading checkpoint shards:  10%|█         | 1/10 [00:01<00:15,  1.73s/it]\rLoading checkpoint shards:  20%|██        | 2/10 [00:03<00:13,  1.63s/it]\rLoading checkpoint shards:  30%|███       | 3/10 [00:04<00:11,  1.59s/it]\rLoading checkpoint shards:  40%|████      | 4/10 [00:06<00:09,  1.58s/it]\rLoading checkpoint shards:  50%|█████     | 5/10 [00:07<00:07,  1.56s/it]\rLoading checkpoint shards:  60%|██████    | 6/10 [00:09<00:06,  1.54s/it]\rLoading checkpoint shards:  70%|███████   | 7/10 [00:10<00:04,  1.53s/it]\rLoading checkpoint shards:  80%|████████  | 8/10 [00:12<00:03,  1.51s/it]\rLoading checkpoint shards:  90%|█████████ | 9/10 [00:13<00:01,  1.37s/it]\rLoading checkpoint shards: 100%|██████████| 10/10 [00:14<00:00,  1.35s/it]\rLoading checkpoint shards: 100%|██████████| 10/10 [00:14<00:00,  1.48s/it]\n"
+}

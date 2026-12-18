@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2302.00275",
+  "url": "https://arxiv.org/abs/2302.00275",
+  "checked_on": "2026-10-20",
+  "title": "Learning Generalized Zero-Shot Learners for Open-Domain Image Geolocalization",
+  "authors": [
+    "Haas, Lukas",
+    "Alberti, Silas",
+    "Skreta, Michal"
+  ],
+  "first_submission": "2023/02/01",
+  "abstract": "Abstract: Image geolocalization is the challenging task of predicting the geographic coordinates of origin for a given photo. It is an unsolved problem relying on the ability to combine visual clues with general knowledge about the world to make accurate predictions across geographies. We present $\\href{ this https URL }{\\text{StreetCLIP}}$, a robust, publicly available foundation model not only achieving state-of-the-art performance on multiple open-domain image geolocalization benchmarks but also doing so in a zero-shot setting, outperforming supervised models trained on more than 4 million images. Our method introduces a meta-learning approach for generalized zero-shot learning by pretraining CLIP from synthetic captions, grounding CLIP in a domain of choice. We show that our method effectively transfers CLIP's generalized zero-shot capabilities to the domain of image geolocalization, improving in-domain generalized zero-shot performance without finetuning StreetCLIP on a fixed set of classes.",
+  "history": "Submission history From: Lukas Haas [ view email ] [v1] Wed, 1 Feb 2023 06:44:07 UTC (2,078 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/geolocal/StreetCLIP",
+    "https://huggingface.co/huggingface"
+  ]
+}

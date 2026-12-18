@@ -1,0 +1,70 @@
+{
+  "comparison_mean_delta_pp": {
+    "top1_accuracy": 0.7196162046908317,
+    "top5_accuracy": 0.3997867803837929,
+    "macro_f1_supported": -0.7546775139487649,
+    "macro_f1_1-19": -4.861111111111111,
+    "macro_f1_20-99": -0.48002582482954415
+  },
+  "cohort_diagnostics_mean": {
+    "1-19": {
+      "prior_cosine_la_classwise_rerank": {
+        "macro_precision": 0.43171296296296297,
+        "macro_recall": 0.4375,
+        "top1_accuracy": 0.5277777777777778
+      },
+      "linear_la_classwise_rerank": {
+        "macro_precision": 0.41782407407407407,
+        "macro_recall": 0.3472222222222222,
+        "top1_accuracy": 0.4351851851851852
+      }
+    },
+    "20-99": {
+      "prior_cosine_la_classwise_rerank": {
+        "macro_precision": 0.5957165713894467,
+        "macro_recall": 0.6563750466976274,
+        "top1_accuracy": 0.6753407682775712
+      },
+      "linear_la_classwise_rerank": {
+        "macro_precision": 0.6430254035092745,
+        "macro_recall": 0.5927954960213024,
+        "top1_accuracy": 0.6096654275092936
+      }
+    }
+  },
+  "net_correct_by_seed_vs_reference": {
+    "all": [
+      46,
+      50,
+      66
+    ],
+    "1-19": [
+      -3,
+      -4,
+      -3
+    ],
+    "20-99": [
+      -18,
+      -18,
+      -17
+    ],
+    "100-499": [
+      -5,
+      -13,
+      -13
+    ],
+    "500+": [
+      72,
+      85,
+      99
+    ]
+  },
+  "global_tau": 0.25,
+  "rerank_tau": 0.25,
+  "seed_mean_std_recalculated": true,
+  "test_images": 7504,
+  "output_labels": 124,
+  "supported_test_labels": 111,
+  "slurm_accounting": "JobID|JobName|State|Elapsed|Start|End|ExitCode\n65542|phucdt_linla_rr|COMPLETED|00:02:02|2026-11-19T19:45:53|2026-11-19T19:47:55|0:0\n65542.batch|batch|COMPLETED|00:02:02|2026-11-19T19:45:53|2026-11-19T19:47:55|0:0\n65755|phucdt_xai_regions|PENDING|00:00:00|Unknown|Unknown|0:0\n",
+  "xai_status": "PENDING (Priority), no XAI test output"
+}

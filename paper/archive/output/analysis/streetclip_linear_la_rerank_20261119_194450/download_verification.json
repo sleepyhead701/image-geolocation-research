@@ -1,0 +1,319 @@
+{
+  "observed_utc": "2026-11-19T13:10:34.418629+00:00",
+  "runs": {
+    "65542": {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450",
+      "exists": true,
+      "complete": true
+    },
+    "65755": {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509",
+      "exists": false,
+      "complete": false
+    }
+  },
+  "accounting": "JobID|JobName|State|Elapsed|Start|End|ExitCode\n65542|phucdt_linla_rr|COMPLETED|00:02:02|2026-11-19T19:45:53|2026-11-19T19:47:55|0:0\n65542.batch|batch|COMPLETED|00:02:02|2026-11-19T19:45:53|2026-11-19T19:47:55|0:0\n65755|phucdt_xai_regions|PENDING|00:00:00|Unknown|Unknown|0:0\n",
+  "queue": "65755|PENDING|0:00|(Priority)\n",
+  "files": [
+    {
+      "job": "65542",
+      "relative": "comparison_five_metrics.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/comparison_five_metrics.csv",
+      "sha256": "15a2d4a7bdebc53816dc018002a56310d9f343c4510ac369b147648f37f33f55"
+    },
+    {
+      "job": "65542",
+      "relative": "complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/complete.json",
+      "sha256": "ae8edc2ec95591d8070328c05d4fc5d5d07be77562e98004ddbc119e926d4983"
+    },
+    {
+      "job": "65542",
+      "relative": "experiment.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/experiment.json",
+      "sha256": "3144a439819374949bff16543e19aeae11dd01a731300f8c4f26483dc258950b"
+    },
+    {
+      "job": "65542",
+      "relative": "global_validation.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/global_validation.csv",
+      "sha256": "630d355716c06af296554f4aec7111c1fc31ef0442792d697238d7b08a98907c"
+    },
+    {
+      "job": "65542",
+      "relative": "global_validation_mean_std.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/global_validation_mean_std.csv",
+      "sha256": "a512f23969fde48dc808794d1803f5b6d0db873cfaee27ddc4d6b13ab5496731"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau025/seed_406/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau025/seed_406/training_complete.json",
+      "sha256": "f6f4b738a337993a26454fba953af37b0628d874bd2775a0bffd62c7a5785290"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau025/seed_407/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau025/seed_407/training_complete.json",
+      "sha256": "2c83b716cf8b6cc8b5475620a2f23f3e8a255cf43dba57e17df04a720e5ecacf"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau025/seed_408/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau025/seed_408/training_complete.json",
+      "sha256": "54e3826dfa3015a321a16a800b1cb480d1aad1dd18dea67599aa46fb784ff899"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau05/seed_406/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau05/seed_406/training_complete.json",
+      "sha256": "0108be5d84121a985e94dcb33b3e3d65ab0b6a71da61ebf7a683a109716244e4"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau05/seed_407/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau05/seed_407/training_complete.json",
+      "sha256": "8ea3204f1796a3f567c8e3d8272425699800f1407f67d8094c72bb4f2039641c"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau05/seed_408/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau05/seed_408/training_complete.json",
+      "sha256": "30b70271a71b72d6397c7537239f7f2db49286134f902807463793e0750e84be"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau075/seed_406/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau075/seed_406/training_complete.json",
+      "sha256": "6264c11afde66ca9f896952ced733e6e03dfe621af92efb887c194db972831aa"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau075/seed_407/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau075/seed_407/training_complete.json",
+      "sha256": "db364ad8e157bfb79e11c06ea31196a8e330869880cd5224497117d22837780b"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau075/seed_408/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau075/seed_408/training_complete.json",
+      "sha256": "8af432288716a979ada1d72eb4055d235a6f59eec0b49a6f49d58a831ba732db"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau1/seed_406/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau1/seed_406/training_complete.json",
+      "sha256": "d13f0fdb2acfaf340726726b92ff231d16678d0a8067f6f8d5133732e4f93e28"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau1/seed_407/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau1/seed_407/training_complete.json",
+      "sha256": "e989c977a4db2a7df0aae22b5633931b11722ff5413e751ae99f93ad95dc197a"
+    },
+    {
+      "job": "65542",
+      "relative": "grid/linear_la_tau1/seed_408/training_complete.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/grid/linear_la_tau1/seed_408/training_complete.json",
+      "sha256": "4e099e0580cf701cbe3a4f88e4b96b7da7950602bcedc0c4df2e4cfc877b3230"
+    },
+    {
+      "job": "65542",
+      "relative": "paired_changes.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/paired_changes.csv",
+      "sha256": "c0d2e4f7f52fd0ae71efcf949d31b340c291766f0773cfef0a57ce9ae22690d7"
+    },
+    {
+      "job": "65542",
+      "relative": "rerank_validation.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/rerank_validation.csv",
+      "sha256": "9550995aa30d5971f4c824745bedfe0329591be387a2f88f1ccf1876907f9157"
+    },
+    {
+      "job": "65542",
+      "relative": "rerank_validation_mean_std.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/rerank_validation_mean_std.csv",
+      "sha256": "e594be33d86858fc20fc593140b1f6c2fc14ff00e1ae3d288a98b001032b753e"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/linear_la_classwise_rerank/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_classwise_rerank/test/metrics.json",
+      "sha256": "0ddb3eb417d8b73ff0886ebfaebef8c45e548b2218cb78ef68a7e2fb842b3a4f"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/linear_la_classwise_rerank/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_classwise_rerank/test/per_class.csv",
+      "sha256": "1b01e13aafb0380755b0cc0b30e9a2002cbfe898fd0f6db465e6d757171031bb"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/linear_la_global_at_rerank_tau/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_global_at_rerank_tau/test/metrics.json",
+      "sha256": "44affb1b66c436ddf0cdece634a0fd7825e65245b6329b7529c9538d98959769"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/linear_la_global_at_rerank_tau/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_global_at_rerank_tau/test/per_class.csv",
+      "sha256": "d2eee2900956b1a8c735c62f9ecb84968b1f32bff88eb4340b33853be2457636"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/linear_la_global_selected/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_global_selected/test/metrics.json",
+      "sha256": "0c851ba06ef947e4214bc3481a792182c505bcd23f43d47bc83449d73baaab86"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/linear_la_global_selected/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_global_selected/test/per_class.csv",
+      "sha256": "d2eee2900956b1a8c735c62f9ecb84968b1f32bff88eb4340b33853be2457636"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/prior_cosine_la_classwise_rerank/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/prior_cosine_la_classwise_rerank/test/metrics.json",
+      "sha256": "495047340a24ff456dccc94f0ce5866b8d63c9276a18b6c7f3285a5d7465a86b"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/prior_cosine_la_classwise_rerank/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/prior_cosine_la_classwise_rerank/test/per_class.csv",
+      "sha256": "956da9598e2315b0d3136412e17160c5b51bad094c35e3fd23bc08151c83033a"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_406/test_replay.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/test_replay.json",
+      "sha256": "eac1bce1ea842ad7465f5dab2ad1e293b596746445dd85ec47b38e4610dd9784"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/linear_la_classwise_rerank/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_classwise_rerank/test/metrics.json",
+      "sha256": "0b022c8b58fb6d44a376bd3d346a942f554aefa851217400edff33d094ceb0f9"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/linear_la_classwise_rerank/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_classwise_rerank/test/per_class.csv",
+      "sha256": "4a296a6eabd694464297beeeb09d7ca2c8bf26c56a6d6a3b3d7c39d1f5d7d18c"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/linear_la_global_at_rerank_tau/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_global_at_rerank_tau/test/metrics.json",
+      "sha256": "623cc409d795bb5f420cbb7178917e4fb214e9ce53b4eb8764349ba60daee8d1"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/linear_la_global_at_rerank_tau/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_global_at_rerank_tau/test/per_class.csv",
+      "sha256": "f98522f242cc512c29e9e0feed16ea9eb97953cf17ec9a15b7ef313440ebc9cc"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/linear_la_global_selected/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_global_selected/test/metrics.json",
+      "sha256": "fc7b517c54d1b53d9b551a67a6d8aaccdc33368d0885114c51ef39d16b00ff13"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/linear_la_global_selected/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_global_selected/test/per_class.csv",
+      "sha256": "f98522f242cc512c29e9e0feed16ea9eb97953cf17ec9a15b7ef313440ebc9cc"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/prior_cosine_la_classwise_rerank/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/prior_cosine_la_classwise_rerank/test/metrics.json",
+      "sha256": "ef2d73e83ecfaa24be2f2d2c86b2874efad8f20b462281de21460769bd5d385a"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/prior_cosine_la_classwise_rerank/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/prior_cosine_la_classwise_rerank/test/per_class.csv",
+      "sha256": "1ef7685d5f9c219818a7427295663f41db33905ef0a814b9cf30b51d3401e088"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_407/test_replay.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/test_replay.json",
+      "sha256": "eac1bce1ea842ad7465f5dab2ad1e293b596746445dd85ec47b38e4610dd9784"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/linear_la_classwise_rerank/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_classwise_rerank/test/metrics.json",
+      "sha256": "4de3f4979cc7a8de73244e255d839925b61a57dc4b9ab0b2b639f55b16ebb081"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/linear_la_classwise_rerank/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_classwise_rerank/test/per_class.csv",
+      "sha256": "6cc65d3b5f01015924ff15013412d6c5fe270d0d24be90767cad4391d9e8565f"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/linear_la_global_at_rerank_tau/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_global_at_rerank_tau/test/metrics.json",
+      "sha256": "330fb913755ae789bc2759b7c3a34dacbf3450350f3b8fc30155084bb1563f7e"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/linear_la_global_at_rerank_tau/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_global_at_rerank_tau/test/per_class.csv",
+      "sha256": "55399a983ff34b8d21b4678a6e8a7f68a500c02ab046a74d9cf38da36b57c47e"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/linear_la_global_selected/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_global_selected/test/metrics.json",
+      "sha256": "f1317aa33941b1bd319f94e50ceb3923ccd87788faf11497e217c0334ea4f942"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/linear_la_global_selected/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_global_selected/test/per_class.csv",
+      "sha256": "55399a983ff34b8d21b4678a6e8a7f68a500c02ab046a74d9cf38da36b57c47e"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/prior_cosine_la_classwise_rerank/test/metrics.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/prior_cosine_la_classwise_rerank/test/metrics.json",
+      "sha256": "cd263668e0b46466e84bb94c1c90215e594a24732f61895895057511b294c116"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/prior_cosine_la_classwise_rerank/test/per_class.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/prior_cosine_la_classwise_rerank/test/per_class.csv",
+      "sha256": "86b4d65cfc3c1da340b098bc261c59c116c6e3ac2ac5ab52caff0594f5e5aabe"
+    },
+    {
+      "job": "65542",
+      "relative": "seed_408/test_replay.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/test_replay.json",
+      "sha256": "eac1bce1ea842ad7465f5dab2ad1e293b596746445dd85ec47b38e4610dd9784"
+    },
+    {
+      "job": "65542",
+      "relative": "selected_by_validation.json",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/selected_by_validation.json",
+      "sha256": "f8bdff5b5806512f53cd301890734f7dee6185fa9572c82458a422d5c9908e80"
+    },
+    {
+      "job": "65542",
+      "relative": "tail_precision_recall.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/tail_precision_recall.csv",
+      "sha256": "7f66be41a53a71fc4bb46557f421e27ca783bfbf17905e64001677395ff7e949"
+    },
+    {
+      "job": "65542",
+      "relative": "test_mean_std.csv",
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/test_mean_std.csv",
+      "sha256": "75337a61723869246c3da9d0690a83ed34edf42ae0265032726c6c6e78ba9b94"
+    }
+  ]
+}

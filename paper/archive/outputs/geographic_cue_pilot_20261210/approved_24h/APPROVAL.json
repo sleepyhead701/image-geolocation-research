@@ -1,0 +1,21 @@
+{
+  "approved_at_local": "2026-12-10T15:39:31.027018+07:00",
+  "authorization": "User approved the single-arm geographic-cue pilot and requested submission with Slurm walltime 24 hours",
+  "previous_review_archive_sha256": "6113ee39ea2c0825899796c83a4120caf585859e88aa4a6a1a686136de23acaf",
+  "approved_archive_sha256": "0dbc113b54d5fd349ae434c84eaf4f14b75fbe3407f47375a518caa316c17795",
+  "changes_since_review": [
+    "Slurm walltime 20h -> 24h",
+    "submission status changed to user approved"
+  ],
+  "train_arms": [
+    "geographic_cues"
+  ],
+  "baseline_retraining": false,
+  "slurm_time_limit": "24:00:00",
+  "user_approval_required_again": false,
+  "submission_attempt_result": "not attempted: SSH timeout",
+  "job_id": null,
+  "config_and_bundle_checks": "passed",
+  "bash_syntax_check": "passed",
+  "targeted_cpu_tests": "2 passed"
+}

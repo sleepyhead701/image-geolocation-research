@@ -1,0 +1,9 @@
+{
+  "chosen_variant": {
+    "variant": "finer_xai_fusion",
+    "val_macro_f1_mean": 0.6937292121624645,
+    "val_macro_f1_std": 0.0041778690800764115,
+    "val_top1_mean": 0.8748498999332889
+  },
+  "test_used_for_selection": false
+}

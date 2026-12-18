@@ -1,0 +1,122 @@
+{
+  "authorized_root": "/datastore/binhvp/DinhThienPhuc",
+  "entries": [
+    {
+      "key": "ours",
+      "kind": "ours",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_20261121_143145"
+    },
+    {
+      "key": "qwen4",
+      "kind": "zero_shot",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen4",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652"
+    },
+    {
+      "key": "qwen8",
+      "kind": "zero_shot",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen8",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652"
+    },
+    {
+      "key": "llava_mistral",
+      "kind": "zero_shot",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/llava_mistral",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652"
+    }
+  ],
+  "evaluation_jobs": [
+    "91668",
+    "91670",
+    "91672",
+    "91730",
+    "91734",
+    "91738"
+  ],
+  "jobs": [
+    {
+      "model": "ours_seed_406",
+      "job_id": "91668",
+      "stage": "train_test"
+    },
+    {
+      "model": "ours_seed_407",
+      "job_id": "91670",
+      "stage": "train_test"
+    },
+    {
+      "model": "ours_seed_408",
+      "job_id": "91672",
+      "stage": "train_test"
+    },
+    {
+      "model": "qwen4",
+      "job_id": "91728",
+      "stage": "download"
+    },
+    {
+      "model": "qwen4",
+      "job_id": "91730",
+      "stage": "evaluate"
+    },
+    {
+      "model": "qwen8",
+      "job_id": "91732",
+      "stage": "download"
+    },
+    {
+      "model": "qwen8",
+      "job_id": "91734",
+      "stage": "evaluate"
+    },
+    {
+      "model": "llava_mistral",
+      "job_id": "91736",
+      "stage": "download"
+    },
+    {
+      "model": "llava_mistral",
+      "job_id": "91738",
+      "stage": "evaluate"
+    }
+  ],
+  "source_snapshots": [
+    "/datastore/binhvp/DinhThienPhuc/projects/geobench_20261121_143145",
+    "/datastore/binhvp/DinhThienPhuc/projects/geobench_foundation_20261121_144716",
+    "/datastore/binhvp/DinhThienPhuc/projects/geobench_gps_20261121_144522",
+    "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652",
+    "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143954",
+    "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_145455"
+  ],
+  "research_cutoff": "2026-11-21",
+  "main_method_choice": "User explicitly selected historical 64.32% Macro-F1 version",
+  "source_workbook": {
+    "path": "F:\\geoguessr\\outputs\\tong_hop_ket_qua_20261117\\Tong_hop_tat_ca_ket_qua_20261117.xlsx",
+    "sha256": "673c6d172f91066afe3548e6647cedaa69abc8df7e07134dd5fbe7b52d281c9a"
+  },
+  "logger_note": "osv_lora_* stage names in the shared training helper are legacy names; these new jobs use GeoGuessr manifest ec4502 and data/compressed_dataset only",
+  "report_directory": "/datastore/binhvp/DinhThienPhuc/runs/geobench_report_20261121_151350",
+  "superseded_jobs": [
+    {
+      "phase": "DEPENDENCY_UPDATED",
+      "old_job_id": "91726",
+      "new_job_id": "94874",
+      "old_output_preserved": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen2",
+      "new_output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen2_pixels802816_v2",
+      "as_of_utc": "2026-11-21T12:41:09.834648+00:00",
+      "reason": "Fast Qwen processor ignored max_pixels unless its size.longest_edge is set; validated on one validation image",
+      "policy": "Different preprocessing uses a fresh output, never a compatible-journal migration",
+      "controller_dependency": "afterok:91672(unfulfilled),afterok:94874(unfulfilled),afterok:91730(unfulfilled),afterok:91734(unfulfilled),afterok:91738(unfulfilled),afterok:91742(unfulfilled),afterok:91746(unfulfilled),afterok:91750(unfulfilled),afterok:91785(unfulfilled),afterok:91789(unfulfilled),afterok:91793(unfulfilled),afterok:91969(unfulfilled),afterok:91847(unfulfilled),afterok:91851(unfulfilled),afterok:91875(unfulfilled),afterok:91879(unfulfilled),afterok:91883(unfulfilled)"
+    }
+  ],
+  "scope_revision": {
+    "date": "2026-11-22",
+    "reason": "User requested reduced shared-HPC use",
+    "retained_configurations": 4,
+    "postponed_baseline_configurations": 13,
+    "cancelled_report_job": "92171",
+    "no_automatic_resubmission": true,
+    "old_full_campaign_preserved": "F:\\geoguessr\\analysis\\geoguessr_report_20261120\\campaign.json"
+  }
+}

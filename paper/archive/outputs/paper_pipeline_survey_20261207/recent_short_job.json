@@ -1,0 +1,77 @@
+{
+  "name": "recent_papers_short_20261207_230846",
+  "root": "/datastore/binhvp/DinhThienPhuc",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/recent_papers_short_20261207_230846",
+  "python": "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+  "prepared": "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846/artifacts/streetclip_visual_split_20261110",
+  "data_root": "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+  "pipeline": "plonk_short",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "test_samples": 7504,
+  "walltime_hours": 20,
+  "execution_budget_seconds": 64800,
+  "minimum_break_hours": 4,
+  "automatic_requeue": false,
+  "automatic_next_job": false,
+  "dependency": null,
+  "spacing_after_job_ids": [
+    "311897"
+  ],
+  "tasks": [
+    {
+      "key": "plonk",
+      "spec": "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846/paper_specs/plonk.json",
+      "official": "/datastore/binhvp/DinhThienPhuc/third_party/geobench_plonk_76d46410910c",
+      "weights": "/datastore/binhvp/DinhThienPhuc/models/geobench/plonk_e23229f4dd91",
+      "geometry": "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846/paper_specs/countries.geojson",
+      "streetclip": "/datastore/binhvp/DinhThienPhuc/models/foundation_v3/streetclip_e3561ba2ad9b",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/recent_papers_short_20261207_230846/plonk/test",
+      "prepare": [
+        "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+        "-m",
+        "geofusion.geobench_gps",
+        "download",
+        "--spec",
+        "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846/paper_specs/plonk.json",
+        "--official",
+        "/datastore/binhvp/DinhThienPhuc/third_party/geobench_plonk_76d46410910c",
+        "--weights",
+        "/datastore/binhvp/DinhThienPhuc/models/geobench/plonk_e23229f4dd91"
+      ],
+      "evaluate": [
+        "/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python",
+        "-m",
+        "geofusion.geobench_gps",
+        "evaluate",
+        "--spec",
+        "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846/paper_specs/plonk.json",
+        "--official",
+        "/datastore/binhvp/DinhThienPhuc/third_party/geobench_plonk_76d46410910c",
+        "--weights",
+        "/datastore/binhvp/DinhThienPhuc/models/geobench/plonk_e23229f4dd91",
+        "--prepared",
+        "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846/artifacts/streetclip_visual_split_20261110",
+        "--data-root",
+        "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+        "--geometry",
+        "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846/paper_specs/countries.geojson",
+        "--streetclip",
+        "/datastore/binhvp/DinhThienPhuc/models/foundation_v3/streetclip_e3561ba2ad9b",
+        "--output",
+        "/datastore/binhvp/DinhThienPhuc/runs/recent_papers_short_20261207_230846/plonk/test"
+      ]
+    }
+  ],
+  "runtime_admission": "64 validation images including the 32 largest; 2x p95 per-image time x 7504 + 30min; must fit remaining total budget",
+  "known_limits": [
+    "Country-label scoring replaces GPS-distance scoring because this dataset has no GPS truth",
+    "Only inference on released weights; not reproduction of author training or original benchmark scores"
+  ],
+  "deferred": {
+    "gaea": "CPU preparation failed with Disk quota exceeded downloading the 7B base. Partial files cleaned; no automatic retry.",
+    "geoagent": "2048-token reasoning; no credible full-test timing within 20h yet",
+    "hologeo": "3000-token reasoning; no credible full-test timing within 20h yet",
+    "globe": "Separate vLLM stack and 512-token reasoning; no short-run timing proof yet"
+  }
+}

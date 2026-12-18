@@ -1,0 +1,685 @@
+{
+  "matched": [
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/test_mean_std.csv",
+      "variant": "external_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_407/external_global/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_408/external_global/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_406/external_global/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/test_mean_std.csv",
+      "variant": "external_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_407/external_rerank/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_408/external_rerank/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_406/external_rerank/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/test_mean_std.csv",
+      "variant": "classifier_tau05_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/seed_407/classifier_tau05_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/seed_408/classifier_tau05_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/seed_406/classifier_tau05_global/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/test_mean_std.csv",
+      "variant": "classifier_tau05_fixed_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/seed_407/classifier_tau05_fixed_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/seed_408/classifier_tau05_fixed_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/seed_406/classifier_tau05_fixed_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/test_mean_std.csv",
+      "variant": "baseline_release_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_407/baseline_release_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_408/baseline_release_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_406/baseline_release_global/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/test_mean_std.csv",
+      "variant": "ltsoups_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_407/ltsoups_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_408/ltsoups_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_406/ltsoups_global/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/test_mean_std.csv",
+      "variant": "ltsoups_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_407/ltsoups_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_408/ltsoups_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/seed_406/ltsoups_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/test_mean_std.csv",
+      "variant": "baseline_release_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_407/baseline_release_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_408/baseline_release_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_406/baseline_release_global/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/test_mean_std.csv",
+      "variant": "ltsoups_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_407/ltsoups_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_408/ltsoups_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_406/ltsoups_global/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/test_mean_std.csv",
+      "variant": "ltsoups_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_407/ltsoups_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_408/ltsoups_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/seed_406/ltsoups_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/test_mean_std.csv",
+      "variant": "classifier_tau05_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/seed_407/classifier_tau05_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/seed_408/classifier_tau05_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/seed_406/classifier_tau05_global/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/test_mean_std.csv",
+      "variant": "classifier_tau05_retrained_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/seed_407/classifier_tau05_retrained_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/seed_408/classifier_tau05_retrained_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/seed_406/classifier_tau05_retrained_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/test_mean_std.csv",
+      "variant": "global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_407/test/global/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_408/test/global/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_406/test/global/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/test_mean_std.csv",
+      "variant": "rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_407/test/rerank/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_408/test/rerank/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_406/test/rerank/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/test_mean_std.csv",
+      "variant": "baseline_release_6433",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_407/baseline_release_6433/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_408/baseline_release_6433/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_406/baseline_release_6433/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/test_mean_std.csv",
+      "variant": "original_crops_retrained",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_407/original_crops_retrained/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_408/original_crops_retrained/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_406/original_crops_retrained/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/test_mean_std.csv",
+      "variant": "clahe_crops",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_407/clahe_crops/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_408/clahe_crops/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323/seed_406/clahe_crops/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/test_mean_std.csv",
+      "variant": "baseline_release_6433",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/baseline_release_6433/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/baseline_release_6433/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/baseline_release_6433/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/test_mean_std.csv",
+      "variant": "candidate_gate_mlp_control",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate_mlp_control/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate_mlp_control/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate_mlp_control/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/test_mean_std.csv",
+      "variant": "candidate_gate",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/test_mean_std.csv",
+      "variant": "baseline_release_6433",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/baseline_release_6433/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/baseline_release_6433/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/baseline_release_6433/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/test_mean_std.csv",
+      "variant": "crop_gate_mlp_control",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate_mlp_control/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate_mlp_control/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate_mlp_control/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/test_mean_std.csv",
+      "variant": "crop_gate",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/test_mean_std.csv",
+      "variant": "linear_ce_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_global/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/test_mean_std.csv",
+      "variant": "linear_ce_classwise_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_classwise_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/test_mean_std.csv",
+      "variant": "prior_cosine_la_classwise_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_cosine_la_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_cosine_la_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_cosine_la_classwise_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/test_mean_std.csv",
+      "variant": "prior_linear_la_classwise_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_linear_la_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_linear_la_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_linear_la_classwise_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_ce",
+      "family": "frozen672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_ce/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_ce/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_ce/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_la_tau025",
+      "family": "frozen672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau025/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau025/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau025/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_la_tau05",
+      "family": "frozen672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau05/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau05/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau05/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_la_tau075",
+      "family": "frozen672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau075/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau075/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau075/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_la_tau1",
+      "family": "frozen672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau1/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau1/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/frozen672/linear_la_tau1/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_ce",
+      "family": "lora672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_ce/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_ce/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_ce/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_la_tau025",
+      "family": "lora672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau025/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau025/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau025/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_la_tau05",
+      "family": "lora672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau05/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau05/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau05/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_la_tau075",
+      "family": "lora672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau075/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau075/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau075/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/test_mean_std.csv",
+      "variant": "linear_la_tau1",
+      "family": "lora672",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau1/seed_407/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau1/seed_408/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849/lora672/linear_la_tau1/seed_406/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/test_mean_std.csv",
+      "variant": "linear_la_global_selected",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_global_selected/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_global_selected/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_global_selected/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/test_mean_std.csv",
+      "variant": "linear_la_global_at_rerank_tau",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_global_at_rerank_tau/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_global_at_rerank_tau/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_global_at_rerank_tau/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/test_mean_std.csv",
+      "variant": "linear_la_classwise_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/linear_la_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/linear_la_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/linear_la_classwise_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/test_mean_std.csv",
+      "variant": "prior_cosine_la_classwise_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_407/prior_cosine_la_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_408/prior_cosine_la_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_rerank_20261119_194450/seed_406/prior_cosine_la_classwise_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/test_mean_std.csv",
+      "variant": "lora_global",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/seed_407/lora_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/seed_408/lora_global/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/seed_406/lora_global/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/test_mean_std.csv",
+      "variant": "lora_classwise_rerank",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/seed_407/lora_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/seed_408/lora_classwise_rerank/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850/seed_406/lora_classwise_rerank/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "reference_6432",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/reference_6432/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/reference_6432/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/reference_6432/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "extra_e2",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/extra_e2/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/extra_e2/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/extra_e2/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "random4",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/random4/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/random4/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/random4/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "gradcam4",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/gradcam4/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/gradcam4/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/gradcam4/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "finer4",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/finer4/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/finer4/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/finer4/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "uniform_dense",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/uniform_dense/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/uniform_dense/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/uniform_dense/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "xai_dense",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/xai_dense/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/xai_dense/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/xai_dense/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "random_uniform_fusion",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/random_uniform_fusion/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/random_uniform_fusion/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/random_uniform_fusion/test/metrics.json"
+      ],
+      "errors": []
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/test_mean_std.csv",
+      "variant": "finer_xai_fusion",
+      "family": "",
+      "count": 3,
+      "metrics_paths": [
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_407/finer_xai_fusion/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_408/finer_xai_fusion/test/metrics.json",
+        "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509/seed_406/finer_xai_fusion/test/metrics.json"
+      ],
+      "errors": []
+    }
+  ],
+  "missing": [
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/",
+      "variant": "baseline_release_6433",
+      "family": "",
+      "found": 0
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/",
+      "variant": "baseline_release_global",
+      "family": "",
+      "found": 0
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/",
+      "variant": "ltsoups_tau1_global",
+      "family": "",
+      "found": 0
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354/",
+      "variant": "ltsoups_tau1_rerank",
+      "family": "",
+      "found": 0
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212/",
+      "variant": "baseline_release_6433",
+      "family": "",
+      "found": 0
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train/",
+      "variant": "baseline_release_6433",
+      "family": "",
+      "found": 0
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/",
+      "variant": "baseline_release_6433",
+      "family": "",
+      "found": 0
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/",
+      "variant": "classifier_tau05_fixed_rerank",
+      "family": "",
+      "found": 0
+    },
+    {
+      "source": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_tau05_reranker_20261203_155325/",
+      "variant": "ltsoups_tau1_rerank",
+      "family": "",
+      "found": 0
+    }
+  ],
+  "bad": []
+}

@@ -1,0 +1,233 @@
+{
+  "checked_at_utc": "2026-12-08T13:23:10.980220+00:00",
+  "server_time": "2026-12-08T20:23:10.980233+07:00",
+  "read_only": true,
+  "jobs": {
+    "streetclip": {
+      "job_id": "311897",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/streetclip_zeroshot_short_20261207_220538",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_zeroshot_short_20261207_220538",
+      "name": "streetclip_zeroshot_short_20261207_220538",
+      "artifacts": {
+        "short_job_status.json": {
+          "bytes": 429,
+          "value": {
+            "pipeline": "streetclip_zeroshot",
+            "job_id": "311897",
+            "started_at_utc": "2026-12-08T10:25:52.448897+00:00",
+            "auto_requeue": false,
+            "automatic_next_job": false,
+            "state": "complete",
+            "stage": "evaluate",
+            "finished_at_utc": "2026-12-08T10:34:36.894918+00:00",
+            "metrics": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_zeroshot_short_20261207_220538/test/metrics.json",
+            "elapsed_seconds": 524.4362737908959
+          }
+        },
+        "validation_timing.json": {
+          "bytes": 627,
+          "value": {
+            "validation_only": true,
+            "samples": 64,
+            "batch_size": 8,
+            "seconds_including_image_read_hash_preprocess_and_encoder": 3.473107112105936,
+            "projected_test_seconds_with_8x_safety_and_30min_overhead": 5057.774471155368,
+            "model": {
+              "repo": "geolocal/StreetCLIP",
+              "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+              "weights": "pytorch_model.bin",
+              "pooling": "image_embeds",
+              "canvas_size": 336
+            },
+            "gpu": "NVIDIA H200 MIG 2g.35gb",
+            "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+            "no_test_based_selection": true,
+            "inference_recipe_changed": false
+          }
+        },
+        "test/complete.json": {
+          "bytes": 1544,
+          "value": {
+            "metrics": {
+              "samples": 7504,
+              "num_output_labels": 124,
+              "evaluated_labels": 111,
+              "top1_accuracy": 0.7248134328358209,
+              "top5_accuracy": 0.9371002132196162,
+              "macro_f1_supported": 0.4799578318795057,
+              "invalid_top1_samples": 0,
+              "cohorts_by_unique_image_count": {
+                "1-19": {
+                  "samples": 36,
+                  "total_labels": 37,
+                  "evaluated_labels": 24,
+                  "macro_f1_supported": 0.22554725311014176,
+                  "top1_accuracy": 0.6388888888888888
+                },
+                "20-99": {
+                  "samples": 269,
+                  "total_labels": 31,
+                  "evaluated_labels": 31,
+                  "macro_f1_supported": 0.4395937367493764,
+                  "top1_accuracy": 0.587360594795539
+                },
+                "100-499": {
+                  "samples": 1040,
+                  "total_labels": 33,
+                  "evaluated_labels": 33,
+                  "macro_f1_supported": 0.5238253095699452,
+                  "top1_accuracy": 0.6105769230769231
+                },
+                "500+": {
+                  "samples": 6159,
+                  "total_labels": 23,
+                  "evaluated_labels": 23,
+                  "macro_f1_supported": 0.7368932264757772,
+                  "top1_accuracy": 0.7506088650754993
+                }
+              },
+              "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+              "model": {
+                "repo": "geolocal/StreetCLIP",
+                "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+                "weights": "pytorch_model.bin",
+                "pooling": "image_embeds",
+                "canvas_size": 336
+              },
+              "zero_shot": true,
+              "prompt_template": "A Street View photo in {label}.",
+              "native_center_crop": true
+            }
+          }
+        },
+        "test/metrics.json": {
+          "bytes": 1429,
+          "value": {
+            "samples": 7504,
+            "num_output_labels": 124,
+            "evaluated_labels": 111,
+            "top1_accuracy": 0.7248134328358209,
+            "top5_accuracy": 0.9371002132196162,
+            "macro_f1_supported": 0.4799578318795057,
+            "invalid_top1_samples": 0,
+            "cohorts_by_unique_image_count": {
+              "1-19": {
+                "samples": 36,
+                "total_labels": 37,
+                "evaluated_labels": 24,
+                "macro_f1_supported": 0.22554725311014176,
+                "top1_accuracy": 0.6388888888888888
+              },
+              "20-99": {
+                "samples": 269,
+                "total_labels": 31,
+                "evaluated_labels": 31,
+                "macro_f1_supported": 0.4395937367493764,
+                "top1_accuracy": 0.587360594795539
+              },
+              "100-499": {
+                "samples": 1040,
+                "total_labels": 33,
+                "evaluated_labels": 33,
+                "macro_f1_supported": 0.5238253095699452,
+                "top1_accuracy": 0.6105769230769231
+              },
+              "500+": {
+                "samples": 6159,
+                "total_labels": 23,
+                "evaluated_labels": 23,
+                "macro_f1_supported": 0.7368932264757772,
+                "top1_accuracy": 0.7506088650754993
+              }
+            },
+            "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+            "model": {
+              "repo": "geolocal/StreetCLIP",
+              "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+              "weights": "pytorch_model.bin",
+              "pooling": "image_embeds",
+              "canvas_size": 336
+            },
+            "zero_shot": true,
+            "prompt_template": "A Street View photo in {label}.",
+            "native_center_crop": true
+          }
+        }
+      },
+      "logs": {
+        "out": "{\"pipeline\": \"streetclip_zeroshot\", \"job_id\": \"311897\", \"started_at_utc\": \"2026-12-08T10:25:52.448897+00:00\", \"auto_requeue\": false, \"automatic_next_job\": false, \"state\": \"complete\", \"stage\": \"evaluate\", \"finished_at_utc\": \"2026-12-08T10:34:36.894918+00:00\", \"metrics\": \"/datastore/binhvp/DinhThienPhuc/runs/streetclip_zeroshot_short_20261207_220538/test/metrics.json\", \"elapsed_seconds\": 524.4362737908959}\n",
+        "err": "",
+        "prepare.log": "\nCOMMAND [\"/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python\", \"-m\", \"geofusion.geobench_foundation\", \"download\", \"--encoder\", \"streetclip\", \"--models-root\", \"/datastore/binhvp/DinhThienPhuc/models/foundation_v3\"]\n\rFetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]\rFetching 5 files:  20%|██        | 1/5 [00:00<00:03,  1.27it/s]\rFetching 5 files:  60%|██████    | 3/5 [00:00<00:00,  4.04it/s]\rFetching 5 files: 100%|██████████| 5/5 [00:00<00:00,  5.53it/s]\n",
+        "validation_timing.log": "\nCOMMAND [\"/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python\", \"-m\", \"geofusion.streetclip_zeroshot_probe\", \"--models-root\", \"/datastore/binhvp/DinhThienPhuc/models/foundation_v3\", \"--prepared\", \"/datastore/binhvp/DinhThienPhuc/projects/streetclip_zeroshot_short_20261207_220538/artifacts/streetclip_visual_split_20261110\", \"--data-root\", \"/datastore/binhvp/DinhThienPhuc/data/compressed_dataset\", \"--output\", \"/datastore/binhvp/DinhThienPhuc/runs/streetclip_zeroshot_short_20261207_220538/validation_timing.json\"]\nUsing a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n{\"validation_only\": true, \"samples\": 64, \"batch_size\": 8, \"seconds_including_image_read_hash_preprocess_and_encoder\": 3.473107112105936, \"projected_test_seconds_with_8x_safety_and_30min_overhead\": 5057.774471155368, \"model\": {\"repo\": \"geolocal/StreetCLIP\", \"revision\": \"e3561ba2ad9bf14c9efd6b0092607b8497efbfea\", \"weights\": \"pytorch_model.bin\", \"pooling\": \"image_embeds\", \"canvas_size\": 336}, \"gpu\": \"NVIDIA H200 MIG 2g.35gb\", \"manifest_sha256\": \"ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68\", \"no_test_based_selection\": true, \"inference_recipe_changed\": false}\n",
+        "evaluate.log": "\nCOMMAND [\"/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python\", \"-m\", \"geofusion.geobench_foundation\", \"evaluate\", \"--encoder\", \"streetclip\", \"--models-root\", \"/datastore/binhvp/DinhThienPhuc/models/foundation_v3\", \"--prepared\", \"/datastore/binhvp/DinhThienPhuc/projects/streetclip_zeroshot_short_20261207_220538/artifacts/streetclip_visual_split_20261110\", \"--data-root\", \"/datastore/binhvp/DinhThienPhuc/data/compressed_dataset\", \"--output\", \"/datastore/binhvp/DinhThienPhuc/runs/streetclip_zeroshot_short_20261207_220538/test\"]\nUsing a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\nhuggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...\nTo disable this warning, you can either:\n\t- Avoid using `tokenizers` before the fork if possible\n\t- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)\n"
+      },
+      "slurm": {
+        "rc": 1,
+        "description": "",
+        "stderr": "slurm_load_jobs error: Invalid job id specified\n"
+      }
+    },
+    "lt_recovery": {
+      "job_id": "322256",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train",
+      "name": "lt_soups_recovery_20261208_144948",
+      "artifacts": {},
+      "logs": {},
+      "slurm": {
+        "rc": 0,
+        "description": "JobId=322256 JobName=phuc_lt_recover UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=BeginTime Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:51:59 EligibleTime=2026-12-09T17:11:50 AccrueTime=Unknown StartTime=2026-12-09T17:11:50 EndTime=2026-12-10T13:11:50 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:51:59 Scheduler=Main Partition=normal AllocNode:Sid=login01:3745325 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948/run_recovery.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948 StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4 \n",
+        "stderr": ""
+      },
+      "seeds": [
+        {
+          "seed": 406,
+          "training_complete": true,
+          "features_complete": true,
+          "features_progress": {
+            "completed": 49996,
+            "fingerprint": "a28dccb9f2ced7028702372eb5b7e88e854bd3b34959df0051d536543902e556"
+          }
+        },
+        {
+          "seed": 407,
+          "training_complete": false,
+          "features_complete": false,
+          "features_progress": {
+            "completed": 0,
+            "fingerprint": "45bbd6f4c47fdf2b2fff83b216c8a93d6c47e810e99c13fec9d48484eed10d7c"
+          }
+        },
+        {
+          "seed": 408,
+          "training_complete": false,
+          "features_complete": false
+        }
+      ]
+    },
+    "consistency": {
+      "job_id": "322883",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/consistency_pilot_20261208_155340",
+      "name": "consistency_pilot_20261208_155340",
+      "artifacts": {},
+      "logs": {},
+      "slurm": {
+        "rc": 0,
+        "description": "JobId=322883 JobName=phuc_consistency UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=BeginTime Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T15:54:23 EligibleTime=2026-12-10T17:11:50 AccrueTime=Unknown StartTime=2026-12-10T17:11:50 EndTime=2026-12-11T13:11:50 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T15:54:23 Scheduler=Main Partition=normal AllocNode:Sid=login01:3839758 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340/run_consistency.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340 StdErr=/datastore/binhvp/DinhThienPhuc/logs/consistency_pilot_20261208_155340_322883.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/consistency_pilot_20261208_155340_322883.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4 \n",
+        "stderr": ""
+      }
+    }
+  },
+  "queue": "323268_0|gpu.sbatch|PENDING|0:00|(Resources)\n322883|phuc_consistency|PENDING|0:00|(BeginTime)\n322640_0|gpu.sbatch|PENDING|0:00|(ReqNodeNotAvail, May be reserved for other job)\n322256|phuc_lt_recover|PENDING|0:00|(BeginTime)\n323893|quan_501_550|PENDING|0:00|(QOSMaxCpuPerJobLimit)\n308698|phuc_lt_random|PENDING|0:00|(JobHeldUser)\n",
+  "accounting": {
+    "rc": 0,
+    "stdout": "308696|phuc_lt_full_train|FAILED|06:29:52|1:0|2026-12-07T17:11:50|2026-12-07T23:41:42|20:00:00\n308698|phuc_lt_random|PENDING|00:00:00|0:0|Unknown|Unknown|20:00:00\n311897|phuc_streetclip_zs|COMPLETED|00:08:45|0:0|2026-12-08T17:25:52|2026-12-08T17:34:37|20:00:00\n322256|phuc_lt_recover|PENDING|00:00:00|0:0|Unknown|Unknown|20:00:00\n322883|phuc_consistency|PENDING|00:00:00|0:0|Unknown|Unknown|20:00:00\n",
+    "stderr": ""
+  },
+  "held_random": {
+    "rc": 0,
+    "description": "JobId=308698 JobName=phuc_lt_random UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=0 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-07T16:51:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T16:51:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2305661 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003/hpc/run_lt_soups_matched_ablation_35gb.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc Comment=lt_soups_matched_ablations_20261207_164003_random  StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4 \n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "profile": "baseline_test_masked",
+  "prompt_mode": "constrained",
+  "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+  "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "dtype": "float16",
+  "batch_size": 4,
+  "max_new_tokens": 128,
+  "processor_max_pixels": null,
+  "expected_classes": 124,
+  "expected_images": 49997,
+  "sample_limit": null,
+  "seed": 406
+}

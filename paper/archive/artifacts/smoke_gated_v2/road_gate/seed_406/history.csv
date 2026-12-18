@@ -1,0 +1,2 @@
+epoch,train_weighted_ce,optimizer_steps,skipped_amp_steps,inactive_batches,grad_scale,val_macro_f1_supported,val_top1,val_top3,val_top5,val_nll,bad_epochs,lr_head,lr_crop,seconds
+1,0.006307644071057439,2,0,0,1024.0,0.16666666666666666,0.125,0.375,0.5,5.172764778137207,1,0.0005,,0.10899999999674037

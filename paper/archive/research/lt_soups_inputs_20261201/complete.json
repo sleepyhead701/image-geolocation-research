@@ -1,0 +1,53 @@
+{
+  "fingerprint": "c55bb4cd4e57a0afeb957853c2c57c6b86bfe2b166b90d4ba8de00c6730bb765",
+  "spec": {
+    "version": 1,
+    "model": {
+      "repo": "geolocal/StreetCLIP",
+      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+      "weights": "pytorch_model.bin",
+      "pooling": "image_embeds",
+      "canvas_size": 336
+    },
+    "weights": {
+      "spec": {
+        "repo": "geolocal/StreetCLIP",
+        "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+        "weights": "pytorch_model.bin",
+        "pooling": "image_embeds",
+        "canvas_size": 336
+      },
+      "sha256": {
+        "config.json": "87df4b0f5aa5567c637b3403bb9c53e07427070874fd6fe816a0eed2fb0144e1",
+        "preprocessor_config.json": "da9f43b1a0d67c29629316528ae2c09275fc530fc7cbbd51ba90c51e2cf5e81a",
+        "pytorch_model.bin": "cf6dc3802a8bf9301560b1aa0cd1fa983b4139f96a1befc43802e387401fe6c0"
+      }
+    },
+    "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "paths_sha256": "b4af72dd1c09e826f774875ffed80da34f3a283e50fd10b51546d415a9b0bd52",
+    "preprocessing_version": 1,
+    "preprocessing_sha256": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b",
+    "normalization": "per-image L2, no fitted validation/test statistics",
+    "amp": "float16",
+    "implementation": {
+      "foundation_backbones.py": "d9be41fa9bba0555259ef8d67e7147af559ae2c832352f474dbaa927e0d6cfee",
+      "foundation_cache.py": "43f181c3de1378e5ccb181a60b7b4c7cebda4f4c2243f616f464c10377bb017b"
+    },
+    "smoke_run": false,
+    "view": {
+      "canvas_width_height": [
+        672,
+        294
+      ],
+      "patches": 1008,
+      "source_sha256": "9d1468dd471121ca0ba19cca2638b2fa142bb6df93f855f649c568ad690d2884",
+      "views_sha256": "4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe"
+    }
+  },
+  "images": 49996,
+  "dimension": 768,
+  "sha256": {
+    "features.npy": "313e7868dd15937f258bdde4c8da676be723d718d4fb33128aa30748e506a67f",
+    "paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d"
+  }
+}

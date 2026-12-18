@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "name": "geographic_cue_pilot_20261210_review_v2",
+  "root": "/datastore/binhvp/DinhThienPhuc",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geographic_cue_pilot_20261210_review_v2",
+  "prepared": "/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2/artifacts/streetclip_visual_split_20261110",
+  "data_root": "/datastore/binhvp/DinhThienPhuc/data/compressed_dataset",
+  "models_root": "/datastore/binhvp/DinhThienPhuc/models/foundation_v3",
+  "baseline": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_406",
+  "secondary_reference": "/datastore/binhvp/DinhThienPhuc/runs/consistency_pilot_20261208_155340/baseline",
+  "python": "/datastore/binhvp/DinhThienPhuc/envs/foundation_v3/bin/python",
+  "seed": 406,
+  "train_arms": [
+    "geographic_cues"
+  ],
+  "baseline_read_only": true,
+  "baseline_retraining": false,
+  "cue_bank": "/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2/configs/geographic_cues_v1.json",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "split_counts": {
+    "train": 34997,
+    "val": 7495,
+    "test": 7504
+  },
+  "num_country_outputs": 124,
+  "teacher": {
+    "key": "siglip2",
+    "repo": "google/siglip2-base-patch16-naflex",
+    "revision": "b53b807d3a2d5e2b3911292f2d69e5341cdc064c",
+    "batch_size": 16,
+    "text_batch_size": 32,
+    "max_num_patches": 512,
+    "precision": "float16"
+  },
+  "pseudo_labels": {
+    "confidence": 0.7,
+    "margin": 0.2,
+    "minimum_positive": 32,
+    "minimum_negative": 32,
+    "minimum_enabled_cues": 8,
+    "minimum_image_coverage": 0.2,
+    "human_verified": false,
+    "scope": "train_only",
+    "unknown_is_missing": true
+  },
+  "auxiliary_loss": {
+    "weight": 0.1,
+    "kind": "masked_multilabel_BCE",
+    "head_lr": 0.0001,
+    "affects_shared_lora": true
+  },
+  "student": {
+    "global_size": [
+      672,
+      294
+    ],
+    "lora": {
+      "rank": 8,
+      "alpha": 16,
+      "last_blocks": 2
+    },
+    "epochs": 6,
+    "micro_batch": 8,
+    "effective_batch": 32,
+    "tau": 0.5
+  },
+  "sampling": "all_original_train_images_once_per_epoch",
+  "sample_weighting": false,
+  "filter_train_images": false,
+  "warmup_policy": "Reuse only the original frozen-encoder warm-up head; fresh official StreetCLIP and fresh zero-B LoRA, never the trained GeoGuessr adapter",
+  "country_distillation": false,
+  "consistency": false,
+  "ema": false,
+  "runtime_measurement": false,
+  "runtime_admission_gate": false,
+  "internal_execution_timeout": null,
+  "slurm": {
+    "job_name": "phuc_geo_cues",
+    "account": "uit",
+    "partition": "normal",
+    "qos": "mig2-35",
+    "gpu": "2g.35gb:1",
+    "cpus": 4,
+    "memory": "16G",
+    "time": "24:00:00",
+    "requeue": false,
+    "dependency": null
+  },
+  "minimum_break_hours": 4,
+  "automatic_next_job": false,
+  "automatic_resubmission": false,
+  "submission_requires_explicit_user_review": true,
+  "submission_status": "USER_APPROVED_PENDING_SUBMISSION"
+}

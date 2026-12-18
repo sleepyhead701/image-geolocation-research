@@ -1,0 +1,24 @@
+{
+  "name": "geobench_20261121_143145",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_20261121_143145",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145",
+  "jobs": [
+    {
+      "seed": 406,
+      "job_id": "91668",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_406"
+    },
+    {
+      "seed": 407,
+      "job_id": "91670",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_407"
+    },
+    {
+      "seed": 408,
+      "job_id": "91672",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_408"
+    }
+  ],
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "new_training": true
+}

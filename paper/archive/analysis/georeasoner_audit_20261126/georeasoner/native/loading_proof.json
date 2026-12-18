@@ -1,0 +1,22 @@
+{
+  "composition": "literal_author_nested_PeftModel_from_pretrained",
+  "reasoning_tensors_before": 256,
+  "reasoning_tensors_preserved": 0,
+  "active_lora_tensors_after": 256,
+  "reasoning_load": {
+    "tensor_count": 256,
+    "all_values_verified_after_loading": true,
+    "normalization": "strip_only_repeated_base_model_model_wrapper_prefix",
+    "wrapper_prefix_compatibility_mapping": {}
+  },
+  "location_load": {
+    "tensor_count": 256,
+    "all_values_verified_after_loading": true,
+    "normalization": "strip_only_repeated_base_model_model_wrapper_prefix",
+    "wrapper_prefix_compatibility_mapping": {}
+  },
+  "both_simultaneously_preserved": false,
+  "faithful_to_author_loading_code": true,
+  "training_lineage_not_verified": true,
+  "interpretation": "Do not claim two active adapters or an author-verified repair; evaluate the literal released recipe"
+}

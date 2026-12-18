@@ -1,0 +1,17 @@
+{
+  "archive": "F:\\geoguessr\\artifacts\\geopaper_native_20261126_145819.tar.gz",
+  "archive_sha256": "e20c64b15eca6247253405fd6d56f072a6f3c04fab4faaa843763057b4e22fdb",
+  "remote_source": "/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261126_145819",
+  "remote_runs": "/datastore/binhvp/DinhThienPhuc/runs/geopaper_native_20261126_145819",
+  "remote_models": "/datastore/binhvp/DinhThienPhuc/models/geopaper_native",
+  "models": [
+    "georeasoner"
+  ],
+  "config_filename": "geopaper_native_20261126_aligned.json",
+  "jobs_submitted": 0,
+  "gpu_inference_calls": 0,
+  "uploaded": false,
+  "checkpoint_status": "Selected pinned releases inspected; full-weight GPU preflight pending",
+  "georeasoner_composition": "paper_stacked_named",
+  "policy": "No automatic downloads, Slurm submissions, or resurrection of cancelled jobs"
+}

@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2604.04017",
+  "url": "https://arxiv.org/abs/2604.04017",
+  "checked_on": "2026-10-20",
+  "title": "GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces",
+  "authors": [
+    "Geng, Xinyu",
+    "Xiao, Yanjing",
+    "Zhang, Yuyang",
+    "Wang, Hanwen",
+    "Liu, Xinyan",
+    "Min, Rui",
+    "Fang, Tianqing",
+    "Fung, Yi R."
+  ],
+  "first_submission": "2026/04/05",
+  "abstract": "Abstract: Deep research agents integrate fragmented evidence through multi-step tool use. BrowseComp offers a text-only testbed for such agents, but existing multimodal benchmarks rarely require both weak visual cues composition and BrowseComp-style multi-hop verification. Geolocation is a natural testbed because answers depend on combining multiple ambiguous visual cues and validating them with open-web evidence. Thus, we introduce GeoBrowse, a geolocation benchmark that combines visual reasoning with knowledge-intensive multi-hop queries. Level 1 tests extracting and composing fragmented visual cues, and Level 2 increases query difficulty by injecting long-tail knowledge and obfuscating key entities. To support evaluation, we provide an agentic workflow GATE with five think-with-image tools and four knowledge-intensive tools, and release expert-annotated stepwise traces grounded in verifiable evidence for trajectory-level analysis. Experiments show that GATE outperforms direct inference and open-source agents, indicating that no-tool, search-only or image-only setups are insufficient. Gains come from coherent, level-specific tool-use plans rather than more tool calls, as they more reliably reach annotated key evidence steps and make fewer errors when integrating into the final decision. The GeoBrowse bernchmark and codes are provided in this https URL",
+  "history": "Submission history From: Xinyu Geng [ view email ] [v1] Sun, 5 Apr 2026 08:29:52 UTC (1,706 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://github.com/ornamentt/GeoBrowse",
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

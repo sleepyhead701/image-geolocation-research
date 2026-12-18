@@ -1,0 +1,174 @@
+{
+  "foundation_v3": {
+    "rc": 0,
+    "out": "{\"torch\": true, \"transformers\": true, \"qwen_vl_utils\": false, \"peft\": false, \"flash_attn\": false, \"vllm\": false, \"shapely\": false, \"geoopt\": false, \"torchdiffeq\": false, \"accelerate\": false}\n",
+    "err": ""
+  },
+  "geobench_peft": {
+    "rc": 0,
+    "out": "{\"torch\": true, \"transformers\": true, \"qwen_vl_utils\": false, \"peft\": true, \"flash_attn\": false, \"vllm\": false, \"shapely\": false, \"geoopt\": false, \"torchdiffeq\": false, \"accelerate\": true}\n",
+    "err": ""
+  },
+  "geobench_internvl245": {
+    "rc": 0,
+    "out": "{\"torch\": true, \"transformers\": true, \"qwen_vl_utils\": false, \"peft\": false, \"flash_attn\": false, \"vllm\": false, \"shapely\": false, \"geoopt\": false, \"torchdiffeq\": false, \"accelerate\": true}\n",
+    "err": ""
+  },
+  "geobench_gps": {
+    "rc": 0,
+    "out": "{\"torch\": true, \"transformers\": true, \"qwen_vl_utils\": false, \"peft\": false, \"flash_attn\": false, \"vllm\": false, \"shapely\": true, \"geoopt\": true, \"torchdiffeq\": true, \"accelerate\": true}\n",
+    "err": ""
+  },
+  "geobench_vlm_20261121_143652": {
+    "specs": {
+      "qwen4": {
+        "key": "qwen4",
+        "repo": "Qwen/Qwen3-VL-4B-Instruct",
+        "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+        "max_new_tokens": 128,
+        "paper": "2604.16248"
+      },
+      "qwen8": {
+        "key": "qwen8",
+        "repo": "Qwen/Qwen3-VL-8B-Instruct",
+        "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+        "max_new_tokens": 128,
+        "paper": "2604.16248"
+      },
+      "globe": {
+        "key": "globe",
+        "repo": "globe-project/GLOBE-Qwen2.5VL-7B",
+        "revision": "a8fa84641d7215d1626721b7d2c5a78c163a42cc",
+        "max_new_tokens": 128,
+        "paper": "2506.14674"
+      },
+      "llava_llama3": {
+        "key": "llava_llama3",
+        "repo": "llava-hf/llama3-llava-next-8b-hf",
+        "revision": "b041c0d0ea0dd0196d147206c210c8d1752fc2da",
+        "max_new_tokens": 128,
+        "paper": "2604.16248"
+      },
+      "llava_vicuna": {
+        "key": "llava_vicuna",
+        "repo": "llava-hf/llava-v1.6-vicuna-7b-hf",
+        "revision": "c916e6cdcd760b4cecd1dd4907f84ac649f93b23",
+        "max_new_tokens": 128,
+        "paper": "2604.16248"
+      },
+      "qwen2": {
+        "key": "qwen2",
+        "repo": "Qwen/Qwen3-VL-2B-Instruct",
+        "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+        "max_new_tokens": 128,
+        "paper": "2604.16248"
+      },
+      "llava_mistral": {
+        "key": "llava_mistral",
+        "repo": "llava-hf/llava-v1.6-mistral-7b-hf",
+        "revision": "2424fdd47412fccc66d91719126b420e9fbd7065",
+        "max_new_tokens": 128,
+        "paper": "2604.16248"
+      }
+    }
+  },
+  "geobench_vlm_20261121_143954": {
+    "specs": {
+      "internvl4": {
+        "key": "internvl4",
+        "repo": "OpenGVLab/InternVL2_5-4B",
+        "revision": "2cf4a8158bbc40d35015e7c63b527890de4d27b3",
+        "max_new_tokens": 128,
+        "paper": "2604.16248",
+        "backend": "internvl",
+        "reviewed_source_sha256": {
+          "configuration_intern_vit.py": "22dd687a5f142985407675fc6b1dc688c2ded93e54192543ecf28ef495a6efa8",
+          "configuration_internvl_chat.py": "6524e6deae6c318543d1022a599f011120f5a970eaa25f1118e7f5d0e346710c",
+          "conversation.py": "b1b9f280e9cb9211e519e2b8071002b57cc742aadb2f49b05fa674ee3c7d83ee",
+          "modeling_intern_vit.py": "1978e330ea5533dda4d1379096aded271fc741347fc48cb4924846b56a2a6a4b",
+          "modeling_internvl_chat.py": "5d8f26ccfeb8434c0bcc295050725add4b2f2b0ffb4d1ab550c877a648386597"
+        }
+      },
+      "internvl1": {
+        "key": "internvl1",
+        "repo": "OpenGVLab/InternVL2_5-1B",
+        "revision": "9d423ea1ae9f893897ee3f7493141073f5afcf22",
+        "max_new_tokens": 128,
+        "paper": "2604.16248",
+        "backend": "internvl",
+        "reviewed_source_sha256": {
+          "configuration_intern_vit.py": "22dd687a5f142985407675fc6b1dc688c2ded93e54192543ecf28ef495a6efa8",
+          "configuration_internvl_chat.py": "6524e6deae6c318543d1022a599f011120f5a970eaa25f1118e7f5d0e346710c",
+          "conversation.py": "b1b9f280e9cb9211e519e2b8071002b57cc742aadb2f49b05fa674ee3c7d83ee",
+          "modeling_intern_vit.py": "1978e330ea5533dda4d1379096aded271fc741347fc48cb4924846b56a2a6a4b",
+          "modeling_internvl_chat.py": "5d8f26ccfeb8434c0bcc295050725add4b2f2b0ffb4d1ab550c877a648386597"
+        }
+      },
+      "internvl8": {
+        "key": "internvl8",
+        "repo": "OpenGVLab/InternVL2_5-8B",
+        "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+        "max_new_tokens": 128,
+        "paper": "2604.16248",
+        "backend": "internvl",
+        "reviewed_source_sha256": {
+          "configuration_intern_vit.py": "22dd687a5f142985407675fc6b1dc688c2ded93e54192543ecf28ef495a6efa8",
+          "configuration_internlm2.py": "9f9e14d64be7b81068e8421fd27e1c466b3fb6aeb67725ca328e56083c3f7a60",
+          "configuration_internvl_chat.py": "20bd8ddcf5c51f9fded0e3191db2bc00a7012fd3f7912dea4277fa24f17b6e32",
+          "conversation.py": "b1b9f280e9cb9211e519e2b8071002b57cc742aadb2f49b05fa674ee3c7d83ee",
+          "modeling_intern_vit.py": "1978e330ea5533dda4d1379096aded271fc741347fc48cb4924846b56a2a6a4b",
+          "modeling_internlm2.py": "c014d933c6afdf7414791c1859c692ca4b49c925688bcc00fbd1658ef75fb0ba",
+          "modeling_internvl_chat.py": "1915c32d984aed6750e911884ad59f92504f73b799c7443121c67b9cb21fe347",
+          "tokenization_internlm2.py": "e548dc777a1def2f5339cfe12de8da2d12500d664e3dafa5c585c407e4b806fa",
+          "tokenization_internlm2_fast.py": "b6dc75cb1a276a897190a003b97a65b13b68b948d64646df67e7f18392dfbb34"
+        }
+      }
+    }
+  },
+  "geobench_vlm_20261121_145455": {
+    "specs": {
+      "gaea": {
+        "key": "gaea",
+        "repo": "ucf-crcv/GAEA-7B",
+        "revision": "09349d6e449ae82dc0a7eec94546eab10d68ab9c",
+        "max_new_tokens": 128,
+        "paper": "2503.16423",
+        "backend": "peft",
+        "base_model": {
+          "repo": "Qwen/Qwen2.5-VL-7B-Instruct",
+          "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+        }
+      }
+    }
+  },
+  "geobench_gps_20261121_144522": {
+    "specs": {
+      "geoclip": {
+        "key": "geoclip",
+        "official_repo": "VicenteVivan/geo-clip",
+        "official_revision": "38cf5e389eaae9d95b0bb6b9ce20217d1f1aa998",
+        "weights": {
+          "repo": "openai/clip-vit-large-patch14",
+          "revision": "32bd64288804d66eefd0ccbe215aa642df71cc41"
+        },
+        "geometry_sha256": "57da82be755f4afccd8f3b14251bb2752f5df1395f47d2d86f817470c4a48862",
+        "gps_samples": null,
+        "flow_steps": null,
+        "paper": "2309.16020"
+      },
+      "plonk": {
+        "key": "plonk",
+        "official_repo": "nicolas-dufour/plonk",
+        "official_revision": "76d46410910c9dfec9e19ed371450ebc7051cdf3",
+        "weights": {
+          "repo": "nicolas-dufour/PLONK_OSV_5M",
+          "revision": "e23229f4dd91d52560e8827f5bb2c68257fa162f"
+        },
+        "geometry_sha256": "57da82be755f4afccd8f3b14251bb2752f5df1395f47d2d86f817470c4a48862",
+        "gps_samples": 64,
+        "flow_steps": 80,
+        "paper": "2412.06781"
+      }
+    }
+  }
+}

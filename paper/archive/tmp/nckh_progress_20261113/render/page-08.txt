@@ -1,0 +1,8 @@
+Trang8
+Hình2.Minhhọahìnhhọcvớiảnhvídụ1536×662.Phầncảnhđượcgiữtỷlệrồiđệmvàokhung.Màuxanhlàphần
+ảnhthật,màuxámlàphầnđệm;đâylàsơđồkíchthước,khôngphảiảnhdữliệu.
+Ởvídụtrên,khung336vuôngcókhoảng57%diệntíchđệm,cònkhungchữnhật504×224chỉ
+khoảng3%.Cảhaicó576patch14×14,nhưngphầncảnhtrongbảnchữnhậtlớnhơn.Khung
+vuông504×504có1.296patch,giữcảnhgầncùngđộphângiảivớikhungchữnhậtnhưngMacro-
+F1chỉ50,48%.Kếtquảgợiýcảpadding,cáchbốtrípatchvànộisuypositionalembeddingđềucó
+thểảnhhưởng;chưatáchriêngđượcphầnđónggópcủamỗicơchế.

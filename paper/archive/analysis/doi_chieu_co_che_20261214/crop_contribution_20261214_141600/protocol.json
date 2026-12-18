@@ -1,0 +1,47 @@
+{
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "countries": [
+    "Vietnam",
+    "Thailand"
+  ],
+  "frozen_coefficients": true,
+  "validation_or_test_tuning": false,
+  "test_is_primary": true,
+  "primary_view": "top10: G versus G + lambda*L; candidate set frozen from G",
+  "forced_pair": "Auxiliary binary task restricted to Vietnam/Thailand; includes both logits even outside global Top-10",
+  "top10_with_dense": "Auxiliary current-production comparison; G+beta*D versus G+beta*D+lambda*L",
+  "probability": "Softmax within the same candidate set; model score, without calibration",
+  "ablation": "Presort by E2 predicted-class LME pooling mass; renormalize LME over the retained 3 or 2 crops",
+  "crop_order_and_origins": [
+    {
+      "name": "top_left",
+      "left": 0.0,
+      "top": 0.0,
+      "extent": 0.65
+    },
+    {
+      "name": "top_right",
+      "left": 0.35,
+      "top": 0.0,
+      "extent": 0.65
+    },
+    {
+      "name": "bottom_left",
+      "left": 0.0,
+      "top": 0.35,
+      "extent": 0.65
+    },
+    {
+      "name": "bottom_right",
+      "left": 0.35,
+      "top": 0.35,
+      "extent": 0.65
+    }
+  ],
+  "uniform_control": "Expected outcomes over every equally likely subset, not predictions from averaged scores"
+}

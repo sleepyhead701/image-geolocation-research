@@ -1,0 +1,30 @@
+Phân loại quốc gia từ ảnh đường phố
+Báo cáo tiến độ nghiên cứu
+StreetCLIP kết hợp phân loại cosine và điều chỉnh logit đạt 76,88% Top-1 và 48,19% Macro-F1 trên tập test. So với EfficientNet-B0, hai chỉ số tăng lần lượt 14,15 và 15,08 điểm phần trăm.
+Thay đổi phương pháp
+Bản đối chứng dùng EfficientNet-B0 pretrained trên ImageNet và fine-tune trên ảnh toàn cảnh. Ở bản mới, em dùng SigLIP 2-B/16, StreetCLIP và DINOv2-B/14 để trích đặc trưng toàn ảnh. Em cố định trọng số của các encoder và huấn luyện bộ phân loại trên các vector đặc trưng.
+Em so sánh năm cấu hình phân loại, gồm linear và cosine với cross-entropy, cosine với cross-entropy có trọng số, và cosine với điều chỉnh logit ở hai mức τ. Điều chỉnh logit dùng tần suất lớp trên tập train để giảm thiên lệch về các lớp nhiều ảnh. Job 10680 chạy đủ 45 lượt thí nghiệm qua ba seed cho mỗi cấu hình.
+Kết quả trên tập kiểm tra
+Các cấu hình dùng cùng 7.502 ảnh test và dự đoán trên 124 nhãn. Macro-F1 lấy trung bình trên 111 nhãn có ảnh test.
+Cấu hình
+Top-1
+Macro-F1
+EfficientNet-B0 (đối chứng)
+62,73%
+33,12%
+SigLIP 2 + cosine và điều chỉnh logit (τ = 0,5)
+73,38%
+44,12%
+DINOv2 + cosine và điều chỉnh logit (τ = 0,5)
+65,27%
+32,63%
+StreetCLIP + phân loại tuyến tính
+78,63%
+44,27%
+StreetCLIP + cosine và điều chỉnh logit (τ = 0,5)
+76,88%
+48,19%
+Số liệu của ba encoder mới là trung bình qua ba seed. Cấu hình StreetCLIP với τ = 0,5 được chọn theo Macro-F1 trên tập validation.
+Hiệu quả trên các lớp ít ảnh
+Khi dùng cùng StreetCLIP và bộ phân loại cosine, điều chỉnh logit với τ = 0,5 tăng Macro-F1 từ 42,21% lên 48,19%. Top-1 giảm từ 77,63% xuống 76,88%.
+So với EfficientNet-B0, Macro-F1 tăng từ 26,70% lên 45,75% ở nhóm quốc gia có 20–99 ảnh trong bộ dữ liệu và từ 15,28% lên 21,42% ở nhóm có 1–19 ảnh. Nhóm hiếm nhất chỉ có 36 ảnh test thuộc 24 nhãn, nên kết quả còn nhạy với từng ảnh.

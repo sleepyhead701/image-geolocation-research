@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2604.25390",
+  "url": "https://arxiv.org/abs/2604.25390",
+  "checked_on": "2026-10-20",
+  "title": "GeoSearch: Augmenting Worldwide Geolocalization with Web-Scale Reverse Image Search and Image Matching",
+  "authors": [
+    "Le-Duc, Tung-Duong",
+    "Nguyen-Son, Hoang-Quoc",
+    "Dao, Minh-Son"
+  ],
+  "first_submission": "2026/04/28",
+  "abstract": "Abstract: Worldwide image geolocalization, which aims to predict the GPS coordinates of any image on Earth, remains challenging due to global visual diversity. Recent generative approaches based on Retrieval-Augmented Generation (RAG) and Large Multimodal Models (LMMs) leverage candidates retrieved from fixed databases for reasoning, but often struggle with scenes that are absent from the reference set. In this work, we propose GeoSearch, an open-world geolocation framework that integrates web-scale reverse image search into the RAG pipeline. GeoSearch augments LMM prompts with database-retrieved coordinates and textual evidence extracted from web pages. To mitigate noise from irrelevant content, we introduce a two-layer filtering mechanism consisting of image matching, followed by confidence-based gating. Experiments on standard benchmarks Im2GPS3k and YFCC4k demonstrate the superiority of GeoSearch under leakage-aware evaluation. Our code and data are publicly available to support reproducibility.",
+  "history": "Submission history From: Tung-Duong Le-Duc [ view email ] [v1] Tue, 28 Apr 2026 09:00:59 UTC (2,733 KB)",
+  "comments": "Accepted to SIGIR 2026 Main Conference",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

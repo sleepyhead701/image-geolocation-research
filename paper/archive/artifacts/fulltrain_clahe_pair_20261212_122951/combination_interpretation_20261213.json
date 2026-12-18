@@ -1,0 +1,15 @@
+{
+  "status": "provisional_checkpoint_selection_issue",
+  "affected_job": "379557",
+  "reported_macro_f1_mean": 0.6606416399956396,
+  "reported_macro_f1_std": 0.0033200651877056684,
+  "finding": "Standalone CLAHE selected epoch 0 / lambda 0 for all seeds. The combination reused that untrained epoch-0 auxiliary head rather than a trained CLAHE head. Seed 406 gives it positive weight 0.25; seeds 407/408 use zero CLAHE weight. Do not attribute the reported improvement to a trained CLAHE branch.",
+  "confirmed_epoch0_head_reuse": {
+    "406": true,
+    "407": true,
+    "408": true
+  },
+  "candidate_study_381644_381646_381648_unaffected": true,
+  "candidate_study_reference_macro_f1_mean": 0.6571529705982385,
+  "new_slurm_jobs_submitted": 0
+}

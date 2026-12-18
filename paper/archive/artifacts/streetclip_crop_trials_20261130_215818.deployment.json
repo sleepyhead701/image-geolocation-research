@@ -1,0 +1,60 @@
+{
+  "name": "streetclip_crop_trials_20261130_215818",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_crop_trials_20261130_215818",
+  "baseline": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours",
+  "baseline_release": "streetclip-lora672-rerank-v1",
+  "baseline_macro_f1": "64.33%",
+  "source_overlay_sha256": "835cc0ebf65e53cc06826cb15b067d1863b29e242497ac278fce45994f19988e",
+  "snapshot_sha256": "059348b8ab3db9c6ab1f23ce183c024d7ab51b604c32877e43274cbb858f92cd",
+  "real_inputs_sha256": "f1cf3e6d3e72812b6b764a7a4c0e0a8a472390e23bef8d9fb242de8d5764290a",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "full_split": {
+    "train": 34997,
+    "val": 7495,
+    "test": 7504
+  },
+  "gpu_per_job": "H200 MIG 2g.35gb",
+  "cpus_per_job": 4,
+  "host_memory": "16G",
+  "nice": 1000,
+  "epochs_per_head": 60,
+  "local_heads_per_job": 6,
+  "jobs": [
+    {
+      "method": "fusion",
+      "job_id": "225854",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_fusion",
+      "dependency_afterany": null,
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_crop_trials_20261130_215818_fusion_225854.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_crop_trials_20261130_215818_fusion_225854.err",
+      "time_limit": "08:00:00"
+    },
+    {
+      "method": "candidate",
+      "job_id": "225856",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_candidate",
+      "dependency_afterany": "225854",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_crop_trials_20261130_215818_candidate_225856.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_crop_trials_20261130_215818_candidate_225856.err",
+      "time_limit": "08:00:00"
+    },
+    {
+      "method": "clahe",
+      "job_id": "225858",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_clahe",
+      "dependency_afterany": "225856",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_crop_trials_20261130_215818_clahe_225858.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_crop_trials_20261130_215818_clahe_225858.err",
+      "time_limit": "24:00:00"
+    }
+  ],
+  "submitted_all": true,
+  "scheduling": "fusion -> candidate -> clahe; afterany ensures at most one trial GPU at once",
+  "selection": "Validation-only epoch/lambda and variant, sealed for every seed before test",
+  "checks": "Unit/integration, Lab/UI preservation, atomic CLAHE resume, fusion resume, matched parameters, frozen Release hashes, Bash and Slurm",
+  "queue_at_submission": "225858|PENDING|0:00|(Dependency)\n225856|PENDING|0:00|(Dependency)\n225854|PENDING|0:00|(Priority)"
+}

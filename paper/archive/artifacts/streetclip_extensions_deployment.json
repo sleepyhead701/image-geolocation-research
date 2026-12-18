@@ -1,0 +1,35 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_extensions_20261112_141508",
+  "suite": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508",
+  "jobs": {
+    "classifier504": {
+      "job_id": "13164",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/classifier504",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_extensions_20261112_141508_classifier504_13164.out",
+      "dependency": null,
+      "time_limit": "01:00:00"
+    },
+    "resolution672": {
+      "job_id": "13165",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/resolution672",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_extensions_20261112_141508_resolution672_13165.out",
+      "dependency": null,
+      "time_limit": "06:00:00"
+    },
+    "adapt504": {
+      "job_id": "13166",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/adapt504",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_extensions_20261112_141508_adapt504_13166.out",
+      "dependency": null,
+      "time_limit": "24:00:00"
+    },
+    "adapt_selected": {
+      "job_id": "13167",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_extensions_20261112_141508/adapt_selected",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_extensions_20261112_141508_adapt_selected_13167.out",
+      "dependency": "--dependency=afterok:13164:13165",
+      "time_limit": "36:00:00"
+    }
+  },
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68"
+}

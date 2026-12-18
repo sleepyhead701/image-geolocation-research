@@ -1,0 +1,130 @@
+{
+  "stage": "reduced_results_verified",
+  "receipts": [
+    "geobench_deployment.json",
+    "geobench_vlm_deployment.json",
+    "geobench_internvl_deployment.json",
+    "geobench_gaea_deployment.json",
+    "geobench_gps_deployment.json",
+    "geobench_foundation_deployment.json"
+  ],
+  "report_job": {
+    "job_id": "92171",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_report_20261121_151350",
+    "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_report_20261121_151350",
+    "report": "/datastore/binhvp/DinhThienPhuc/runs/geobench_report_20261121_151350/Bao_cao_GeoGuessr_benchmark.html",
+    "dependencies": [
+      "91668",
+      "91670",
+      "91672",
+      "94874",
+      "91730",
+      "91734",
+      "91738",
+      "91742",
+      "91746",
+      "91750",
+      "91785",
+      "91789",
+      "91793",
+      "91969",
+      "91847",
+      "91851",
+      "91875",
+      "91879",
+      "91883"
+    ],
+    "baseline_configurations": 16,
+    "main_configuration": 1,
+    "seed_runs_main": 3,
+    "report_policy": "Only publish when all 19 GPU jobs succeeded and all 17 model results pass coverage, split and per-class checks",
+    "processor_revision": {
+      "phase": "DEPENDENCY_UPDATED",
+      "old_job_id": "91726",
+      "new_job_id": "94874",
+      "old_output_preserved": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen2",
+      "new_output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen2_pixels802816_v2",
+      "as_of_utc": "2026-11-21T12:41:09.834648+00:00",
+      "reason": "Fast Qwen processor ignored max_pixels unless its size.longest_edge is set; validated on one validation image",
+      "policy": "Different preprocessing uses a fresh output, never a compatible-journal migration",
+      "controller_dependency": "afterok:91672(unfulfilled),afterok:94874(unfulfilled),afterok:91730(unfulfilled),afterok:91734(unfulfilled),afterok:91738(unfulfilled),afterok:91742(unfulfilled),afterok:91746(unfulfilled),afterok:91750(unfulfilled),afterok:91785(unfulfilled),afterok:91789(unfulfilled),afterok:91793(unfulfilled),afterok:91969(unfulfilled),afterok:91847(unfulfilled),afterok:91851(unfulfilled),afterok:91875(unfulfilled),afterok:91879(unfulfilled),afterok:91883(unfulfilled)"
+    },
+    "status": "CANCELLED_AT_USER_REQUEST"
+  },
+  "all_results_complete": true,
+  "remaining": "Prepare the report for four retained configurations; postponed baselines and OSV job 111559 must not be resubmitted without a new request",
+  "current_status": {
+    "as_of_utc": "2026-11-23T08:27:04.863843+00:00",
+    "partial": false,
+    "completed_results": [
+      {
+        "model": "ours",
+        "seed": 406,
+        "top1": 0.8715351812366737,
+        "top5": 0.978411513859275,
+        "macro_f1": 0.6418336125276314,
+        "f1_1_19": 0.41765873015873006,
+        "f1_20_99": 0.601091576216938
+      },
+      {
+        "model": "ours",
+        "seed": 407,
+        "top1": 0.8706023454157783,
+        "top5": 0.9786780383795309,
+        "macro_f1": 0.6476747233165124,
+        "f1_1_19": 0.4246031746031746,
+        "f1_20_99": 0.6192218456685841
+      },
+      {
+        "model": "ours",
+        "seed": 408,
+        "top1": 0.8703358208955224,
+        "top5": 0.9792110874200426,
+        "macro_f1": 0.640319063023683,
+        "f1_1_19": 0.39404761904761904,
+        "f1_20_99": 0.6194858640297183
+      },
+      {
+        "model": "qwen4",
+        "complete": true
+      },
+      {
+        "model": "qwen8",
+        "complete": true
+      },
+      {
+        "model": "llava_mistral",
+        "complete": true
+      }
+    ],
+    "slurm": "91668|geo_best_406|COMPLETED|0:0|03:07:53\n91670|geo_best_407|COMPLETED|0:0|03:09:59\n91672|geo_best_408|COMPLETED|0:0|03:03:57\n91730|geo_qwen4_eva|COMPLETED|0:0|1-02:50:01\n91734|geo_qwen8_eva|COMPLETED|0:0|1-06:34:30\n91738|geo_llava_mistral_eva|COMPLETED|0:0|02:01:29\n",
+    "all_results_complete": true,
+    "expected_configurations": 4,
+    "expected_evaluation_jobs": 6,
+    "campaign_path": "F:\\geoguessr\\analysis\\geoguessr_report_20261120\\campaign_reduced_20261122.json"
+  },
+  "tests_passed": 27,
+  "code_ready": true,
+  "final_report_exists": false,
+  "report_auto_queued": false,
+  "notes_file": "F:\\geoguessr\\outputs\\geobench_campaign_20261121\\Nhat_ky_trien_khai.txt",
+  "completed_export_checks": "Seeds 406 and 407: exact LoRA/head/lambda/native-weight match",
+  "prediction_audit": "All five metrics matched all 7504 saved predictions for each of six retained evaluation runs",
+  "processor_fix": {
+    "superseded": "91726",
+    "replacement": "94874"
+  },
+  "active_campaign": "F:\\geoguessr\\analysis\\geoguessr_report_20261120\\campaign_reduced_20261122.json",
+  "expected_configurations": 4,
+  "queue_reduction": {
+    "cancelled_count": 28,
+    "remaining_running": [
+      "91730",
+      "91734"
+    ],
+    "remaining_pending": 0
+  },
+  "report_status": "Old all-model report job 92171 cancelled; future report must use the reduced four-configuration scope",
+  "auto_resubmit_postponed_jobs": false,
+  "verified_results": "F:/geoguessr/outputs/geoguessr_benchmark_reduced_20261123/Ket_qua_da_kiem_chung.json"
+}

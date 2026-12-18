@@ -1,0 +1,13 @@
+{
+  "job_id": "111559",
+  "as_of_utc": "2026-11-22T19:14:55.674566+00:00",
+  "status": "CANCELLED_AT_USER_REQUEST",
+  "slurm": "111559|phucdt_osv_best|CANCELLED by 000000001|0:0|00:00:00",
+  "no_longer_in_queue": true,
+  "source_preserved": true,
+  "output_preserved": true,
+  "files_deleted": false,
+  "other_jobs_changed": false,
+  "new_jobs_submitted": false,
+  "resubmit_only_on_new_user_request": true
+}

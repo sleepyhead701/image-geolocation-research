@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2603.24376",
+  "url": "https://arxiv.org/abs/2603.24376",
+  "checked_on": "2026-10-20",
+  "title": "GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization",
+  "authors": [
+    "Jia, Pengyue",
+    "Xu, Derong",
+    "Zhang, Yingyi",
+    "Li, Xiaopeng",
+    "Zhang, Wenlin",
+    "Wen, Yi",
+    "Zhu, Yuanshao",
+    "Zhao, Xiangyu"
+  ],
+  "first_submission": "2026/03/25",
+  "abstract": "Abstract: Worldwide image geolocalization aims to predict precise GPS coordinates for images captured anywhere on Earth, which is challenging due to the large visual and geographic diversity. Recent methods mainly follow two paradigms: retrieval-based approaches that match queries against a reference database, and generation-based approaches that directly predict coordinates using Large Vision-Language Models (LVLMs). However, we observe distinct error profiles between them: retrieval excels at fine-grained instance matching, while generation offers robust semantic reasoning. This complementary heterogeneity suggests that no single paradigm is universally superior. To harness this potential, we propose GeoRouter, a dynamic routing framework that adaptively assigns each query to the optimal paradigm. GeoRouter leverages an LVLM backbone to analyze visual content and provide routing decisions. To optimize GeoRouter, we introduce a distance-aware preference objective that converts the distance gap between paradigms into a continuous supervision signal, explicitly reflecting relative performance differences. Furthermore, we construct GeoRouting, the first large-scale dataset tailored for training routing policies with independent paradigm predictions. Extensive experiments on IM2GPS3k and YFCC4k demonstrate that GeoRouter significantly outperforms state-of-the-art baselines.",
+  "history": "Submission history From: Pengyue Jia [ view email ] [v1] Wed, 25 Mar 2026 14:56:57 UTC (4,425 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

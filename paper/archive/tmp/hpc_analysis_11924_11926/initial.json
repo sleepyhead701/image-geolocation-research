@@ -1,0 +1,856 @@
+{
+  "prototype": {
+    "streetclip": {
+      "summary": [
+        {
+          "encoder": "streetclip",
+          "method": "classifier_only",
+          "prototype_weight": "0.0",
+          "runs": "3",
+          "top1_accuracy_mean": "0.7688172043010753",
+          "top1_accuracy_std": "7.695951335502622e-05",
+          "top3_accuracy_mean": "0.9125566515595841",
+          "top3_accuracy_std": "0.0005331911490269459",
+          "top5_accuracy_mean": "0.9487247845019107",
+          "top5_accuracy_std": "0.00033545874145873844",
+          "macro_f1_supported_mean": "0.4819448562125418",
+          "macro_f1_supported_std": "0.001593171210913585",
+          "macro_f1_1-19_mean": "0.21422766475011057",
+          "macro_f1_20-99_mean": "0.4575249213706211",
+          "macro_f1_100-499_mean": "0.5096042578849136",
+          "macro_f1_500+_mean": "0.7545305222999168"
+        },
+        {
+          "encoder": "streetclip",
+          "method": "prototype_only",
+          "prototype_weight": "1.0",
+          "runs": "1",
+          "top1_accuracy_mean": "0.6270327912556651",
+          "top1_accuracy_std": "",
+          "top3_accuracy_mean": "0.8132498000533191",
+          "top3_accuracy_std": "",
+          "top5_accuracy_mean": "0.8765662490002666",
+          "top5_accuracy_std": "",
+          "macro_f1_supported_mean": "0.3815881630856073",
+          "macro_f1_supported_std": "",
+          "macro_f1_1-19_mean": "0.1702198028513818",
+          "macro_f1_20-99_mean": "0.3132061782943096",
+          "macro_f1_100-499_mean": "0.42165985511428916",
+          "macro_f1_500+_mean": "0.6368193081814832"
+        },
+        {
+          "encoder": "streetclip",
+          "method": "fusion",
+          "prototype_weight": "0.1",
+          "runs": "3",
+          "top1_accuracy_mean": "0.767484226428508",
+          "top1_accuracy_std": "0.00015391902671011654",
+          "top3_accuracy_mean": "0.9105571847507331",
+          "top3_accuracy_std": "0.0009235141602606992",
+          "top5_accuracy_mean": "0.9489469474806719",
+          "top5_accuracy_std": "0.00013329778725673647",
+          "macro_f1_supported_mean": "0.4831038770161643",
+          "macro_f1_supported_std": "0.001592697287451745",
+          "macro_f1_1-19_mean": "0.21927241614503246",
+          "macro_f1_20-99_mean": "0.4600415159603939",
+          "macro_f1_100-499_mean": "0.5084306855672006",
+          "macro_f1_500+_mean": "0.7531518583836362"
+        }
+      ],
+      "val": {
+        "best_interior_fusion": {
+          "alpha": 0.1,
+          "macro_f1": 0.5219979991280843,
+          "top1": 0.7843137254901961
+        },
+        "best_including_controls": {
+          "alpha": 0.1,
+          "macro_f1": 0.5219979991280843,
+          "top1": 0.7843137254901961
+        },
+        "explanation_seed": 407,
+        "validation_means": [
+          {
+            "alpha": 0.0,
+            "macro_f1": 0.5212003499323742,
+            "top1": 0.7872482326263839
+          },
+          {
+            "alpha": 0.1,
+            "macro_f1": 0.5219979991280843,
+            "top1": 0.7843137254901961
+          },
+          {
+            "alpha": 0.2,
+            "macro_f1": 0.5199067943598866,
+            "top1": 0.782312925170068
+          },
+          {
+            "alpha": 0.35,
+            "macro_f1": 0.5147542098858623,
+            "top1": 0.777822240007114
+          },
+          {
+            "alpha": 0.5,
+            "macro_f1": 0.5058334122524161,
+            "top1": 0.7687964074518696
+          },
+          {
+            "alpha": 0.75,
+            "macro_f1": 0.47212840461870914,
+            "top1": 0.7418967587034814
+          },
+          {
+            "alpha": 1.0,
+            "macro_f1": 0.3987401321038102,
+            "top1": 0.6433239962651728
+          }
+        ]
+      },
+      "pairs": [
+        {
+          "seed": "406",
+          "changed": "39",
+          "corrected": "8",
+          "harmed": "16"
+        },
+        {
+          "seed": "407",
+          "changed": "41",
+          "corrected": "6",
+          "harmed": "17"
+        },
+        {
+          "seed": "408",
+          "changed": "50",
+          "corrected": "9",
+          "harmed": "20"
+        }
+      ],
+      "cases": [
+        {
+          "category": "common_correct",
+          "query": "Chile/canvas_1630020058.jpg",
+          "true_label": "Chile",
+          "cached_prediction": "Chile",
+          "explained_prediction": "Chile",
+          "runner_up": "Argentina",
+          "cache_feature_cosine": 1.0,
+          "weighted_classifier_margin": 0.16545839309692384,
+          "weighted_prototype_margin": 0.031218338012695315,
+          "top3_joint_margin_drop": 1.3497815132141113,
+          "random_mean_margin_drop": 0.01999199390411377,
+          "nearest_train_examples": [
+            {
+              "path": "Chile/canvas_1629779340.jpg",
+              "label": "Chile",
+              "cosine": 0.9472219347953796
+            },
+            {
+              "path": "Argentina/canvas_1629551685.jpg",
+              "label": "Argentina",
+              "cosine": 0.9324052333831787
+            }
+          ]
+        },
+        {
+          "category": "fusion_corrected",
+          "query": "Botswana/canvas_1629707742.jpg",
+          "true_label": "Botswana",
+          "cached_prediction": "Botswana",
+          "explained_prediction": "Botswana",
+          "runner_up": "South Africa",
+          "cache_feature_cosine": 1.0,
+          "weighted_classifier_margin": -0.011135673522949219,
+          "weighted_prototype_margin": 0.023799324035644533,
+          "top3_joint_margin_drop": 1.1347923278808594,
+          "random_mean_margin_drop": 0.10483825206756592,
+          "nearest_train_examples": [
+            {
+              "path": "Botswana/canvas_1629426364.jpg",
+              "label": "Botswana",
+              "cosine": 0.9638854265213013
+            },
+            {
+              "path": "South Africa/canvas_1629693996.jpg",
+              "label": "South Africa",
+              "cosine": 0.960789680480957
+            }
+          ]
+        },
+        {
+          "category": "fusion_harmed",
+          "query": "Brazil/canvas_1629926470.jpg",
+          "true_label": "Brazil",
+          "cached_prediction": "Philippines",
+          "explained_prediction": "Philippines",
+          "runner_up": "Brazil",
+          "cache_feature_cosine": 0.9999998807907104,
+          "weighted_classifier_margin": -0.013603305816650391,
+          "weighted_prototype_margin": 0.09531021118164062,
+          "top3_joint_margin_drop": 2.40842342376709,
+          "random_mean_margin_drop": 0.25316518545150757,
+          "nearest_train_examples": [
+            {
+              "path": "Philippines/canvas_1629875339.jpg",
+              "label": "Philippines",
+              "cosine": 0.9313455820083618
+            },
+            {
+              "path": "Brazil/canvas_1629683334.jpg",
+              "label": "Brazil",
+              "cosine": 0.9450746178627014
+            }
+          ]
+        },
+        {
+          "category": "rare_correct",
+          "query": "Andorra/canvas_1630142667.jpg",
+          "true_label": "Andorra",
+          "cached_prediction": "Andorra",
+          "explained_prediction": "Andorra",
+          "runner_up": "France",
+          "cache_feature_cosine": 0.9999998807907104,
+          "weighted_classifier_margin": 0.7280049562454224,
+          "weighted_prototype_margin": 0.14716854095458984,
+          "top3_joint_margin_drop": 1.4994754791259766,
+          "random_mean_margin_drop": -0.16099447011947632,
+          "nearest_train_examples": [
+            {
+              "path": "Andorra/canvas_1629277172.jpg",
+              "label": "Andorra",
+              "cosine": 0.9493666291236877
+            },
+            {
+              "path": "France/canvas_1630041306.jpg",
+              "label": "France",
+              "cosine": 0.9150458574295044
+            }
+          ]
+        },
+        {
+          "category": "rare_error",
+          "query": "Monaco/canvas_1630063975.jpg",
+          "true_label": "Monaco",
+          "cached_prediction": "France",
+          "explained_prediction": "France",
+          "runner_up": "Monaco",
+          "cache_feature_cosine": 0.9999999403953552,
+          "weighted_classifier_margin": 0.17251496315002443,
+          "weighted_prototype_margin": -0.10650863647460938,
+          "top3_joint_margin_drop": 0.7195615768432617,
+          "random_mean_margin_drop": -0.02156519889831543,
+          "nearest_train_examples": [
+            {
+              "path": "France/canvas_1629939272.jpg",
+              "label": "France",
+              "cosine": 0.9180364012718201
+            },
+            {
+              "path": "Monaco/canvas_1629925370.jpg",
+              "label": "Monaco",
+              "cosine": 0.9303194880485535
+            }
+          ]
+        }
+      ]
+    },
+    "siglip2": {
+      "summary": [
+        {
+          "encoder": "siglip2",
+          "method": "classifier_only",
+          "prototype_weight": "0.0",
+          "runs": "3",
+          "top1_accuracy_mean": "0.7338043188483071",
+          "top1_accuracy_std": "0.004054093928484555",
+          "top3_accuracy_mean": "0.8876743979383276",
+          "top3_accuracy_std": "0.0005387165934854032",
+          "top5_accuracy_mean": "0.9289522793921621",
+          "top5_accuracy_std": "0.001732871234337527",
+          "macro_f1_supported_mean": "0.4411666806682324",
+          "macro_f1_supported_std": "0.018937046092440308",
+          "macro_f1_1-19_mean": "0.22277167277167276",
+          "macro_f1_20-99_mean": "0.4047926720890792",
+          "macro_f1_100-499_mean": "0.4451506612912135",
+          "macro_f1_500+_mean": "0.7123668152296587"
+        },
+        {
+          "encoder": "siglip2",
+          "method": "prototype_only",
+          "prototype_weight": "1.0",
+          "runs": "1",
+          "top1_accuracy_mean": "0.503465742468675",
+          "top1_accuracy_std": "",
+          "top3_accuracy_mean": "0.7238069848040523",
+          "top3_accuracy_std": "",
+          "top5_accuracy_mean": "0.8016528925619835",
+          "top5_accuracy_std": "",
+          "macro_f1_supported_mean": "0.2816890592926229",
+          "macro_f1_supported_std": "",
+          "macro_f1_1-19_mean": "0.11102902100885971",
+          "macro_f1_20-99_mean": "0.23292944715338595",
+          "macro_f1_100-499_mean": "0.29409086708876925",
+          "macro_f1_500+_mean": "0.5076946783297461"
+        },
+        {
+          "encoder": "siglip2",
+          "method": "fusion",
+          "prototype_weight": "0.1",
+          "runs": "3",
+          "top1_accuracy_mean": "0.7318492846352084",
+          "top1_accuracy_std": "0.004429686903534054",
+          "top3_accuracy_mean": "0.8861636896827513",
+          "top3_accuracy_std": "0.0006926356201954923",
+          "top5_accuracy_mean": "0.9282857904558784",
+          "top5_accuracy_std": "0.0020949391689551555",
+          "macro_f1_supported_mean": "0.4410900011257002",
+          "macro_f1_supported_std": "0.017327752409743498",
+          "macro_f1_1-19_mean": "0.22121070650482416",
+          "macro_f1_20-99_mean": "0.40241287943413",
+          "macro_f1_100-499_mean": "0.4493373229721857",
+          "macro_f1_500+_mean": "0.7108261847085561"
+        }
+      ],
+      "val": {
+        "best_interior_fusion": {
+          "alpha": 0.1,
+          "macro_f1": 0.44632558536940814,
+          "top1": 0.733849095193633
+        },
+        "best_including_controls": {
+          "alpha": 0.0,
+          "macro_f1": 0.4482091229206503,
+          "top1": 0.7349161886977014
+        },
+        "explanation_seed": 408,
+        "validation_means": [
+          {
+            "alpha": 0.0,
+            "macro_f1": 0.4482091229206503,
+            "top1": 0.7349161886977014
+          },
+          {
+            "alpha": 0.1,
+            "macro_f1": 0.44632558536940814,
+            "top1": 0.733849095193633
+          },
+          {
+            "alpha": 0.2,
+            "macro_f1": 0.4437538307274764,
+            "top1": 0.7315815214974879
+          },
+          {
+            "alpha": 0.35,
+            "macro_f1": 0.4364147488986596,
+            "top1": 0.7247343381797163
+          },
+          {
+            "alpha": 0.5,
+            "macro_f1": 0.42592425777733983,
+            "top1": 0.7118402916722244
+          },
+          {
+            "alpha": 0.75,
+            "macro_f1": 0.3902836407112603,
+            "top1": 0.6641323195945045
+          },
+          {
+            "alpha": 1.0,
+            "macro_f1": 0.29403287119021393,
+            "top1": 0.5068694144324396
+          }
+        ]
+      },
+      "pairs": [
+        {
+          "seed": "406",
+          "changed": "93",
+          "corrected": "21",
+          "harmed": "33"
+        },
+        {
+          "seed": "407",
+          "changed": "69",
+          "corrected": "11",
+          "harmed": "29"
+        },
+        {
+          "seed": "408",
+          "changed": "98",
+          "corrected": "22",
+          "harmed": "36"
+        }
+      ],
+      "cases": [
+        {
+          "category": "common_correct",
+          "query": "Russia/canvas_1629524628.jpg",
+          "true_label": "Russia",
+          "cached_prediction": "Russia",
+          "explained_prediction": "Russia",
+          "runner_up": "Ukraine",
+          "cache_feature_cosine": 0.9999998807907104,
+          "weighted_classifier_margin": 2.1618351459503176,
+          "weighted_prototype_margin": 0.021656036376953125,
+          "top3_joint_margin_drop": 0.4142780303955078,
+          "random_mean_margin_drop": 0.008676350116729736,
+          "nearest_train_examples": [
+            {
+              "path": "Russia/canvas_1629308141.jpg",
+              "label": "Russia",
+              "cosine": 0.9541295170783997
+            },
+            {
+              "path": "Ukraine/canvas_1629918419.jpg",
+              "label": "Ukraine",
+              "cosine": 0.906683087348938
+            }
+          ]
+        },
+        {
+          "category": "fusion_corrected",
+          "query": "South Africa/canvas_1629730518.jpg",
+          "true_label": "South Africa",
+          "cached_prediction": "South Africa",
+          "explained_prediction": "South Africa",
+          "runner_up": "Australia",
+          "cache_feature_cosine": 0.9999998211860657,
+          "weighted_classifier_margin": -0.06156163215637207,
+          "weighted_prototype_margin": 0.06470108032226562,
+          "top3_joint_margin_drop": 1.5298409461975098,
+          "random_mean_margin_drop": 0.12543576955795288,
+          "nearest_train_examples": [
+            {
+              "path": "South Africa/canvas_1630040670.jpg",
+              "label": "South Africa",
+              "cosine": 0.9320768117904663
+            },
+            {
+              "path": "Australia/canvas_1629285364.jpg",
+              "label": "Australia",
+              "cosine": 0.9345877170562744
+            }
+          ]
+        },
+        {
+          "category": "fusion_harmed",
+          "query": "Brazil/canvas_1630214990.jpg",
+          "true_label": "Brazil",
+          "cached_prediction": "France",
+          "explained_prediction": "France",
+          "runner_up": "Brazil",
+          "cache_feature_cosine": 1.0,
+          "weighted_classifier_margin": -0.017292308807373046,
+          "weighted_prototype_margin": 0.09084606170654297,
+          "top3_joint_margin_drop": 3.2635016441345215,
+          "random_mean_margin_drop": -0.5782666206359863,
+          "nearest_train_examples": [
+            {
+              "path": "France/canvas_1629966416.jpg",
+              "label": "France",
+              "cosine": 0.86568683385849
+            },
+            {
+              "path": "Brazil/canvas_1629590542.jpg",
+              "label": "Brazil",
+              "cosine": 0.866544246673584
+            }
+          ]
+        },
+        {
+          "category": "rare_correct",
+          "query": "Monaco/canvas_1630063975.jpg",
+          "true_label": "Monaco",
+          "cached_prediction": "Monaco",
+          "explained_prediction": "Monaco",
+          "runner_up": "Andorra",
+          "cache_feature_cosine": 0.9999998807907104,
+          "weighted_classifier_margin": 0.17262611389160157,
+          "weighted_prototype_margin": 0.07394390106201172,
+          "top3_joint_margin_drop": 0.9367680549621582,
+          "random_mean_margin_drop": 0.1694037914276123,
+          "nearest_train_examples": [
+            {
+              "path": "Monaco/canvas_1629925370.jpg",
+              "label": "Monaco",
+              "cosine": 0.8286386728286743
+            },
+            {
+              "path": "Andorra/canvas_1629667693.jpg",
+              "label": "Andorra",
+              "cosine": 0.8365891575813293
+            }
+          ]
+        },
+        {
+          "category": "rare_error",
+          "query": "American Samoa/canvas_1629274653.jpg",
+          "true_label": "American Samoa",
+          "cached_prediction": "Japan",
+          "explained_prediction": "Japan",
+          "runner_up": "American Samoa",
+          "cache_feature_cosine": 0.9999998807907104,
+          "weighted_classifier_margin": 0.5172534942626953,
+          "weighted_prototype_margin": -0.1021434783935547,
+          "top3_joint_margin_drop": 1.6689372062683105,
+          "random_mean_margin_drop": -0.09761935472488403,
+          "nearest_train_examples": [
+            {
+              "path": "Japan/canvas_1629752316.jpg",
+              "label": "Japan",
+              "cosine": 0.8983860611915588
+            },
+            {
+              "path": "American Samoa/canvas_1629740061.jpg",
+              "label": "American Samoa",
+              "cosine": 0.9201312065124512
+            }
+          ]
+        }
+      ]
+    },
+    "dinov2": {
+      "summary": [
+        {
+          "encoder": "dinov2",
+          "method": "classifier_only",
+          "prototype_weight": "0.0",
+          "runs": "3",
+          "top1_accuracy_mean": "0.6526703990047098",
+          "top1_accuracy_std": "0.004735981152535627",
+          "top3_accuracy_mean": "0.8276459610770461",
+          "top3_accuracy_std": "0.004164355998883873",
+          "top5_accuracy_mean": "0.8836310317248733",
+          "top5_accuracy_std": "0.003608900658672608",
+          "macro_f1_supported_mean": "0.32625238424582886",
+          "macro_f1_supported_std": "0.0038306331512069063",
+          "macro_f1_1-19_mean": "0.08756644589977923",
+          "macro_f1_20-99_mean": "0.28143881317388025",
+          "macro_f1_100-499_mean": "0.3363554854750621",
+          "macro_f1_500+_mean": "0.6212211182880419"
+        },
+        {
+          "encoder": "dinov2",
+          "method": "prototype_only",
+          "prototype_weight": "1.0",
+          "runs": "1",
+          "top1_accuracy_mean": "0.3785657158091176",
+          "top1_accuracy_std": "",
+          "top3_accuracy_mean": "0.5599840042655292",
+          "top3_accuracy_std": "",
+          "top5_accuracy_mean": "0.6395627832577979",
+          "top5_accuracy_std": "",
+          "macro_f1_supported_mean": "0.17177423018071267",
+          "macro_f1_supported_std": "",
+          "macro_f1_1-19_mean": "0.05117407628920787",
+          "macro_f1_20-99_mean": "0.11939574917497132",
+          "macro_f1_100-499_mean": "0.1614030127286196",
+          "macro_f1_500+_mean": "0.38309539454998087"
+        },
+        {
+          "encoder": "dinov2",
+          "method": "fusion",
+          "prototype_weight": "0.1",
+          "runs": "3",
+          "top1_accuracy_mean": "0.6433395538967386",
+          "top1_accuracy_std": "0.004425673899324943",
+          "top3_accuracy_mean": "0.819781391628899",
+          "top3_accuracy_std": "0.004040924124559887",
+          "top5_accuracy_mean": "0.8772327379365502",
+          "top5_accuracy_std": "0.003579237958437118",
+          "macro_f1_supported_mean": "0.31810326564108227",
+          "macro_f1_supported_std": "0.0034687213838418846",
+          "macro_f1_1-19_mean": "0.07511282290694056",
+          "macro_f1_20-99_mean": "0.271957145696906",
+          "macro_f1_100-499_mean": "0.33048629815174174",
+          "macro_f1_500+_mean": "0.6160884948166084"
+        }
+      ],
+      "val": {
+        "best_interior_fusion": {
+          "alpha": 0.1,
+          "macro_f1": 0.34587694617123643,
+          "top1": 0.6549286381219155
+        },
+        "best_including_controls": {
+          "alpha": 0.0,
+          "macro_f1": 0.3621106003713083,
+          "top1": 0.6645769418878663
+        },
+        "explanation_seed": 408,
+        "validation_means": [
+          {
+            "alpha": 0.0,
+            "macro_f1": 0.3621106003713083,
+            "top1": 0.6645769418878663
+          },
+          {
+            "alpha": 0.1,
+            "macro_f1": 0.34587694617123643,
+            "top1": 0.6549286381219155
+          },
+          {
+            "alpha": 0.2,
+            "macro_f1": 0.3273261203290312,
+            "top1": 0.6410119603396914
+          },
+          {
+            "alpha": 0.35,
+            "macro_f1": 0.3100997999023902,
+            "top1": 0.6120225868125028
+          },
+          {
+            "alpha": 0.5,
+            "macro_f1": 0.2814055547402194,
+            "top1": 0.5699613178604775
+          },
+          {
+            "alpha": 0.75,
+            "macro_f1": 0.23397383990552537,
+            "top1": 0.4895291449913299
+          },
+          {
+            "alpha": 1.0,
+            "macro_f1": 0.17724220094265464,
+            "top1": 0.3786848072562358
+          }
+        ]
+      },
+      "pairs": [
+        {
+          "seed": "406",
+          "changed": "312",
+          "corrected": "50",
+          "harmed": "128"
+        },
+        {
+          "seed": "407",
+          "changed": "288",
+          "corrected": "50",
+          "harmed": "114"
+        },
+        {
+          "seed": "408",
+          "changed": "314",
+          "corrected": "48",
+          "harmed": "116"
+        }
+      ],
+      "cases": [
+        {
+          "category": "common_correct",
+          "query": "Russia/canvas_1629524628.jpg",
+          "true_label": "Russia",
+          "cached_prediction": "Russia",
+          "explained_prediction": "Russia",
+          "runner_up": "Ukraine",
+          "cache_feature_cosine": 1.0,
+          "weighted_classifier_margin": 0.4133979320526123,
+          "weighted_prototype_margin": -0.03428230285644531,
+          "top3_joint_margin_drop": 0.4792814254760742,
+          "random_mean_margin_drop": -0.17758667469024658,
+          "nearest_train_examples": [
+            {
+              "path": "Russia/canvas_1630279736.jpg",
+              "label": "Russia",
+              "cosine": 0.8153794407844543
+            },
+            {
+              "path": "Ukraine/canvas_1629918419.jpg",
+              "label": "Ukraine",
+              "cosine": 0.7580643892288208
+            }
+          ]
+        },
+        {
+          "category": "fusion_corrected",
+          "query": "Singapore/canvas_1629957264.jpg",
+          "true_label": "Singapore",
+          "cached_prediction": "Singapore",
+          "explained_prediction": "Singapore",
+          "runner_up": "Taiwan",
+          "cache_feature_cosine": 1.0,
+          "weighted_classifier_margin": -0.10557088851928711,
+          "weighted_prototype_margin": 0.1859879493713379,
+          "top3_joint_margin_drop": 1.2459735870361328,
+          "random_mean_margin_drop": -0.139612078666687,
+          "nearest_train_examples": [
+            {
+              "path": "Singapore/canvas_1629956562.jpg",
+              "label": "Singapore",
+              "cosine": 0.6352084875106812
+            },
+            {
+              "path": "Taiwan/canvas_1630069269.jpg",
+              "label": "Taiwan",
+              "cosine": 0.655336856842041
+            }
+          ]
+        },
+        {
+          "category": "fusion_harmed",
+          "query": "Puerto Rico/canvas_1629546422.jpg",
+          "true_label": "Puerto Rico",
+          "cached_prediction": "Dominican Republic",
+          "explained_prediction": "Dominican Republic",
+          "runner_up": "Puerto Rico",
+          "cache_feature_cosine": 1.0,
+          "weighted_classifier_margin": -0.007155704498291016,
+          "weighted_prototype_margin": 0.0741119384765625,
+          "top3_joint_margin_drop": 0.7073626518249512,
+          "random_mean_margin_drop": -0.02014791965484619,
+          "nearest_train_examples": [
+            {
+              "path": "Dominican Republic/canvas_1629268216.jpg",
+              "label": "Dominican Republic",
+              "cosine": 0.821397602558136
+            },
+            {
+              "path": "Puerto Rico/canvas_1629856775.jpg",
+              "label": "Puerto Rico",
+              "cosine": 0.7544740438461304
+            }
+          ]
+        },
+        {
+          "category": "rare_correct",
+          "query": "American Samoa/canvas_1629274653.jpg",
+          "true_label": "American Samoa",
+          "cached_prediction": "American Samoa",
+          "explained_prediction": "American Samoa",
+          "runner_up": "Japan",
+          "cache_feature_cosine": 1.0,
+          "weighted_classifier_margin": 0.7396481037139893,
+          "weighted_prototype_margin": 0.2911273956298828,
+          "top3_joint_margin_drop": 2.6626009941101074,
+          "random_mean_margin_drop": 0.17572683095932007,
+          "nearest_train_examples": [
+            {
+              "path": "American Samoa/canvas_1629306405.jpg",
+              "label": "American Samoa",
+              "cosine": 0.6654785871505737
+            },
+            {
+              "path": "Japan/canvas_1629732329.jpg",
+              "label": "Japan",
+              "cosine": 0.6684234738349915
+            }
+          ]
+        },
+        {
+          "category": "rare_error",
+          "query": "Faroe Islands/canvas_1629435290.jpg",
+          "true_label": "Faroe Islands",
+          "cached_prediction": "Ireland",
+          "explained_prediction": "Ireland",
+          "runner_up": "Isle of Man",
+          "cache_feature_cosine": 1.0,
+          "weighted_classifier_margin": 0.9874619007110595,
+          "weighted_prototype_margin": -0.0393702507019043,
+          "top3_joint_margin_drop": 1.4060955047607422,
+          "random_mean_margin_drop": 0.2873212695121765,
+          "nearest_train_examples": [
+            {
+              "path": "Ireland/canvas_1629756098.jpg",
+              "label": "Ireland",
+              "cosine": 0.5302273035049438
+            },
+            {
+              "path": "Isle of Man/canvas_1629445830.jpg",
+              "label": "Isle of Man",
+              "cosine": 0.409872829914093
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "qwen": {
+    "metrics": {
+      "samples": 7502,
+      "expected_samples": 7502,
+      "complete": true,
+      "top1_accuracy": 0.6350306584910691,
+      "top3_accuracy": 0.785523860303919,
+      "top5_accuracy": 0.8288456411623567,
+      "macro_f1_supported": 0.232659185062633,
+      "num_output_labels": 124,
+      "evaluated_labels": 111,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Mozambique",
+        "Nepal",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "invalid_schema_samples": 0,
+      "invalid_country_names": 148,
+      "duplicate_prediction_samples": 0,
+      "image_error_samples": 0,
+      "run_id": "9857527e036e25649aa55d422f8b9ac2210fd186ba5ce948a957b398e7004d19",
+      "profile": "baseline_test_masked",
+      "prompt_mode": "constrained",
+      "exact_reproduction": false,
+      "full_scope_samples": 7502,
+      "sample_limited": false,
+      "processor_pixel_override": null,
+      "ui_retained": false,
+      "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "prepared_manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+      "matches_published_task_scope": false
+    },
+    "per_class.csv": {
+      "header": "label,support,predicted_count,precision,recall,f1,top5_recall",
+      "file_bytes": 6965
+    },
+    "predictions.csv": {
+      "header": "index,relative_path,label,raw_output,predictions,schema_valid,invalid_labels,error,correct_top1,correct_top5",
+      "file_bytes": 1990532
+    }
+  },
+  "comparison": [
+    {
+      "model": "Qwen3-VL-4B-Instruct",
+      "classifier": "zero_shot_label_list",
+      "runs": "1",
+      "top1_accuracy": "0.6350306584910691",
+      "top5_accuracy": "0.8288456411623567",
+      "macro_f1_supported": "0.232659185062633",
+      "top1_accuracy_std": "",
+      "top5_accuracy_std": "",
+      "macro_f1_supported_std": ""
+    },
+    {
+      "model": "StreetCLIP",
+      "classifier": "linear_ce",
+      "runs": "3",
+      "top1_accuracy": "0.7862792144317071",
+      "top5_accuracy": "0.9557007020350129",
+      "macro_f1_supported": "0.4426669003713717",
+      "top1_accuracy_std": "0.0003078380534202331",
+      "top5_accuracy_std": "7.695951335509031e-05",
+      "macro_f1_supported_std": "0.0013391293710553213"
+    },
+    {
+      "model": "StreetCLIP",
+      "classifier": "cosine_la_tau05",
+      "runs": "3",
+      "top1_accuracy": "0.7688172043010753",
+      "top5_accuracy": "0.9487247845019107",
+      "macro_f1_supported": "0.4819448562125418",
+      "top1_accuracy_std": "7.695951335502622e-05",
+      "top5_accuracy_std": "0.00033545874145873844",
+      "macro_f1_supported_std": "0.001593171210913585"
+    }
+  ]
+}

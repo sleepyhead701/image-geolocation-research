@@ -1,0 +1,60 @@
+ĐỐI CHIẾU TOÀN BỘ YÊU CẦU — 14/12/2026
+
+KẾT LUẬN TRUNG THỰC
+CHƯA hoàn thành toàn bộ yêu cầu nghiên cứu. Lần trước agent đã tự dừng ở E0–E5,
+trong khi yêu cầu còn bao gồm E6–E10 và kiểm chứng trên OSV-5M.
+Code bổ sung đã viết và 32 bài kiểm tra local đã qua. Chưa chạy thực nghiệm thật
+E6–E10 hoặc OSV mới và CHƯA nộp job mới vì SSH tới hpc.example.invalid:22 bị timeout.
+
+YÊU CẦU                                   | CODE/KIỂM TRA             | THỰC NGHIỆM THẬT
+Đọc minh họa và đối chiếu pipeline         | Đã làm                   | Có trong ghi chú 13/12
+Tìm paper liên quan                       | 5 paper trong ghi chú    | Không coi là benchmark đã chạy
+E0 baseline LME                           | Đã làm                   | Job 391711 hoàn tất 3 seed
+E1 Mean Logit Pooling                     | Đã làm                   | Job 391711 hoàn tất 3 seed
+E2 Max Logit Pooling                      | Đã làm                   | Job 391711 hoàn tất 3 seed
+E3 Pairwise Uniform                       | Đã chứng minh tương đương| Job 391711 hoàn tất 3 seed
+E4 Pairwise Discriminative Softmax        | Đã làm                   | Job 391711 hoàn tất 3 seed
+E5 Pairwise + baseline LME                | Đã làm                   | Job 391711 hoàn tất 3 seed
+E6 Learned Pairwise Crop Weighting        | Mới bổ sung; test qua    | CHƯA CHẠY
+E7 Global Context + Pairwise              | Mới bổ sung; test qua    | CHƯA CHẠY
+E8 Candidate Embedding + Pairwise         | Mới bổ sung; test qua    | CHƯA CHẠY
+E9 Full Discriminative Local Evidence     | Mới bổ sung; test qua    | CHƯA CHẠY
+E10 E9 + Selective Reranking               | Mới bổ sung; test qua    | CHƯA CHẠY
+Đối xứng A/B, 45 cặp, không chèn nhãn đúng | Code + test              | E0–E5 đã chạy; learned chưa chạy
+Giữ seed/split/encoder/bốn crop/Top10      | Loader + kiểm tra hash   | E0–E5 đã xác minh
+Chọn mọi cấu hình bằng validation         | Code + test khóa 3 seed  | E0–E5 đã xác minh
+Checkpoint đã train tách zero-weight      | Mới bổ sung; test qua    | Learned chưa chạy
+Đối chứng ép gate đều                     | Mới bổ sung              | CHƯA CHẠY
+Kiểm chứng OSV-5M                         | Adapter subset đã viết   | CHƯA CHẠY ĐỢT MỚI
+Toàn bộ khoảng 5 triệu ảnh OSV-5M          | Không được chuẩn bị      | CHƯA CHẠY
+
+PHẠM VI OSV CÓ THỂ NỘP VỚI DỮ LIỆU HIỆN CÓ
+- Split có sẵn: 100k train / 10k validation / 10k test, spatial disjoint.
+- Dùng checkpoint OSV-only, huấn luyện gate mới trên OSV, không mang weights Geo.
+- Đối chứng và proposed đều Top10, beta dense=0 vì chưa có dense head tương thích.
+- Giữ tiền xử lý legacy giống cache/checkpoint, có ghi rõ giới hạn UI masks cũ.
+- Đây là kiểm chứng cơ chế local evidence trên subset; chưa phải tái lập đầy đủ
+  pipeline Geo với uniform dense hoặc chạy trọn OSV-5M.
+- Phải kiểm tra trên server trước khi nộp; chưa thể xác nhận preflight server
+  cho code mới trong lúc SSH mất kết nối.
+
+FILE VÀ CÁCH CHẠY ĐÃ CHUẨN BỊ
+- geofusion/learned_local_evidence.py: mạng E6–E9 và chính sách E10.
+- geofusion/local_evidence_data.py: loader Geo và OSV, kiểm tra provenance.
+- geofusion/learned_local_study.py: train/calibrate/seal/test hai dataset.
+- tests/test_learned_local_evidence.py: học vùng, đối xứng, không chèn nhãn,
+  selective execution, toàn bộ lifecycle 3 seed trên dữ liệu tổng hợp.
+- hpc/deploy_learned_local.py: deploy snapshot mới, preflight rồi nộp một job.
+- hpc/prepare_learned_local_remote.py: CPU tests + cache checks trên server;
+  một MIG 35GB, Slurm 20h, timeout 18h, không requeue/tự tạo thêm job.
+- research/discriminative_local_phase2_20261214.txt: phương pháp và giới hạn.
+
+Khi SSH hoạt động, lệnh đã chuẩn bị:
+  python hpc/deploy_learned_local.py --stamp 20261214_125000 --submit
+Lệnh tự kiểm tra/tạo receipt; không được báo đã nộp nếu chưa có job_id thật.
+Job chạy Geo E6–E10 trước, sau đó OSV đối chứng E0–E5 và E6–E10 tuần tự.
+Không chạy hai allocation cùng lúc, không động vào LT-Soups Random 308698.
+
+KẾT QUẢ CŨ GIỮ NGUYÊN
+391711 COMPLETED: E0 65,7275; E1/E3 65,1898; E2 65,5399; E4 65,5485;
+E5 65,6274 (% Macro-F1). Baseline chính thức vẫn 65,7275%.

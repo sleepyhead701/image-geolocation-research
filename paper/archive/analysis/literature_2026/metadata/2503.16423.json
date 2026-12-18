@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2503.16423",
+  "url": "https://arxiv.org/abs/2503.16423",
+  "checked_on": "2026-10-20",
+  "title": "GAEA: A Geolocation Aware Conversational Assistant",
+  "authors": [
+    "Campos, Ron",
+    "Vayani, Ashmal",
+    "Kulkarni, Parth Parag",
+    "Gupta, Rohit",
+    "Zafar, Aizan",
+    "Dutta, Aritra",
+    "Shah, Mubarak"
+  ],
+  "first_submission": "2025/03/20",
+  "abstract": "Abstract: Image geolocalization, in which an AI model traditionally predicts the precise GPS coordinates of an image, is a challenging task with many downstream applications. However, the user cannot utilize the model to further their knowledge beyond the GPS coordinates; the model lacks an understanding of the location and the conversational ability to communicate with the user. In recent days, with the tremendous progress of large multimodal models (LMMs) -- proprietary and open-source -- researchers have attempted to geolocalize images via LMMs. However, the issues remain unaddressed; beyond general tasks, for more specialized downstream tasks, such as geolocalization, LMMs struggle. In this work, we propose solving this problem by introducing a conversational model, GAEA, that provides information regarding the location of an image as the user requires. No large-scale dataset enabling the training of such a model exists. Thus, we propose GAEA-1.4M, a comprehensive dataset comprising over 800k images and approximately 1.4M question-answer pairs, constructed by leveraging OpenStreetMap (OSM) attributes and geographical context clues. For quantitative evaluation, we propose a diverse benchmark, GAEA-Bench, comprising 3.5k image-text pairs to evaluate conversational capabilities equipped with diverse question types. We consider 11 state-of-the-art open-source and proprietary LMMs and demonstrate that GAEA significantly outperforms the best open-source model, LLaVA-OneVision, by 18.2% and the best proprietary model, GPT-4o, by 7.2%. Our dataset, model and codes are available.",
+  "history": "Submission history From: Ron Campos [ view email ] [v1] Thu, 20 Mar 2025 17:59:47 UTC (7,329 KB) [v2] Mon, 24 Mar 2025 14:29:42 UTC (7,329 KB) [v3] Wed, 3 Sep 2025 02:03:16 UTC (5,928 KB)",
+  "comments": "The dataset and code used in this submission is available at: this https URL",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

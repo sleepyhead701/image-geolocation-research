@@ -1,0 +1,151 @@
+{
+  "filename": "F:\\geoguessr\\outputs\\tong_hop_ket_qua_20261211\\Tong_hop_ket_qua_GeoGuessr_20261211.xlsx",
+  "geoRows": {
+    "old_ref336": 8,
+    "old_frozen672": 9,
+    "old_lora504": 10,
+    "old_rerank504": 11,
+    "old_lora672": 12,
+    "lora_rerank23357": 13,
+    "baseline": 14,
+    "baseline_global_release": 15,
+    "frozen672_linear_ce": 16,
+    "frozen672_linear_la_tau025": 17,
+    "frozen672_linear_la_tau05": 18,
+    "frozen672_linear_la_tau075": 19,
+    "frozen672_linear_la_tau1": 20,
+    "lora672_linear_ce": 21,
+    "lora672_linear_la_tau025": 22,
+    "lora672_linear_la_tau05": 23,
+    "lora672_linear_la_tau075": 24,
+    "lora672_linear_la_tau1": 25,
+    "linear_la_global": 26,
+    "linear_la_rerank": 27,
+    "extra_e2": 28,
+    "random4": 29,
+    "gradcam4": 30,
+    "finer4": 31,
+    "uniform_dense": 32,
+    "xai_dense": 33,
+    "random_uniform_fusion": 34,
+    "finer_xai_fusion": 35,
+    "linear_ce_global": 36,
+    "linear_ce_classwise_rerank": 37,
+    "crop_gate_mlp_control": 38,
+    "crop_gate": 39,
+    "candidate_gate_mlp_control": 40,
+    "candidate_gate": 41,
+    "original_crops_retrained": 42,
+    "clahe_crops": 43,
+    "km_ltsoups_global": 44,
+    "km_ltsoups_rerank": 45,
+    "classifier_tau05_global": 46,
+    "classifier_tau05_fixed_rerank": 47,
+    "kmeans_final": 48,
+    "full_global": 49,
+    "full_final": 50,
+    "pilot_base": 51,
+    "pilot_cr": 52,
+    "release406": 53,
+    "pilot_cue": 54
+  },
+  "refs": {
+    "qwen4": {
+      "sheet": "Benchmark_OSV",
+      "row": 8
+    },
+    "qwen8": {
+      "sheet": "Benchmark_OSV",
+      "row": 9
+    },
+    "llava": {
+      "sheet": "Benchmark_OSV",
+      "row": 10
+    },
+    "zs": {
+      "sheet": "Benchmark_OSV",
+      "row": 11
+    },
+    "gr_old": {
+      "sheet": "Benchmark_OSV",
+      "row": 12
+    },
+    "gr_new": {
+      "sheet": "Benchmark_OSV",
+      "row": 13
+    },
+    "gr_ll_old": {
+      "sheet": "Benchmark_OSV",
+      "row": 14
+    },
+    "gr_ll_new": {
+      "sheet": "Benchmark_OSV",
+      "row": 15
+    },
+    "gr_parsed": {
+      "sheet": "Benchmark_OSV",
+      "row": 16
+    },
+    "osv_ext_global": {
+      "sheet": "Benchmark_OSV",
+      "row": 21
+    },
+    "osv_ext_rerank": {
+      "sheet": "Benchmark_OSV",
+      "row": 22
+    },
+    "osv_native_global": {
+      "sheet": "Benchmark_OSV",
+      "row": 23
+    },
+    "osv_native_rerank": {
+      "sheet": "Benchmark_OSV",
+      "row": 24
+    }
+  },
+  "previews": [
+    [
+      "Tong_hop",
+      "B2:K29"
+    ],
+    [
+      "Tong_hop",
+      "B31:K57"
+    ],
+    [
+      "Tong_hop",
+      "B59:K71"
+    ],
+    [
+      "GeoGuessr",
+      "B2:P14"
+    ],
+    [
+      "GeoGuessr",
+      "B43:P54"
+    ],
+    [
+      "Benchmark_OSV",
+      "B2:M16"
+    ],
+    [
+      "Benchmark_OSV",
+      "B19:M29"
+    ],
+    [
+      "Tung_seed",
+      "B2:J16"
+    ],
+    [
+      "Jobs_sau_13_11",
+      "B2:I16"
+    ]
+  ],
+  "rows": {
+    "GeoGuessr": 47,
+    "Benchmark": 9,
+    "OSV": 4,
+    "seedFiles": 278,
+    "jobs": 82
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "job_id": "65755",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_xai_rerank_20261119_200509",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_xai_rerank_20261119_200509",
+  "gpu": "H200 MIG 2g.35gb",
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_xai_rerank_20261119_200509_65755.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_xai_rerank_20261119_200509_65755.err",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "head_training_runs": 24,
+  "input_images_per_seed": 49996,
+  "time_limit": "2-00:00:00",
+  "cpus": 8,
+  "ram": "32G",
+  "reference_job": "23357",
+  "reference_macro_f1_mean": 0.6431823491865656,
+  "methods": [
+    "Grad-CAM crop control",
+    "Finer-CAM Top5 crops",
+    "XAI-weighted dense pooling",
+    "crop+dense feature fusion",
+    "matched random/uniform/extra-E2 controls"
+  ],
+  "selection": "Validation epoch/lambda/branch; sealed before test. No true labels in region selection.",
+  "full_split": {
+    "train": 34997,
+    "val": 7495,
+    "test": 7504
+  },
+  "checks": "Tiny real CLIP/LoRA gradients, forward invariance, fixed Top5, cache resume, real source hashes, bash/Slurm preflight",
+  "test_summary": "...............                                                          [100%]\n15 passed in 16.87s",
+  "monitoring_requested": false
+}

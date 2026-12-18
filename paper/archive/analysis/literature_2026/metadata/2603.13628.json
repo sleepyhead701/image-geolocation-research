@@ -1,0 +1,26 @@
+{
+  "arxiv_id": "2603.13628",
+  "url": "https://arxiv.org/abs/2603.13628",
+  "checked_on": "2026-10-20",
+  "title": "Locatability-Guided Adaptive Reasoning for Image Geo-Localization with Vision-Language Models",
+  "authors": [
+    "Yu, Bo",
+    "Yang, Fengze",
+    "Liu, Yiming",
+    "Wang, Chao",
+    "Luo, Xuewen",
+    "Li, Taozhe",
+    "Ke, Ruimin",
+    "Zhou, Xiaofan",
+    "Liu, Chenxi"
+  ],
+  "first_submission": "2026/03/13",
+  "abstract": "Abstract: The emergence of Vision-Language Models (VLMs) has introduced new paradigms for global image geo-localization through retrieval-augmented generation (RAG) and reasoning-driven inference. However, RAG methods are constrained by retrieval database quality, while reasoning-driven approaches fail to internalize image locatability, relying on inefficient, fixed-depth reasoning paths that increase hallucinations and degrade accuracy. To overcome these limitations, we introduce an Optimized Locatability Score that quantifies an image's suitability for deep reasoning in geo-localization. Using this metric, we curate Geo-ADAPT-51K, a locatability-stratified reasoning dataset enriched with augmented reasoning trajectories for complex visual scenes. Building on this foundation, we propose a two-stage Group Relative Policy Optimization (GRPO) curriculum with customized reward functions that regulate adaptive reasoning depth, visual grounding, and hierarchical geographical accuracy. Our framework, Geo-ADAPT, learns an adaptive reasoning policy, achieves state-of-the-art performance across multiple geo-localization benchmarks, and substantially reduces hallucinations by reasoning both adaptively and efficiently.",
+  "history": "Submission history From: Bo Yu [ view email ] [v1] Fri, 13 Mar 2026 22:21:00 UTC (18,470 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

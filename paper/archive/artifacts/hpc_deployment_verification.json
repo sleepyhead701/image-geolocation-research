@@ -1,0 +1,31 @@
+{
+  "job_id": 10009,
+  "submitted_at_utc": "2026-11-04T19:13:01.467654+00:00",
+  "remote_root": "/datastore/binhvp/phucdt",
+  "phase": "prepared_training_deferred",
+  "source_archive_sha256": "629a398efd9bede3a6f1fc00423feffd6c55962a8655591db1869bcba5186ed5",
+  "dataset_verified": {
+    "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+    "images": 49996,
+    "labels": 124
+  },
+  "resources": {
+    "partition": "small",
+    "gres": "gpu:1g.18gb:1",
+    "cpus": 6,
+    "ram_gb": 24,
+    "max_hours": 71
+  },
+  "stdout_log": "/datastore/binhvp/phucdt/logs/geofusion_10009.out",
+  "stderr_log": "/datastore/binhvp/phucdt/logs/geofusion_10009.err",
+  "results": "/datastore/binhvp/phucdt/runs/fusion_v1/test/metrics.json",
+  "note": "User requested code and environment preparation only; pending job 10009 cancelled. Submit a new job manually when ready.",
+  "auto_start": false,
+  "cancelled_job_ids": [
+    10009
+  ],
+  "updated_at_utc": "2026-11-04T19:15:35.637548+00:00",
+  "current_source_archive_sha256": "ada3363205c8b286c8dcf5f1c92e322a438ae210742dd125fd6af5f94d7c648d",
+  "code_files_verified": 112,
+  "access_guide": "/datastore/binhvp/phucdt/projects/geoguessr/TRUY_CAP_HPC.md"
+}

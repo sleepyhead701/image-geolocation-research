@@ -1,0 +1,15 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_osv_prepare_repair_20261119_214913",
+  "prepared": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_prepare_v2_20261119_214913",
+  "evaluation_output": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913",
+  "preparation_job": "66806",
+  "evaluation_job": "66808",
+  "replaces_failed_prepare": "66091",
+  "replaces_cancelled_eval": "66206",
+  "preparation_ram": "64G",
+  "algorithm": "Lossless compressed thumbnails and packed validity masks; same thresholds",
+  "prepare_log": "/datastore/binhvp/DinhThienPhuc/logs/osv_prepare_v2_20261119_214913_66806.out",
+  "evaluation_log": "/datastore/binhvp/DinhThienPhuc/logs/osv_eval_repaired_20261119_214913_66808.out",
+  "tests": ".....                                                                    [100%]\n5 passed in 13.58s",
+  "input_test_data_unchanged": true
+}

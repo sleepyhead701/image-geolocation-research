@@ -1,0 +1,22 @@
+{
+  "job_id": "23357",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_lora_rerank_20261113_185850",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_lora_rerank_20261113_185850",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "gpu": "H200 MIG 2g.35gb",
+  "time_limit": "12:00:00",
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_lora_rerank_20261113_185850_23357.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_lora_rerank_20261113_185850_23357.err",
+  "comparison": "Exact LoRA672 global versus LoRA672 plus classwise rerank",
+  "local_encoder": "Same adapted encoder per seed; 4 E2 crops at 336",
+  "full_split": {
+    "train": 34997,
+    "val": 7495,
+    "test": 7504
+  },
+  "checks": "Unit tests, cache/head resume, fixed Top5, original-frame masking, checkpoint provenance, bash and Slurm preflight"
+}

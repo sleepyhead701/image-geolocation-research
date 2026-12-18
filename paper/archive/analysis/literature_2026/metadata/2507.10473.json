@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2507.10473",
+  "url": "https://arxiv.org/abs/2507.10473",
+  "checked_on": "2026-10-20",
+  "title": "GT-Loc: Unifying When and Where in Images Through a Joint Embedding Space",
+  "authors": [
+    "Shatwell, David G.",
+    "Dave, Ishan Rajendrakumar",
+    "Swetha, Sirnam",
+    "Shah, Mubarak"
+  ],
+  "first_submission": "2025/07/14",
+  "abstract": "Abstract: Timestamp prediction aims to determine when an image was captured using only visual information, supporting applications such as metadata correction, retrieval, and digital forensics. In outdoor scenarios, hourly estimates rely on cues like brightness, hue, and shadow positioning, while seasonal changes and weather inform date estimation. However, these visual cues significantly depend on geographic context, closely linking timestamp prediction to geo-localization. To address this interdependence, we introduce GT-Loc, a novel retrieval-based method that jointly predicts the capture time (hour and month) and geo-location (GPS coordinates) of an image. Our approach employs separate encoders for images, time, and location, aligning their embeddings within a shared high-dimensional feature space. Recognizing the cyclical nature of time, instead of conventional contrastive learning with hard positives and negatives, we propose a temporal metric-learning objective providing soft targets by modeling pairwise time differences over a cyclical toroidal surface. We present new benchmarks demonstrating that our joint optimization surpasses previous time prediction methods, even those using the ground-truth geo-location as an input during inference. Additionally, our approach achieves competitive results on standard geo-localization tasks, and the unified embedding space facilitates compositional and text-based image retrieval.",
+  "history": "Submission history From: David G. Shatwell [ view email ] [v1] Mon, 14 Jul 2025 16:54:57 UTC (11,651 KB) [v2] Fri, 25 Jul 2025 21:08:55 UTC (11,651 KB)",
+  "comments": "Accepted in ICCV2025",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

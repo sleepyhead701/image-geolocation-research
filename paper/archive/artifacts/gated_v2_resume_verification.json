@@ -1,0 +1,16 @@
+{
+  "smoke_run": true,
+  "interruption_and_resume_verified": true,
+  "completed_epochs": [
+    1,
+    2
+  ],
+  "scheduler_last_epoch": 2,
+  "optimizer_step_values": [
+    2,
+    4
+  ],
+  "partial_test_export_recovered": true,
+  "baseline_unchanged": true,
+  "baseline_signature": "5dd5dd4af89a9a89afe50a259cc3d32d4c485317941c1f998591e38d29e3819a"
+}

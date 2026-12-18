@@ -1,0 +1,28 @@
+{
+  "job_id": "26051",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_linear_la_20261113_231849",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_linear_la_20261113_231849",
+  "gpu": "H200 MIG 2g.35gb",
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_linear_la_20261113_231849_26051.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_linear_la_20261113_231849_26051.err",
+  "families": [
+    "frozen672",
+    "lora672"
+  ],
+  "taus": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "head_training_runs": 30,
+  "input": "Verified cached embeddings only; encoders and rerank unchanged",
+  "time_limit": "02:00:00",
+  "checks": "Linear gradients, LA sign, seed/cache provenance, head resume, real cache hashes, bash and Slurm preflight"
+}

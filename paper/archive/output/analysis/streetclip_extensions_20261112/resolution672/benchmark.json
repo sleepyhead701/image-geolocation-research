@@ -1,0 +1,27 @@
+{
+  "gpu": "NVIDIA H200 MIG 2g.35gb",
+  "results": [
+    {
+      "width": 504,
+      "height": 224,
+      "patches": 576,
+      "batch_size": 4,
+      "images": 32,
+      "seconds": 0.49967033276334405,
+      "images_per_second": 64.04222524685285,
+      "peak_allocated_gib": 1.259343147277832
+    },
+    {
+      "width": 672,
+      "height": 294,
+      "patches": 1008,
+      "batch_size": 4,
+      "images": 32,
+      "seconds": 0.7118161371909082,
+      "images_per_second": 44.955429257734906,
+      "peak_allocated_gib": 1.3307628631591797
+    }
+  ],
+  "timing_scope": "PIL resize, processor, transfer and encoder; excludes image disk reads",
+  "note": "Single allocation measurement with the same 32 validation images and batch size."
+}

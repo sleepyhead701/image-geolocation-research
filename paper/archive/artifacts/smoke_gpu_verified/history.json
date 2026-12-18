@@ -1,0 +1,34 @@
+[
+  {
+    "epoch": 1,
+    "phase": "head",
+    "train_weighted_loss": 3.083483934402466,
+    "optimizer_steps": 2,
+    "skipped_amp_steps": 0,
+    "grad_scale": 1024.0,
+    "val_nll": 4.777639627456665,
+    "val_macro_f1_supported": 0.0,
+    "val_top1": 0.0,
+    "val_top3": 0.0,
+    "val_top5": 0.0,
+    "val_evaluated_labels": 2,
+    "lr_head": 0.001,
+    "seconds": 11.448405600036494
+  },
+  {
+    "epoch": 2,
+    "phase": "fine_tune",
+    "train_weighted_loss": 6.503228664398193,
+    "optimizer_steps": 2,
+    "skipped_amp_steps": 0,
+    "grad_scale": 1024.0,
+    "val_nll": 4.767290830612183,
+    "val_macro_f1_supported": 0.0,
+    "val_top1": 0.0,
+    "val_top3": 0.0,
+    "val_top5": 0.0,
+    "val_evaluated_labels": 2,
+    "lr_head": 0.0005,
+    "seconds": 29.68634509999538
+  }
+]

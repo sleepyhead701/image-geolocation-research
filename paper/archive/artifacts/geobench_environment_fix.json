@@ -1,0 +1,40 @@
+{
+  "changes": [
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143954/legacy_setup.py",
+      "old_sha256": "a134163a314d9fd1d91a87249818e2eeb228f5b567e1af9d279760382d2e7598",
+      "new_sha256": "b6e4372d1440833c38715b1be45b830f80ab6e71c21d952c491112040add2f0d",
+      "reason": "Install confirmed missing Accelerate/einops/SentencePiece into isolated overlays; foundation environment untouched"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_145455/hpc/setup_geobench_peft.py",
+      "old_sha256": "224aad7ca26531487cca1c918bc50d89cca6b4cb7ec5ccb5987dcacb287241ad",
+      "new_sha256": "ed7fe44de69b36025cc0fde995e5cc1128c3361afb2e0f041d6e2448dcc7f480",
+      "reason": "Install confirmed missing Accelerate/einops/SentencePiece into isolated overlays; foundation environment untouched"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/projects/geobench_gps_20261121_144522/hpc/setup_geobench_gps.py",
+      "old_sha256": "464758b6cee158880a39a9d2eed1342aac356ba62832fbd85ab33bef03397890",
+      "new_sha256": "3a16ea331367d8d4ff4e18ef1bf231da536e257e6c0fb0c271fbd1b62729970d",
+      "reason": "Install confirmed missing Accelerate/einops/SentencePiece into isolated overlays; foundation environment untouched"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143954/legacy_setup.py",
+      "old_sha256": "b6e4372d1440833c38715b1be45b830f80ab6e71c21d952c491112040add2f0d",
+      "new_sha256": "b6e4372d1440833c38715b1be45b830f80ab6e71c21d952c491112040add2f0d",
+      "reason": "Install confirmed missing Accelerate/einops/SentencePiece into isolated overlays; foundation environment untouched"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_145455/hpc/setup_geobench_peft.py",
+      "old_sha256": "ed7fe44de69b36025cc0fde995e5cc1128c3361afb2e0f041d6e2448dcc7f480",
+      "new_sha256": "ed7fe44de69b36025cc0fde995e5cc1128c3361afb2e0f041d6e2448dcc7f480",
+      "reason": "Install confirmed missing Accelerate/einops/SentencePiece into isolated overlays; foundation environment untouched"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/projects/geobench_gps_20261121_144522/hpc/setup_geobench_gps.py",
+      "old_sha256": "3a16ea331367d8d4ff4e18ef1bf231da536e257e6c0fb0c271fbd1b62729970d",
+      "new_sha256": "363e433ca70807c05089b86f732b95b56ebecc1fbde5481956914a6018e3c81f",
+      "reason": "Install confirmed missing Accelerate/einops/SentencePiece into isolated overlays; foundation environment untouched"
+    }
+  ]
+}

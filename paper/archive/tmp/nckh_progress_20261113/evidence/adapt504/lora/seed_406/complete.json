@@ -1,0 +1,73 @@
+{
+  "samples": 7504,
+  "num_output_labels": 124,
+  "evaluated_labels": 111,
+  "label_coverage": 0.8951612903225806,
+  "unsupported_labels": [
+    "Antarctica",
+    "Armenia",
+    "Belarus",
+    "Gibraltar",
+    "Mozambique",
+    "Nepal",
+    "Pitcairn Islands",
+    "Qatar",
+    "South Georgia and South Sandwich Islands",
+    "South Sudan",
+    "Svalbard and Jan Mayen",
+    "Tanzania",
+    "Venezuela"
+  ],
+  "macro_f1_supported": 0.6101038805002267,
+  "weighted_f1": 0.8553422585216042,
+  "top1_accuracy": 0.8536780383795309,
+  "top3_accuracy": 0.9521588486140725,
+  "top5_accuracy": 0.9724147121535182,
+  "unweighted_nll": 0.5051265627082223,
+  "train_majority_label": "United States",
+  "majority_baseline_accuracy": 0.24080490405117272,
+  "cohorts_by_unique_image_count": {
+    "1-19": {
+      "total_labels": 37,
+      "evaluated_labels": 24,
+      "samples": 36,
+      "macro_f1_supported": 0.3659722222222222,
+      "top1_accuracy": 0.6111111111111112,
+      "top3_accuracy": 0.6944444444444444,
+      "top5_accuracy": 0.8055555555555556
+    },
+    "20-99": {
+      "total_labels": 31,
+      "evaluated_labels": 31,
+      "samples": 269,
+      "macro_f1_supported": 0.5817204505556387,
+      "top1_accuracy": 0.6394052044609665,
+      "top3_accuracy": 0.8921933085501859,
+      "top5_accuracy": 0.929368029739777
+    },
+    "100-499": {
+      "total_labels": 33,
+      "evaluated_labels": 33,
+      "samples": 1040,
+      "macro_f1_supported": 0.6481851199030936,
+      "top1_accuracy": 0.6971153846153846,
+      "top3_accuracy": 0.8980769230769231,
+      "top5_accuracy": 0.9394230769230769
+    },
+    "500+": {
+      "total_labels": 23,
+      "evaluated_labels": 23,
+      "samples": 6159,
+      "macro_f1_supported": 0.8484675860071708,
+      "top1_accuracy": 0.8908913784705309,
+      "top3_accuracy": 0.9654164637116415,
+      "top5_accuracy": 0.9808410456242896
+    }
+  },
+  "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+  "expected_split_samples": 7504,
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "split": "test",
+  "checkpoint_epoch": 4,
+  "checkpoint_sha256": "a3073be71ce824db58d39b26272a191b5f9df8dba6813b8ef1eee277f5aebb9e"
+}

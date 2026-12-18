@@ -1,0 +1,74 @@
+PHẦN BỔ SUNG ĐỂ HOÀN THÀNH PHẠM VI NGHIÊN CỨU LOCAL EVIDENCE
+Ngày 14/12/2026.
+
+Đính chính phạm vi: Job 391711 trước đó chỉ chạy E0–E5, chưa thực hiện toàn bộ
+yêu cầu. Việc tự giới hạn authorization thành "exactly one CPU-only study" là
+diễn giải của agent, không phải yêu cầu người dùng bỏ giai đoạn 2/OSV.
+Giữ nguyên lịch sử và kết quả E0–E5; bổ sung code và một job cho phần còn thiếu.
+
+ĐÃ TRIỂN KHAI
+E6_pair_crop: crop feature + |local delta| + mean hai local logits -> MLP.
+E7_global_context: E6 + global feature, |global delta|, mean global logits,
+                  độ tương đồng crop/toàn cảnh.
+E8_candidate_embedding: E6 + tổng và trị tuyệt đối chênh lệch hai embedding
+                       quốc gia lấy từ các hàng local classifier đã đóng băng.
+E9_full: tất cả đầu vào trên.
+E10_selective: dùng mạng E9 trên ảnh baseline chưa tự tin hoặc các nhánh bất
+              đồng; chính sách/ngưỡng chọn hoàn toàn bằng validation.
+
+Projection 768->16; MLP một hidden layer 48, SiLU; softmax qua bốn crop.
+Đầu vào ứng viên đối xứng: eA+eB, |eA-eB|, |delta|, mean logits.
+Đảo A/B giữ trọng số, đổi dấu margin. Candidate permutation làm hoán vị điểm.
+Không có nhãn thật, tần suất lớp hoặc nhãn train trong input của gate.
+Nhãn train chỉ dùng để tính loss nếu đã nằm trong global Top10; không chèn nhãn.
+Trọng số attention không tự chứng minh khả năng đọc chữ hoặc phát hiện vật thể.
+
+HUẤN LUYỆN VÀ ĐỐI CHỨNG
+Đóng băng encoder và mọi classifier cũ. Mỗi nhánh/seed khởi tạo gate độc lập.
+LA-CE trên G + 0,9*P trong các ứng viên train được bao phủ, tau=0,5.
+Tần suất prior lấy đúng train của dataset đang chạy, không lấy test/validation.
+Cache dense train cũ là ephemeral và đã không còn: không giả lập dense train.
+Dense hiện diện và được chọn lại hệ số trên Geo validation/test từ cache gốc.
+Đây là lựa chọn objective cho gate; không báo là đã tối ưu toàn bộ fusion khi train.
+AdamW lr=0,001, weight decay=0,0001; batch 256; tối đa 30 epoch; patience 8.
+Hệ số gamma/beta: 0; 0,125; 0,25; 0,5; 0,75; 1; 1,5; alpha_raw=0,9*gamma.
+Validation so sánh cả thay LME và giữ LME rồi cộng P, cùng grid cho các nhánh.
+Checkpoint phải có ít nhất một epoch cập nhật; chọn checkpoint theo fusion với
+gamma>0. Sau đó chọn hệ số gồm gamma=0 để có baseline fallback riêng biệt.
+Không gọi checkpoint ngẫu nhiên epoch 0 là thành phần đã huấn luyện.
+E9_uniform_gate_control dùng checkpoint/hệ số E9 nhưng ép crop weights đều,
+để kiểm tra thay đổi có thực sự phụ thuộc trọng số vùng đã học.
+E10 có code inference chỉ gọi gate cho ảnh được chọn; full E9 vẫn được chấm
+riêng trong nghiên cứu để tính paired diagnostics và đối chứng tính toán.
+
+Giữ ba seed 406/407/408, bốn crop, Top10, trả Top5, split Geo nguyên trạng.
+Chọn epoch, hệ số, policy bằng validation; khóa đủ tất cả nhánh/ba seed trước
+khi chấm test của mỗi dataset. E0 phải tái hiện đúng baseline 65,727508% trên Geo.
+Xuất checkpoint, history, validation grid, prediction CSV, per-class F1,
+confusion matrix, paired fixes/harm, coverage, case logits/weights/margins.
+
+OSV: PHẠM VI THỰC TẾ VÀ GIỚI HẠN
+Dữ liệu có sẵn là subset spatial OSV-5M: 100.000 train, 10.000 val, 10.000 test.
+Đây không phải chạy toàn bộ khoảng năm triệu ảnh của OSV-5M.
+Encoder và head OSV cũ được huấn luyện riêng từ StreetCLIP gốc; không lấy LoRA,
+classifier, gate, ảnh hoặc trọng số học từ GeoGuessr đưa sang OSV.
+Gate OSV khởi tạo/huấn luyện mới theo đúng train OSV, cùng các ablation E6–E10.
+Chạy thêm E0–E5 trên OSV để có đủ đối chứng aggregation.
+Global Top10 áp dụng thống nhất; baseline OSV cũ trong báo cáo là Top5 nên
+phải tách riêng khỏi baseline Top10 được tái hiện trong thí nghiệm mới.
+Chưa có uniform dense OSV head tương thích: beta=0 ở TẤT CẢ nhánh OSV,
+chỉ kiểm chứng cơ chế local evidence; không tuyên bố tái lập toàn bộ fusion Geo.
+Giữ chính xác tiền xử lý checkpoint/cache OSV cũ (footer và UI masks cũ).
+Không đổi view khi inference vì sẽ làm lệch train/cache. Giới hạn này được
+ghi trong mọi protocol; chưa có claim về pipeline OSV đã sửa tiền xử lý.
+Các cohort "1–19" cũ là metadata GeoGuessr, không phải độ hiếm OSV. Báo thêm
+cohort theo số ảnh train OSV thật, không nhập nhằng hai cách định nghĩa.
+Cache test OSV chưa có đủ bốn crop nên trích xuất test sau khi khóa cấu hình,
+dùng đúng encoder/view OSV cũ, lưu cache mới riêng; không đè file nguồn.
+
+TÀI NGUYÊN VÀ TÍNH TRUNG THỰC
+Một job tuần tự: Geo E6–E10 rồi OSV đối chứng + E6–E10; tối đa một MIG 35GB.
+Slurm 20h, timeout thực thi 18h; không requeue hoặc tự nộp thêm job.
+Giữ job LT-Soups Random 308698 đang hold và các job người khác nguyên trạng.
+Tình trạng code/test/submission khác với tình trạng hoàn tất kết quả.
+Chỉ ghi COMPLETED sau khi Slurm và complete.json chứng minh đủ ba seed/dataset.

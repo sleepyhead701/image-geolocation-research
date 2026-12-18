@@ -1,0 +1,9 @@
+{
+  "cpu_only": true,
+  "synthetic_embedding_not_test_image": true,
+  "gps_samples": 64,
+  "flow_steps": 80,
+  "finite": true,
+  "seconds": 15.630066548998002,
+  "parameters": 36034563
+}

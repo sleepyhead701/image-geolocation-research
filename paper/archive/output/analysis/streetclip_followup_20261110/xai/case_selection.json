@@ -1,0 +1,57 @@
+{
+  "seed": 407,
+  "selection_seed": 406,
+  "checkpoint": "cosine_la_tau05",
+  "uses_prototype": false,
+  "selection": "Stratified by class support, before reading predictions",
+  "cases": [
+    {
+      "group": "1_19",
+      "path": "Martinique/canvas_1630014096.jpg"
+    },
+    {
+      "group": "1_19",
+      "path": "Andorra/canvas_1629768327.jpg"
+    },
+    {
+      "group": "1_19",
+      "path": "Madagascar/canvas_1630017983.jpg"
+    },
+    {
+      "group": "20_99",
+      "path": "Serbia/canvas_1630047502.jpg"
+    },
+    {
+      "group": "20_99",
+      "path": "Iceland/canvas_1630282406.jpg"
+    },
+    {
+      "group": "20_99",
+      "path": "Slovenia/canvas_1630106170.jpg"
+    },
+    {
+      "group": "100_499",
+      "path": "Philippines/canvas_1630221388.jpg"
+    },
+    {
+      "group": "100_499",
+      "path": "Greece/canvas_1629567109.jpg"
+    },
+    {
+      "group": "100_499",
+      "path": "Peru/canvas_1629714348.jpg"
+    },
+    {
+      "group": "500_12014",
+      "path": "Norway/canvas_1629771238.jpg"
+    },
+    {
+      "group": "500_12014",
+      "path": "Sweden/canvas_1629482036.jpg"
+    },
+    {
+      "group": "500_12014",
+      "path": "Australia/canvas_1630291572.jpg"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "verified_at_utc": "2026-12-10T18:20:27.077895+00:00",
+  "zip_entries_verified": 94,
+  "files": [
+    {
+      "path": "Bao_cao_NCKH_bo_sung_sau_XAI_20261211.docx",
+      "bytes": 1304552,
+      "sha256": "4db1231bf322eaa5240d1d5256d73e51feae2615416798ab5fc2fc3e04824c0a"
+    },
+    {
+      "path": "Bao_cao_NCKH_bo_sung_sau_XAI_20261211.pdf",
+      "bytes": 744642,
+      "sha256": "0def3b24ce46b12ec808f13f2e8df1e70edaae8025cc874e754d46a96e2856dc"
+    },
+    {
+      "path": "Tron_bo_bao_cao_va_phu_luc_20261211.zip",
+      "bytes": 16243297,
+      "sha256": "e87cc0f8c4479331070709c129f20a9b6eb1f5d96d54e713aa4aee420cc4f656"
+    }
+  ]
+}

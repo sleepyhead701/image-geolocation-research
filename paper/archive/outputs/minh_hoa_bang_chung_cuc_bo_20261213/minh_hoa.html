@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vùng ảnh nào phân biệt được hai quốc gia?</title>
+<style>
+*{box-sizing:border-box}body{--ink:#142f43;--teal:#007566;--blue:#3d58a1;--line:#d6e0e4;--paper:#f2f5f5;--muted:#4b6272;margin:0;background:var(--paper);font:16px/1.5 "Segoe UI",Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main,header div{width:min(1120px,94%);margin:auto}header{color:white;background:#102d40;padding:24px 0 27px}header small,.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.1px;text-transform:uppercase}header small{color:#93e7d5}h1,h2,h3,p{margin:0}h1{line-height:1.18;margin:6px 0 9px;font-size:clamp(27px,3.5vw,38px);letter-spacing:-.7px}header p{max-width:97ch;color:#e1ebed}main{padding:20px 0 40px}.eyebrow{color:var(--teal)}button{font:inherit;font-size:14px;cursor:pointer;background:white;border:1px solid #b6c9cc;border-radius:8px;color:#254156;padding:9px 14px;font-weight:600}button:hover{background:#e3eeed}button[aria-pressed=true]{background:#114d49;color:white;border-color:#114d49}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #d39346;outline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:15px}#reset{margin-left:auto;background:transparent}section,details,article{background:white;border:1px solid var(--line);border-radius:12px;padding:18px 20px}h2{font-size:20px;line-height:1.35}h3{font-size:16px}.note{font-size:14px;color:var(--muted);margin-top:4px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:15px 0;padding:0 2px}.controls label{display:grid;grid-template-columns:1fr auto;font-size:14px;font-weight:600;gap:3px;color:#284659}.controls input{grid-column:1/-1}.controls output{font-size:16px}.a{color:var(--teal)}.b{color:var(--blue)}input{cursor:pointer;accent-color:var(--teal);min-width:0;width:100%;margin:0;height:23px}input.b{accent-color:var(--blue)}.row{display:grid;grid-template-columns:1fr 1.32fr 1.32fr .55fr 1.02fr;gap:20px;align-items:center;padding:11px 10px;border-top:1px solid var(--line);font-size:15px}.row.hot{background:#e6f5ef;border-radius:7px}.row:first-child{border-top:none;font-size:14px;font-weight:650;padding:12px 10px 9px}.row label,.bars{display:grid;grid-template-columns:minmax(0,1fr) 39px;gap:8px;align-items:center}.bars{grid-template-columns:minmax(0,1fr) 56px;font-weight:650}.row output{text-align:right;font-weight:600}.row label span,.caption{display:none}.track{background:#e1e9e9;border-radius:4px;overflow:hidden}.bar{display:block;height:10px;background:var(--teal);border-radius:4px;transition:width .12s}.row .name{font-weight:600}.call{margin-top:8px;padding:12px 14px;background:#eef3f7;border-radius:6px;font-size:15px}.results{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0}.results article{border-top:4px solid #688098}.results article:last-child{border-top-color:var(--teal)}.pick{font-size:25px;line-height:1.25;font-weight:700;margin:4px 0}.calc{font-size:15px;line-height:1.55;color:#455f6d}.why{margin:0 0 16px;padding:15px 19px;border-left:4px solid #b57c33;background:#fff4e0}.why b{color:#754719}summary{cursor:pointer;font-weight:600}details p{margin:12px 0 3px;max-width:100ch}details a{color:#1f6282}footer{font-size:14px;padding:14px 3px;color:var(--muted)}.formula{font-family:Consolas,monospace;color:#104c4c}
+@media(max-width:760px){.row{gap:10px;grid-template-columns:1fr 1fr}.row:first-child{display:none}.row .name{grid-column:1/-1}.row label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px}.row label span{display:block;grid-column:1/-1;font-size:13px}.caption{display:inline;font-size:13px}.bars .caption{display:block;grid-column:1/-1}.bars{gap:2px 6px}section,details,article{padding:14px 12px}.results,.controls{grid-template-columns:1fr;gap:10px}.results .pick{font-size:21px}#reset{margin-left:0}button{padding:8px 10px}nav{gap:6px}header{padding:19px 0}body{font-size:15px}.controls{gap:8px}.row:first-child+.row{margin-top:12px}.row input{height:28px}}
+</style></head><body>
+<header><div><small>Minh họa tương tác · Một ảnh, hai giả thuyết</small><h1>Vùng nào giúp phân biệt hai quốc gia?</h1><p>Giả sử ảnh chụp ở Việt Nam. Xem điều gì xảy ra khi thay đối thủ hoặc khi mô hình đọc sai biển hiệu. Tất cả điểm trong ví dụ đều giả định, không phải xác suất hay kết quả thực nghiệm.</p></div></header>
+<main>
+<nav aria-label="Chọn ví dụ"><button data-ex="0" aria-pressed="true">1 · Việt Nam và Thái Lan</button><button data-ex="1" aria-pressed="false">2 · Đổi đối thủ</button><button data-ex="2" aria-pressed="false">3 · Biển hiệu gây nhầm</button><button id="reset">Đặt lại ví dụ</button></nav>
+<section><h2>Điểm mô hình gán cho từng vùng ảnh</h2><p class="note">Kéo thanh trượt để thay điểm. Chênh lệch dương ủng hộ Việt Nam, âm ủng hộ đối thủ. Vùng tô xanh có trọng số theo cặp cao nhất.</p>
+<div id="rows"></div>
+<div class="call" id="most"></div>
+</section>
+<div class="controls">
+<label>Chênh lệch toàn ảnh và dense trước khi thêm crop <output id="gv"></output><input aria-label="Chênh lệch ban đầu" id="gap" type="range" min="-1" max="1" step="0.01" value="-0.30"></label>
+<label>Nhiệt độ T · giảm để tập trung vào ít vùng hơn <output id="tv"></output><input aria-label="Nhiệt độ của trọng số vùng" id="temp" type="range" min="0.03" max="2" step="0.01" value="0.20"></label></div>
+<div class="results" aria-live="polite">
+<article><div class="eyebrow">Cách hiện tại · tính riêng từng nước</div><div class="pick" id="oldpick"></div><p class="calc" id="oldscore"></p><p id="oldwhy" class="note"></p></article>
+<article><div class="eyebrow">Cách thử · so trực tiếp hai nước</div><div class="pick" id="newpick"></div><p class="calc" id="newscore"></p><p id="newwhy" class="note"></p></article></div>
+<div class="why" id="why"></div>
+<details><summary>Công thức và cách mở rộng sang Top-10</summary>
+<p><b>Cách hiện tại.</b> Với mỗi nước c, mô hình gom bốn điểm vùng thành <span class="formula">L(c) = log[Σ exp(ℓᵣ(c)) / 4]</span>. Phần đóng góp trong bảng là L(Việt Nam) − L(đối thủ). Vùng có điểm cao được nhấn mạnh riêng trong từng cột.</p>
+<p><b>Cách thử.</b> Mỗi vùng r có <span class="formula">δᵣ = ℓᵣ(A) − ℓᵣ(B)</span>. Tính <span class="formula">wᵣ = exp(|δᵣ| / T) / Σⱼ exp(|δⱼ| / T)</span>. Dùng độ lớn để chọn trọng số, giữ dấu để biết vùng ủng hộ nước nào. Tổng <span class="formula">M(A,B) = Σ wᵣ δᵣ</span> là chênh lệch do bốn vùng đóng góp.</p>
+<p><b>Minh họa hai nhãn.</b> Cộng phần đóng góp của crop vào chênh lệch ban đầu giữa hai nước. Hệ số cộng của hai phương pháp đều đặt bằng 1 để dễ đọc. Mỗi điểm trên thanh trượt là một giá trị giả định. Tên vùng mô tả chi tiết nổi bật trong crop, không biểu thị mô hình đã phát hiện hay đọc được đối tượng.</p>
+<p><b>Khi có 10 ứng viên.</b> Tính 45 cặp, tận dụng M(B,A) = −M(A,B). Mỗi nước có chín đối thủ. Có thể dùng trung bình chín giá trị M làm điểm cục bộ mới, cộng có trọng số với G + βD và xếp lại. Nếu muốn khớp đúng thang chênh lệch hai nhãn ở trên, hệ số cho trung bình mỗi nước là 0,5 khi K = 2. Với mô hình thật cần chọn hệ số và T trên validation cho từng cách, so với điểm hiện tại cùng ngân sách.</p>
+<p><b>Phép thử quan trọng.</b> So với trọng số đều, log-mean-exp, chọn vùng theo một nhãn và thay đối thủ. Nếu dùng trọng số đều, lấy trung bình chênh lệch giữa từng cặp không tự tạo ra một thứ hạng cục bộ mới so với trung bình logits. Một vùng sai nhưng có chênh lệch lớn cũng có thể lấn át mọi vùng khác.</p>
+</details>
+<footer>Ví dụ chạy trực tiếp trên máy, không cần kết nối mạng. Toàn bộ dự đoán trong trang chỉ minh họa giả thuyết nghiên cứu.</footer></main>
+<script>
+const $=id=>document.getElementById(id);
+const names=['Cây nhiệt đới','Bầu trời','Kiến trúc','Biển hiệu'];
+const examples=[
+ {other:'Thái Lan',a:[.92,.75,.83,.87],b:[.91,.74,.76,.15],gap:-.30},
+ {other:'Indonesia',a:[.92,.75,.83,.87],b:[.90,.74,.13,.82],gap:-.30},
+ {other:'Thái Lan',a:[.92,.75,.83,.15],b:[.91,.74,.76,.87],gap:.30}
+];
+let which=0;
+const num=(x,p=2)=>Math.abs(x).toFixed(p).replace('.',',');
+const fmt=(x,p=2)=>(x<-(1e-9)?'−':x>1e-9?'+':'')+num(x,p);
+const lme=x=>Math.log(x.reduce((sum,v)=>sum+Math.exp(v),0)/x.length);
+function input(k,country,i,val){
+ const id=k+i;
+ return '<label class="'+k+'"><span>'+country+'</span><input id="'+id+'" class="'+k+'" aria-label="'+country+' · '+names[i]+'" type="range" min="0" max="1" step="0.01" value="'+val+'"><output id="'+id+'v"></output></label>';
+}
+function loadCase(n){
+ which=n;
+ const e=examples[n];
+ document.querySelectorAll('[data-ex]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)));
+ $('gap').value=e.gap;$('temp').value=.20;
+ $('rows').innerHTML='<div class="row"><div>Vùng</div><div class="a">Việt Nam</div><div class="b">'+e.other+'</div><div>Chênh</div><div>Trọng số theo cặp</div></div>'+names.map((name,i)=>'<div class="row" id="row'+i+'"><div class="name">'+(i+1)+' · '+name+'</div>'+input('a','Việt Nam',i,e.a[i])+input('b',e.other,i,e.b[i])+'<div><span class="caption">Chênh </span><b id="d'+i+'"></b></div><div class="bars"><span class="caption">Trọng số</span><div class="track"><span class="bar" id="bar'+i+'"></span></div><output id="w'+i+'"></output></div></div>').join('');
+ refresh();
+}
+function refresh(){
+ const e=examples[which],T=+$('temp').value,g=+$('gap').value;
+ $('gv').textContent=fmt(g);$('tv').textContent=num(T);
+ const read=k=>names.map((_,i)=>{const v=+$(k+i).value;$(k+i+'v').textContent=num(v);return v});
+ const a=read('a'),b=read('b'),d=a.map((x,i)=>x-b[i]),w=d.map(x=>Math.exp(Math.abs(x)/T)),sum=w.reduce((x,y)=>x+y),max=Math.max(...w);
+ const best=w.map((x,i)=>Math.abs(x/max-1)<1e-9?i:-1).filter(i=>i>=0);
+ let M=0;
+ w.forEach((x,i)=>{
+  const t=x/sum;M+=t*d[i];
+  $('row'+i).classList.toggle('hot',best.length<4&&best.includes(i));
+  $('d'+i).textContent=fmt(d[i]);$('d'+i).className=d[i]>=0?'a':'b';$('bar'+i).style.width=(100*t)+'%';$('w'+i).textContent=num(100*t,1)+'%';
+ });
+ const old=lme(a)-lme(b);
+ const win=x=>x>1e-9?'Việt Nam':x< -1e-9?e.other:'Hòa';
+ const picks=(key,diff)=>{const x=g+diff;
+  $(key+'pick').textContent=win(x)+'  ·  '+fmt(x,3);
+  $(key+'score').textContent='Ban đầu '+fmt(g,2)+'  |  Vùng ảnh '+fmt(diff,3);
+  $(key+'pick').className='pick '+(x>1e-9?'a':x< -1e-9?'b':'');
+ };
+ picks('old',old);picks('new',M);
+ $('oldwhy').textContent='Điểm sau khi gom riêng từng nước là '+num(lme(a),3)+' và '+num(lme(b),3)+'.';
+ $('newwhy').textContent='Tổng chênh lệch có trọng số của bốn vùng là '+fmt(M,3)+'.';
+ const i=best[0];
+ $('most').textContent=best.length===1?names[i]+' phân biệt hai nước mạnh nhất theo điểm mô hình. Vùng này nhận '+num(w[i]*100/sum,1)+'% trọng số và nghiêng về '+win(d[i])+'.':best.map(i=>names[i]).join(', ')+' có cùng độ chênh lệch tuyệt đối lớn nhất.';
+ let message='Hai cách đang chọn cùng một nước. Thử thay đổi điểm của một vùng hoặc chênh lệch ban đầu.';
+ if(win(g+M)!==win(g+old))message=(g+M>1e-9)?'So theo cặp đưa Việt Nam lên trước. Hãy giảm điểm của Việt Nam ở vùng có trọng số cao nhất để xem quyết định đổi lúc nào.':(g+M< -1e-9?'Cách so theo cặp chọn sai trong ví dụ này. Mô hình có thể rất tự tin về một chi tiết bị hiểu nhầm. Độ chênh lớn chưa bảo đảm độ tin cậy.':'Cách so theo cặp cho hai nước bằng điểm. Thử đổi nhẹ một điểm vùng.');
+ else if(win(g+M)==='Hòa')message='Cả hai cách đều hòa điểm.';
+ $('why').innerHTML='<b>Nhãn thật giả định là Việt Nam.</b> '+message;
+}
+document.querySelectorAll('[data-ex]').forEach((b,i)=>b.addEventListener('click',()=>loadCase(i)));
+$('reset').addEventListener('click',()=>loadCase(which));
+document.querySelector('main').addEventListener('input',refresh);loadCase(0);
+</script></body></html>

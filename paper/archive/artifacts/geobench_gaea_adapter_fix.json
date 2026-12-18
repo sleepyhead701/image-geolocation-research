@@ -1,0 +1,6 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_145455",
+  "old_sha256": "35d0d379c81e8c867c74d759379b65368e1aaf982873107aae550a79d15f747b",
+  "new_sha256": "75dbc753bda35224a84435d701b405eec8bf7ee6ffd925d5954bddfa34aa57f5",
+  "reason": "Map all 392 released GAEA adapter tensors bijectively across Qwen2.5-VL module refactor; no weights discarded"
+}

@@ -1,0 +1,5 @@
+variant,seeds,top1_accuracy_mean,top1_accuracy_std,top3_accuracy_mean,top3_accuracy_std,top5_accuracy_mean,top5_accuracy_std,macro_f1_supported_mean,macro_f1_supported_std,weighted_f1_mean,weighted_f1_std,unweighted_nll_mean,unweighted_nll_std
+sign_gate,1,0.375,0.0,0.625,0.0,0.75,0.0,0.5166666666666666,0.0,0.4916666666666667,0.0,3.967378854751587,0.0
+road_gate,1,0.375,0.0,0.625,0.0,0.75,0.0,0.5166666666666666,0.0,0.4916666666666667,0.0,3.967378854751587,0.0
+both_fixed,1,0.375,0.0,0.625,0.0,0.75,0.0,0.5166666666666666,0.0,0.4916666666666667,0.0,3.967378854751587,0.0
+both_gate,1,0.375,0.0,0.625,0.0,0.75,0.0,0.5166666666666666,0.0,0.4916666666666667,0.0,3.967378854751587,0.0

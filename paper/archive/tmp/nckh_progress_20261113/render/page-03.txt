@@ -1,0 +1,36 @@
+Trang3
+2 Dữ liệu và giao thức đánh giá
+Bàitoánnhậnmộtảnhđườngphốvàdựđoánmộttrong124nhãnquốcgiahoặcvùnglãnhthổ.
+Datasetcó49.997ảnhhợplệ.SaukhibỏmộtảnhtrùngbytebằngSHA256,mọithínghiệmđầyđủ
+dùng49.996ảnhduynhất.Nhãnđượccungcấptheodữliệubanđầu;cácnhãnđượcgiữthốngnhất
+quacácgiaiđoạn.
+Phânhoạch Train Validation Test Nhómảnh
+Splitcũ 34.997 7.497 7.502 SHA256
+Splitmới 34.997 7.495 7.504 SHA256vànhómgầntrùng
+Traincóđủ124nhãn.Validationcó106nhãncóảnhthật,testcó111nhãn.Môhìnhluôncó124đầu
+ra.Macro-F1toàntậplấytrungbìnhtrêncácnhãncógroundtruthtrongsplitđánhgiá;nhãnchưacó
+ảnhthậtđượcghilàchưađượcđánhgiá.
+Top-1tínhtỷlệảnhcónhãnđứngđầuđúng;Top-5tínhtỷlệảnhmànhãnthậtnằmtrongnămdự
+đoán.Macro-F1chomỗinhãntrọngsốngangnhau,vìvậyphảnánhchấtlượngởlớpítảnhrõhơn
+accuracytoàntập.
+Cácnhóm1–19,20–99,100–499và500+đượcxácđịnhbằngsốảnhduynhấtcủamỗinhãntrong
+toàndataset.F1mỗilớpvẫntínhtừmatrậnnhầmlẫnđủ124đầura,baogồmfalsepositiveđếntừ
+ảnhcủacácnhómkhác.ViệcchỉlọcảnhtrongnhómtrướckhitínhF1sẽchomộtphépđokhác.
+Ảnhduynhấtmỗilớp Sốnhãntoàndataset Nhãn cótest Ảnhtest
+1–19 37 24 36
+20–99 31 31 269
+100–499 33 33 1040
+500+ 23 23 6159
+Nhóm1–19chỉcó36ảnhtestthuộc24nhãn.Mộtảnhtươngđương2,78điểmphầntrămaccuracy
+củanhóm;Macro-F1cònphụthuộcsốdựđoánnhầmvàotừnglớp.Vìvậycáckhácbiệtvàiphần
+mườiđiểmởnhómnàycầnthêmdữliệuđểkiểmchứng.
+2 1 Kiểm tra ảnh gần trùng
+NhómquétpHashDCTtrênthumbnailđãchegiaodiện.ỨngviêncókhoảngcáchHammingkhông
+quá7đượcsothêmtrênvùngcảnhngoàigiaodiện.MộtcặpđượcgiữkhiMAEmàuchuẩnhóa
+khôngquá0,045,tươngquanmứcxámítnhất0,98vàđộlệchchuẩnmứcxámcủamỗiảnhítnhất8.
+Điềukiệntươngphảngiúpgiảmcáccặpgiốngnhauchủyếuvìảnhtốihoặcvùngđệm.
+Hạngmục Kếtquả
+Ảnhđãquét 49.996
+ỨngviênpHash 1.259cặp
+Cặpgầntrùngđượcgiữ 210
+Cặpnằmkhácsplitcũ 87

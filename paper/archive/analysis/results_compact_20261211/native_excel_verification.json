@@ -1,0 +1,12 @@
+﻿{
+    "matched_CR_and_cue_deltas_verified":  true,
+    "print_preview_pdf":  "F:\\geoguessr\\analysis\\results_compact_20261211\\summary_print_check.pdf",
+    "recalculation_verified":  true,
+    "headline_best_mean":  65.287570564273381,
+    "final_unchanged_by_disposable_test":  true,
+    "disposable_input_change_propagated_to_headline_summary_and_delta":  true,
+    "server_local_dates_preserved":  true,
+    "final_sha256":  "4129f5498dd76199102a58ab211b4f027241e0dcded6102b6ef20424cc853e5d",
+    "native_excel_opened_without_repair":  true,
+    "baseline_delta_pp":  0.959990602012482
+}

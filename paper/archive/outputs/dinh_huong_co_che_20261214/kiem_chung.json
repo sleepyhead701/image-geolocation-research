@@ -1,0 +1,1999 @@
+{
+  "G_to_GL5": {
+    "before": {
+      "macro": 64.32709017463726,
+      "sd": 0.36492866632196186,
+      "macro_per_seed": [
+        64.57699737349307,
+        63.90831226465361,
+        64.49596088576509
+      ],
+      "top1": 87.15351812366737,
+      "top5": 98.0366027007818,
+      "macroR5": 90.80865903984177
+    },
+    "after": {
+      "macro": 65.28757056427338,
+      "sd": 0.15460097389149116,
+      "macro_per_seed": [
+        65.14735272237691,
+        65.26199417423491,
+        65.4533647962083
+      ],
+      "top1": 87.45557924662403,
+      "top5": 98.0366027007818,
+      "macroR5": 90.80865903984177
+    },
+    "pairs": {
+      "fixed": 342,
+      "harmed": 274,
+      "wrong_wrong": 272,
+      "changed": 888,
+      "per_seed_fx": [
+        101,
+        128,
+        113
+      ],
+      "per_seed_hm": [
+        80,
+        112,
+        82
+      ],
+      "net_pp": 0.3020611229566452,
+      "delta_macro": 0.9604803896361206,
+      "delta_macro_per_seed": [
+        0.5703553488838194,
+        1.3536819095813202,
+        0.9574039104432218
+      ],
+      "unique_images_changed": 454,
+      "fixed_all3": 54,
+      "harmed_all3": 39,
+      "ci_top1_pp": [
+        -0.008999511827098001,
+        0.6130084391261263
+      ],
+      "n_positive_labels": 57,
+      "n_negative_labels": 32,
+      "contribution_le2_test": 0.4933504933504932,
+      "delta_without_le2_test": 0.589220664633007,
+      "main_contributions": {
+        "Isle of Man": 0.2145002145002145,
+        "China": 0.14014014014014012,
+        "Greenland": 0.12012012012012009,
+        "Macao": 0.10010010010010008,
+        "Vietnam": 0.10010010010010008,
+        "North Macedonia": -0.09282009282009282
+      }
+    }
+  },
+  "GL5_to_GLD5": {
+    "before": {
+      "macro": 65.28757056427338,
+      "sd": 0.15460097389149116,
+      "macro_per_seed": [
+        65.14735272237691,
+        65.26199417423491,
+        65.4533647962083
+      ],
+      "top1": 87.45557924662403,
+      "top5": 98.0366027007818,
+      "macroR5": 90.80865903984177
+    },
+    "after": {
+      "macro": 65.71529705982385,
+      "sd": 0.2744932860212977,
+      "macro_per_seed": [
+        65.39975874337046,
+        65.84711930671043,
+        65.89901312939065
+      ],
+      "top1": 87.82427149964464,
+      "top5": 98.0366027007818,
+      "macroR5": 90.80865903984177
+    },
+    "pairs": {
+      "fixed": 203,
+      "harmed": 120,
+      "wrong_wrong": 115,
+      "changed": 438,
+      "per_seed_fx": [
+        77,
+        108,
+        18
+      ],
+      "per_seed_hm": [
+        49,
+        62,
+        9
+      ],
+      "net_pp": 0.3686922530206113,
+      "delta_macro": 0.4277264955504645,
+      "delta_macro_per_seed": [
+        0.25240602099355336,
+        0.5851251324754914,
+        0.4456483331823487
+      ],
+      "unique_images_changed": 331,
+      "fixed_all3": 2,
+      "harmed_all3": 1,
+      "ci_top1_pp": [
+        0.18214814895716153,
+        0.5550375205363882
+      ],
+      "n_positive_labels": 56,
+      "n_negative_labels": 23,
+      "contribution_le2_test": -0.2702702702702703,
+      "delta_without_le2_test": 0.8804277387056995,
+      "main_contributions": {
+        "Guam": -0.6006006006006006,
+        "Aland": 0.1001001001001001,
+        "China": 0.10010010010010008,
+        "American Samoa": 0.08008008008008013,
+        "Albania": 0.06615490619618584,
+        "Eswatini": 0.058987558987558995
+      }
+    }
+  },
+  "GLD5_to_GLD10": {
+    "before": {
+      "macro": 65.71529705982385,
+      "sd": 0.2744932860212977,
+      "macro_per_seed": [
+        65.39975874337046,
+        65.84711930671043,
+        65.89901312939065
+      ],
+      "top1": 87.82427149964464,
+      "top5": 98.0366027007818,
+      "macroR5": 90.80865903984177
+    },
+    "after": {
+      "macro": 65.72750820143742,
+      "sd": 0.29160609889093314,
+      "macro_per_seed": [
+        65.3907916482374,
+        65.89663394869663,
+        65.8950990073782
+      ],
+      "top1": 87.82427149964464,
+      "top5": 98.19651741293532,
+      "macroR5": 87.80684174066073
+    },
+    "pairs": {
+      "fixed": 1,
+      "harmed": 1,
+      "wrong_wrong": 8,
+      "changed": 10,
+      "per_seed_fx": [
+        0,
+        1,
+        0
+      ],
+      "per_seed_hm": [
+        0,
+        1,
+        0
+      ],
+      "net_pp": 0.0,
+      "delta_macro": 0.012211141613560031,
+      "delta_macro_per_seed": [
+        -0.008967095133069855,
+        0.0495146419862139,
+        -0.003914122012463953
+      ],
+      "unique_images_changed": 8,
+      "fixed_all3": 0,
+      "harmed_all3": 0,
+      "ci_top1_pp": [
+        -0.01332267519317879,
+        0.013329778725673154
+      ],
+      "n_positive_labels": 6,
+      "n_negative_labels": 7,
+      "contribution_le2_test": 0.0,
+      "delta_without_le2_test": 0.015402689989831398,
+      "main_contributions": {
+        "North Macedonia": 0.01668335001668336,
+        "Malaysia": -0.004019000081992222,
+        "Israel": -0.0026759432700026783,
+        "Spain": 0.0022288667275117313,
+        "Chile": -0.002061086481127646,
+        "Taiwan": -0.0019232598418118688
+      }
+    }
+  },
+  "G_to_GLD10": {
+    "before": {
+      "macro": 64.32709017463726,
+      "sd": 0.36492866632196186,
+      "macro_per_seed": [
+        64.57699737349307,
+        63.90831226465361,
+        64.49596088576509
+      ],
+      "top1": 87.15351812366737,
+      "top5": 98.0366027007818,
+      "macroR5": 90.80865903984177
+    },
+    "after": {
+      "macro": 65.72750820143742,
+      "sd": 0.29160609889093314,
+      "macro_per_seed": [
+        65.3907916482374,
+        65.89663394869663,
+        65.8950990073782
+      ],
+      "top1": 87.82427149964464,
+      "top5": 98.19651741293532,
+      "macroR5": 87.80684174066073
+    },
+    "pairs": {
+      "fixed": 428,
+      "harmed": 277,
+      "wrong_wrong": 283,
+      "changed": 988,
+      "per_seed_fx": [
+        129,
+        185,
+        114
+      ],
+      "per_seed_hm": [
+        80,
+        123,
+        74
+      ],
+      "net_pp": 0.6707533759772564,
+      "delta_macro": 1.4004180268001452,
+      "delta_macro_per_seed": [
+        0.8137942747443029,
+        1.9883216840430256,
+        1.3991381216131074
+      ],
+      "unique_images_changed": 536,
+      "fixed_all3": 64,
+      "harmed_all3": 35,
+      "ci_top1_pp": [
+        0.3422644361705053,
+        1.0039123713224969
+      ],
+      "n_positive_labels": 68,
+      "n_negative_labels": 23,
+      "contribution_le2_test": 0.22308022308022285,
+      "delta_without_le2_test": 1.485051093328538,
+      "main_contributions": {
+        "Guam": -0.6006006006006006,
+        "China": 0.24024024024024018,
+        "Isle of Man": 0.2145002145002145,
+        "Luxembourg": 0.12226512226512226,
+        "Greenland": 0.12012012012012009,
+        "Aland": 0.1001001001001001
+      }
+    }
+  },
+  "geo_two_only_GL": {
+    "score": {
+      "macro": 65.13673251672614,
+      "sd": 0.264491760627675,
+      "macro_per_seed": [
+        64.93002736134986,
+        65.04537858323508,
+        65.43479160559349
+      ],
+      "top1": 87.34896943852168,
+      "top5": 98.0366027007818,
+      "macroR5": 90.80865903984177
+    },
+    "vs_global": {
+      "fixed": 297,
+      "harmed": 253,
+      "wrong_wrong": 250,
+      "changed": 800,
+      "per_seed_fx": [
+        89,
+        108,
+        100
+      ],
+      "per_seed_hm": [
+        77,
+        102,
+        74
+      ],
+      "net_pp": 0.1954513148542999,
+      "delta_macro": 0.8096423420888829,
+      "delta_macro_per_seed": [
+        0.3530299878567818,
+        1.137066318581465,
+        0.9388307198284019
+      ],
+      "unique_images_changed": 422,
+      "fixed_all3": 45,
+      "harmed_all3": 38,
+      "ci_top1_pp": [
+        -0.10211398157860382,
+        0.49355782988986796
+      ],
+      "n_positive_labels": 54,
+      "n_negative_labels": 35,
+      "contribution_le2_test": 0.44330044330044316,
+      "delta_without_le2_test": 0.4620903496081461,
+      "main_contributions": {
+        "Isle of Man": 0.2145002145002145,
+        "China": 0.14014014014014012,
+        "Greenland": 0.12012012012012009,
+        "Reunion": 0.11845178511845178,
+        "Macao": 0.10010010010010008,
+        "Vietnam": 0.10010010010010008
+      }
+    },
+    "vs_rerank5": {
+      "fixed": 26,
+      "harmed": 50,
+      "wrong_wrong": 62,
+      "changed": 138,
+      "per_seed_fx": [
+        5,
+        13,
+        8
+      ],
+      "per_seed_hm": [
+        14,
+        23,
+        13
+      ],
+      "net_pp": -0.10660980810234544,
+      "delta_macro": -0.1508380475472372,
+      "delta_macro_per_seed": [
+        -0.21732536102703767,
+        -0.2166155909998546,
+        -0.01857319061481934
+      ],
+      "unique_images_changed": 83,
+      "fixed_all3": 0,
+      "harmed_all3": 4,
+      "ci_top1_pp": [
+        -0.21287919105907396,
+        -0.004447988010154624
+      ],
+      "n_positive_labels": 25,
+      "n_negative_labels": 38,
+      "contribution_le2_test": -0.05005005005005004,
+      "delta_without_le2_test": -0.12713031502486105,
+      "main_contributions": {
+        "Andorra": -0.05005005005005004,
+        "Reunion": 0.04504504504504505,
+        "Guatemala": -0.04070737404070737,
+        "North Macedonia": 0.032760032760032774,
+        "Estonia": -0.031924557786626756,
+        "Slovenia": 0.031157639853292014
+      }
+    }
+  },
+  "geo_two_only_GLD": {
+    "score": {
+      "macro": 65.43455319923855,
+      "sd": 0.43761132646826706,
+      "macro_per_seed": [
+        64.96943577274654,
+        65.49607680575676,
+        65.83814701921239
+      ],
+      "top1": 87.65103056147832,
+      "top5": 98.0366027007818,
+      "macroR5": 90.80865903984177
+    },
+    "vs_global": {
+      "fixed": 368,
+      "harmed": 256,
+      "wrong_wrong": 275,
+      "changed": 899,
+      "per_seed_fx": [
+        112,
+        157,
+        99
+      ],
+      "per_seed_hm": [
+        77,
+        111,
+        68
+      ],
+      "net_pp": 0.49751243781094545,
+      "delta_macro": 1.1074630246012944,
+      "delta_macro_per_seed": [
+        0.39243839925343094,
+        1.5877645411031522,
+        1.3421861334473
+      ],
+      "unique_images_changed": 510,
+      "fixed_all3": 47,
+      "harmed_all3": 31,
+      "ci_top1_pp": [
+        0.19103406078933027,
+        0.7916126273087674
+      ],
+      "n_positive_labels": 68,
+      "n_negative_labels": 23,
+      "contribution_le2_test": 0.1730301730301728,
+      "delta_without_le2_test": 1.1786596195953913,
+      "main_contributions": {
+        "Guam": -0.6006006006006006,
+        "Isle of Man": 0.2145002145002145,
+        "China": 0.19019019019019012,
+        "Greenland": 0.12012012012012009,
+        "Guatemala": -0.11601344934678266,
+        "North Macedonia": -0.10677344010677342
+      }
+    },
+    "vs_frozen": {
+      "fixed": 29,
+      "harmed": 68,
+      "wrong_wrong": 64,
+      "changed": 161,
+      "per_seed_fx": [
+        4,
+        19,
+        6
+      ],
+      "per_seed_hm": [
+        18,
+        35,
+        15
+      ],
+      "net_pp": -0.17324093816631128,
+      "delta_macro": -0.2929550021988508,
+      "delta_macro_per_seed": [
+        -0.42135587549087183,
+        -0.4005571429398733,
+        -0.05695198816580725
+      ],
+      "unique_images_changed": 95,
+      "fixed_all3": 2,
+      "harmed_all3": 10,
+      "ci_top1_pp": [
+        -0.29750011100750406,
+        -0.053283247173238034
+      ],
+      "n_positive_labels": 20,
+      "n_negative_labels": 41,
+      "contribution_le2_test": -0.05005005005005004,
+      "delta_without_le2_test": -0.3063914737331464,
+      "main_contributions": {
+        "China": -0.05005005005005004,
+        "Guatemala": -0.04785004785004783,
+        "Estonia": -0.04004004004004007,
+        "Serbia": 0.03850003850003852,
+        "Slovenia": 0.03264133698916309,
+        "Luxembourg": -0.03217503217503216
+      }
+    }
+  },
+  "geo_by_initial_rank": {
+    "1": [
+      19620,
+      19346
+    ],
+    "2": [
+      1522,
+      292
+    ],
+    "3": [
+      535,
+      41
+    ],
+    "4": [
+      241,
+      9
+    ],
+    "5": [
+      152,
+      0
+    ],
+    "6": [
+      442,
+      0
+    ]
+  },
+  "contrast_identity_first64_only": [
+    {
+      "seed": 406,
+      "winner_mass_choice_diff_from_contrast": 20,
+      "winner_mass_target_favors_rival": 16,
+      "pair_gate_all_open_max_numerical_error": 1.9984014443252818e-15,
+      "pair_gate_all_open_order_identical": true,
+      "E4_residual_energy_ratio_pct": 7.193219220499077,
+      "E9_residual_energy_ratio_pct": 4.237321270121799,
+      "andorra": {
+        "path": "Andorra/canvas_1629768327.jpg",
+        "a": "Spain",
+        "b": "Andorra",
+        "primary": [
+          0.1966473045337007,
+          0.42738399578907116,
+          0.2734973112785202,
+          0.10247138839870788
+        ],
+        "rival": [
+          0.05132160900953777,
+          0.8743232025721541,
+          0.036868348435306994,
+          0.03748683998300112
+        ],
+        "drop": [
+          0.08313800443902192,
+          -0.7582509153387991,
+          0.14097396417738714,
+          0.03495136986880216
+        ],
+        "weight": 0.5,
+        "full_gap": 2.013321876525879
+      },
+      "example": {
+        "path": "Andorra/canvas_1629768327.jpg",
+        "a": "Spain",
+        "b": "Andorra",
+        "primary": [
+          0.1966473045337007,
+          0.42738399578907116,
+          0.2734973112785202,
+          0.10247138839870788
+        ],
+        "rival": [
+          0.05132160900953777,
+          0.8743232025721541,
+          0.036868348435306994,
+          0.03748683998300112
+        ],
+        "drop": [
+          0.08313800443902192,
+          -0.7582509153387991,
+          0.14097396417738714,
+          0.03495136986880216
+        ],
+        "weight": 0.5
+      }
+    },
+    {
+      "seed": 407,
+      "winner_mass_choice_diff_from_contrast": 24,
+      "winner_mass_target_favors_rival": 22,
+      "pair_gate_all_open_max_numerical_error": 1.7763568394002505e-15,
+      "pair_gate_all_open_order_identical": true,
+      "E4_residual_energy_ratio_pct": 1.8227765696996807,
+      "E9_residual_energy_ratio_pct": 3.916147092329341,
+      "andorra": {
+        "path": "Andorra/canvas_1629768327.jpg",
+        "a": "Spain",
+        "b": "Andorra",
+        "primary": [
+          0.17340627227484764,
+          0.3824686396635939,
+          0.32730371098750444,
+          0.11682137707405406
+        ],
+        "rival": [
+          0.042100501187191795,
+          0.8780923638325945,
+          0.037463334720133926,
+          0.042343800260079806
+        ],
+        "drop": [
+          0.11057216337489995,
+          -1.216849631830859,
+          0.2687086580802972,
+          0.060721027141846184
+        ],
+        "weight": 0.75,
+        "full_gap": 2.0302629470825195
+      },
+      "example": {
+        "path": "Andorra/canvas_1629768327.jpg",
+        "a": "Spain",
+        "b": "Andorra",
+        "primary": [
+          0.17340627227484764,
+          0.3824686396635939,
+          0.32730371098750444,
+          0.11682137707405406
+        ],
+        "rival": [
+          0.042100501187191795,
+          0.8780923638325945,
+          0.037463334720133926,
+          0.042343800260079806
+        ],
+        "drop": [
+          0.11057216337489995,
+          -1.216849631830859,
+          0.2687086580802972,
+          0.060721027141846184
+        ],
+        "weight": 0.75
+      }
+    },
+    {
+      "seed": 408,
+      "winner_mass_choice_diff_from_contrast": 23,
+      "winner_mass_target_favors_rival": 18,
+      "pair_gate_all_open_max_numerical_error": 1.7763568394002505e-15,
+      "pair_gate_all_open_order_identical": true,
+      "E4_residual_energy_ratio_pct": 1.8829609732557626,
+      "E9_residual_energy_ratio_pct": 2.6804257438551344,
+      "andorra": {
+        "path": "Andorra/canvas_1629768327.jpg",
+        "a": "Spain",
+        "b": "Andorra",
+        "primary": [
+          0.20825333752478972,
+          0.4644709981635585,
+          0.23121513198663685,
+          0.09606053232501492
+        ],
+        "rival": [
+          0.05090342868660116,
+          0.8618214777941242,
+          0.03674762277876999,
+          0.05052747074050469
+        ],
+        "drop": [
+          0.090634542265449,
+          -0.6773542792730085,
+          0.11275213828145861,
+          0.024572100211947924
+        ],
+        "weight": 0.5,
+        "full_gap": 1.890183448791504
+      },
+      "example": {
+        "path": "Argentina/canvas_1629479274.jpg",
+        "a": "Argentina",
+        "b": "Uruguay",
+        "primary": [
+          0.22492410582725655,
+          0.6224069411165123,
+          0.08944693694626929,
+          0.06322201610996182
+        ],
+        "rival": [
+          0.060812910931718485,
+          0.9114506522377582,
+          0.004597624271792855,
+          0.0231388125587305
+        ],
+        "drop": [
+          0.09602687486135367,
+          -0.7251285267316252,
+          0.04454743831627328,
+          0.020949125465639755
+        ],
+        "weight": 0.5
+      }
+    }
+  ],
+  "geo_geometry": [
+    {
+      "width": 1536,
+      "height": 662,
+      "n": 7496,
+      "global": [
+        672,
+        290
+      ],
+      "local": [
+        336,
+        145
+      ],
+      "crop_rel_to_global": 0.7695390781563126,
+      "padding_pct": 56.845238095238095
+    },
+    {
+      "width": 1030,
+      "height": 703,
+      "n": 8,
+      "global": [
+        431,
+        294
+      ],
+      "local": [
+        336,
+        229
+      ],
+      "crop_rel_to_global": 1.199147121535181,
+      "padding_pct": 31.845238095238095
+    }
+  ],
+  "geo_train_cohorts": {
+    "1-19": [
+      29,
+      54
+    ],
+    "20-99": [
+      37,
+      447
+    ],
+    "100-499": [
+      29,
+      1509
+    ],
+    "500+": [
+      16,
+      5494
+    ]
+  },
+  "geo_pairs": {
+    "Vietnam / Thailand": {
+      "Vietnam": {
+        "support": 2,
+        "joint_top10": [
+          2,
+          2,
+          2
+        ]
+      },
+      "Thailand": {
+        "support": 141,
+        "joint_top10": [
+          60,
+          58,
+          57
+        ]
+      }
+    },
+    "Thailand / Indonesia": {
+      "Thailand": {
+        "support": 141,
+        "joint_top10": [
+          123,
+          124,
+          122
+        ]
+      },
+      "Indonesia": {
+        "support": 43,
+        "joint_top10": [
+          32,
+          32,
+          34
+        ]
+      }
+    }
+  },
+  "geoguessr_gates": {
+    "selected_by_val": "E6_pair_crop",
+    "results": {
+      "E0_baseline": {
+        "macro": 65.72750820143742,
+        "sd": 0.29160609889093314,
+        "macro_per_seed": [
+          65.3907916482374,
+          65.89663394869663,
+          65.8950990073782
+        ],
+        "top1": 87.82427149964464,
+        "top5": 98.19651741293532,
+        "macroR5": 87.80684174066073
+      },
+      "E6_pair_crop": {
+        "macro": 65.76074563946683,
+        "sd": 0.4744132192212448,
+        "macro_per_seed": [
+          65.3907916482374,
+          66.29560609546789,
+          65.59583917469523
+        ],
+        "top1": 87.81982942430704,
+        "top5": 98.22316986496091,
+        "macroR5": 88.29823682469075
+      },
+      "E7_global_context": {
+        "macro": 65.70384541776174,
+        "sd": 0.47537480879477356,
+        "macro_per_seed": [
+          65.3907916482374,
+          66.25085816894756,
+          65.46988643610031
+        ],
+        "top1": 87.82871357498223,
+        "top5": 98.21428571428571,
+        "macroR5": 88.25788639674342
+      },
+      "E8_candidate_embedding": {
+        "macro": 65.6859166370284,
+        "sd": 0.3147689358940982,
+        "macro_per_seed": [
+          65.3907916482374,
+          66.0172055958955,
+          65.64975266695231
+        ],
+        "top1": 87.83759772565742,
+        "top5": 98.21872778962332,
+        "macroR5": 87.81837969581677
+      },
+      "E9_full": {
+        "macro": 65.7640849846783,
+        "sd": 0.524246268918375,
+        "macro_per_seed": [
+          65.3907916482374,
+          66.36343398412727,
+          65.53802932167027
+        ],
+        "top1": 87.82427149964464,
+        "top5": 98.22316986496091,
+        "macroR5": 87.98090822348227
+      },
+      "E10_selective": {
+        "macro": 65.76583542651146,
+        "sd": 0.5231216404883597,
+        "macro_per_seed": [
+          65.3907916482374,
+          66.36343398412727,
+          65.54328064716967
+        ],
+        "top1": 87.83315565031982,
+        "top5": 98.19651741293532,
+        "macroR5": 88.00495443510486
+      },
+      "E9_uniform_gate_control": {
+        "macro": 65.59225641162499,
+        "sd": 0.2819788246119351,
+        "macro_per_seed": [
+          65.3907916482374,
+          65.47146899879827,
+          65.91450858783931
+        ],
+        "top1": 87.81982942430704,
+        "top5": 98.2409381663113,
+        "macroR5": 88.2004680941313
+      }
+    },
+    "paired": {
+      "E6_pair_crop": {
+        "fixed": 94,
+        "harmed": 95,
+        "wrong_wrong": 52,
+        "changed": 241,
+        "per_seed_fx": [
+          0,
+          69,
+          25
+        ],
+        "per_seed_hm": [
+          0,
+          65,
+          30
+        ],
+        "net_pp": -0.00444207533759778,
+        "delta_macro": 0.033237438029433596,
+        "delta_macro_per_seed": [
+          0.0,
+          0.3989721467712717,
+          -0.2992598326829709
+        ],
+        "unique_images_changed": 222,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "ci_top1_pp": [
+          -0.1111111111111111,
+          0.10216807318768772
+        ],
+        "n_positive_labels": 31,
+        "n_negative_labels": 36,
+        "contribution_le2_test": 0.060060060060060046,
+        "delta_without_le2_test": -0.033833080061358385,
+        "main_contributions": {
+          "American Samoa": 0.060060060060060046,
+          "Isle of Man": 0.05005005005005004,
+          "Slovenia": 0.05005005005005004,
+          "Vietnam": -0.05005005005005004,
+          "Reunion": -0.047666714333380995,
+          "Denmark": 0.026946705117542064
+        }
+      },
+      "E7_global_context": {
+        "fixed": 92,
+        "harmed": 91,
+        "wrong_wrong": 52,
+        "changed": 235,
+        "per_seed_fx": [
+          0,
+          68,
+          24
+        ],
+        "per_seed_hm": [
+          0,
+          62,
+          29
+        ],
+        "net_pp": 0.00444207533759778,
+        "delta_macro": -0.0236627836756557,
+        "delta_macro_per_seed": [
+          0.0,
+          0.3542242202509316,
+          -0.4252125712778987
+        ],
+        "unique_images_changed": 217,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "n_positive_labels": 31,
+        "n_negative_labels": 33,
+        "contribution_le2_test": 0.010010010010010006,
+        "delta_without_le2_test": -0.04247363748987379,
+        "main_contributions": {
+          "American Samoa": 0.060060060060060046,
+          "Vietnam": -0.05005005005005004,
+          "Slovenia": 0.05005005005005004,
+          "Reunion": -0.047666714333380995,
+          "Denmark": 0.026946705117542064,
+          "Albania": 0.0245859894982702
+        }
+      },
+      "E8_candidate_embedding": {
+        "fixed": 55,
+        "harmed": 52,
+        "wrong_wrong": 36,
+        "changed": 143,
+        "per_seed_fx": [
+          0,
+          32,
+          23
+        ],
+        "per_seed_hm": [
+          0,
+          24,
+          28
+        ],
+        "net_pp": 0.013326226012793166,
+        "delta_macro": -0.04159156440900635,
+        "delta_macro_per_seed": [
+          0.0,
+          0.12057164719886337,
+          -0.2453463404258824
+        ],
+        "unique_images_changed": 136,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "n_positive_labels": 31,
+        "n_negative_labels": 29,
+        "contribution_le2_test": 0.0,
+        "delta_without_le2_test": -0.052462086924996675,
+        "main_contributions": {
+          "Reunion": -0.047666714333380995,
+          "Albania": 0.0245859894982702,
+          "Estonia": -0.020020020020020034,
+          "Ecuador": -0.01928806276632364,
+          "Slovakia": -0.018924555568585008,
+          "Slovenia": 0.018018018018018035
+        }
+      },
+      "E9_full": {
+        "fixed": 99,
+        "harmed": 99,
+        "wrong_wrong": 56,
+        "changed": 254,
+        "per_seed_fx": [
+          0,
+          69,
+          30
+        ],
+        "per_seed_hm": [
+          0,
+          60,
+          39
+        ],
+        "net_pp": 0.0,
+        "delta_macro": 0.036576783240905776,
+        "delta_macro_per_seed": [
+          0.0,
+          0.4668000354306457,
+          -0.35706968570792835
+        ],
+        "unique_images_changed": 233,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "ci_top1_pp": [
+          -0.11546356962841896,
+          0.11550973674335473
+        ],
+        "n_positive_labels": 36,
+        "n_negative_labels": 32,
+        "contribution_le2_test": 0.010010010010010006,
+        "delta_without_le2_test": 0.03351036168897079,
+        "main_contributions": {
+          "American Samoa": 0.060060060060060046,
+          "Vietnam": -0.05005005005005004,
+          "Slovenia": 0.05005005005005004,
+          "Ecuador": -0.03483720875025223,
+          "Reunion": -0.0333667000333667,
+          "Denmark": 0.026946705117542064
+        }
+      },
+      "E10_selective": {
+        "fixed": 99,
+        "harmed": 97,
+        "wrong_wrong": 55,
+        "changed": 251,
+        "per_seed_fx": [
+          0,
+          69,
+          30
+        ],
+        "per_seed_hm": [
+          0,
+          60,
+          37
+        ],
+        "net_pp": 0.008884150675195473,
+        "delta_macro": 0.03832722507404215,
+        "delta_macro_per_seed": [
+          0.0,
+          0.4668000354306457,
+          -0.35181836020851925
+        ],
+        "unique_images_changed": 231,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "ci_top1_pp": [
+          -0.10651080590012589,
+          0.12437810945273631
+        ],
+        "n_positive_labels": 37,
+        "n_negative_labels": 31,
+        "contribution_le2_test": 0.010010010010010006,
+        "delta_without_le2_test": 0.03571830536485872,
+        "main_contributions": {
+          "American Samoa": 0.060060060060060046,
+          "Vietnam": -0.05005005005005004,
+          "Slovenia": 0.05005005005005004,
+          "Ecuador": -0.03483720875025223,
+          "Reunion": -0.0333667000333667,
+          "Denmark": 0.026946705117542064
+        }
+      },
+      "E9_uniform_gate_control": {
+        "fixed": 116,
+        "harmed": 117,
+        "wrong_wrong": 74,
+        "changed": 307,
+        "per_seed_fx": [
+          0,
+          84,
+          32
+        ],
+        "per_seed_hm": [
+          0,
+          86,
+          31
+        ],
+        "net_pp": -0.004442075337597693,
+        "delta_macro": -0.13525178981241545,
+        "delta_macro_per_seed": [
+          0.0,
+          -0.42516494989834974,
+          0.019409580461103422
+        ],
+        "unique_images_changed": 280,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "n_positive_labels": 31,
+        "n_negative_labels": 42,
+        "contribution_le2_test": 8.001607384685813e-18,
+        "delta_without_le2_test": -0.17060168942247855,
+        "main_contributions": {
+          "American Samoa": 0.1001001001001001,
+          "Madagascar": -0.1001001001001001,
+          "Slovenia": 0.06597506597506596,
+          "Luxembourg": -0.0572000572000572,
+          "Isle of Man": 0.05005005005005004,
+          "Vietnam": -0.05005005005005004
+        }
+      },
+      "weights_vs_forced_uniform": {
+        "fixed": 69,
+        "harmed": 68,
+        "wrong_wrong": 55,
+        "changed": 192,
+        "per_seed_fx": [
+          0,
+          31,
+          38
+        ],
+        "per_seed_hm": [
+          0,
+          20,
+          48
+        ],
+        "net_pp": 0.004442075337597736,
+        "delta_macro": 0.1718285730533212,
+        "delta_macro_per_seed": [
+          0.0,
+          0.8919649853289954,
+          -0.3764792661690319
+        ],
+        "unique_images_changed": 182,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "n_positive_labels": 39,
+        "n_negative_labels": 34,
+        "contribution_le2_test": 0.010010010010010006,
+        "delta_without_le2_test": 0.20411205111144934,
+        "main_contributions": {
+          "Madagascar": 0.1001001001001001,
+          "Albania": 0.06217517827424946,
+          "Luxembourg": 0.0572000572000572,
+          "Reunion": -0.05005005005005005,
+          "Isle of Man": -0.05005005005005004,
+          "Guatemala": 0.04725504725504723
+        }
+      },
+      "selective_vs_full": {
+        "fixed": 2,
+        "harmed": 0,
+        "wrong_wrong": 1,
+        "changed": 3,
+        "per_seed_fx": [
+          0,
+          0,
+          2
+        ],
+        "per_seed_hm": [
+          0,
+          0,
+          0
+        ],
+        "net_pp": 0.008884150675195452,
+        "delta_macro": 0.0017504418331363728,
+        "delta_macro_per_seed": [
+          0.0,
+          0.0,
+          0.0052513254994091185
+        ],
+        "unique_images_changed": 3,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "n_positive_labels": 5,
+        "n_negative_labels": 1,
+        "contribution_le2_test": 0.0,
+        "delta_without_le2_test": 0.002207943675887924,
+        "main_contributions": {
+          "Ireland": -0.0027113296607140618,
+          "Taiwan": 0.0019441648400924298,
+          "Poland": 0.0008625673912486385,
+          "Spain": 0.0007367983198798852,
+          "Russia": 0.0006619007113811877,
+          "Japan": 0.00025634023124829317
+        }
+      }
+    },
+    "configs": {
+      "E6_pair_crop": {
+        "406": {
+          "gamma": 0.0,
+          "beta": 0.75,
+          "retain_lme": true,
+          "epoch": 3,
+          "train_top10_covered": 34936,
+          "train_total": 34997,
+          "model_parameters": 13265
+        },
+        "407": {
+          "gamma": 0.25,
+          "beta": 1.0,
+          "retain_lme": false,
+          "epoch": 10,
+          "train_top10_covered": 34940,
+          "train_total": 34997,
+          "model_parameters": 13265
+        },
+        "408": {
+          "gamma": 0.125,
+          "beta": 0.25,
+          "retain_lme": true,
+          "epoch": 14,
+          "train_top10_covered": 34950,
+          "train_total": 34997,
+          "model_parameters": 13265
+        }
+      },
+      "E7_global_context": {
+        "406": {
+          "gamma": 0.0,
+          "beta": 0.75,
+          "retain_lme": true,
+          "epoch": 7,
+          "train_top10_covered": 34936,
+          "train_total": 34997,
+          "model_parameters": 26481
+        },
+        "407": {
+          "gamma": 0.25,
+          "beta": 1.0,
+          "retain_lme": false,
+          "epoch": 8,
+          "train_top10_covered": 34940,
+          "train_total": 34997,
+          "model_parameters": 26481
+        },
+        "408": {
+          "gamma": 0.125,
+          "beta": 0.25,
+          "retain_lme": true,
+          "epoch": 10,
+          "train_top10_covered": 34950,
+          "train_total": 34997,
+          "model_parameters": 26481
+        }
+      },
+      "E8_candidate_embedding": {
+        "406": {
+          "gamma": 0.0,
+          "beta": 0.75,
+          "retain_lme": true,
+          "epoch": 6,
+          "train_top10_covered": 34936,
+          "train_total": 34997,
+          "model_parameters": 27089
+        },
+        "407": {
+          "gamma": 0.5,
+          "beta": 1.0,
+          "retain_lme": false,
+          "epoch": 4,
+          "train_top10_covered": 34940,
+          "train_total": 34997,
+          "model_parameters": 27089
+        },
+        "408": {
+          "gamma": 0.125,
+          "beta": 0.25,
+          "retain_lme": true,
+          "epoch": 14,
+          "train_top10_covered": 34950,
+          "train_total": 34997,
+          "model_parameters": 27089
+        }
+      },
+      "E9_full": {
+        "406": {
+          "gamma": 0.0,
+          "beta": 0.75,
+          "retain_lme": true,
+          "epoch": 22,
+          "train_top10_covered": 34936,
+          "train_total": 34997,
+          "model_parameters": 40305
+        },
+        "407": {
+          "gamma": 0.25,
+          "beta": 1.0,
+          "retain_lme": false,
+          "epoch": 9,
+          "train_top10_covered": 34940,
+          "train_total": 34997,
+          "model_parameters": 40305
+        },
+        "408": {
+          "gamma": 0.5,
+          "beta": 0.25,
+          "retain_lme": false,
+          "epoch": 5,
+          "train_top10_covered": 34950,
+          "train_total": 34997,
+          "model_parameters": 40305
+        }
+      },
+      "E10_selective": {
+        "406": {
+          "policy": "never",
+          "threshold": 0.0
+        },
+        "407": {
+          "policy": "gap",
+          "threshold": 2.0
+        },
+        "408": {
+          "policy": "gap",
+          "threshold": 0.5
+        }
+      }
+    }
+  },
+  "osv_train_cohorts": {
+    "1-19": [
+      4,
+      293
+    ],
+    "20-99": [
+      2,
+      181
+    ],
+    "100-499": [
+      6,
+      367
+    ],
+    "500+": [
+      101,
+      9159
+    ]
+  },
+  "osv_geometry": [
+    {
+      "width": 682,
+      "height": 512,
+      "n": 5660,
+      "global": [
+        392,
+        294
+      ],
+      "local": [
+        336,
+        253
+      ],
+      "crop_rel_to_global": 1.3208642373427928,
+      "padding_pct": 24.702380952380953
+    },
+    {
+      "width": 910,
+      "height": 512,
+      "n": 3333,
+      "global": [
+        523,
+        294
+      ],
+      "local": [
+        336,
+        189
+      ],
+      "crop_rel_to_global": 0.9884169884169883,
+      "padding_pct": 43.75
+    },
+    {
+      "width": 853,
+      "height": 512,
+      "n": 177,
+      "global": [
+        490,
+        294
+      ],
+      "local": [
+        336,
+        202
+      ],
+      "crop_rel_to_global": 1.0562145435791646,
+      "padding_pct": 39.88095238095239
+    },
+    {
+      "width": 909,
+      "height": 512,
+      "n": 169,
+      "global": [
+        522,
+        294
+      ],
+      "local": [
+        336,
+        189
+      ],
+      "crop_rel_to_global": 0.9900894367899444,
+      "padding_pct": 43.75
+    },
+    {
+      "width": 970,
+      "height": 512,
+      "n": 61,
+      "global": [
+        557,
+        294
+      ],
+      "local": [
+        336,
+        178
+      ],
+      "crop_rel_to_global": 0.928798185941043,
+      "padding_pct": 47.023809523809526
+    },
+    {
+      "width": 908,
+      "height": 512,
+      "n": 53,
+      "global": [
+        521,
+        294
+      ],
+      "local": [
+        336,
+        190
+      ],
+      "crop_rel_to_global": 0.9917675544794189,
+      "padding_pct": 43.452380952380956
+    },
+    {
+      "width": 1137,
+      "height": 512,
+      "n": 36,
+      "global": [
+        653,
+        294
+      ],
+      "local": [
+        336,
+        151
+      ],
+      "crop_rel_to_global": 0.7918035955924996,
+      "padding_pct": 55.05952380952381
+    },
+    {
+      "width": 1213,
+      "height": 512,
+      "n": 35,
+      "global": [
+        672,
+        284
+      ],
+      "local": [
+        336,
+        142
+      ],
+      "crop_rel_to_global": 0.7696700507614214,
+      "padding_pct": 57.738095238095234
+    },
+    {
+      "width": 911,
+      "height": 512,
+      "n": 34,
+      "global": [
+        523,
+        294
+      ],
+      "local": [
+        336,
+        189
+      ],
+      "crop_rel_to_global": 0.9884169884169883,
+      "padding_pct": 43.75
+    }
+  ],
+  "sequences": 7809,
+  "OSV_nat": {
+    "before": {
+      "macro": 59.32020683724484,
+      "sd": 0.03738428358822771,
+      "macro_per_seed": [
+        59.354972037937934,
+        59.280663003291345,
+        59.32498547050522
+      ],
+      "top1": 59.92333333333333,
+      "top5": 87.74,
+      "macroR5": 87.945694074769
+    },
+    "after": {
+      "macro": 64.16598000331274,
+      "sd": 0.33646488434566924,
+      "macro_per_seed": [
+        64.19620304811647,
+        63.81542318869493,
+        64.48631377312681
+      ],
+      "top1": 64.47333333333334,
+      "top5": 87.74,
+      "macroR5": 87.945694074769
+    },
+    "pairs": {
+      "fixed": 2644,
+      "harmed": 1279,
+      "wrong_wrong": 2749,
+      "changed": 6672,
+      "per_seed_fx": [
+        871,
+        880,
+        893
+      ],
+      "per_seed_hm": [
+        419,
+        442,
+        418
+      ],
+      "net_pp": 4.549999999999999,
+      "delta_macro": 4.845773166067899,
+      "delta_macro_per_seed": [
+        4.841231010178546,
+        4.53476018540358,
+        5.1613283026215715
+      ],
+      "unique_images_changed": 2678,
+      "fixed_all3": 678,
+      "harmed_all3": 305,
+      "ci_top1_pp": [
+        3.8650702792992813,
+        5.299400844623164
+      ],
+      "n_positive_labels": 103,
+      "n_negative_labels": 10,
+      "contribution_le2_test": 0.0,
+      "delta_without_le2_test": 4.845773166067898,
+      "main_contributions": {
+        "Qatar": 0.23497540231673883,
+        "South Sudan": -0.22889748407266503,
+        "Chile": 0.17514738104926386,
+        "Tanzania": 0.13989520761453447,
+        "Nigeria": 0.1315272422084305,
+        "Vietnam": 0.13007426003107245
+      }
+    }
+  },
+  "OSV_ext": {
+    "before": {
+      "macro": 30.197549417682517,
+      "sd": 0.144914032883847,
+      "macro_per_seed": [
+        30.354450669358695,
+        30.068734371431827,
+        30.169463212257035
+      ],
+      "top1": 35.699999999999996,
+      "top5": 65.36333333333333,
+      "macroR5": 63.61899135150675
+    },
+    "after": {
+      "macro": 29.393839446667158,
+      "sd": 0.4180010894920455,
+      "macro_per_seed": [
+        28.911217718210253,
+        29.62948363351929,
+        29.64081698827194
+      ],
+      "top1": 34.54666666666667,
+      "top5": 65.36333333333333,
+      "macroR5": 63.61899135150675
+    },
+    "pairs": {
+      "fixed": 867,
+      "harmed": 1213,
+      "wrong_wrong": 3937,
+      "changed": 6017,
+      "per_seed_fx": [
+        335,
+        262,
+        270
+      ],
+      "per_seed_hm": [
+        523,
+        339,
+        351
+      ],
+      "net_pp": -1.1533333333333335,
+      "delta_macro": -0.803709971015357,
+      "delta_macro_per_seed": [
+        -1.4432329511484416,
+        -0.43925073791253333,
+        -0.5286462239850959
+      ],
+      "unique_images_changed": 2790,
+      "fixed_all3": 172,
+      "harmed_all3": 245,
+      "ci_top1_pp": [
+        -1.6296962757235378,
+        -0.6996219070403856
+      ],
+      "n_positive_labels": 44,
+      "n_negative_labels": 55,
+      "contribution_le2_test": 0.0,
+      "delta_without_le2_test": -0.803709971015357,
+      "main_contributions": {
+        "Botswana": -0.20793507580255388,
+        "Reunion": -0.14163071613026224,
+        "Isle of Man": -0.14093739757456575,
+        "Finland": -0.10983911926309836,
+        "Romania": 0.10459537245456706,
+        "Poland": -0.09858369957756294
+      }
+    }
+  },
+  "osv_two_only_nat": {
+    "score": {
+      "macro": 62.83584893187354,
+      "sd": 0.24870180820213325,
+      "macro_per_seed": [
+        62.87340262630531,
+        62.570505908086524,
+        63.06363826122878
+      ],
+      "top1": 63.160000000000004,
+      "top5": 87.74,
+      "macroR5": 87.945694074769
+    },
+    "vs_global": {
+      "fixed": 1978,
+      "harmed": 1007,
+      "wrong_wrong": 2151,
+      "changed": 5136,
+      "per_seed_fx": [
+        654,
+        661,
+        663
+      ],
+      "per_seed_hm": [
+        329,
+        349,
+        329
+      ],
+      "net_pp": 3.2366666666666664,
+      "delta_macro": 3.5156420946286944,
+      "delta_macro_per_seed": [
+        3.518430588367366,
+        3.2898429047951865,
+        3.738652790723531
+      ],
+      "unique_images_changed": 2222,
+      "fixed_all3": 465,
+      "harmed_all3": 228,
+      "ci_top1_pp": [
+        2.649698752600439,
+        3.859296681149636
+      ],
+      "n_positive_labels": 98,
+      "n_negative_labels": 15,
+      "contribution_le2_test": 0.0,
+      "delta_without_le2_test": 3.5156420946286944,
+      "main_contributions": {
+        "Qatar": 0.1801051110698404,
+        "South Sudan": -0.13845721394276486,
+        "Jersey": 0.12146451500954367,
+        "Kyrgyzstan": 0.10529862282145645,
+        "Chile": 0.09658109352374447,
+        "Vietnam": 0.08229027153550296
+      }
+    },
+    "vs_rerank5": {
+      "fixed": 402,
+      "harmed": 796,
+      "wrong_wrong": 1345,
+      "changed": 2543,
+      "per_seed_fx": [
+        137,
+        140,
+        125
+      ],
+      "per_seed_hm": [
+        264,
+        266,
+        266
+      ],
+      "net_pp": -1.3133333333333332,
+      "delta_macro": -1.3301310714392047,
+      "delta_macro_per_seed": [
+        -1.3228004218111808,
+        -1.2449172806083932,
+        -1.4226755118980399
+      ],
+      "unique_images_changed": 1116,
+      "fixed_all3": 71,
+      "harmed_all3": 183,
+      "ci_top1_pp": [
+        -1.6855702232178058,
+        -0.9521504010705072
+      ],
+      "n_positive_labels": 24,
+      "n_negative_labels": 87,
+      "contribution_le2_test": 0.0,
+      "delta_without_le2_test": -1.3301310714392045,
+      "main_contributions": {
+        "South Sudan": 0.0904402701299002,
+        "Chile": -0.07856628752551942,
+        "US Virgin Islands": 0.07592800614527237,
+        "Tanzania": -0.06915095546694734,
+        "Eswatini": 0.06199114633528996,
+        "Nigeria": -0.058521341889889986
+      }
+    }
+  },
+  "osv_two_only_ext": {
+    "score": {
+      "macro": 29.608181391821358,
+      "sd": 0.11174553209933383,
+      "macro_per_seed": [
+        29.488629212466005,
+        29.625915582722907,
+        29.709999380275164
+      ],
+      "top1": 34.949999999999996,
+      "top5": 65.36333333333333,
+      "macroR5": 63.61899135150675
+    },
+    "vs_global": {
+      "fixed": 800,
+      "harmed": 1025,
+      "wrong_wrong": 2994,
+      "changed": 4819,
+      "per_seed_fx": [
+        317,
+        241,
+        242
+      ],
+      "per_seed_hm": [
+        429,
+        297,
+        299
+      ],
+      "net_pp": -0.7499999999999997,
+      "delta_macro": -0.5893680258611628,
+      "delta_macro_per_seed": [
+        -0.8658214568926966,
+        -0.4428187887089168,
+        -0.4594638319818752
+      ],
+      "unique_images_changed": 2376,
+      "fixed_all3": 152,
+      "harmed_all3": 197,
+      "ci_top1_pp": [
+        -1.181239501233168,
+        -0.3273566659601525
+      ],
+      "n_positive_labels": 49,
+      "n_negative_labels": 50,
+      "contribution_le2_test": 0.0,
+      "delta_without_le2_test": -0.589368025861163,
+      "main_contributions": {
+        "Botswana": -0.17469902685912114,
+        "Isle of Man": -0.14913143231727308,
+        "Reunion": -0.12918167713255072,
+        "Finland": -0.11502812706558543,
+        "Poland": -0.08115258964481209,
+        "US Virgin Islands": 0.08000889638057779
+      }
+    },
+    "vs_rerank5": {
+      "fixed": 275,
+      "harmed": 154,
+      "wrong_wrong": 1474,
+      "changed": 1903,
+      "per_seed_fx": [
+        137,
+        66,
+        72
+      ],
+      "per_seed_hm": [
+        61,
+        45,
+        48
+      ],
+      "net_pp": 0.4033333333333333,
+      "delta_macro": 0.21434194515419427,
+      "delta_macro_per_seed": [
+        0.5774114942557458,
+        -0.0035680507963837954,
+        0.06918239200322089
+      ],
+      "unique_images_changed": 1053,
+      "fixed_all3": 35,
+      "harmed_all3": 30,
+      "ci_top1_pp": [
+        0.211429411685372,
+        0.6048174463427525
+      ],
+      "n_positive_labels": 49,
+      "n_negative_labels": 45,
+      "contribution_le2_test": 0.0,
+      "delta_without_le2_test": 0.21434194515419427,
+      "main_contributions": {
+        "Iceland": 0.038108627261324975,
+        "Latvia": 0.03389101515880951,
+        "Botswana": 0.03323604894343277,
+        "Romania": -0.03318764824085586,
+        "Denmark": 0.02842513048876127,
+        "Indonesia": 0.028055545566374115
+      }
+    }
+  },
+  "matched_osv": {
+    "nat": {
+      "1": [
+        17977,
+        16698
+      ],
+      "2": [
+        4304,
+        1848
+      ],
+      "3": [
+        1991,
+        484
+      ],
+      "4": [
+        1218,
+        219
+      ],
+      "5": [
+        832,
+        93
+      ],
+      "6": [
+        3678,
+        0
+      ]
+    },
+    "ext": {
+      "1": [
+        10710,
+        9497
+      ],
+      "2": [
+        3936,
+        713
+      ],
+      "3": [
+        2207,
+        108
+      ],
+      "4": [
+        1556,
+        38
+      ],
+      "5": [
+        1200,
+        8
+      ],
+      "6": [
+        10391,
+        0
+      ]
+    },
+    "common_both_correct": {
+      "n": 8893,
+      "nat_changed_correctness": 368,
+      "ext_changed_correctness": 902
+    },
+    "common_both_wrong": {
+      "n": 3160,
+      "nat_changed_correctness": 967,
+      "ext_changed_correctness": 290
+    },
+    "same_leader_both_correct": {
+      "n": 8893,
+      "nat_changed_correctness": 368,
+      "ext_changed_correctness": 902
+    },
+    "same_leader_both_wrong": {
+      "n": 1469,
+      "nat_changed_correctness": 417,
+      "ext_changed_correctness": 144
+    }
+  },
+  "by_geometry": {
+    "682x512": {
+      "n": 5660,
+      "nat": {
+        "net_pp": 5.1825677267373385,
+        "fixed": 1562,
+        "harmed": 682,
+        "ci_top1_pp": [
+          4.248003648476463,
+          6.1294240531713715
+        ],
+        "initial_pct": 57.63839811542992,
+        "final_pct": 62.820965842167254,
+        "gap_pct": 28.085983510011772
+      },
+      "ext": {
+        "net_pp": -1.4487632508833928,
+        "fixed": 481,
+        "harmed": 727,
+        "ci_top1_pp": [
+          -2.094154906299055,
+          -0.797300422296082
+        ],
+        "initial_pct": 34.42873969375736,
+        "final_pct": 32.97997644287397,
+        "gap_pct": 29.91755005889282
+      }
+    },
+    "910x512": {
+      "n": 3333,
+      "nat": {
+        "net_pp": 3.1803180318031803,
+        "fixed": 792,
+        "harmed": 474,
+        "ci_top1_pp": [
+          1.8970236244371133,
+          4.470281587002721
+        ],
+        "initial_pct": 63.116311631163114,
+        "final_pct": 66.2966296629663,
+        "gap_pct": 28.13281328132814
+      },
+      "ext": {
+        "net_pp": -1.2301230123012306,
+        "fixed": 278,
+        "harmed": 401,
+        "ci_top1_pp": [
+          -2.074690664952943,
+          -0.43261558324853144
+        ],
+        "initial_pct": 39.5039503950395,
+        "final_pct": 38.273827382738276,
+        "gap_pct": 30.13301330133013
+      }
+    },
+    "other": {
+      "n": 1007,
+      "nat": {
+        "net_pp": 5.527970870572658,
+        "fixed": 290,
+        "harmed": 123,
+        "ci_top1_pp": [
+          3.286829774110509,
+          7.694826457105435
+        ],
+        "initial_pct": 62.19794769943727,
+        "final_pct": 67.72591857000994,
+        "gap_pct": 25.256537570340946
+      },
+      "ext": {
+        "net_pp": 0.7613373055279711,
+        "fixed": 108,
+        "harmed": 85,
+        "ci_top1_pp": [
+          -0.6959469409767619,
+          2.1495518195505587
+        ],
+        "initial_pct": 30.254882489241975,
+        "final_pct": 31.016219794769945,
+        "gap_pct": 26.679907315458447
+      }
+    },
+    "shared_labels_atleast10": 88,
+    "nat_equal_classes": {
+      "means": [
+        6.404717903156366,
+        3.9287551536816707
+      ],
+      "greater_682": 55,
+      "greater_910": 32
+    },
+    "ext_equal_classes": {
+      "means": [
+        -0.6669908221704021,
+        -1.3216043845912795
+      ],
+      "greater_682": 43,
+      "greater_910": 38
+    }
+  },
+  "hash_prediction_files": {
+    "analysis\\report_after_xai_20261211\\paired_inputs\\lt_soups_matched_ablations_20261207_164003_full_train\\seed_406\\ltsoups_rerank\\test\\predictions.csv": "59cf574d23d56301c2129ebc2fe711670b502767045072b1b64e95c2908f812e",
+    "analysis\\report_after_xai_20261211\\paired_inputs\\lt_soups_matched_ablations_20261207_164003_full_train\\seed_407\\ltsoups_rerank\\test\\predictions.csv": "3c447ddbb0e6a6a3578a1940d3d61a3b472383cac8b4cce69dc9ada8f0e28a3d",
+    "analysis\\report_after_xai_20261211\\paired_inputs\\lt_soups_matched_ablations_20261207_164003_full_train\\seed_408\\ltsoups_rerank\\test\\predictions.csv": "e33bfbca348fa597c321f3cf5b56d50b2dd7d4537e204422e5cbd4fe87020bcf",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_406\\E0_baseline\\test\\predictions.csv": "9f6fb243dbb01c7d1eaca6368a8cb39aa92ac863ce56505acdd0cda16e2c27b9",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_407\\E0_baseline\\test\\predictions.csv": "d2c46c7be4f5b68c675f74e9bf53c255781d0e3a5d56d5faed79e93369dea39e",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_408\\E0_baseline\\test\\predictions.csv": "de0979f184f1e7bc7fcce4c0cdf44b28042625056053c020a063d7ddc9f1b510",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_406\\E6_pair_crop\\test\\predictions.csv": "9f6fb243dbb01c7d1eaca6368a8cb39aa92ac863ce56505acdd0cda16e2c27b9",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_407\\E6_pair_crop\\test\\predictions.csv": "d7cc0df79ae12755dff5374da4ee95bbede3363be917be17274fac5c62798e7c",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_408\\E6_pair_crop\\test\\predictions.csv": "e44a3f5d2b2af21c1632c9027ed8dc99eda424d5a61d8f5c08574bbff90e9b4a",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_406\\E7_global_context\\test\\predictions.csv": "9f6fb243dbb01c7d1eaca6368a8cb39aa92ac863ce56505acdd0cda16e2c27b9",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_407\\E7_global_context\\test\\predictions.csv": "0babb4d740dd97fc8a77d79a9bdcd589612b7760b631819f2078319558975555",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_408\\E7_global_context\\test\\predictions.csv": "3554daa273b866718cdb7f4f549cb6dfb02aeca8f5ae679e0425d0dc71344751",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_406\\E8_candidate_embedding\\test\\predictions.csv": "9f6fb243dbb01c7d1eaca6368a8cb39aa92ac863ce56505acdd0cda16e2c27b9",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_407\\E8_candidate_embedding\\test\\predictions.csv": "fa7b9d8c71ca301cc214291cd4704c4070ae08a6f0414a32d82ff5fe641ea666",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_408\\E8_candidate_embedding\\test\\predictions.csv": "1d1657f8f409201a8793059db61099b5447489d29fbc32ca5fb52f0ffdf0fe7e",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_406\\E9_full\\test\\predictions.csv": "9f6fb243dbb01c7d1eaca6368a8cb39aa92ac863ce56505acdd0cda16e2c27b9",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_407\\E9_full\\test\\predictions.csv": "822288a675d3dd682cb19558a781ac3f240c35152e3622f22add73670aee3e21",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_408\\E9_full\\test\\predictions.csv": "78406a53f6cbe10e720203c78ade346cb1948ad7e1b792d1a712d4a944526809",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_406\\E10_selective\\test\\predictions.csv": "9f6fb243dbb01c7d1eaca6368a8cb39aa92ac863ce56505acdd0cda16e2c27b9",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_407\\E10_selective\\test\\predictions.csv": "825dcd4d758d743bb2d2218ab80a912f4a9da9be21bef56d3129aba229754d87",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_408\\E10_selective\\test\\predictions.csv": "98c6876710b1ba3e9f10dcaeb0fdd11b707f397635da83defbb71d2007fc30dd",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_406\\E9_uniform_gate_control\\test\\predictions.csv": "9f6fb243dbb01c7d1eaca6368a8cb39aa92ac863ce56505acdd0cda16e2c27b9",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_407\\E9_uniform_gate_control\\test\\predictions.csv": "19cdf92ae76fcec6cf17ef273e285231006d0b1a1ede1cf109169ab431bc70fa",
+    "analysis\\doi_chieu_co_che_20261214\\learned_local_20261214_133200\\geoguessr\\seed_408\\E9_uniform_gate_control\\test\\predictions.csv": "68fa3d02dea3c2e4d496a53ebf7aba2af1761b7ce6ea4815a4fecd4f1ab8db22",
+    "analysis\\doi_chieu_co_che_20261214\\osv_native_repair_20261120_212429\\seed_406\\test\\global\\predictions.csv": "9f15e7f2c083eb59f64c34a82ef897f7d7888b5be36d0f5e7cea765f30ca7aa7",
+    "analysis\\doi_chieu_co_che_20261214\\osv_native_repair_20261120_212429\\seed_407\\test\\global\\predictions.csv": "156e845727523cf22d4a4666035b5fe4ca1f91bd8ca2bf663e22cad59f064268",
+    "analysis\\doi_chieu_co_che_20261214\\osv_native_repair_20261120_212429\\seed_408\\test\\global\\predictions.csv": "e86adf21468816e0e3ab5115e4bcc4c873303e419df806a5fdc45a927aaf51c6",
+    "analysis\\doi_chieu_co_che_20261214\\external_osv5m_eval_repaired_20261119_214913\\seed_406\\external_global\\osv10k.csv": "c5d2934a4c26889da3efc293bbed69572947cf97bfbbe9fd954bc377a5cd3d57",
+    "analysis\\doi_chieu_co_che_20261214\\external_osv5m_eval_repaired_20261119_214913\\seed_407\\external_global\\osv10k.csv": "f16578d00ef5686f7d6abd9f3da808266b877b0a430d8bf514fc950b2bd3fb48",
+    "analysis\\doi_chieu_co_che_20261214\\external_osv5m_eval_repaired_20261119_214913\\seed_408\\external_global\\osv10k.csv": "012ccac69a932e6463b3acbdad7dafe1edfabfda683c5b0764d4f63a2cb96d6f",
+    "analysis\\doi_chieu_co_che_20261214\\osv_native_repair_20261120_212429\\seed_406\\test\\rerank\\predictions.csv": "c8f3cd60cd7c3b38b099c63ebfc2be0bf9f16a56e807734997a7457e5050a879",
+    "analysis\\doi_chieu_co_che_20261214\\osv_native_repair_20261120_212429\\seed_407\\test\\rerank\\predictions.csv": "90d0c3a2635794fa460fc5fe1a9760fbb337846fb85ad1472df41c814e3c0478",
+    "analysis\\doi_chieu_co_che_20261214\\osv_native_repair_20261120_212429\\seed_408\\test\\rerank\\predictions.csv": "58a70bd647890511ca49363ed909053753b5f46169a8aea22348cd9d331c089d",
+    "analysis\\doi_chieu_co_che_20261214\\external_osv5m_eval_repaired_20261119_214913\\seed_406\\external_rerank\\osv10k.csv": "e5bd2213966e87fd867f1d011e9b7c824b59e2b0c2ec32dcf64bfea3b53fc244",
+    "analysis\\doi_chieu_co_che_20261214\\external_osv5m_eval_repaired_20261119_214913\\seed_407\\external_rerank\\osv10k.csv": "09e8d993ec2b568adc4664c7901c4764863dda7144f0a17a3e8ade27750f1fc7",
+    "analysis\\doi_chieu_co_che_20261214\\external_osv5m_eval_repaired_20261119_214913\\seed_408\\external_rerank\\osv10k.csv": "790d57099b6a187e26d4271297ba454f794137ef70212d597e6f4cbada5ba10c"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "checked_at_utc": "2026-12-01T13:30:06.340569+00:00",
+  "jobs": {
+    "clahe": {
+      "job_id": "234058",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_clahe_recovery_20261201_112323",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_clahe_recovery_20261201_112323_234058.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_clahe_recovery_20261201_112323_234058.err",
+      "scheduler": {
+        "JobState": "PENDING",
+        "Reason": "AssocGrpJobsLimit",
+        "Dependency": "(null)",
+        "RunTime": "00:00:00",
+        "SubmitTime": "2026-12-01T11:24:34",
+        "StartTime": "Unknown",
+        "EndTime": "Unknown"
+      },
+      "output_exists": false,
+      "complete": false,
+      "seeds": [
+        {
+          "seed": 406,
+          "head_completion": {
+            "original_crops_retrained": false,
+            "clahe_crops": false
+          },
+          "cache_progress": null,
+          "test_metrics": false
+        },
+        {
+          "seed": 407,
+          "head_completion": {
+            "original_crops_retrained": false,
+            "clahe_crops": false
+          },
+          "cache_progress": null,
+          "test_metrics": false
+        },
+        {
+          "seed": 408,
+          "head_completion": {
+            "original_crops_retrained": false,
+            "clahe_crops": false
+          },
+          "cache_progress": null,
+          "test_metrics": false
+        }
+      ]
+    },
+    "ltsoups": {
+      "job_id": "237631",
+      "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_geolocation_20261201_171212",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_geolocation_20261201_171212_237631.out",
+      "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_geolocation_20261201_171212_237631.err",
+      "scheduler": {
+        "JobState": "PENDING",
+        "Reason": "Dependency",
+        "Dependency": "afterok:234058(unfulfilled)",
+        "RunTime": "00:00:00",
+        "SubmitTime": "2026-12-01T17:13:27",
+        "StartTime": "Unknown",
+        "EndTime": "Unknown"
+      },
+      "output_exists": true,
+      "complete": false,
+      "seeds": [
+        {
+          "seed": 406,
+          "training_complete": false,
+          "finetunes_complete": 0,
+          "selection_sealed": false,
+          "test_metrics": false
+        },
+        {
+          "seed": 407,
+          "training_complete": false,
+          "finetunes_complete": 0,
+          "selection_sealed": false,
+          "test_metrics": false
+        },
+        {
+          "seed": 408,
+          "training_complete": false,
+          "finetunes_complete": 0,
+          "selection_sealed": false,
+          "test_metrics": false
+        }
+      ]
+    }
+  },
+  "queue": {
+    "returncode": 0,
+    "stdout": "237631|phuc_ltsoups|PENDING|0:00|(Dependency)\n234058|phuc_clahe_resume|PENDING|0:00|(AssocGrpJobsLimit)",
+    "stderr": ""
+  },
+  "accounting": {
+    "returncode": 0,
+    "stdout": "234058|PENDING|00:00:00|0:0|Unknown|Unknown\n237631|PENDING|00:00:00|0:0|Unknown|Unknown",
+    "stderr": ""
+  },
+  "old_clahe_seed_406_cache": {
+    "images": 49996,
+    "sha256_verified": true,
+    "note": "Completed preprocessing cache from the previous run, not a completed new training seed"
+  }
+}

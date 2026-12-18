@@ -1,0 +1,32 @@
+{
+  "job_id": "254390",
+  "submitted_at_utc": "2026-12-03T07:05:44.434679+00:00",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_classifier_tau05_20261203_140354",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_classifier_tau05_20261203_140354",
+  "source_job_id": "237631",
+  "source_run": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_geolocation_20261201_171212",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "changed_fields": [
+    "classifier.tau"
+  ],
+  "classifier_tau": 0.5,
+  "epochs": 100,
+  "classifier_training_runs": 3,
+  "encoder_training_runs": 0,
+  "reranker_training_runs": 0,
+  "local_head_and_lambda_frozen": true,
+  "gpu": "H200 MIG 2g.35gb",
+  "time_limit": "00:30:00",
+  "source_snapshot_sha256": "93b5a43f7a66e4d8d8ce81b6395333becbd980b3da1b5b05892af33c2f07d214",
+  "preflight_tests": "...........                                                              [100%]\n11 passed in 60.14s (0:01:00)",
+  "capacity_write_fsync_bytes": 268435456,
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_classifier_tau05_20261203_140354_254390.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/lt_soups_classifier_tau05_20261203_140354_254390.err",
+  "old_artifacts_modified": false,
+  "other_jobs_modified": false,
+  "queue_at_submission": "254390|PENDING|0:00|(Priority)"
+}

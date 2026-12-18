@@ -1,0 +1,7 @@
+{
+  "loss": 0.6070384383201599,
+  "micro_batch": 8,
+  "peak_allocated_gib": 2.1265664100646973,
+  "gpu": "NVIDIA H200 MIG 2g.35gb",
+  "adapter_gradients_finite": true
+}

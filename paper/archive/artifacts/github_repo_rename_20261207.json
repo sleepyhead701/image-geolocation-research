@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Bangkok",
+  "old_repository": "sleepyhead701/cs406-geoguessr",
+  "new_repository": "sleepyhead701/image-geolocation-research",
+  "repository_url": "https://github.com/sleepyhead701/image-geolocation-research",
+  "repository_id": 1434213960,
+  "private": true,
+  "main_commit": "830a20a8139500e6afbad140ffef53e95c65929d",
+  "description": "Country-level image geolocation research with StreetCLIP, LoRA, long-tail learning, and candidate-specific crop reranking.",
+  "readme_remote_matches_local": true,
+  "collaborators_preserved": true,
+  "all_release_asset_ids_sizes_digests_preserved": true,
+  "old_url_redirect_verified": true,
+  "git_origin": "https://github.com/sleepyhead701/image-geolocation-research.git",
+  "release_urls": [
+    "https://github.com/sleepyhead701/image-geolocation-research/releases/tag/streetclip-lora672-rerank-v1"
+  ]
+}

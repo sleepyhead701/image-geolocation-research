@@ -1,0 +1,6 @@
+{
+  "capacity_probe": {
+    "passed": true,
+    "write_fsync_bytes": 67108864
+  }
+}

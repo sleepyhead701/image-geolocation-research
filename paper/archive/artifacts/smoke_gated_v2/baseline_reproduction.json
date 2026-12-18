@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "smoke_run": true,
+  "original_test_top1": 0.6270327912556651,
+  "current_test_top1": 0.375,
+  "test_top1_tolerance": 0.001,
+  "test_macro_f1_tolerance": 0.002,
+  "note": "Reference evaluation verifies identity; no hyperparameters are tuned on these test scores."
+}

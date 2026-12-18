@@ -1,0 +1,54 @@
+Bao_cao_NCKH
+Phân loại quốc gia từ ảnh đường phố
+StreetCLIP kết hợp phân loại cosine và điều chỉnh logit đạt 76,88% Top-1 và 48,19% Macro-F1 trên tập test. So với EfficientNet-B0, hai chỉ số tăng lần lượt 14,15 và 15,08 điểm phần trăm.
+Thay đổi phương pháp
+Bản đối chứng EfficientNet-B0: Khởi tạo mạng từ trọng số ImageNet, huấn luyện đầu phân loại trong 2 epoch rồi fine-tune bộ trích đặc trưng trên ảnh toàn cảnh. Hàm mất mát cross-entropy gán trọng số lớn hơn cho ảnh của lớp ít mẫu. Trọng số tỉ lệ nghịch với căn bậc hai số ảnh train của lớp và tỉ lệ trọng số lớn nhất so với lớp đông nhất được giới hạn ở 10.
+Tiền xử lý ảnh. Cả hai phiên bản che cùng vùng giao diện trò chơi để mô hình dựa vào cảnh trong ảnh. EfficientNet-B0 dùng khung 512 × 256. Với StreetCLIP và DINOv2, em thu phóng ảnh theo tỉ lệ gốc rồi đệm vào khung 336 × 336 để giữ nội dung ở mép ảnh. SigLIP 2 NaFlex giữ tỉ lệ ảnh với tối đa 512 patch.
+Tách trích đặc trưng và huấn luyện. Em dùng ba encoder đã được huấn luyện trước. StreetCLIP ViT-L/14, được phát triển cho định vị từ ảnh, cung cấp vector ảnh sau lớp chiếu [1]. SigLIP 2-B/16 cung cấp vector tổng hợp từ đầu ra pooling [2]. DINOv2-B/14 học đặc trưng tự giám sát, và em dùng token CLS làm vector đại diện cho toàn ảnh [3]. Em cố định trọng số encoder, chuẩn hóa L2 và lưu vector của mỗi ảnh một lần. Nhờ vậy, các đầu phân loại của cùng encoder học trên cùng bộ đặc trưng và dùng lại các vector qua mọi epoch.
+Năm cấu hình phân loại. Đầu tuyến tính học trọng số và độ chệch để tính điểm cho 124 nhãn. Đầu cosine tính độ tương đồng giữa vector ảnh và vector trọng số của từng lớp sau khi chuẩn hóa L2, rồi nhân với hệ số 25. Em thử đầu tuyến tính với cross-entropy thường và bốn đầu cosine dùng lần lượt cross-entropy thường, cross-entropy có trọng số, logit adjustment với τ = 0,5 và logit adjustment với τ = 1. Đối chứng cosine với cross-entropy thường giúp tách ảnh hưởng của hàm mất mát khi giữ cùng bộ đặc trưng và loại đầu phân loại.
+Điều chỉnh logit cho lớp ít ảnh. Em tính tần suất mỗi lớp từ tập train. Khi huấn luyện, em cộng log tần suất nhân với τ vào điểm của lớp trước khi tính cross-entropy [4]. Lớp ít ảnh có log tần suất nhỏ hơn, nên điểm của lớp đó bị hạ nhiều hơn trong hàm mất mát. Để dự đoán đúng ảnh của lớp hiếm, bộ phân loại phải học điểm gốc đủ cao để bù chênh lệch. Khi đánh giá và suy luận, em dùng điểm gốc của bộ phân loại.
+Thiết kế đánh giá. Em dùng cùng cách chia dữ liệu với bản đối chứng, gồm 34.997 ảnh train, 7.497 ảnh validation và 7.502 ảnh test. Mỗi đầu phân loại dùng AdamW, tối đa 100 epoch và dừng sớm theo Macro-F1 validation với patience 10 epoch. Em chọn cấu hình theo Macro-F1 validation trung bình qua ba seed, rồi báo cáo kết quả trên tập test.
+Kết quả trên tập kiểm tra
+Job 10680 gồm 45 lượt chạy (3 encoder × 5 cấu hình × 3 seed). So sánh dùng cùng 7.502 ảnh test với đầu ra 124 nhãn. Macro-F1 tính trên 111 nhãn có ảnh test.
+Cấu hình
+Top-1
+Macro-F1
+EfficientNet-B0 (đối chứng)
+62,73%
+33,12%
+SigLIP 2 + cosine và điều chỉnh logit (τ = 0,5)
+73,38%
+44,12%
+DINOv2 + cosine và điều chỉnh logit (τ = 0,5)
+65,27%
+32,63%
+StreetCLIP + phân loại tuyến tính
+78,63%
+44,27%
+StreetCLIP + cosine và điều chỉnh logit (τ = 0,5)
+76,88%
+48,19%
+Kết quả của các encoder mới là trung bình qua ba seed. Cấu hình StreetCLIP với τ = 0,5 được chọn theo Macro-F1 trên tập validation.
+Vì sao StreetCLIP có thể đạt điểm cao hơn
+Với cùng đầu tuyến tính và cross-entropy, Top-1 của StreetCLIP là 78,63%, SigLIP 2 là 75,29% và DINOv2 là 67,05%. Một giả thuyết là tiền huấn luyện của StreetCLIP gần với bài toán hơn. StreetCLIP học từ ảnh Street View đi kèm chú thích tổng hợp theo thành phố, vùng và quốc gia [1]. Điều này có thể giúp vector ảnh giữ tín hiệu địa lý như kiến trúc và hạ tầng đường bộ. SigLIP 2 học biểu diễn ảnh và văn bản đa dụng [2], còn DINOv2 học đặc trưng thị giác tự giám sát [3].
+Mức chênh lệch phản ánh cả bộ trích đặc trưng và tiền xử lý. Ba encoder khác về kiến trúc và quy mô. Dữ liệu tiền huấn luyện StreetCLIP dùng tọa độ thu thập qua GeoGuessr [1], nên mức độ trùng vị trí với tập test là một điểm cần kiểm chứng.
+Hiệu quả điều chỉnh logit trên lớp ít ảnh
+Giữ StreetCLIP và đầu cosine, τ = 0,5 tăng Macro-F1 toàn tập từ 42,21% lên 48,19%, trong khi Top-1 giảm từ 77,63% xuống 76,88%. Bảng dưới báo cáo Macro-F1 trên test theo số ảnh của mỗi lớp trong bộ dữ liệu.
+Cấu hình
+Nhóm 1–19 ảnh
+Nhóm 20–99 ảnh
+EfficientNet-B0
+15,28%
+26,70%
+StreetCLIP + cosine + CE thường
+6,11%
+39,10%
+StreetCLIP + cosine + điều chỉnh logit (τ = 0,5)
+21,42%
+45,75%
+Ở nhóm hiếm nhất, τ = 0,5 tăng số dự đoán đúng từ 3 lên 13 trên 36 ảnh test ở mỗi seed. Với τ = 1, Top-1 của nhóm lên 64,81%, nhưng Macro-F1 của nhóm giảm còn 11,38% và Top-1 toàn tập còn 62,23%. Top-1 của nhóm tính trên ảnh thật thuộc nhóm, còn Macro-F1 cũng tính đến ảnh lớp khác bị dự đoán nhầm vào nhóm. Vì nhóm chỉ có 36 ảnh test thuộc 24 nhãn, mỗi ảnh đúng làm Top-1 của nhóm đổi 2,78 điểm.
+Tài liệu tham khảo
+[1]L. Haas, S. Alberti và M. Skreta (2023). Learning Generalized Zero-Shot Learners for Open-Domain Image Geolocalization. arXiv:2302.00275.
+[2]M. Tschannen và cộng sự (2025). SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features. arXiv:2502.14786.
+[3]M. Oquab và cộng sự (2024). DINOv2: Learning Robust Visual Features without Supervision. TMLR.
+[4]A. K. Menon và cộng sự (2021). Long-tail learning via logit adjustment. ICLR.

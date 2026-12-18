@@ -1,0 +1,12 @@
+{
+  "cache_complete": true,
+  "cache_images": 49996,
+  "cache_bytes": 614350976,
+  "cache_hash_matches": true,
+  "local_files": {
+    "train/original_crops_retrained/seed_406/last.pt": 0,
+    "train/original_crops_retrained/seed_406/best.pt": 0,
+    "train/original_crops_retrained/seed_406/spec.json": 0,
+    "train/original_crops_retrained/seed_406/validation_history.csv": 0
+  }
+}

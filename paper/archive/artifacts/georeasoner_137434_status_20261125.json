@@ -1,0 +1,23 @@
+{
+  "squeue": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "slurm_load_jobs error: Invalid job id specified"
+  },
+  "sacct": {
+    "returncode": 0,
+    "stdout": "JobID|JobName|State|Elapsed|Start|End|ExitCode|MaxRSS|NodeList\n137434|phuc_geo_native|FAILED|00:01:51|2026-11-24T17:52:03|2026-11-24T17:53:54|1:0||h200node01\n137434.batch|batch|FAILED|00:01:51|2026-11-24T17:52:03|2026-11-24T17:53:54|1:0|505268K|h200node01",
+    "stderr": ""
+  },
+  "stdout_tail": "",
+  "stderr_tail": "/datastore/binhvp/DinhThienPhuc/envs/geopaper_legacy/lib/python3.11/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\n  torch.utils._pytree._register_pytree_node(\nThe model is automatically converting to bf16 for faster inference. If you want to disable the automatic precision, please manually add bf16/fp16/fp32=True to \"AutoModelForCausalLM.from_pretrained\".\n\rLoading checkpoint shards:   0%|          | 0/10 [00:00<?, ?it/s]\rLoading checkpoint shards:  10%|█         | 1/10 [00:01<00:14,  1.61s/it]\rLoading checkpoint shards:  20%|██        | 2/10 [00:02<00:11,  1.48s/it]\rLoading checkpoint shards:  30%|███       | 3/10 [00:04<00:09,  1.41s/it]\rLoading checkpoint shards:  40%|████      | 4/10 [00:05<00:08,  1.39s/it]\rLoading checkpoint shards:  50%|█████     | 5/10 [00:06<00:06,  1.35s/it]\rLoading checkpoint shards:  60%|██████    | 6/10 [00:08<00:05,  1.35s/it]\rLoading checkpoint shards:  70%|███████   | 7/10 [00:09<00:03,  1.32s/it]\rLoading checkpoint shards:  80%|████████  | 8/10 [00:10<00:02,  1.30s/it]\rLoading checkpoint shards:  90%|█████████ | 9/10 [00:11<00:01,  1.19s/it]\rLoading checkpoint shards: 100%|██████████| 10/10 [00:12<00:00,  1.18s/it]\rLoading checkpoint shards: 100%|██████████| 10/10 [00:12<00:00,  1.29s/it]\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261124_175110/geofusion/geopaper_native.py\", line 292, in <module>\n    main()\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261124_175110/geofusion/geopaper_native.py\", line 288, in main\n    run(args, config, spec)\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261124_175110/geofusion/geopaper_native.py\", line 132, in run\n    runtime = GeoReasonerHF(spec, args.models_root)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261124_175110/geofusion/geopaper_runtime.py\", line 255, in __init__\n    model = PeftModel.from_pretrained(model, location, torch_dtype=torch.bfloat16)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/datastore/binhvp/DinhThienPhuc/envs/geopaper_legacy/lib/python3.11/site-packages/peft/peft_model.py\", line 304, in from_pretrained\n    config = PEFT_TYPE_TO_CONFIG_MAPPING[\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/datastore/binhvp/DinhThienPhuc/envs/geopaper_legacy/lib/python3.11/site-packages/peft/config.py\", line 134, in from_pretrained\n    config = config_cls(**kwargs)\n             ^^^^^^^^^^^^^^^^^^^^\nTypeError: LoraConfig.__init__() got an unexpected keyword argument 'loftq_config'\n",
+  "results": {
+    "georeasoner/validation/native/initialization_failed.json": {
+      "model": "georeasoner",
+      "exception": "TypeError",
+      "reason": "LoraConfig.__init__() got an unexpected keyword argument 'loftq_config'",
+      "plan_hash": "6ccb3600a07fc6391d8be6ab4787de4747afd0969200a2c978ed2f8bd7a2e95b",
+      "fallback_to_another_model": false
+    }
+  }
+}

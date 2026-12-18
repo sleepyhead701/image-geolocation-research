@@ -1,0 +1,23 @@
+Trang1
+Báo cáo NCKH
+Cập nhật thực nghiệm phân loại quốc gia từ ảnh đường phố
+Giaiđoạncậpnhậttừngày08đếnngày12tháng11năm2026
+Ngàytổnghợp13tháng11năm2026
+StreetCLIPchữnhật672×294kếthợpclassifiercosine,logitadjustmentvàLoRAđạt86,48%
+Top-1và62,09±0,26%Macro-F1trên7.504ảnhtest.ĐâylàMacro-F1caonhấttrongcáccấu
+hìnhđãhoàntấtởgiaiđoạnnày.Kếtquảlàtrungbìnhbaseed406,407và408.
+Saubáocáogầnnhấtvềjob10680,nhómđãthửprototype,đánhgiáQwen3-VL-4Btrêntestcóche
+giaodiện,kiểmtraảnhgầntrùng,chialạidữliệu,giảithíchdựđoánbằngXAI,thayđổihìnhhọcđầu
+vào,kếthợpcrop,rerankTop-5vàadaptationnhẹcủaencoder.Báocáotrìnhbàycảcáccấuhình
+tăngđiểmvàcácđốichứngcókếtquảthấphơn.
+Mốctrênsplitmới Top-1(%) Macro-F1(%)
+StreetCLIPtoànảnh336×336 77,56 48,34
+StreetCLIPchữnhật504×224 84,50 57,98
+Chữnhật504 vàrerank theoứngviên 85,51 61,10
+Chữnhật672 vàLoRA 86,48 62,09±0,26
+SovớiđốichứngStreetCLIP336×336đượchuấnluyệnlạitrêncùngsplitmới,cấuhìnhLoRA672
+tăng8,92điểmphầntrămTop-1và13,75điểmMacro-F1.Sovớirerank504,mứctăngtươngứnglà
+0,96và0,99điểm.Nhómcựcítảnhvẫnlàphầnkhónhấtcủabàitoán.
+Cáckếtquả7.502ảnhtestcủasplitcũđượctrìnhbàyriêngvớicáckếtquả7.504ảnhtestcủasplit
+mới.Baseedđobiếnđộngdohuấnluyệntrêncùngphânhoạchdữliệu.Cácgiátrị±làđộlệchchuẩn
+mẫu,khôngphảikhoảngtincậy.

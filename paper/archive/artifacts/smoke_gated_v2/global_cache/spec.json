@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "baseline_sha256": "d4bcb2020b2afb8f5da9e3470fb1a1c811ac2a6eef63fc9be89f780fc40b8f60",
+  "baseline_state_signature": "5dd5dd4af89a9a89afe50a259cc3d32d4c485317941c1f998591e38d29e3819a",
+  "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+  "preprocessing_version": 1,
+  "smoke_run": true,
+  "paths_sha256": "f033df417786162400c9162c3c2b93ce9de107d42c38e3580722a77c3bc2fedb",
+  "amp": true,
+  "implementation_sha256": {
+    "geofusion/residual_cache.py": "0239a832a7f1c860d629bbc4888508238f973dd064463c017b4c920212f11bc5",
+    "geofusion/residual.py": "5ac2638be830a449794d6547d176f4bfb9533d5a1571e5b4fe329409a21d3124",
+    "geobaseline/model.py": "4d14fba9395cfee49827b58af23f40238035e0083bd671f79612db56502ecd8a",
+    "geobaseline/preprocessing.py": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b"
+  }
+}

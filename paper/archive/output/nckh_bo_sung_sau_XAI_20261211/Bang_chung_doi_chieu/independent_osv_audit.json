@@ -1,0 +1,269 @@
+{
+  "checked_at_utc": "2026-12-10T17:49:53.817331+00:00",
+  "results": [
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_407/external_rerank/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_407/external_rerank/predictions.csv",
+      "status": "passed",
+      "samples": 167048,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5508775920693454,
+        "top5_accuracy": 0.8183456252095206,
+        "macro_f1_supported": 0.2818200476106195,
+        "macro_f1_1-19": 0.13810044492948928,
+        "macro_f1_20-99": 0.20458502872124026,
+        "macro_f1_100-499": 0.31460287785998453,
+        "macro_f1_500+": 0.5013488240041456
+      },
+      "mismatches": {},
+      "metrics_sha256": "91929248fd4c3549d647aeb0bfddac6d9678ad561c890863369bc12033f52e91",
+      "predictions_sha256": "c22f6e73ba62c099f5e20b6fd7acf010b8f2bc836627afe93a2a48a96f30777d",
+      "rank_identity_sha256": "55fa712a54b990492801c730781c3e202036d51850e25bd6b111ebbe20106e45",
+      "dataset_manifest_sha256": "abb29d0c16a86aeb9462b38a8f1d403ff96989987a49b8ae7e149593dae0fb6a"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_407/external_global/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_407/external_global/predictions.csv",
+      "status": "passed",
+      "samples": 167048,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5558522101431924,
+        "top5_accuracy": 0.8183456252095206,
+        "macro_f1_supported": 0.27859107806752725,
+        "macro_f1_1-19": 0.12890722976763772,
+        "macro_f1_20-99": 0.19251168089177398,
+        "macro_f1_100-499": 0.31617633331661155,
+        "macro_f1_500+": 0.5098922930686445
+      },
+      "mismatches": {},
+      "metrics_sha256": "7abaae6e5c4734534264aeb4f8ffe465234d00069116a3cf73edd2ab23759a13",
+      "predictions_sha256": "56e09ae1cbde3201c0105acd05b68a3690bca9e1e397a890199526f07a495c38",
+      "rank_identity_sha256": "577a6f08dcb226617fc3b265100f1cee8f779ff5bf15252c65a57c4ed521a45a",
+      "dataset_manifest_sha256": "abb29d0c16a86aeb9462b38a8f1d403ff96989987a49b8ae7e149593dae0fb6a"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_408/external_rerank/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_408/external_rerank/predictions.csv",
+      "status": "passed",
+      "samples": 167048,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5524519898472295,
+        "top5_accuracy": 0.8189861596666826,
+        "macro_f1_supported": 0.2819838253003872,
+        "macro_f1_1-19": 0.13799108416471995,
+        "macro_f1_20-99": 0.20498594720142835,
+        "macro_f1_100-499": 0.31506349302562264,
+        "macro_f1_500+": 0.5010758451117915
+      },
+      "mismatches": {},
+      "metrics_sha256": "251f7272e4a707501e32b6a474fef88b7da69cd15020a5aed12f5c85124ffe54",
+      "predictions_sha256": "d1b9ff7659bbdfa698039f8908e346b79f65684a53f300d013c11651d42a7fe4",
+      "rank_identity_sha256": "cf91ed568f5cdb9087ce5484020c5510b2ab943e27dc2f513455c40b4c171289",
+      "dataset_manifest_sha256": "abb29d0c16a86aeb9462b38a8f1d403ff96989987a49b8ae7e149593dae0fb6a"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_408/external_global/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_408/external_global/predictions.csv",
+      "status": "passed",
+      "samples": 167048,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5560856759733729,
+        "top5_accuracy": 0.8189861596666826,
+        "macro_f1_supported": 0.2787149502182823,
+        "macro_f1_1-19": 0.1262287610274596,
+        "macro_f1_20-99": 0.19286840123246035,
+        "macro_f1_100-499": 0.31690612380598343,
+        "macro_f1_500+": 0.5120008288760096
+      },
+      "mismatches": {},
+      "metrics_sha256": "17816fb37b4e27f543d4c3b1121f20466fb4710fbbadbbb30fd5c17c98296883",
+      "predictions_sha256": "2af4ebe2be7b98c3ca83284f03fb5c1c135ec4c5d2e8228063d72cb4330457b4",
+      "rank_identity_sha256": "581ebaf45fc5f5300776de5da66b9b827b41d4fab655db1ff35125cae960d770",
+      "dataset_manifest_sha256": "abb29d0c16a86aeb9462b38a8f1d403ff96989987a49b8ae7e149593dae0fb6a"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_406/external_rerank/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_406/external_rerank/predictions.csv",
+      "status": "passed",
+      "samples": 167048,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5491415641013362,
+        "top5_accuracy": 0.8186688855897706,
+        "macro_f1_supported": 0.27986230372475074,
+        "macro_f1_1-19": 0.13381479430456972,
+        "macro_f1_20-99": 0.2051393246861593,
+        "macro_f1_100-499": 0.3134022128076111,
+        "macro_f1_500+": 0.497550590480692
+      },
+      "mismatches": {},
+      "metrics_sha256": "3d9c9667c12652b51aeb30997e25068fec55827a4084510d9e36ba7137467ec1",
+      "predictions_sha256": "abf94a550a926327d50338cff3d933c573c9469085c9d916579baf362c797d45",
+      "rank_identity_sha256": "0db6b3c3afd21b16d119cdfc5c736f8782220f7b8b7149722f250cf27f6fbd75",
+      "dataset_manifest_sha256": "abb29d0c16a86aeb9462b38a8f1d403ff96989987a49b8ae7e149593dae0fb6a"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_406/external_global/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/external_osv5m_eval_repaired_20261119_214913/seed_406/external_global/predictions.csv",
+      "status": "passed",
+      "samples": 167048,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5556786073463914,
+        "top5_accuracy": 0.8186688855897706,
+        "macro_f1_supported": 0.2801740107637265,
+        "macro_f1_1-19": 0.12887946761504057,
+        "macro_f1_20-99": 0.1954994875796796,
+        "macro_f1_100-499": 0.3179244378324506,
+        "macro_f1_500+": 0.5111654997769174
+      },
+      "mismatches": {},
+      "metrics_sha256": "a36c30fed60b4211e7277c79ccbd4b2cf80e43fdb1f91c502a86e5f0e6d99531",
+      "predictions_sha256": "393d44d79830fa2800b60df94eb164bd056aa8c0f80f609b39da93a1b92f13fb",
+      "rank_identity_sha256": "d27239f752de1ba32cf837f7d3c6120d2e6bbb97fb630489dacef6c8d7cea8a6",
+      "dataset_manifest_sha256": "abb29d0c16a86aeb9462b38a8f1d403ff96989987a49b8ae7e149593dae0fb6a"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_407/test/rerank/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_407/test/rerank/predictions.csv",
+      "status": "passed",
+      "samples": 10000,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.6431,
+        "top5_accuracy": 0.8778,
+        "macro_f1_supported": 0.6381542318869492,
+        "macro_f1_1-19": 0.6700844656590277,
+        "macro_f1_20-99": 0.6358858096113116,
+        "macro_f1_100-499": 0.6066410392855452,
+        "macro_f1_500+": 0.6503312044224735
+      },
+      "mismatches": {},
+      "metrics_sha256": "dffbee66eb2662e57e427ccd0de32d1954bc9942672a185b06146cd423f8ee36",
+      "predictions_sha256": "90d0c3a2635794fa460fc5fe1a9760fbb337846fb85ad1472df41c814e3c0478",
+      "rank_identity_sha256": "4a4b32cd5c362973b2eb6b5600cdccc7a86f0e88a8925c6353a454bae485bec9",
+      "dataset_manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_407/test/global/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_407/test/global/predictions.csv",
+      "status": "passed",
+      "samples": 10000,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5993,
+        "top5_accuracy": 0.8778,
+        "macro_f1_supported": 0.5928066300329135,
+        "macro_f1_1-19": 0.6154797879377769,
+        "macro_f1_20-99": 0.602864686999475,
+        "macro_f1_100-499": 0.5542026039876976,
+        "macro_f1_500+": 0.6090079773373597
+      },
+      "mismatches": {},
+      "metrics_sha256": "f6dd1a2aa6e7420ddafb6b39ddff137f215412b0b19260d93e5b172f0e12c979",
+      "predictions_sha256": "156e845727523cf22d4a4666035b5fe4ca1f91bd8ca2bf663e22cad59f064268",
+      "rank_identity_sha256": "de0a43da7f0aece78b081a304e3e46e29498bdfa1ad9482a756a88406d5395eb",
+      "dataset_manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_408/test/rerank/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_408/test/rerank/predictions.csv",
+      "status": "passed",
+      "samples": 10000,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.6464,
+        "top5_accuracy": 0.8777,
+        "macro_f1_supported": 0.644863137731268,
+        "macro_f1_1-19": 0.6842681053347535,
+        "macro_f1_20-99": 0.6457582885037059,
+        "macro_f1_100-499": 0.6074059415610954,
+        "macro_f1_500+": 0.6528548178173336
+      },
+      "mismatches": {},
+      "metrics_sha256": "94347f2a5efc0a10033f5be1013b07f1f86cf48d43782de89b485a9dd65647c3",
+      "predictions_sha256": "58a70bd647890511ca49363ed909053753b5f46169a8aea22348cd9d331c089d",
+      "rank_identity_sha256": "874d3ff468c74cc54946caa825b586107c59f3ef46af9d09ee926fa963633849",
+      "dataset_manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_408/test/global/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_408/test/global/predictions.csv",
+      "status": "passed",
+      "samples": 10000,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5989,
+        "top5_accuracy": 0.8777,
+        "macro_f1_supported": 0.5932498547050523,
+        "macro_f1_1-19": 0.6174028109105327,
+        "macro_f1_20-99": 0.6025131570562882,
+        "macro_f1_100-499": 0.5527381094439501,
+        "macro_f1_500+": 0.6115867398957295
+      },
+      "mismatches": {},
+      "metrics_sha256": "dbd20adb1a15b66bb99802946c9e76b6890a23b4b998460479c1974ec58ac5fc",
+      "predictions_sha256": "e86adf21468816e0e3ab5115e4bcc4c873303e419df806a5fdc45a927aaf51c6",
+      "rank_identity_sha256": "a05b46996d71c994eb493e1918eea99b21ee69e9f65eca704e96c2cf55a79dd1",
+      "dataset_manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_406/test/rerank/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_406/test/rerank/predictions.csv",
+      "status": "passed",
+      "samples": 10000,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.6447,
+        "top5_accuracy": 0.8767,
+        "macro_f1_supported": 0.6419620304811648,
+        "macro_f1_1-19": 0.6694933584012636,
+        "macro_f1_20-99": 0.6492838810352842,
+        "macro_f1_100-499": 0.6064782634605776,
+        "macro_f1_500+": 0.651882570419387
+      },
+      "mismatches": {},
+      "metrics_sha256": "24f307cfb13567c74ceafcfc2b8ff155b0dd9893759f2d14ad85ebb70264e261",
+      "predictions_sha256": "c8f3cd60cd7c3b38b099c63ebfc2be0bf9f16a56e807734997a7457e5050a879",
+      "rank_identity_sha256": "0ee02d6c9810eaf4f1460d3fd2696c86725e6565fa30e0636d4feb4976e9a434",
+      "dataset_manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_406/test/global/metrics.json",
+      "predictions": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429/seed_406/test/global/predictions.csv",
+      "status": "passed",
+      "samples": 10000,
+      "supported_labels": 113,
+      "invalid_top1": 0,
+      "recomputed": {
+        "top1_accuracy": 0.5995,
+        "top5_accuracy": 0.8767,
+        "macro_f1_supported": 0.5935497203793794,
+        "macro_f1_1-19": 0.6148211956707201,
+        "macro_f1_20-99": 0.6041581308721401,
+        "macro_f1_100-499": 0.5542296365237698,
+        "macro_f1_500+": 0.6116211849178436
+      },
+      "mismatches": {},
+      "metrics_sha256": "e18fd3df3d3adf0b008b9d915feb479053dcb49ba536ed67a845d99d2e09dc2d",
+      "predictions_sha256": "9f15e7f2c083eb59f64c34a82ef897f7d7888b5be36d0f5e7cea765f30ca7aa7",
+      "rank_identity_sha256": "0bad8246ac92cc3039c7b97eb6c55320c723838ac82970e13bb69c91b8942d62",
+      "dataset_manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f"
+    }
+  ]
+}

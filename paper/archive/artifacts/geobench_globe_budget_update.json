@@ -1,0 +1,7 @@
+{
+  "model": "globe",
+  "previous_planned_tokens": 1024,
+  "new_tokens": 128,
+  "inference_started": false,
+  "reason": "Uniform five-country JSON decoding budget, configured before any GLOBE evaluation"
+}

@@ -1,0 +1,19 @@
+{
+  "as_of_utc": "2026-11-21T12:24:45.441988+00:00",
+  "job_id": "92171",
+  "changes": [
+    {
+      "file": "geofusion/geobench_report.py",
+      "old_sha256": "26955715c05a66a3f33f78aa7665961aa22f9480461d3d8e57a5027ed9965897",
+      "new_sha256": "0556b3f687aa023311c4bf2da249427550635a7bcb331d84cf767ac36268ec64"
+    },
+    {
+      "file": "tests/test_geobench_report.py",
+      "old_sha256": "36f8939ee74306f33dfe23cebaf00736d35f6cb5cbedf52ae3246373ecffb6cf",
+      "new_sha256": "f65dc03698e62e7a8c491b7e80200891533f35d62ebdb53d39d96ef3eeb4216e"
+    }
+  ],
+  "tests": ".......                                                                  [100%]\n7 passed in 0.66s",
+  "incomplete_campaign_refused": true,
+  "policy": "Report-only fix; independent seed markers accepted; no training, predictions or metrics changed"
+}

@@ -1,0 +1,133 @@
+{
+  "server_time": "2026-12-09T19:49:46.562875+07:00",
+  "jobs": {
+    "322883": {
+      "rc": 0,
+      "description": "JobId=322883 JobName=phuc_consistency UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=08:08:15 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T15:54:23 EligibleTime=2026-12-09T11:41:30 AccrueTime=2026-12-09T11:41:30 StartTime=2026-12-09T11:41:31 EndTime=2026-12-10T07:41:31 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-09T11:41:31 Scheduler=Main Partition=normal AllocNode:Sid=login01:3839758 ReqNodeList=(null) ExcNodeList=(null) NodeList=h200node02 BatchHost=h200node02 NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340/run_consistency.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340 StdErr=/datastore/binhvp/DinhThienPhuc/logs/consistency_pilot_20261208_155340_322883.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/consistency_pilot_20261208_155340_322883.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+      "error": ""
+    },
+    "322256": {
+      "rc": 0,
+      "description": "JobId=322256 JobName=phuc_lt_recover UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=1 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=BeginTime Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-08T14:51:59 EligibleTime=2026-12-10T11:43:29 AccrueTime=Unknown StartTime=2026-12-10T11:43:29 EndTime=2026-12-11T07:43:29 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-08T14:51:59 Scheduler=Main Partition=normal AllocNode:Sid=login01:3745325 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948/run_recovery.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948 StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_recovery_20261208_144948_322256.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+      "error": ""
+    },
+    "308698": {
+      "rc": 0,
+      "description": "JobId=308698 JobName=phuc_lt_random UserId=binhvp(000000001) GroupId=Domain Users(659400513) MCS_label=N/A Priority=0 Nice=1000 Account=uit QOS=mig2-35 JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=20:00:00 TimeMin=N/A SubmitTime=2026-12-07T16:51:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-07T16:51:57 Scheduler=Main Partition=normal AllocNode:Sid=login01:2305661 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=16G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_matched_ablations_20261207_164003/hpc/run_lt_soups_matched_ablation_35gb.sbatch WorkDir=/datastore/binhvp/DinhThienPhuc Comment=lt_soups_matched_ablations_20261207_164003_random  StdErr=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.err StdIn=/dev/null StdOut=/datastore/binhvp/DinhThienPhuc/logs/lt_soups_matched_ablations_20261207_164003_random_308698.out TresPerNode=gres/gpu:2g.35gb:1 TresPerTask=cpu=4",
+      "error": ""
+    }
+  },
+  "accounting": "JobID|JobName|State|ExitCode|Elapsed|Start|End\n322256|phuc_lt_recover|PENDING|0:0|00:00:00|Unknown|Unknown\n322883|phuc_consistency|RUNNING|0:0|08:08:16|2026-12-09T11:41:31|Unknown\n322883.batch|batch|RUNNING|0:0|08:08:16|2026-12-09T11:41:31|Unknown\n",
+  "files": [
+    {
+      "path": "protected_baseline_sha256.json",
+      "bytes": 2323
+    },
+    {
+      "path": "cpu_preflight.json",
+      "bytes": 238
+    },
+    {
+      "path": "submission.json",
+      "bytes": 8245
+    },
+    {
+      "path": "status.json",
+      "bytes": 209
+    },
+    {
+      "path": "gpu_timing_admission.json",
+      "bytes": 461
+    },
+    {
+      "path": "baseline/selection_sealed_before_test.json",
+      "bytes": 5120
+    },
+    {
+      "path": "baseline/plan.json",
+      "bytes": 1612
+    },
+    {
+      "path": "consistency/plan.json",
+      "bytes": 1908
+    },
+    {
+      "path": "baseline/features/progress.json",
+      "bytes": 110
+    },
+    {
+      "path": "baseline/features/paths.json",
+      "bytes": 1837558
+    },
+    {
+      "path": "baseline/features/complete.json",
+      "bytes": 1940
+    },
+    {
+      "path": "baseline/features/spec.json",
+      "bytes": 1461
+    },
+    {
+      "path": "baseline/local/training_complete.json",
+      "bytes": 955
+    },
+    {
+      "path": "baseline/local/spec.json",
+      "bytes": 691
+    },
+    {
+      "path": "baseline/local/validation_history.csv",
+      "bytes": 2856
+    },
+    {
+      "path": "baseline/global/history.csv",
+      "bytes": 542
+    },
+    {
+      "path": "baseline/global/initial_validation.json",
+      "bytes": 2218
+    },
+    {
+      "path": "baseline/global/training_complete.json",
+      "bytes": 3578
+    },
+    {
+      "path": "baseline/global/spec.json",
+      "bytes": 3092
+    },
+    {
+      "path": "consistency/features/progress.json",
+      "bytes": 110
+    },
+    {
+      "path": "consistency/features/spec.json",
+      "bytes": 1461
+    },
+    {
+      "path": "consistency/global/history.csv",
+      "bytes": 537
+    },
+    {
+      "path": "consistency/global/initial_validation.json",
+      "bytes": 2218
+    },
+    {
+      "path": "consistency/global/training_complete.json",
+      "bytes": 3946
+    },
+    {
+      "path": "consistency/global/spec.json",
+      "bytes": 3423
+    }
+  ],
+  "status.json": "{\n  \"job_id\": \"322883\",\n  \"seed\": 406,\n  \"pilot_single_seed\": true,\n  \"state\": \"running\",\n  \"distillation\": false,\n  \"automatic_next_job\": false,\n  \"requeue\": false,\n  \"stage\": \"fit\",\n  \"arm\": \"consistency\"\n}\n",
+  "summary.json": null,
+  "comparison.json": null,
+  "results.json": null,
+  "fit_consistency.log": "a_train\", \"seed\": 406, \"epoch\": 5, \"images\": 16000, \"total\": 34997, \"last_batch_consistency_kl\": 0.006766404956579208, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 5, \"images\": 19200, \"total\": 34997, \"last_batch_consistency_kl\": 0.011417144909501076, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 5, \"images\": 22400, \"total\": 34997, \"last_batch_consistency_kl\": 0.008340965956449509, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 5, \"images\": 25600, \"total\": 34997, \"last_batch_consistency_kl\": 0.001127657014876604, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 5, \"images\": 28800, \"total\": 34997, \"last_batch_consistency_kl\": 0.0038328731898218393, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 5, \"images\": 32000, \"total\": 34997, \"last_batch_consistency_kl\": 0.0006174324662424624, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_epoch\", \"seed\": 406, \"epoch\": 5, \"train_loss\": 0.28209304290116544, \"val_macro_f1\": 0.6599596663539449, \"val_top1\": 0.8649766511007339, \"bad_epochs\": 1, \"seconds\": 2664.000510809943}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 3200, \"total\": 34997, \"last_batch_consistency_kl\": 0.01403486542403698, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 6400, \"total\": 34997, \"last_batch_consistency_kl\": 0.0073775481432676315, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 9600, \"total\": 34997, \"last_batch_consistency_kl\": 0.004285085014998913, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 12800, \"total\": 34997, \"last_batch_consistency_kl\": 0.011359451338648796, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 16000, \"total\": 34997, \"last_batch_consistency_kl\": 0.0027613565325737, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 19200, \"total\": 34997, \"last_batch_consistency_kl\": 0.009702172130346298, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 22400, \"total\": 34997, \"last_batch_consistency_kl\": 0.018747955560684204, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 25600, \"total\": 34997, \"last_batch_consistency_kl\": 0.008415703661739826, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 28800, \"total\": 34997, \"last_batch_consistency_kl\": 0.03910541534423828, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_train\", \"seed\": 406, \"epoch\": 6, \"images\": 32000, \"total\": 34997, \"last_batch_consistency_kl\": 0.0034934591967612505, \"consistency_weight\": 0.1}\n{\"stage\": \"osv_lora_epoch\", \"seed\": 406, \"epoch\": 6, \"train_loss\": 0.2749332505904644, \"val_macro_f1\": 0.663074695185773, \"val_top1\": 0.8656437625083389, \"bad_epochs\": 0, \"seconds\": 2677.4733501039445}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"resumed_images\": 0, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 8, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 800, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 1600, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 2400, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 3200, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 4000, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 4800, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 5600, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 6400, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 7200, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 8000, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 8800, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 9600, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 10400, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 11200, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 12000, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 12800, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 13600, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 14400, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 15200, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 16000, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 16800, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 17600, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 18400, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 19200, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 20000, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 20800, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 21600, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 22400, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 23200, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 24000, \"total\": 49996}\n{\"stage\": \"adapted_cache\", \"seed\": 406, \"completed\": 24800, \"total\": 49996}\n",
+  "test_baseline.log": null,
+  "test_consistency.log": null,
+  "consistency/global/history.csv": "epoch,train_loss,val_macro_f1,val_top1,bad_epochs,seconds\n1,0.36326910332608503,0.6534871540028493,0.857638425617078,1,2639.767244935967\n2,0.3323467877454583,0.6540574459674477,0.857638425617078,2,2651.4895521309227\n3,0.3120834660169302,0.657298855470889,0.8577718478985991,3,2623.43864726834\n4,0.29495794064294995,0.660569539720283,0.866310873915944,0,2675.056897250004\n5,0.28209304290116544,0.6599596663539449,0.8649766511007339,1,2664.000510809943\n6,0.2749332505904644,0.663074695185773,0.8656437625083389,0,2677.4733501039445\n",
+  "out_tail": "",
+  "err_tail": ""
+}

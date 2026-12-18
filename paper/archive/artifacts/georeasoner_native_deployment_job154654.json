@@ -1,0 +1,27 @@
+{
+  "model": "georeasoner",
+  "job_id": "154654",
+  "jobs_submitted": 1,
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261125_220909",
+  "runs": "/datastore/binhvp/DinhThienPhuc/runs/geopaper_native_20261125_220909",
+  "test_samples": 7504,
+  "dataset": "GeoGuessr only; no OSV",
+  "tracks": [
+    "native",
+    "likelihood124"
+  ],
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "runner_sha256": "037a993f4b466e98f225c5374818f3e345796007fc1894203e0314714e3faf5c",
+  "validation_preflights_before_test": true,
+  "resources": {
+    "qos": "mig2-35",
+    "gpu": "2g.35gb:1",
+    "cpus": 4,
+    "ram": "48G",
+    "time_limit": "3 days"
+  },
+  "stdout": "/datastore/binhvp/DinhThienPhuc/logs/georeasoner_native_154654.out",
+  "stderr": "/datastore/binhvp/DinhThienPhuc/logs/georeasoner_native_154654.err",
+  "queue_snapshot": "154654|PENDING|0:00|(Priority)",
+  "replaces_failed_job": "137434"
+}

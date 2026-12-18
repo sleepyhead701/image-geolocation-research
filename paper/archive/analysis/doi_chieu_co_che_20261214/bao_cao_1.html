@@ -1,0 +1,87 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khi nào nên tin vào một vùng ảnh? · GeoGuessr và OSV-5M</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#192f38;font:16px/1.62 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{width:min(1050px,93%);margin:auto}header{background:#122e38;color:#f8fcf9;border-top:6px solid #46d1af;padding:42px 0}header p{max-width:820px;color:#d5e8e6;margin-bottom:0}
+h1,h2,h3{line-height:1.22;letter-spacing:-.03em}h1{font:600 clamp(30px,4.5vw,53px)/1.12 Georgia,serif;margin:.45em 0}h2{font-size:clamp(23px,3vw,32px);margin:.38em 0 .65em}h3{font-size:19px;margin:1.3em 0 .4em}b,strong{font-weight:650}
+sup{font-size:.7em}.cap{font-size:12px;letter-spacing:.11em;font-weight:750;color:#067261;text-transform:uppercase}header .cap{color:#76dbbf}
+section{padding:32px clamp(16px,3.5vw,42px);background:white;margin:23px 0;border-radius:15px;border:1px solid #dde6e4}nav{display:flex;gap:7px 22px;flex-wrap:wrap;margin:20px 0;font-size:14px}a{color:#006557;text-underline-offset:3px;font-weight:550;overflow-wrap:anywhere}
+p{margin:.7em 0}.note,.formula{border-left:4px solid #0b8872;padding:13px 19px;background:#edf7f5;margin:18px 0}.note.warn{border-color:#c5773a;background:#fff4e8}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.box{background:#f1f5f5;border-radius:10px;padding:16px 19px}.big{font:normal 32px Georgia;color:#086859}
+small,.sub{display:block;font-size:14px;color:#50666c;line-height:1.55}.scroll{overflow-x:auto;margin:16px 0 10px}table{border-collapse:collapse;font-size:15px;width:100%;white-space:nowrap}
+th,td{padding:9px 12px;border-bottom:1px solid #dee6e6;text-align:right}td:first-child,th:first-child{text-align:left;white-space:normal;min-width:140px}th{font-size:13px;color:#496169;background:#edf2f2}tr.highlight td{background:#e6f6f1;font-weight:650}.pos{color:#006a54}.neg{color:#ab481d}
+button{font:inherit;border:1px solid #97b8b7;color:#22404a;background:white;cursor:pointer;border-radius:8px;padding:6px 12px;margin:4px 5px 4px 0}button[aria-pressed=true]{color:white;background:#0a675e}button:hover{border-color:#0a675e}
+figure{margin:14px 0}.scene{position:relative;aspect-ratio:1536/662;overflow:hidden;background:#e3e7e6}.scene img{width:100%;display:block}.scene i{display:block;position:absolute;background:rgb(124,116,104)}#rect{position:absolute;width:65%;height:65%;border:4px solid #ecff59;box-shadow:0 0 0 1500px #0c232b99;pointer-events:none}
+#simulate{padding:13px 18px;border:1px solid #94b0a9;border-radius:9px;margin:10px 0;font-size:17px}
+li{margin:9px 0}ul,ol{padding-left:23px}code,.formula{font-family:Consolas,monospace;overflow-wrap:anywhere}details{margin:14px 0}summary{cursor:pointer;font-weight:650;color:#006557}footer{padding:12px 0 36px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}section{padding:22px 16px}th,td{padding:7px 8px}body{font-size:15px}}
+@media print{body{background:white;font-size:11pt}main,header>div{width:100%}header{padding:10px 0}header,header p,header .cap{background:white;color:black}section{padding:10px;border:none}nav,button{display:none}table,.box,.note,figure{break-inside:avoid}h2,h3{break-after:avoid}table{font-size:9pt}th{font-size:8pt}*{print-color-adjust:exact}}
+</style>
+<header><div><div class="cap">GeoGuessr · OSV-5M &nbsp; / &nbsp; Ghi chú nghiên cứu &nbsp; / &nbsp; 14.12.2026</div>
+<h1>Khi nào nên tin vào một vùng ảnh?</h1>
+<p>Với hai quốc gia dễ nhầm, một vùng ảnh có thực sự giúp chọn đúng nước khi thay đổi khung hình, bối cảnh hoặc tuyến đường? Đây là câu hỏi có thể kiểm định từ chính pipeline StreetCLIP + LoRA hiện có.</p></div></header>
+<main>
+<nav><a href="#pipeline">01 · Pipeline</a><a href="#pair">02 · Hai đối thủ</a><a href="#image">03 · Ví dụ thật</a><a href="#transfer">04 · Chuyển miền</a><a href="#plan">05 · Thiết kế nghiên cứu</a><a href="#trace">06 · Kiểm chứng</a></nav>
+<section id="pipeline"><div class="cap">01 / Cố định điểm xuất phát</div>
+<h2>Ba nhánh đang đóng góp những gì?</h2>
+<p><b>Dữ liệu.</b> GeoGuessr có 34.997 / 7.495 / 7.504 ảnh train / validation / test, tương ứng 124 / 106 / 111 nhãn hiện diện. Đầu ra gồm 124 lớp. Macro-F1 tính trên các lớp có ảnh thật ở tập đánh giá. Các nhóm ảnh gần trùng đã được tách theo đặc trưng thị giác. Chưa có bảo đảm tách biệt vị trí chụp.</p>
+<p><b>Huấn luyện.</b> Mỗi seed 406, 407, 408 dùng một mô hình full-train từ StreetCLIP. Lịch tối đa gồm 100 epoch khởi động head, 6 epoch LoRA Q/V ở hai block cuối (r = 8, α = 16), 100 epoch học lại classifier với encoder đóng băng và 60 epoch cho local head. LA dùng τ = 1 ở hai bước đầu, τ = 0,5 ở hai bước sau. EMA 0,99 ở các bước sau khởi động. Cấu hình này giữ một mô hình mỗi seed, kế thừa quy trình LT-Soups với phép gộp đồng nhất.</p>
+<div class="grid"><div class="box"><b>G · Toàn ảnh</b><br>Che giao diện, giữ tỉ lệ, đệm lên 672 × 294. Điểm cosine toàn ảnh quyết định những lớp nào vào Top-10.<br><br><b>D · Đặc trưng patch</b><br>Lấy trung bình đều trên các patch hợp lệ từ nhánh value của ảnh toàn cảnh. Có head riêng.</div>
+<div class="box"><b>L · Bốn góc ảnh</b><br>Mỗi góc chiếm 65% mỗi chiều, chồng lấn 30% trên từng trục, đệm lên 336 × 336. Gộp bốn logit bằng log-mean-exp (LME) riêng cho từng lớp. Khi học head dùng G + 0,5L. Khi suy luận dùng hệ số đã chọn trên validation.</div></div>
+<div class="formula">S(c) = G(c) + λ L(c) + β D(c) &nbsp; · &nbsp; c ∈ Top-10(G) &nbsp; → &nbsp; trả 5 nhãn đầu theo S</div>
+<small>(λ, β) lần lượt bằng (0,5 / 0,75), (0,75 / 1,0), (0,5 / 0,125). Mỗi seed dự đoán độc lập. Báo cáo lấy trung bình chỉ số, không gộp dự đoán.</small>
+<div class="scroll"><table><thead><tr><th>Thêm từng bước</th><th>Macro-F1 (%)</th><th>Top-1 (%)</th><th>Sai → đúng</th><th>Đúng → sai</th><th>Sai → sai khác</th></tr></thead><tbody>
+<tr><td>G</td><td>64,3271</td><td>87,15</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>G + L · K = 5</td><td>65,2876</td><td>87,46</td><td>342</td><td>274</td><td>272</td></tr>
+<tr><td>G + L + D · K = 5</td><td>65,7153</td><td>87,82</td><td>203</td><td>120</td><td>115</td></tr>
+<tr class="highlight"><td>E0 · G + L + D · K = 10</td><td>65,7275</td><td>87,82</td><td>1</td><td>1</td><td>8</td></tr></tbody></table></div>
+<small>So sánh từng dòng với dòng ngay trước. Số lượt cộng trên 7.504 ảnh × 3 seed, không coi 22.512 dự đoán là các ảnh độc lập. Kết quả phụ thuộc thứ tự thêm nhánh. Muốn đo phần riêng của L trong E0 cần so G + βD với E0, cố định Top-10.</small>
+<div class="note"><b>Đáng giải thích nhất là 342 lần sửa đúng và 274 lần làm sai.</b> Thêm L đổi nhãn đầu ở 454 ảnh khác nhau trên ít nhất một seed. Có 54 ảnh được sửa đúng và 39 ảnh bị làm sai ở cả ba seed. ΔTop-1 đạt +0,30 điểm, khoảng bootstrap 95% theo nhóm ảnh từ −0,01 đến +0,61. Thêm D sau L đạt +0,37 điểm, từ +0,18 đến +0,56. Khoảng này chỉ mô tả Top-1.</div>
+<p>Các lớp chỉ có một hoặc hai ảnh test đóng góp +0,493 trong tổng +0,960 điểm Macro-F1 của L. Đây là độ nhạy theo cỡ mẫu <b>test</b>. Nhóm hiếm theo 1–19 ảnh nguồn trong báo cáo cũ có 24 lớp / 36 ảnh test. Nếu tính 1–19 ảnh <b>train thực tế</b>, nhóm có 29 lớp / 54 ảnh test. Giữ cả hai và ghi rõ mẫu số.</p>
+</section><section id="pair"><div class="cap">02 / Đối chứng từ dự đoán đã lưu</div>
+<h2>Nếu chỉ giải quyết tranh chấp giữa hai nước dẫn đầu?</h2>
+<p>Ở bước G → G + L với K = 5, có 2.450 lượt GeoGuessr mà G sai nhưng nhãn thật nằm trong tập ứng viên. Reranker đưa được 342 lượt lên đầu. Bảng dưới ghi số lần sửa đúng trên tổng số cơ hội theo từng hạng.</p>
+<div class="scroll"><table><thead><tr><th>Hạng thật theo G</th><th>GeoGuessr</th><th>Geo cũ → OSV</th><th>Học trên OSV</th></tr></thead><tbody>
+<tr><td>Hạng 2</td><td>292 / 1522 · 19,2%</td><td>713 / 3936 · 18,1%</td><td>1848 / 4304 · 42,9%</td></tr><tr><td>Hạng 3</td><td>41 / 535 · 7,7%</td><td>108 / 2207 · 4,9%</td><td>484 / 1991 · 24,3%</td></tr><tr><td>Hạng 4</td><td>9 / 241 · 3,7%</td><td>38 / 1556 · 2,4%</td><td>219 / 1218 · 18,0%</td></tr><tr><td>Hạng 5</td><td>0 / 152 · 0,0%</td><td>8 / 1200 · 0,7%</td><td>93 / 832 · 11,2%</td></tr></tbody></table></div>
+<p><b>85,4% số lần sửa đúng trên GeoGuessr đến từ hạng 2.</b> Mình kiểm tra lại bằng cách chỉ cho phép hoán đổi hạng 1 và 2 của G theo điểm đã lưu, giữ nguyên các vị trí còn lại. Không huấn luyện lại. Chênh lệch tính theo điểm phần trăm Macro-F1 so với cách xếp hạng đầy đủ trên từng dòng.</p>
+<div class="scroll"><table><thead><tr><th>Hệ thống</th><th>Chỉ đổi 1 ↔ 2</th><th>Đầy đủ</th><th>Chênh lệch</th></tr></thead><tbody>
+<tr><td>GeoGuessr · G + L · K = 5</td><td>65,1367</td><td>65,2876</td><td>−0,1508</td></tr>
+<tr><td>GeoGuessr · E0 · K = 10</td><td>65,4346</td><td>65,7275</td><td>−0,2930</td></tr>
+<tr><td>OSV học riêng · G + L · K = 5</td><td>62,8358</td><td>64,1660</td><td>−1,3301</td></tr>
+<tr><td>Geo cũ → OSV · G + L · K = 5</td><td>29,6082</td><td>29,3938</td><td>+0,2143</td></tr>
+</tbody></table></div>
+<small>Đây là đối chứng hậu nghiệm trên test. Ở hệ chuyển miền, cả hai phương án vẫn thấp hơn G đơn lẻ (30,1975%). Khi giới hạn hạng, ứng viên thứ 2 đôi lúc thắng thay vì bị ứng viên thứ 3 vượt qua. Vì vậy tổng số lần sửa không suy ra trực tiếp từ dòng hạng 2.</small>
+<h3>Mạng học trọng số có học được quan hệ giữa hai nước?</h3>
+<p>E1 lấy trung bình và E3 so cặp đều cùng đạt 65,1898%. Với trọng số đều, cộng các chênh lệch theo đối thủ chỉ tạo điểm trung bình đã trừ đi một hằng số chung sau hiệu chỉnh hệ số. E2 lấy cực đại đạt 65,5399%, E4 ưu tiên độ chênh tuyệt đối lớn đạt 65,5485%, E5 kết hợp E4 với LME đạt 65,6274%.</p>
+<div class="scroll"><table><thead><tr><th>Nhánh học trọng số</th><th>Macro-F1 (%)</th><th>Δ so E0</th><th>Sửa đúng</th><th>Làm sai</th></tr></thead><tbody>
+<tr class="highlight"><td>E6 · Crop và điểm cặp</td><td>65,7607</td><td>+0,0332</td><td>94</td><td>95</td></tr><tr ><td>E7 · Thêm ngữ cảnh toàn ảnh</td><td>65,7038</td><td>-0,0237</td><td>92</td><td>91</td></tr><tr ><td>E8 · Thêm vector ứng viên</td><td>65,6859</td><td>-0,0416</td><td>55</td><td>52</td></tr><tr ><td>E9 · Dùng cả hai</td><td>65,7641</td><td>+0,0366</td><td>99</td><td>99</td></tr><tr ><td>E10 · Chỉ áp dụng E9 có chọn lọc</td><td>65,7658</td><td>+0,0383</td><td>99</td><td>97</td></tr><tr ><td>E9 · Ép trọng số đều</td><td>65,5923</td><td>-0,1353</td><td>116</td><td>117</td></tr></tbody></table></div>
+<p>Validation chọn <b>E6</b>. ΔMacro-F1 từng seed bằng 0,000 / +0,399 / −0,299 điểm. Seed 406 tắt nhánh học, seed 407 thay LME, seed 408 giữ LME và đổi cả β. Khi chỉ xét lớp có trên hai ảnh test, Δ trung bình của E6 còn −0,034 điểm. E10 so trực tiếp với E9 sửa thêm hai lượt và đổi một dự đoán sai sang nhãn sai khác.</p>
+<p>Các mạng E6–E9 học bằng cross-entropy có LA trên G + 0,9P ở mẫu có nhãn thật trong Top-10. Khi suy luận, hệ số của P, việc giữ LME và hệ số D đều có thể thay đổi. Chênh lệch cuối phản ánh nhiều thay đổi cùng lúc. Để tách giá trị của thông tin đối thủ, cố định hệ số và chỉ thay trọng số vùng, sau đó thử hoán vị danh tính đối thủ trong mạng tạo trọng số, giữ nguyên chênh lệch logit thật.</p>
+<details><summary>Kiểm tra toán học cho 45 cặp trong Top-10</summary>
+<p>Gọi Mᵢⱼ là chênh lệch được gộp giữa hai nước i, j. Mỗi nước nhận Pᵢ = Σⱼ Mᵢⱼ / 9. Đặt qᵢ = 0,9Pᵢ. Thành phần Rᵢⱼ = Mᵢⱼ − (qᵢ − qⱼ) có tổng mỗi hàng bằng 0, nên biến mất khi gộp. Có thể kiểm tra liệu độ lớn phần bất nhất này có dự báo các lần đổi sai trên validation hay không. Đây là phép phân rã đã biết trong <a href="https://link.springer.com/article/10.1007/s10107-010-0419-x">HodgeRank</a>. Chưa có bằng chứng rằng khôi phục phần dư sẽ giúp dự đoán.</p></details>
+</section>
+<section id="image"><div class="cap">03 / Kiểm tra một quyết định thật</div>
+<h2>Ảnh Andorra, mô hình chọn Tây Ban Nha</h2>
+<p>Cả ba seed đều xếp Tây Ban Nha trước Andorra. Chọn một crop để xem sự thay đổi của khoảng cách điểm giữa hai nước khi bỏ riêng lượt xem đó. Viền vàng mô tả vùng ảnh gốc, các hình chữ nhật xám mô phỏng mặt nạ giao diện trước khi cắt.</p>
+<figure><div class="scene"><img alt="Ảnh test Andorra, đối chiếu đúng mã SHA-256 trong manifest" src="../../compressed_dataset/Andorra/canvas_1629768327.jpg">
+<i style="left:81%;top:0%;width:19%;height:13%"></i><i style="left:81%;top:66%;width:19%;height:34%"></i><i style="left:0%;top:54%;width:5%;height:46%"></i><i style="left:25%;top:64%;width:34%;height:26%"></i><i style="left:0%;top:98%;width:100%;height:2%"></i><div id="rect" style="left:35%;top:0"></div></div>
+<figcaption class="sub">Andorra/canvas_1629768327.jpg · 1.536 × 662 · Hình minh họa vị trí crop, không phải bản đồ attention.</figcaption></figure>
+<div id="seeds"></div><div id="regions"></div><div id="simulate" aria-live="polite"></div>
+<div class="scroll"><table><thead><tr><th>Vị trí</th><th>Tây Ban Nha</th><th>Andorra</th><th>Đóng góp vào cách biệt</th></tr></thead><tbody id="cropvalues"></tbody></table></div>
+<script>
+const examples=[{"path":"Andorra/canvas_1629768327.jpg","a":"Spain","b":"Andorra","primary":[0.1966473045337007,0.42738399578907116,0.2734973112785202,0.10247138839870788],"rival":[0.05132160900953777,0.8743232025721541,0.036868348435306994,0.03748683998300112],"drop":[0.08313800443902192,-0.7582509153387991,0.14097396417738714,0.03495136986880216],"weight":0.5,"full_gap":2.013321876525879},{"path":"Andorra/canvas_1629768327.jpg","a":"Spain","b":"Andorra","primary":[0.17340627227484764,0.3824686396635939,0.32730371098750444,0.11682137707405406],"rival":[0.042100501187191795,0.8780923638325945,0.037463334720133926,0.042343800260079806],"drop":[0.11057216337489995,-1.216849631830859,0.2687086580802972,0.060721027141846184],"weight":0.75,"full_gap":2.0302629470825195},{"path":"Andorra/canvas_1629768327.jpg","a":"Spain","b":"Andorra","primary":[0.20825333752478972,0.4644709981635585,0.23121513198663685,0.09606053232501492],"rival":[0.05090342868660116,0.8618214777941242,0.03674762277876999,0.05052747074050469],"drop":[0.090634542265449,-0.6773542792730085,0.11275213828145861,0.024572100211947924],"weight":0.5,"full_gap":1.890183448791504}], names=['Trên trái','Trên phải','Dưới trái','Dưới phải'], el=id=>document.getElementById(id), fmt=(v,k=3)=>v.toFixed(k).replace('.',',')
+let seed=0,crop=1
+function update(){
+ const ex=examples[seed],m=ex.full_gap,x=ex.drop[crop]
+ el('rect').style.left=(crop%2)*35+'%'
+ el('rect').style.top=Math.floor(crop/2)*35+'%'
+ el('simulate').textContent='Cách biệt Tây Ban Nha − Andorra từ '+fmt(m)+' thành '+fmt(m-x)+' khi bỏ crop '+names[crop].toLowerCase()+'. Crop này nghiêng về '+(x>0?'Tây Ban Nha.':'Andorra.')
+ el('cropvalues').innerHTML=names.map((name,i)=>'<tr class="'+(i===crop?'highlight':'')+'"><td>'+name+'</td><td>'+fmt(100*ex.primary[i],2)+'%</td><td>'+fmt(100*ex.rival[i],2)+'%</td><td>'+(ex.drop[i]>=0?'+':'')+fmt(ex.drop[i])+'</td></tr>').join('')
+ for(const [k,idx] of [['seeds',seed],['regions',crop]])Array.from(el(k).children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===idx)))
+}
+for(const [key,list] of [['seeds',['Seed 406','Seed 407','Seed 408']],['regions',names]])list.forEach((name,i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>{if(key==='seeds')seed=i;else crop=i;update()};el(key).appendChild(b)})
+update()
+</script>
+<p>Ở seed 406, góc trên phải nhận 42,74% khối lượng LME của Tây Ban Nha, cao nhất trong bốn góc. Cùng vùng ấy nhận đến 87,43% của Andorra. Bỏ góc này làm lợi thế Tây Ban Nha tăng từ 2,013 lên 2,772 đơn vị logit. Như vậy nó đang giúp nhãn thật thu hẹp khoảng cách, dù chưa đủ đảo kết quả. Các tỷ lệ được chuẩn hóa riêng trong từng cột, không phải xác suất quốc gia.</p>
+<div class="formula">pᵣ(c) = exp(ℓᵣc) / Σⱼ exp(ℓⱼc)<br>m = S(A) − S(B)<br>m<sub>đủ</sub> − m<sub>bỏ r</sub> = λ log[(1 − pᵣ(B)) / (1 − pᵣ(A))]</div>
+<small>Đẳng thức với LME nhiệt độ 1 khi giữ A, B, G, D, tập ứng viên và logits các crop khác cố định. Đã đối chiếu trực tiếp bằng cách tính lại LME với ba crop còn lại cho 64 ảnh đầu manifest × 3 seed × 4 cách bỏ. Tập ví dụ sắp theo nhãn, trong đó 53 ảnh Argentina, chỉ dùng kiểm tra công thức. Mức ảnh hưởng lên điểm chưa xác nhận vật thể nào trong crop tạo ra tín hiệu.</small>
+</section>

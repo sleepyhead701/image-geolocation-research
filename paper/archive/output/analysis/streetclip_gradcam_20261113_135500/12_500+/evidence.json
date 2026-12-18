@@ -1,0 +1,46 @@
+{
+  "query": "Australia/canvas_1630303061.jpg",
+  "true_label": "Australia",
+  "group": "500+",
+  "selection": "stratified_before_predictions",
+  "path": "Australia/canvas_1630303061.jpg",
+  "prediction": "Australia",
+  "runner_up": "New Zealand",
+  "target_layer": "vision_model.encoder.layers[-1].layer_norm1",
+  "patch_grid_height_width": [
+    21,
+    48
+  ],
+  "canvas_width_height": [
+    672,
+    294
+  ],
+  "unletterbox_xyxy": [
+    0,
+    2,
+    672,
+    292
+  ],
+  "gradient_checks": {
+    "class_logit": {
+      "patch_gradient_l1": 44.272125244140625,
+      "raw_positive_max": 0.0087012043222785,
+      "zero_positive_map": false
+    },
+    "contrastive_margin": {
+      "patch_gradient_l1": 61.282798767089844,
+      "raw_positive_max": 0.014122993685305119,
+      "zero_positive_map": false
+    }
+  },
+  "attribution_vs_inference_max_logit_difference": 0.0,
+  "gradcam_margin_top3_tiles": [
+    11,
+    10,
+    6
+  ],
+  "gradcam_margin_top3_joint_drop": 2.7270898818969727,
+  "occlusion_top3_joint_drop": 5.01834774017334,
+  "random_mean_joint_drop": 0.618863582611084,
+  "interpretation": "Class-logit Grad-CAM is standard positive gradient-weighted activation. The contrastive variant targets top1 minus runnerup to match occlusion. Each CAM is independently normalized from zero to one. Occlusion is signed and uses logit units. Do not compare colors numerically between the methods. These are descriptive local attributions, not semantic segmentation or proof of causal reliance. Top3 checks use the existing illustrative subset."
+}

@@ -1,0 +1,96 @@
+{
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "columns": [
+    "macro_f1_supported",
+    "top1_accuracy",
+    "top5_accuracy"
+  ],
+  "results": {
+    "GeoGuessr": {
+      "n": 7504,
+      "global_mean_percent": [
+        64.32709017463725,
+        87.15351812366738,
+        98.0366027007818
+      ],
+      "rerank_mean_percent": [
+        65.28757056427338,
+        87.45557924662403,
+        98.0366027007818
+      ],
+      "delta_pp": [
+        0.9604803896361318,
+        0.3020611229566441,
+        0.0
+      ],
+      "delta_f1_by_seed_pp": [
+        0.5703553488838367,
+        1.3536819095813044,
+        0.9574039104432188
+      ],
+      "net_correct_pooled": 68,
+      "in_top5_but_initially_wrong_pooled": 2450,
+      "ratio_percent": 2.7755102040816326,
+      "net_per_10000": 30.206112295664536
+    },
+    "OSV_only": {
+      "n": 10000,
+      "global_mean_percent": [
+        59.32020683724484,
+        59.92333333333334,
+        87.74000000000001
+      ],
+      "rerank_mean_percent": [
+        64.16598000331274,
+        64.47333333333333,
+        87.74000000000001
+      ],
+      "delta_pp": [
+        4.8457731660679,
+        4.54999999999999,
+        0.0
+      ],
+      "delta_f1_by_seed_pp": [
+        4.841231010178554,
+        4.534760185403577,
+        5.161328302621563
+      ],
+      "net_correct_pooled": 1365,
+      "in_top5_but_initially_wrong_pooled": 8345,
+      "ratio_percent": 16.357100059916117,
+      "net_per_10000": 455.0
+    },
+    "GeoGuessr_to_OSV": {
+      "n": 167048,
+      "global_mean_percent": [
+        27.916001301651203,
+        55.587216448765226,
+        81.86668901553246
+      ],
+      "rerank_mean_percent": [
+        28.12220588785858,
+        55.08237153393037,
+        81.86668901553246
+      ],
+      "delta_pp": [
+        0.20620458620737736,
+        -0.5048449148348553,
+        0.0
+      ],
+      "delta_f1_by_seed_pp": [
+        -0.031170703897576146,
+        0.3228969543092255,
+        0.3268875082104863
+      ],
+      "net_correct_pooled": -2530,
+      "in_top5_but_initially_wrong_pooled": 131698,
+      "ratio_percent": -1.9210618232623122,
+      "net_per_10000": -50.48449148348578
+    }
+  },
+  "note": "Three runs on the same images. Ratio = net gain in correct predictions divided by initial errors with true class in the locked Top-5. Descriptive only."
+}

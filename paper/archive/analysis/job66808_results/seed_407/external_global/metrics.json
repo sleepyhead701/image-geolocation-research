@@ -1,0 +1,75 @@
+{
+  "samples": 167048,
+  "num_output_labels": 124,
+  "evaluated_labels": 113,
+  "label_coverage": 0.9112903225806451,
+  "unsupported_labels": [
+    "American Samoa",
+    "Andorra",
+    "Antarctica",
+    "Gibraltar",
+    "Guam",
+    "Macao",
+    "Monaco",
+    "Northern Mariana Islands",
+    "Pitcairn Islands",
+    "San Marino",
+    "South Georgia and South Sandwich Islands"
+  ],
+  "macro_f1_supported": 0.2785910780675272,
+  "weighted_f1": 0.5410173089774405,
+  "top1_accuracy": 0.5558522101431924,
+  "top3_accuracy": 0.7534960011493702,
+  "top5_accuracy": 0.8183456252095206,
+  "train_majority_label": "United States",
+  "majority_baseline_accuracy": 0.13922944303433743,
+  "cohorts_by_unique_image_count": {
+    "1-19": {
+      "total_labels": 37,
+      "evaluated_labels": 26,
+      "samples": 16155,
+      "macro_f1_supported": 0.12890722976763774,
+      "top1_accuracy": 0.14447539461467038,
+      "top3_accuracy": 0.28443206437635404,
+      "top5_accuracy": 0.35964097802537914
+    },
+    "20-99": {
+      "total_labels": 31,
+      "evaluated_labels": 31,
+      "samples": 9939,
+      "macro_f1_supported": 0.192511680891774,
+      "top1_accuracy": 0.2899688097394104,
+      "top3_accuracy": 0.5281215414025556,
+      "top5_accuracy": 0.6374886809538183
+    },
+    "100-499": {
+      "total_labels": 33,
+      "evaluated_labels": 33,
+      "samples": 36044,
+      "macro_f1_supported": 0.3161763333166116,
+      "top1_accuracy": 0.4276717345466652,
+      "top3_accuracy": 0.6755354566640772,
+      "top5_accuracy": 0.7726112529131062
+    },
+    "500+": {
+      "total_labels": 23,
+      "evaluated_labels": 23,
+      "samples": 104910,
+      "macro_f1_supported": 0.5098922930686445,
+      "top1_accuracy": 0.6884281765322657,
+      "top3_accuracy": 0.8738633114097798,
+      "top5_accuracy": 0.9218282337241445
+    }
+  },
+  "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+  "manifest_sha256": "abb29d0c16a86aeb9462b38a8f1d403ff96989987a49b8ae7e149593dae0fb6a",
+  "seed": 407,
+  "split": "test",
+  "prediction_score_type": "softmax conditional on the fixed global Top-5",
+  "variant": "external_global",
+  "evaluation_only": true,
+  "policy": "fixed-ui-plus-footer",
+  "original_adapter_sha256": "00e4b057688114a0a4f07cd68c6fb698b4da4bfe1765d9573da3270c2892f1a9",
+  "original_local_sha256": "30a4b7d5590c609d7970b76499ea9a141344dfcd664053c81180eccf223e8a09",
+  "original_lambda": 0.5
+}

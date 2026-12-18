@@ -1,0 +1,59 @@
+{
+  "samples": 7502,
+  "num_output_labels": 124,
+  "evaluated_labels": 111,
+  "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+  "models": [
+    {
+      "model": "Qwen3-VL-4B-Instruct",
+      "classifier": "zero_shot_label_list",
+      "runs": 1,
+      "top1_accuracy": 0.6350306584910691,
+      "top5_accuracy": 0.8288456411623567,
+      "macro_f1_supported": 0.232659185062633,
+      "top1_accuracy_std": null,
+      "top5_accuracy_std": null,
+      "macro_f1_supported_std": null
+    },
+    {
+      "model": "StreetCLIP",
+      "classifier": "linear_ce",
+      "runs": 3,
+      "top1_accuracy": 0.7862792144317071,
+      "top5_accuracy": 0.9557007020350129,
+      "macro_f1_supported": 0.4426669003713717,
+      "top1_accuracy_std": 0.0003078380534202331,
+      "top5_accuracy_std": 7.695951335509031e-05,
+      "macro_f1_supported_std": 0.0013391293710553213
+    },
+    {
+      "model": "StreetCLIP",
+      "classifier": "cosine_la_tau05",
+      "runs": 3,
+      "top1_accuracy": 0.7688172043010753,
+      "top5_accuracy": 0.9487247845019107,
+      "macro_f1_supported": 0.4819448562125418,
+      "top1_accuracy_std": 7.695951335502622e-05,
+      "top5_accuracy_std": 0.00033545874145873844,
+      "macro_f1_supported_std": 0.001593171210913585
+    }
+  ],
+  "qwen_minus_streetclip_percentage_points": {
+    "linear_ce": {
+      "top1_accuracy": -15.124855594063803,
+      "top5_accuracy": -12.685506087265619,
+      "macro_f1_supported": -21.00077153087387
+    },
+    "cosine_la_tau05": {
+      "top1_accuracy": -13.378654581000616,
+      "top5_accuracy": -11.987914333955397,
+      "macro_f1_supported": -24.92856711499088
+    }
+  },
+  "qwen_output_diagnostics": {
+    "invalid_schema_samples": 0,
+    "invalid_country_names": 148,
+    "duplicate_prediction_samples": 0
+  },
+  "protocol": "Same test and UI mask. Qwen uses 512x256 letterbox and native processor, StreetCLIP uses its original 336x336 letterbox. Qwen is zero-shot, StreetCLIP heads were trained on the train split. Macro-F1 over supported labels."
+}

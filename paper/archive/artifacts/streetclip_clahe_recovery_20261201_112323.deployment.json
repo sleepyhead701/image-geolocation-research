@@ -1,0 +1,1135 @@
+{
+  "submitted_at_utc": "2026-12-01T04:24:34.285047+00:00",
+  "job_id": "234058",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_clahe_recovery_20261201_112323",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_clahe_recovery_20261201_112323",
+  "prior_failed_job": "225858",
+  "prior_output_untouched": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_clahe",
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "reused_cache": {
+    "path": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_crop_trials_20261130_215818_clahe/clahe_features/seed_406/crops.npy",
+    "seed": 406,
+    "images": 49996,
+    "bytes": 614350976,
+    "fingerprint": "b212d86339a2f06a685d8f6c8914cf22cc02a7c88f90f27bf5f56fe4f12c8c46",
+    "sha256": "37142dc13db54a3886bdd166ccfa5975363bb9e0dcfe2a8324f7091ebaf607ca",
+    "read_only": true,
+    "reextracted": false,
+    "metadata_sha256": {
+      "spec.json": "ca08788d97de7994318beb008551b3f6fa2e1b6ffc04bfef6850767d78203cc7",
+      "complete.json": "f332c055872ce44ac4e1752f49cd4f8b32ae38fb242f41728d787ecd7303110a"
+    }
+  },
+  "new_feature_seeds": [
+    407,
+    408
+  ],
+  "baseline": "streetclip-lora672-rerank-v1",
+  "baseline_macro_f1": "64.33%",
+  "source_snapshot_sha256": "e11bc6272cae76abb4471d76b0ef70204b62637992387d26a66add9cf2ebb8cd",
+  "verified_inputs_sha256": "022428af13f440e57168c3c48fa8e96cbeccec6cb7ed6327acb8d8643b4a8dc7",
+  "quota_recovery": {
+    "checked_at_utc": "2026-12-01T04:17:24.130035+00:00",
+    "cache": "/datastore/binhvp/DinhThienPhuc/cache/pip",
+    "cache_bytes_before": 5831079296,
+    "cache_bytes_after": 1118,
+    "cache_bytes_freed": 5831078178,
+    "pip_result": "Files removed: 779 (5831.1 MB)",
+    "fsync_write_probe_bytes": 2147483648,
+    "probe_removed": true,
+    "old_trial_files_unchanged": true,
+    "old_trial_files": {
+      "runs/streetclip_crop_trials_20261130_215818_clahe/.run.lock": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/gpu_preflight_seed_406.json": {
+        "bytes": 130,
+        "sha256": "edab44fd1d5d4952cac0bb4de85bd3443950cae9cbd25b03e96a1a08af5212d1"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/experiment.json": {
+        "bytes": 6705,
+        "sha256": "123dc92ba404dd2e58156115d7caacbf5b77b9cdaf24e8eef11955158b941a7c"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/train/original_crops_retrained/seed_406/last.pt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/train/original_crops_retrained/seed_406/best.pt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/train/original_crops_retrained/seed_406/spec.json": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/train/original_crops_retrained/seed_406/validation_history.csv": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/clahe_features/seed_406/progress.json": {
+        "bytes": 110,
+        "sha256": "e24aec80463877cc3f581412188eb50cc45c82ba8b7778283505b2dee8a75639"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/clahe_features/seed_406/crops.npy": {
+        "bytes": 614350976,
+        "sha256": "37142dc13db54a3886bdd166ccfa5975363bb9e0dcfe2a8324f7091ebaf607ca"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/clahe_features/seed_406/complete.json": {
+        "bytes": 2594,
+        "sha256": "f332c055872ce44ac4e1752f49cd4f8b32ae38fb242f41728d787ecd7303110a"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_clahe/clahe_features/seed_406/spec.json": {
+        "bytes": 2300,
+        "sha256": "ca08788d97de7994318beb008551b3f6fa2e1b6ffc04bfef6850767d78203cc7"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/test_mean_std.csv": {
+        "bytes": 1422,
+        "sha256": "f7504d6198056bd45526457244ada93668d49ac1e1cab1f18bc5e636ae4fac31"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/.run.lock": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/paired_changes.csv": {
+        "bytes": 2714,
+        "sha256": "0e00aeddddadd444137f85b9fda7f94d605b4e89809d5e3080acfc386b37a790"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/selected_by_validation.csv": {
+        "bytes": 508,
+        "sha256": "ba0dcf7a9b6b2bf480f879db16781dce825b42660aa7367a4a239ce431a58de4"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/tail_precision_recall.csv": {
+        "bytes": 1506,
+        "sha256": "0a10235381a1372762e8bf09b473eddb00f554673ac7363a65be98e86f974132"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/complete.json": {
+        "bytes": 11870,
+        "sha256": "e3e217638decab61ebfe573d5c54c16b8bed72780e005ab1984e5a9e53390249"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/comparison_five_metrics.csv": {
+        "bytes": 1673,
+        "sha256": "e8c24ecc423a4d9b211faae747b5cc1abcb120e4b08a553e3b40e141bfa2ff70"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/selected_by_validation.json": {
+        "bytes": 1490,
+        "sha256": "0de47e1540c3a670a9a9e58a33b92f7db11f205a4cc451486e0295d69c318de2"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/experiment.json": {
+        "bytes": 6701,
+        "sha256": "34c0bc2241d546491010e0fc77be4d3c6dc85b6911359c73f1ef6d4b1167ced6"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/baseline_release_6433/test/per_class.csv": {
+        "bytes": 10409,
+        "sha256": "0c2a66d32b61af2832c7306408d9bd8793387c4752ca2b4235dd7e1fec451511"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/baseline_release_6433/test/metrics.json": {
+        "bytes": 2517,
+        "sha256": "e66c0b371543be21824e593f9c0ae79cbf89138be06b562f0f253708788684b9"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/baseline_release_6433/test/predictions.csv": {
+        "bytes": 1964702,
+        "sha256": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/baseline_release_6433/test/confused_pairs.csv": {
+        "bytes": 10448,
+        "sha256": "1268cfc70f13f957857a409f08d925df0030d44550c5df8953a06da54214e120"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/baseline_release_6433/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "d019ee328a8dfef0e30ea4cfe22088aff7a87add03e1610fbbd8fee8d74e1237"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate/test/per_class.csv": {
+        "bytes": 10480,
+        "sha256": "8da1d9fafa213335b14eb49b44e1538bc9ef0c359254c9f114dabaaefb97669e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate/test/metrics.json": {
+        "bytes": 2506,
+        "sha256": "288c2eb5fc6b2c0bf99e339526a7f715e6fb7057641a4193a1e90d29f25ed8c7"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate/test/predictions.csv": {
+        "bytes": 1963884,
+        "sha256": "1103ec6f8296a0cd33a370b8ed2f8c7418d1d8fc3d7fcce69cddbf4113fb5edb"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate/test/confused_pairs.csv": {
+        "bytes": 10418,
+        "sha256": "68352d6e0d1daa5a47ff2747983ae1fae9abc23aa42d68b4cd2f9f17d0efaea6"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate/test/confusion_matrix.csv": {
+        "bytes": 33326,
+        "sha256": "c604e302e43acaf68244099d67379d5f9e161b3806ade8aa14559fe7632266ce"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate_mlp_control/test/per_class.csv": {
+        "bytes": 10422,
+        "sha256": "2e34ab9235d5b624c7830bb3e9a15e8485a425babbd0fcb78e9180d9e5794004"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate_mlp_control/test/metrics.json": {
+        "bytes": 2504,
+        "sha256": "132c9212922cd38357fcdfd014bf18dfd564828c9659e4037043abe674f9bd57"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate_mlp_control/test/predictions.csv": {
+        "bytes": 1964683,
+        "sha256": "61ee801e07c2d7a29df42fffc5ee64cc90e495c311418aa4c550a4b892246ccc"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate_mlp_control/test/confused_pairs.csv": {
+        "bytes": 10448,
+        "sha256": "c843bb6f6939bb81f4c27e13fa865c6a98468b7b44a8527f7819c5e399fe9e77"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_407/crop_gate_mlp_control/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "ed1179e842e77b498ac5d3313f31b86fa42c9292864fc49a49c4f33b8e9900c8"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_407/last.pt": {
+        "bytes": 2126064,
+        "sha256": "144759acdcbad4f59ddf0f7d7fbd33535216b8f60ee697351acb947ff783879f"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_407/best.pt": {
+        "bytes": 963737,
+        "sha256": "b8918e2b14068ebe8632848cedb4c2049bb19e1bd4195e3a1858f200a722efcf"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_407/training_complete.json": {
+        "bytes": 2894,
+        "sha256": "07b4b6ab963f65853a6123743ed3cba4c808039587be98af00c15aed5192aab0"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_407/spec.json": {
+        "bytes": 2525,
+        "sha256": "d3d06a042f3efc8a6a800c2cd753d6bb3cc2037ad6b65d53141433be99e99cd3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_407/validation_history.csv": {
+        "bytes": 2835,
+        "sha256": "ad5e920f1f6b6d10e72e89ff05fb19c5d92ebbbcd48986c7e7b41b6ae32d820b"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_408/last.pt": {
+        "bytes": 2126064,
+        "sha256": "3805d059770d36ecacf2c8c267848db219dff85d32fa3d9f17bb6dbe044d6d6f"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_408/best.pt": {
+        "bytes": 963737,
+        "sha256": "66381b2161bb75be3bc91b4e816fce7011731cf81af64575bc96ed13ba2fc90e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_408/training_complete.json": {
+        "bytes": 2893,
+        "sha256": "34a2e854d004612b415d2c98dbac9d8fc46d25e0769f85dc3a159b72c76a5a93"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_408/spec.json": {
+        "bytes": 2525,
+        "sha256": "eca37a488da8b6d9fe07646aa1c8a27915ebf137a6a9f9ed5933b531ebc84ce9"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_408/validation_history.csv": {
+        "bytes": 2836,
+        "sha256": "644fc66737982b779134cc53698023268297569a8e2c11bd3a606fe17c2cdf10"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_406/last.pt": {
+        "bytes": 2126064,
+        "sha256": "10a7b0deea0dc89d58a33fb47b9c477c7c73510a006c5121d9c6ea27943e9551"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_406/best.pt": {
+        "bytes": 963737,
+        "sha256": "53768cf7c10982f6a9e2e4019e4507d64a3dcc2b43c13e8caca1a32efc83ae88"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_406/training_complete.json": {
+        "bytes": 2894,
+        "sha256": "83df2057724ea8bac6462e80ccde9cfa11a050715d801896f624b62ad0e4db37"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_406/spec.json": {
+        "bytes": 2525,
+        "sha256": "468ebaf8f4a605b8ad053d405cf2360eb8f96229fed1a7c303d2d3ef48a1ffde"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate/seed_406/validation_history.csv": {
+        "bytes": 2828,
+        "sha256": "b8ed9f1a867ed39e67f2c208aebb015b80ab8b5cc1281998f23b0ea6b25b691e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_407/last.pt": {
+        "bytes": 2126064,
+        "sha256": "d907e516e64fdc259ff4ea51d890a33c9cd2d79e9af3540729b6e41398ae0e5e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_407/best.pt": {
+        "bytes": 963801,
+        "sha256": "e0bbc658eb262aebf02d74f97f8806d0b2abec5caddf7fdfffe0474270cff482"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_407/training_complete.json": {
+        "bytes": 2918,
+        "sha256": "34e34ce8eca4114de95e69a5fd76631814933f8ddfcf75326441cf2b924e3bda"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_407/spec.json": {
+        "bytes": 2549,
+        "sha256": "8a58196c7ac2bd654371c16b6ebec7607d35b9614e0742ea812496ad334e22a2"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_407/validation_history.csv": {
+        "bytes": 2849,
+        "sha256": "a2368898d44ab8f18246cbc8a4f4221f8ad3a2293ca19b3f7fe0ae0d5fce96f0"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_408/last.pt": {
+        "bytes": 2126064,
+        "sha256": "b59252e58210b20bfd6203b0bf51a0efff189b82a2d4a5891cde01d57e002f0e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_408/best.pt": {
+        "bytes": 963801,
+        "sha256": "af36be0973c5414dfee28c9cf166b393c13f00c3650e1d8795d05d33abb51911"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_408/training_complete.json": {
+        "bytes": 2918,
+        "sha256": "d9617a944ace6fc51058c0d31ac2dec8c82869c2b9efe6ac240511a8922d2dbf"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_408/spec.json": {
+        "bytes": 2549,
+        "sha256": "408b9b44e3cde9fc7be6a7558376789df73e3d051b0814ed0659bf760d89bfb3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_408/validation_history.csv": {
+        "bytes": 2830,
+        "sha256": "19d6cb3ad3b07da3f25829ec6ea1e7e483f33dd3a129b9e1b6dcdf55b4498640"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_406/last.pt": {
+        "bytes": 2126064,
+        "sha256": "58136f55739e300d8a84750f45a5270676b8431ccb1c6dceccc64a9f7857142d"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_406/best.pt": {
+        "bytes": 963801,
+        "sha256": "cfd9e33d795c74f7de48c38a5340332a644d6bd7fa7451db35e652d669f57449"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_406/training_complete.json": {
+        "bytes": 2919,
+        "sha256": "9486d406cc2b22035ee1ae7c673b03037e72b7e8ce895620b0a89990f90db92a"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_406/spec.json": {
+        "bytes": 2549,
+        "sha256": "e76aa8a0262ea672c368c5dc8b2d447729497001edbbdce94a0b60aaac6e3e9a"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/train/crop_gate_mlp_control/seed_406/validation_history.csv": {
+        "bytes": 2858,
+        "sha256": "d21e30e0cb65cebcf556a1d32f1d450d6507d057d9cf369b7de236bf0989c928"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/baseline_release_6433/test/per_class.csv": {
+        "bytes": 10515,
+        "sha256": "f0166c77d6170dfa820d1382b918716c1196a8cc2c70591715db0b8bc328c358"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/baseline_release_6433/test/metrics.json": {
+        "bytes": 2516,
+        "sha256": "76f1e2d5ef4d6ea8957c00a541d899e237736c516658ee7c8505f35034d204c7"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/baseline_release_6433/test/predictions.csv": {
+        "bytes": 1964791,
+        "sha256": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/baseline_release_6433/test/confused_pairs.csv": {
+        "bytes": 10525,
+        "sha256": "24dfdd804d8bcaeac3eee21b7eaf99bed518956fbbc05186c6298f7707524592"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/baseline_release_6433/test/confusion_matrix.csv": {
+        "bytes": 33326,
+        "sha256": "002f41883cde802e57efe8a67b235b2bd81a83fabc703f30f09285a055370e3c"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate/test/per_class.csv": {
+        "bytes": 10511,
+        "sha256": "0e3d7eb57761e4fe50fa25990712eb68d276c00f45c640fc7386d25b47720488"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate/test/metrics.json": {
+        "bytes": 2492,
+        "sha256": "88643a654c6f98782a1c8c659927d99aeb9028350058f5d8cc08b83328f8c14b"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate/test/predictions.csv": {
+        "bytes": 1964118,
+        "sha256": "029e2adde8642e032eac6ee9d45bb6e782d2c219faa1d6d2cf96a7b46194868c"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate/test/confused_pairs.csv": {
+        "bytes": 10510,
+        "sha256": "a273c56507a9cbdc533caed1c6f2c15bee6f9dec99ca4554da28379ca229284e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "709bd512ef78f63f1580a8bddcb1b82a28db31b9c0a0563ea595be5c771be088"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate_mlp_control/test/per_class.csv": {
+        "bytes": 10495,
+        "sha256": "3621ba92b863cc470b48fdf91f42535695f8d458b354ada0667b7a11ee60c967"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate_mlp_control/test/metrics.json": {
+        "bytes": 2517,
+        "sha256": "efd7c6e6b1590805884b291fdc197c0576b811be29e5a8b8d710e81384af0647"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate_mlp_control/test/predictions.csv": {
+        "bytes": 1964472,
+        "sha256": "90cd326ddb48ddfe837bd15abc64b9f513e2aabff7354b8369c56a43446eab93"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate_mlp_control/test/confused_pairs.csv": {
+        "bytes": 10510,
+        "sha256": "2a07db9cf816512677135eb46433c75816f1e11a91b53b633c11924c8116d9c1"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_408/crop_gate_mlp_control/test/confusion_matrix.csv": {
+        "bytes": 33324,
+        "sha256": "2a23e1f9a07104a43edd849e985c43c933959371f865b0de898521514f4785f3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/baseline_release_6433/test/per_class.csv": {
+        "bytes": 10376,
+        "sha256": "3797bc1941ab2ed82617c29f972878e585413b9e1ea5b59fce94259deb159c34"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/baseline_release_6433/test/metrics.json": {
+        "bytes": 2504,
+        "sha256": "13b50d223eec0117cf664dd4f963bb3da26222e7cd956e19e96e3327a315c53e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/baseline_release_6433/test/predictions.csv": {
+        "bytes": 1966920,
+        "sha256": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/baseline_release_6433/test/confused_pairs.csv": {
+        "bytes": 10506,
+        "sha256": "d544efaa297c23eba6eea634cf19bf99798696425eb4470c2694df3b7ac9e646"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/baseline_release_6433/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "67bf9d0f36781aeb821a5fc354c8d1bed250119663f697578cdece43865c75af"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate/test/per_class.csv": {
+        "bytes": 10434,
+        "sha256": "589106133d8795d3392778d03adf5c3dcc71073ad1770706f4e1c4821ba11037"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate/test/metrics.json": {
+        "bytes": 2490,
+        "sha256": "0040f8237190b7a18a11cc2daf2c695f7ba97beb966f446e866a8231b21a7787"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate/test/predictions.csv": {
+        "bytes": 1964215,
+        "sha256": "9ba4f9aa8fb9b7d0e504a394940d9540eeffe51b4b91ae0984eada9781e8a4cb"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate/test/confused_pairs.csv": {
+        "bytes": 10589,
+        "sha256": "74767a019ad3127e6fa490616c351b3d882cfe98c9b2440a0f4e6010b27ee83e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate/test/confusion_matrix.csv": {
+        "bytes": 33324,
+        "sha256": "44786776263faf3b36103c55d05300f3b7d1d67ae8f808d903e581772491bbd5"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate_mlp_control/test/per_class.csv": {
+        "bytes": 10376,
+        "sha256": "3797bc1941ab2ed82617c29f972878e585413b9e1ea5b59fce94259deb159c34"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate_mlp_control/test/metrics.json": {
+        "bytes": 2504,
+        "sha256": "2b511a4a9cdeb1df54675c39ed48cc3f505d041f73bbcf154217d8b73a4184a5"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate_mlp_control/test/predictions.csv": {
+        "bytes": 1967143,
+        "sha256": "985c816341b940e480ea2ecbdcfd1c509ef7852bbb666062fb4043f22ad9c259"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate_mlp_control/test/confused_pairs.csv": {
+        "bytes": 10506,
+        "sha256": "d544efaa297c23eba6eea634cf19bf99798696425eb4470c2694df3b7ac9e646"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_fusion/seed_406/crop_gate_mlp_control/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "67bf9d0f36781aeb821a5fc354c8d1bed250119663f697578cdece43865c75af"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/test_mean_std.csv": {
+        "bytes": 1434,
+        "sha256": "a8e15f9c8260370d48936c54145ea40ef9f63666ab078264a09b386d1c5aace3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/.run.lock": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/paired_changes.csv": {
+        "bytes": 3021,
+        "sha256": "3cfcdc82396be790a1f380c421647574fbebaf650962d2eec3a9d282f3fa4e16"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/selected_by_validation.csv": {
+        "bytes": 537,
+        "sha256": "44055a9bc813fe2e9b811bf0a635dca6ca134fee8273bb953c5ae92c941efe8e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/tail_precision_recall.csv": {
+        "bytes": 1578,
+        "sha256": "a19b42b718b1c27c47e874785afa7a318a07696b3f19ccd8684a37d7a132f916"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/complete.json": {
+        "bytes": 11937,
+        "sha256": "5ade4388ae3090b99026a069172c04e0492f5a6be5f70af4d300a71680bec558"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/comparison_five_metrics.csv": {
+        "bytes": 1793,
+        "sha256": "a50c19b6b48e3c1ccebfbc7307b943bb5c2b62a515155de2f52ed9a3c0452d70"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/selected_by_validation.json": {
+        "bytes": 1527,
+        "sha256": "df03e694c34c4a09fdf59437556129fd50f1ed0083cc6fd4534a274676574801"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/experiment.json": {
+        "bytes": 6714,
+        "sha256": "7efe148178a7f24206d9558dac652eb47542c4f28497f248120ac548e5aa682c"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/baseline_release_6433/test/per_class.csv": {
+        "bytes": 10409,
+        "sha256": "0c2a66d32b61af2832c7306408d9bd8793387c4752ca2b4235dd7e1fec451511"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/baseline_release_6433/test/metrics.json": {
+        "bytes": 2517,
+        "sha256": "c46ba06aa7b5ac373af2abe31c5ed89e21cb520e93c01828a6e6e26b383d9153"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/baseline_release_6433/test/predictions.csv": {
+        "bytes": 1964702,
+        "sha256": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/baseline_release_6433/test/confused_pairs.csv": {
+        "bytes": 10448,
+        "sha256": "1268cfc70f13f957857a409f08d925df0030d44550c5df8953a06da54214e120"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/baseline_release_6433/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "d019ee328a8dfef0e30ea4cfe22088aff7a87add03e1610fbbd8fee8d74e1237"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate/test/per_class.csv": {
+        "bytes": 10495,
+        "sha256": "3c19cbc0b1fe942031a7751f1555215d0748c5fc712d6681bc8688ee2b11f2c3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate/test/metrics.json": {
+        "bytes": 2497,
+        "sha256": "9af3513fd8d675f9fda7db4d4eac9d2e12054c799b41b3ac25c4d42416c42070"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate/test/predictions.csv": {
+        "bytes": 1964035,
+        "sha256": "c3017869f4f3d1d2af558269dc18cd7087acddf3ef453596aca6ed9834055774"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate/test/confused_pairs.csv": {
+        "bytes": 10434,
+        "sha256": "9fe3e4bcc46ba86f4ea0d8375870c86da73993990687142ec4467111d08ae6ac"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate/test/confusion_matrix.csv": {
+        "bytes": 33326,
+        "sha256": "395c74a1f58fce1de3b94889e50f25ad4571ff6d39c981ada62ec4a97201b5b1"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate_mlp_control/test/per_class.csv": {
+        "bytes": 10311,
+        "sha256": "587002b6284b5e2c6ba3207620145d1726cba3ed1f368c1701f049e0736d821e"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate_mlp_control/test/metrics.json": {
+        "bytes": 2521,
+        "sha256": "8fed8ed5fb578eb2b6669f696811f237cf1fb37f46cdfb204e3cb7b827cf5353"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate_mlp_control/test/predictions.csv": {
+        "bytes": 1964696,
+        "sha256": "a376eb37f94a7257499451215b13d73b7ffa9a0dbf32523838d200f3e62862d3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate_mlp_control/test/confused_pairs.csv": {
+        "bytes": 10465,
+        "sha256": "2786f88f5231441d43ebcda4af6b7e7052fa2fd980598c4df86312f1aacff0b7"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_407/candidate_gate_mlp_control/test/confusion_matrix.csv": {
+        "bytes": 33323,
+        "sha256": "bf4e15f27b1821923d808c639e5911be45a7d50a7b25080f37075970eb126ca4"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_407/last.pt": {
+        "bytes": 2422052,
+        "sha256": "9314ea1e996268ee908816c9d18f60ba5edd2bf59a4dbeea89f42602fdd73380"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_407/best.pt": {
+        "bytes": 1062357,
+        "sha256": "39b531492ab99809f0129c5cbb6473cee6f1a8d620de468437597d7c89c7e5c4"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_407/training_complete.json": {
+        "bytes": 2904,
+        "sha256": "d24b06f11000c35b7ad4e3a8b6c2f592000b090da399510848612bbd600488a2"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_407/spec.json": {
+        "bytes": 2535,
+        "sha256": "fd6586ba8e99d663f584def6fafe853415ea36d3824912cb0cc8f7a13bb052c3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_407/validation_history.csv": {
+        "bytes": 2826,
+        "sha256": "0024dceb6e4fbdb63d3e43936214bcfde8488b89efa347d5b0688909628854d7"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_408/last.pt": {
+        "bytes": 2422052,
+        "sha256": "a854b738ae2f95e40b3ff51ad84ce3b1d5b73315143f7d3e2b8fb61c07f9aeb1"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_408/best.pt": {
+        "bytes": 1062357,
+        "sha256": "b0b1c389f67a7f47f653f8377a18ddb479dcf07a24350f51b1d001a7a9299017"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_408/training_complete.json": {
+        "bytes": 2903,
+        "sha256": "c630a5ab795ff2cf6bee7bbd722786b7e2018374a9683821000b4980379839aa"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_408/spec.json": {
+        "bytes": 2535,
+        "sha256": "41b5b6ec6b5f3589bce98b1b1690a770e3f3f3e706945847711bbdabb06885a6"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_408/validation_history.csv": {
+        "bytes": 2830,
+        "sha256": "c682ec93d9e2a88177fd598779b30478a9ba2e51a21fc5bfbcbbfe62655b17f8"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_406/last.pt": {
+        "bytes": 2422052,
+        "sha256": "415098e609113931c0ab9aa768c0c91343695dd15e8074399bd707bdc63d8903"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_406/best.pt": {
+        "bytes": 1062357,
+        "sha256": "57cbf52302794b0d6a6ead5f3d684f4d3a43aa49bcfa20bf3615c070f8fd4e73"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_406/training_complete.json": {
+        "bytes": 2904,
+        "sha256": "4d4ba601b0d8256eb5aa1e161cb5e6a3e5c726a7ce104e7a8c790c110878cf8c"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_406/spec.json": {
+        "bytes": 2535,
+        "sha256": "66dacd2b6bf21fb22e39ac3977dda76a5cf7c5ca1ada7bc3600adfbe3110ca06"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate/seed_406/validation_history.csv": {
+        "bytes": 2826,
+        "sha256": "961d92edd2a5efa0348616ff221694ffa4eaa139b737c8f5188a618805ea4755"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_407/last.pt": {
+        "bytes": 2422116,
+        "sha256": "5776c2cdeac076cd6b864a0c3e14b11991fc165708ae216d37664422bf19595b"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_407/best.pt": {
+        "bytes": 1062357,
+        "sha256": "c82d5b5713cbae373a6f3c210e649509c02aafd8520074da6153f7e31e446411"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_407/training_complete.json": {
+        "bytes": 2928,
+        "sha256": "49fdd46178ddfb8505fb440703fd9075399acaefd40deed2b7cb61535ae9bb87"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_407/spec.json": {
+        "bytes": 2559,
+        "sha256": "a07dc53b2607b59dc03e4180a466c98d299634d49ea34344cbb34c2860b4192b"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_407/validation_history.csv": {
+        "bytes": 2846,
+        "sha256": "d8606d0699210369c8285b843e5b6c2e3a93b2e77ed0e0a24a991096db7e1df8"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_408/last.pt": {
+        "bytes": 2422116,
+        "sha256": "cf75f4f2f4198d6567a3b8052bf38a3924c9441051b155df6e2f3ccc6d006883"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_408/best.pt": {
+        "bytes": 1062357,
+        "sha256": "33311e675c67657473a3c93600ed1e3a8bb5dd12fe4e8be2fd9e95026b960f03"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_408/training_complete.json": {
+        "bytes": 2928,
+        "sha256": "9b546fff19d47e816bbc143b378368bb5842f65a4f84f6e308bcca92571d3a28"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_408/spec.json": {
+        "bytes": 2559,
+        "sha256": "0bcdc63942e25829404a824a82b29434955ec7f351265d75555d7dc7ac1e632a"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_408/validation_history.csv": {
+        "bytes": 2827,
+        "sha256": "084acbb885f4385cf0e454c9d8cccbe983b0417af42533ffd27c95c868eb8e32"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_406/last.pt": {
+        "bytes": 2422116,
+        "sha256": "72a3cbcd46669d517acb38127fe6cdba2b9d15d543b17734769d82bb8b37f8a4"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_406/best.pt": {
+        "bytes": 1062357,
+        "sha256": "8a216dbb56bd5181db6bf4f9d15db0976cd04156f33145ae62a51f453daaac18"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_406/training_complete.json": {
+        "bytes": 2928,
+        "sha256": "20bda82c409ac433385087030415227a36407e674151052779325d2257f75c01"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_406/spec.json": {
+        "bytes": 2559,
+        "sha256": "9881407cb39ddf1b51d9a66d15a02a3a5e0c9bef828dcbf8169601f3db30eea3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/train/candidate_gate_mlp_control/seed_406/validation_history.csv": {
+        "bytes": 2840,
+        "sha256": "185298b0d7759416784ebd19571a80c27d6eaff23eb3fa6fa403b4bf1f5762c0"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/baseline_release_6433/test/per_class.csv": {
+        "bytes": 10515,
+        "sha256": "f0166c77d6170dfa820d1382b918716c1196a8cc2c70591715db0b8bc328c358"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/baseline_release_6433/test/metrics.json": {
+        "bytes": 2516,
+        "sha256": "f65f65d91af3b6f0c9e19b76942935937508ea6f8e816757da6698e6c83021bc"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/baseline_release_6433/test/predictions.csv": {
+        "bytes": 1964791,
+        "sha256": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/baseline_release_6433/test/confused_pairs.csv": {
+        "bytes": 10525,
+        "sha256": "24dfdd804d8bcaeac3eee21b7eaf99bed518956fbbc05186c6298f7707524592"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/baseline_release_6433/test/confusion_matrix.csv": {
+        "bytes": 33326,
+        "sha256": "002f41883cde802e57efe8a67b235b2bd81a83fabc703f30f09285a055370e3c"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate/test/per_class.csv": {
+        "bytes": 10498,
+        "sha256": "48e44f52d43d6f57408d5508f1fbb30f729cfffc272014b3a9d73f60efa29102"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate/test/metrics.json": {
+        "bytes": 2510,
+        "sha256": "5b57896b0caf412b0fd5db6a14b2aba9410f26ecb545ef817a849d2bdf83222b"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate/test/predictions.csv": {
+        "bytes": 1964386,
+        "sha256": "baba257ca92d988e75869620e70eb3fa1d05aa0a468fe17881dbfaf156438a82"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate/test/confused_pairs.csv": {
+        "bytes": 10510,
+        "sha256": "007d0e6dc993c29800f7537f7e8541fe877d5ebcffe09f297880d960f4662e10"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "7e5a420bf9d96acb443aab52efc5e5e2c6f3784294ee5c4cb7552bea0fa4145b"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate_mlp_control/test/per_class.csv": {
+        "bytes": 10515,
+        "sha256": "f0166c77d6170dfa820d1382b918716c1196a8cc2c70591715db0b8bc328c358"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate_mlp_control/test/metrics.json": {
+        "bytes": 2521,
+        "sha256": "e9a6b807be00c6e27aa4974e6342ccd4482728875c2a87fb6bed0254acc32bfd"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate_mlp_control/test/predictions.csv": {
+        "bytes": 1964803,
+        "sha256": "efd0bc2ce85b8fefed15681fd84007a6c8530a63b7f67e95b7987f9bd317195b"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate_mlp_control/test/confused_pairs.csv": {
+        "bytes": 10525,
+        "sha256": "24dfdd804d8bcaeac3eee21b7eaf99bed518956fbbc05186c6298f7707524592"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_408/candidate_gate_mlp_control/test/confusion_matrix.csv": {
+        "bytes": 33326,
+        "sha256": "002f41883cde802e57efe8a67b235b2bd81a83fabc703f30f09285a055370e3c"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/baseline_release_6433/test/per_class.csv": {
+        "bytes": 10376,
+        "sha256": "3797bc1941ab2ed82617c29f972878e585413b9e1ea5b59fce94259deb159c34"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/baseline_release_6433/test/metrics.json": {
+        "bytes": 2504,
+        "sha256": "d0bddf393f9464f021a3ef2e9c590eae9a93bd054580a716c91cf94589f9aa01"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/baseline_release_6433/test/predictions.csv": {
+        "bytes": 1966920,
+        "sha256": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/baseline_release_6433/test/confused_pairs.csv": {
+        "bytes": 10506,
+        "sha256": "d544efaa297c23eba6eea634cf19bf99798696425eb4470c2694df3b7ac9e646"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/baseline_release_6433/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "67bf9d0f36781aeb821a5fc354c8d1bed250119663f697578cdece43865c75af"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate/test/per_class.csv": {
+        "bytes": 10434,
+        "sha256": "e1a197109aa88b2d0ec7c9403c7f76f7f7228370a435d9084f2a77a8995c540a"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate/test/metrics.json": {
+        "bytes": 2495,
+        "sha256": "7102a72536e7bd97ff9a3b4a4971c1ae55b61bb25714a7fe0bf629cadec338f2"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate/test/predictions.csv": {
+        "bytes": 1964067,
+        "sha256": "bcdc55481739fbed6513617544442e03088b2b17947f7902d6c3f5103f439f6a"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate/test/confused_pairs.csv": {
+        "bytes": 10585,
+        "sha256": "e64e6cb5e94d043a82e27b7294a5636a9df222beab915d7678139cd94f05d32c"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate/test/confusion_matrix.csv": {
+        "bytes": 33324,
+        "sha256": "cc8ecae04691021469847e633bcb07532ac077946c70ab897059c0882b0912c3"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate_mlp_control/test/per_class.csv": {
+        "bytes": 10287,
+        "sha256": "b38cfd6f127c930a4a6271999662c47687d5976059ef2e33cac323928126351a"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate_mlp_control/test/metrics.json": {
+        "bytes": 2521,
+        "sha256": "5b0b2a527ccbe86088c57028f08ae873a1f9db10d63dcb44d1904f95073917ca"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate_mlp_control/test/predictions.csv": {
+        "bytes": 1964475,
+        "sha256": "43399cd8bca34275bd0588a62edd6721ecfbce23636aa373415e28335741cc13"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate_mlp_control/test/confused_pairs.csv": {
+        "bytes": 10550,
+        "sha256": "f3362f9006831dacff13094a51c2bb8715efec9f186d0645e7893cfd46b4d286"
+      },
+      "runs/streetclip_crop_trials_20261130_215818_candidate/seed_406/candidate_gate_mlp_control/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "ab75ede84b494a8a5e97b8f9793fdcfda9b8898caed12f237be0aaa55531a14f"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/test_mean_std.csv": {
+        "bytes": 1800,
+        "sha256": "19d43dede81341e3c9f5a1feea062574f78fd527fb7a710e02c9340c9aff07de"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/.run.lock": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/paired_changes.csv": {
+        "bytes": 3624,
+        "sha256": "77245ad5449922c74bfb1c81e8f6b9f4791214e4d029928d642eec2d29b8e1dd"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/selected_by_validation.csv": {
+        "bytes": 189,
+        "sha256": "f1f9b7b2fbc062112cf3afb1f916cab83ac2da20dfab07bc6f76593e738730c7"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/tail_precision_recall.csv": {
+        "bytes": 2227,
+        "sha256": "d853b27cb4307419ac44736edd6eaca07bc38ee15aa93130ab4ccbe107805c3e"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/complete.json": {
+        "bytes": 15357,
+        "sha256": "f7532bfc6c590de4d0753b96c98966f8b620a5de2c03e6725c374f2dd6dd4ad3"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/comparison_five_metrics.csv": {
+        "bytes": 1584,
+        "sha256": "46774ab93228ff3e27070e1a2f0cc02084f5a0346b368d1baf2ea787e81db57d"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/selected_by_validation.json": {
+        "bytes": 634,
+        "sha256": "eedf37ea4418965a50f205fec6a8ec7ef7eecb81573745dc99664a84b7b6ebbc"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/experiment.json": {
+        "bytes": 6517,
+        "sha256": "e8aa07557e078fad42435999fa1267a26fb52ef28b888aa971b7c6b6098d97ad"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/test_replay.json": {
+        "bytes": 103,
+        "sha256": "bf4e512b38918b218c0502511f5b012e5765606118a3db01da1f344872baf824"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/test_replay.json": {
+        "bytes": 103,
+        "sha256": "bf4e512b38918b218c0502511f5b012e5765606118a3db01da1f344872baf824"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/test_replay.json": {
+        "bytes": 103,
+        "sha256": "bf4e512b38918b218c0502511f5b012e5765606118a3db01da1f344872baf824"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_global/test/per_class.csv": {
+        "bytes": 10282,
+        "sha256": "70ae912efa1dd3aa2c0b26e93f529235eeb72f15b8c71bbfeee811004aaff349"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_global/test/metrics.json": {
+        "bytes": 2513,
+        "sha256": "428345ec3ebd9c94051d40bfda50212bee0fd46ac92de48ce171b9eaca75cc07"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_global/test/predictions.csv": {
+        "bytes": 1969372,
+        "sha256": "598cffddd7537731bcf6f5a182a5675a30d19d1e353f5eb60f62c5e3e70911af"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_global/test/confused_pairs.csv": {
+        "bytes": 9704,
+        "sha256": "ad7d3b58e9792e7cb8a7f9c35c3423297754f61691a18f799e4496c0c498ad01"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_global/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "1db59f0459e73cff043b761e0ba7b5a1d54fbe90b3913c582f3bbe2d671b7d6b"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_linear_la_classwise_rerank/test/per_class.csv": {
+        "bytes": 10342,
+        "sha256": "4a296a6eabd694464297beeeb09d7ca2c8bf26c56a6d6a3b3d7c39d1f5d7d18c"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_linear_la_classwise_rerank/test/metrics.json": {
+        "bytes": 2635,
+        "sha256": "34bb3639d20eeb76abdcff58816d443a122e05fbac05f931a8c24476e0ac4527"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_linear_la_classwise_rerank/test/predictions.csv": {
+        "bytes": 1969303,
+        "sha256": "7a526dbb28899e14bde2aae7f22610faf156deefe23e7ba05838b52e238e4825"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_linear_la_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 9933,
+        "sha256": "95fa18782a5ca34bc026931955a07873acc89545960db48ed5801f869e5b888c"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_linear_la_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "eba86658fa80dd9621d569d95f0d8806118a48744404457d9743f3f107435239"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_cosine_la_classwise_rerank/test/per_class.csv": {
+        "bytes": 10422,
+        "sha256": "1ef7685d5f9c219818a7427295663f41db33905ef0a814b9cf30b51d3401e088"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_cosine_la_classwise_rerank/test/metrics.json": {
+        "bytes": 2625,
+        "sha256": "660767ea2b717fa9c2b498decda08c059b9e5af6c58781901812130cff611fd3"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_cosine_la_classwise_rerank/test/predictions.csv": {
+        "bytes": 1964486,
+        "sha256": "b08972d5e50968e95da4e3f80712cd74cfe393f72043b98041169f60b1882aa4"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_cosine_la_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 10448,
+        "sha256": "c843bb6f6939bb81f4c27e13fa865c6a98468b7b44a8527f7819c5e399fe9e77"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/prior_cosine_la_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "ed1179e842e77b498ac5d3313f31b86fa42c9292864fc49a49c4f33b8e9900c8"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_classwise_rerank/test/per_class.csv": {
+        "bytes": 10237,
+        "sha256": "a31f424bf19aafb5d43f1df96edd95022425d96f1b74f8398eeb950f89d26190"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_classwise_rerank/test/metrics.json": {
+        "bytes": 2504,
+        "sha256": "28c04e3d2d6697e26e83f34954456ab81a1e6ef9c1989410e20476f27f1d7aec"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_classwise_rerank/test/predictions.csv": {
+        "bytes": 1976615,
+        "sha256": "043a2fee7284a35aaba82cea6ae589719eb9346094ceb5f2bac3e318c360572f"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 9730,
+        "sha256": "6cc11172a4581007dbe525607f21685121db30b54f896732d54facf41f659206"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_407/linear_ce_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33327,
+        "sha256": "4dd7c835d9ffea4f27a872b3a2b19c664cba0161a787815df0aae95637b2c686"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_407/validation_replay.json": {
+        "bytes": 103,
+        "sha256": "aedf3e64254915ad857424b23c81caae991074f1c8cee8ea2b6e7de969c5053b"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_407/last.pt": {
+        "bytes": 1149597,
+        "sha256": "3603e1749d0364d22ca2e4085094169fa7cafbc9d92ba5134aff5cba83ed30b5"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_407/best.pt": {
+        "bytes": 383977,
+        "sha256": "e5e8372e8fbbb99a3a09902987ec27ffe2b2ab75fde6e32a907767f8d9c5b7e5"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_407/training_complete.json": {
+        "bytes": 1498,
+        "sha256": "853e87a62b3d6ae7a6d3ade41ff7e5c50e65c6db2e033973b72f176e2be19bcb"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_407/spec.json": {
+        "bytes": 1221,
+        "sha256": "9bceb5599fcb6bcb22c09df0dccb1d035343418ed309cd05b4e21c1561ad54ec"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_407/validation_history.csv": {
+        "bytes": 2832,
+        "sha256": "0144cca6767fd99298e3eebb98a1a2965c3d1cc98111f74b2545590dd8eaabb9"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_408/validation_replay.json": {
+        "bytes": 103,
+        "sha256": "aedf3e64254915ad857424b23c81caae991074f1c8cee8ea2b6e7de969c5053b"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_408/last.pt": {
+        "bytes": 1149597,
+        "sha256": "78373bb4e9c74c38a1cf64d61b449cd48855b6a1df9bfc78daaaf055c8656a7a"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_408/best.pt": {
+        "bytes": 383977,
+        "sha256": "951e00f3f07914271d29f10cf22185076860226d9193e4ce0e5bd1f818c95647"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_408/training_complete.json": {
+        "bytes": 1496,
+        "sha256": "6eafc52eb924213bfe267365e996f8d3dc54e5e8c524158aacd683eeb846a700"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_408/spec.json": {
+        "bytes": 1221,
+        "sha256": "6c44ece48c3a358f88a26409e98a94a63b50d9417007c705e8d78fc2ea498ea8"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_408/validation_history.csv": {
+        "bytes": 2830,
+        "sha256": "0b7beba64d0cf8d4d7496e1a198d3bf859bf9bca5611ec24ccb847549cbea934"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_406/validation_replay.json": {
+        "bytes": 103,
+        "sha256": "aedf3e64254915ad857424b23c81caae991074f1c8cee8ea2b6e7de969c5053b"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_406/last.pt": {
+        "bytes": 1149597,
+        "sha256": "f868430dc4cab2483d334cebf00542b6f827a1d1f2097f868337f25697404d23"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_406/best.pt": {
+        "bytes": 383977,
+        "sha256": "07a87d8ca86e1136bd536e1662d8076f693a28568820e0962d2da78285a30bfb"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_406/training_complete.json": {
+        "bytes": 1498,
+        "sha256": "43ec0f536237e3fd22285ed60e04c187acb4800830dbba947c9aed55924e32b3"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_406/spec.json": {
+        "bytes": 1221,
+        "sha256": "a4038649b4d705e3812438f82beba2affc0637a418e336c05b2471caca87ccbb"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/local/seed_406/validation_history.csv": {
+        "bytes": 2823,
+        "sha256": "42a28a0beb1f3ad709ed1f66d993d816c3be6193dafc813237557f323a965617"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_global/test/per_class.csv": {
+        "bytes": 10251,
+        "sha256": "232975bbd2682df96baa233df59ca75d513238b8bcc15d135d991b0cb31a5d2d"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_global/test/metrics.json": {
+        "bytes": 2498,
+        "sha256": "72d4d1e929f2737644ab16d90dd828df5a1387e321f25386a09b7fa0650bb865"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_global/test/predictions.csv": {
+        "bytes": 1969036,
+        "sha256": "4912cb15067b2e18f1957b79cb0353a078e78f104227b506b887b712aacc04c2"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_global/test/confused_pairs.csv": {
+        "bytes": 9774,
+        "sha256": "513d2cacdb08557345aab0de810c68f809bdee9a0d7379a6871ea13eab1e48f2"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_global/test/confusion_matrix.csv": {
+        "bytes": 33326,
+        "sha256": "1b9dd8b97f43c495b01580581d7a4e8ea7cf0b94b31e7015345364e4eded69eb"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_linear_la_classwise_rerank/test/per_class.csv": {
+        "bytes": 10387,
+        "sha256": "6cc65d3b5f01015924ff15013412d6c5fe270d0d24be90767cad4391d9e8565f"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_linear_la_classwise_rerank/test/metrics.json": {
+        "bytes": 2632,
+        "sha256": "4f7738fbd2f5e1917f6897c5a9dda56e1b5c04e1c4cc7cbb18b7168a0042da0c"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_linear_la_classwise_rerank/test/predictions.csv": {
+        "bytes": 1966013,
+        "sha256": "fa437399a9db3907a9aebcc0e3f93146e732adbb13b96b7f06fa9a2e3a8b3c6c"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_linear_la_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 10045,
+        "sha256": "6146e47be0a339fc06ded3e3426c636af844a4f085061f41b837f181e3848263"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_linear_la_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "5f0455af5a958188ad09cccddd0f44e7e836312604773d997932fc329babef87"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_cosine_la_classwise_rerank/test/per_class.csv": {
+        "bytes": 10502,
+        "sha256": "86b4d65cfc3c1da340b098bc261c59c116c6e3ac2ac5ab52caff0594f5e5aabe"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_cosine_la_classwise_rerank/test/metrics.json": {
+        "bytes": 2638,
+        "sha256": "abd6a3ee099cea3b4c81104b09795b63d04ae81e0cdc51629cf271c1129e82ba"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_cosine_la_classwise_rerank/test/predictions.csv": {
+        "bytes": 1964874,
+        "sha256": "0f46dec4a17cfd9f566b5db1bbc8a0c17b06b2c2223878bf8dc0fdcce899aebd"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_cosine_la_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 10525,
+        "sha256": "787a47e2a509811d904544023116c025fb4126ba95596a38c0023f00b9aa9d2f"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/prior_cosine_la_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33326,
+        "sha256": "f26f000fd197c9efebaa230dbf13905b1f3194070c6738c90095f2c4d57ab952"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_classwise_rerank/test/per_class.csv": {
+        "bytes": 10248,
+        "sha256": "2b876d3614f72850e76bdb5df5d261333d3cae8c07f0f524f90a8f970e2d5ed8"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_classwise_rerank/test/metrics.json": {
+        "bytes": 2489,
+        "sha256": "333984a47c36f4bd7925ac8e7bb8aba8d71f91d0f356883f769ad550647f6a1b"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_classwise_rerank/test/predictions.csv": {
+        "bytes": 1972189,
+        "sha256": "ebac9d431258c322c31164eb21c3559481a4dfeb2788d49b57eda2bb40d17d2d"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 9511,
+        "sha256": "4b1370cebc496cafe6f29e53169bca2bfc130319017369145673ca360f0af130"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_408/linear_ce_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33324,
+        "sha256": "48b95223df25a2def84efa2fd598d5484dfe456eb483123c205679f1067867a7"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_global/test/per_class.csv": {
+        "bytes": 10344,
+        "sha256": "cc5697f041c7cbd1b18d17b8705be82fcbd86d9abe0199a6de041a529d85c240"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_global/test/metrics.json": {
+        "bytes": 2513,
+        "sha256": "9d653be4009107019d0006d54537b3b65194fb488c1f4720b3195aa70db07cbd"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_global/test/predictions.csv": {
+        "bytes": 1969577,
+        "sha256": "ad5e9e8a3a6a375589d25b3070f17afd22add409765eb6164bd0b74bf961e476"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_global/test/confused_pairs.csv": {
+        "bytes": 9682,
+        "sha256": "21bd6a5d080f47b93090064857921fff993dbc82dd8f70bf13d1568f86fc8f44"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_global/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "33247289578a3d9d379cbd464c29900138b8dd4fc1097d315e83c2f1f15ef3a7"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_linear_la_classwise_rerank/test/per_class.csv": {
+        "bytes": 10343,
+        "sha256": "1b01e13aafb0380755b0cc0b30e9a2002cbfe898fd0f6db465e6d757171031bb"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_linear_la_classwise_rerank/test/metrics.json": {
+        "bytes": 2633,
+        "sha256": "c51bb56e794f6e1c3f078463a4ad8b8ce8b6dae6330189f28949ec1900412d7c"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_linear_la_classwise_rerank/test/predictions.csv": {
+        "bytes": 1967096,
+        "sha256": "ff0adccd1a12909755ba4387594e54f00abb43832980614fab5982a9b894bf3f"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_linear_la_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 10184,
+        "sha256": "072068afe4fac1333a02aa3593bbd8bf4d0503496207d1955be7a0e5e395287e"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_linear_la_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33326,
+        "sha256": "a98731b38ef2880311e977c4a7cea09db1817a8ed65ceb761266a57df7ec9e05"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_cosine_la_classwise_rerank/test/per_class.csv": {
+        "bytes": 10374,
+        "sha256": "956da9598e2315b0d3136412e17160c5b51bad094c35e3fd23bc08151c83033a"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_cosine_la_classwise_rerank/test/metrics.json": {
+        "bytes": 2626,
+        "sha256": "0d81c27d210f04a43bcc34780e3525413a57c553de70d263373dc78ad1ee1d66"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_cosine_la_classwise_rerank/test/predictions.csv": {
+        "bytes": 1967189,
+        "sha256": "76833a3cfd294ee83989d741cdbb5918406b5fdb1270d363e34147985e1dedd3"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_cosine_la_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 10506,
+        "sha256": "6d03692ad4d84cb1788b07e5784ab292c732c04363d29413b7ab6739c264875b"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/prior_cosine_la_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33325,
+        "sha256": "4a62d078b9556f4e38afe90147701ef21981531854b80033be672ae235ea271d"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_classwise_rerank/test/per_class.csv": {
+        "bytes": 10297,
+        "sha256": "6ec0372368859b850c990ffde66de93d85884f8fb5d8f601d275391715fdf1f5"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_classwise_rerank/test/metrics.json": {
+        "bytes": 2521,
+        "sha256": "407e897336ee3e93f15a15094571650e0e28220b77481eb56bcef7840c2c88bf"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_classwise_rerank/test/predictions.csv": {
+        "bytes": 1976929,
+        "sha256": "7c9f220fe95b28ae971389b807e7943abfa707d44987dbe6ca7a274624a139dc"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_classwise_rerank/test/confused_pairs.csv": {
+        "bytes": 9561,
+        "sha256": "844c0d455fefbbe87c8c88779f3be7800116f6fccbd5ce45ee197fc6952e6895"
+      },
+      "runs/streetclip_linear_ce_rerank_20261130_202845/seed_406/linear_ce_classwise_rerank/test/confusion_matrix.csv": {
+        "bytes": 33323,
+        "sha256": "32ec138018f404e109e155571dfb1867de36d6f2b3d6b50bc60352a411388851"
+      }
+    }
+  },
+  "tests_passed": 25,
+  "gpu": "H200 MIG 2g.35gb",
+  "cpus": 4,
+  "memory": "16G",
+  "time_limit": "24:00:00",
+  "nice": 1000,
+  "epochs_per_head": 60,
+  "local_head_training_runs": 6,
+  "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_clahe_recovery_20261201_112323_234058.out",
+  "error_log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_clahe_recovery_20261201_112323_234058.err",
+  "queue_at_submission": "234058|PENDING|0:00|(AssocGrpJobsLimit)"
+}

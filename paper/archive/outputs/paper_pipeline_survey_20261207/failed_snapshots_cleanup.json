@@ -1,0 +1,13 @@
+{
+  "never_submitted_sources_removed": [
+    "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230101",
+    "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230640",
+    "/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230846"
+  ],
+  "source_archives_preserved_locally": {
+    "recent_papers_short_20261207_230101": "c3cc2e9ec4b12d1602a1159e78c809a7cad436e5a69965bc301d85f7cf4555d7",
+    "recent_papers_short_20261207_230640": "6aaac0809e1178e1f734cd3e6e8a1cde3a86fbac00efc0b5deaf0d4233f8e887",
+    "recent_papers_short_20261207_230846": "62e4b9c37054c85521642e0d4e384c35b63574419dc3e8b7706daa8e01c351d3"
+  },
+  "logs_models_existing_jobs_preserved": true
+}

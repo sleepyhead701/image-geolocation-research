@@ -1,0 +1,32 @@
+{
+  "model": "georeasoner",
+  "job_id": "162965",
+  "jobs_submitted": 1,
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261126_145126",
+  "runs": "/datastore/binhvp/DinhThienPhuc/runs/geopaper_native_20261126_145126",
+  "config": "/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261126_145126/configs/geopaper_native_20261126.json",
+  "test_samples": 7504,
+  "dataset": "GeoGuessr only; no OSV",
+  "tracks": [
+    "native",
+    "likelihood124"
+  ],
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "runner_sha256": "d029209df8eecfa06185ff5de7e507db841ee28105ca1a9a6d1e45170eff9f3b",
+  "validation_preflights_before_test": true,
+  "resources": {
+    "qos": "mig2-35",
+    "gpu": "2g.35gb:1",
+    "cpus": 4,
+    "ram": "48G",
+    "time_limit": "3 days"
+  },
+  "stdout": "/datastore/binhvp/DinhThienPhuc/logs/georeasoner_native_162965.out",
+  "stderr": "/datastore/binhvp/DinhThienPhuc/logs/georeasoner_native_162965.err",
+  "queue_snapshot": "162965|PENDING|0:00|(None)",
+  "cancellation": {
+    "cancelled_only_job": "162965",
+    "reason": "Correct checkpoint image-query formatting before full inference",
+    "source_checked": "/datastore/binhvp/DinhThienPhuc/projects/geopaper_native_20261126_145126"
+  }
+}

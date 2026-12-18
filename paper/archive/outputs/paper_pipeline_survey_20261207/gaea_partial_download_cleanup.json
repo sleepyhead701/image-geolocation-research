@@ -1,0 +1,25 @@
+{
+  "removed_only_recorded_failed_downloads": [
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/ucOYR0sM0bukMpWiwV3qkLpQbMA=.e97b877e47fde53a6c6e77aafb36e58e91ee9d95c4a3eeac6f1b5c0e6a1c986e.incomplete",
+      "bytes": 3288334336
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/ewHVStNi_qTCwOvZyUK4XvcG7h0=.a9a300a43b4724eee2abe7c18ceb26768d0ab011eb0cad19d9bfd2476a24d024.incomplete",
+      "bytes": 1073741824
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/fNjCg19rjPb4Qv_8lvghvyvUVYM=.ef47f634fa57d46ee134edcc09f34085a47da1e16c12a2abe0d67118be6d72ed.incomplete",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/W6LiZUqSlTR2RfaiI-PdlBA4Fcg=.111223d173e00bbee81cba1216fad28668df3476706b7fd26f4d5b50f8b3a507.incomplete",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/GCeZHAC9fJGsUpPJYkRCM0JipPI=.0c859795ad3a627a9b95bcb762e059d5b768a4a36fdd4affeff269d93fdecc67.incomplete",
+      "bytes": 77740
+    }
+  ],
+  "bytes_released": 4362153900
+}

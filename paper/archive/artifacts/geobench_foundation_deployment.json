@@ -1,0 +1,25 @@
+{
+  "name": "geobench_foundation_20261121_144716",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_foundation_20261121_144716",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_foundation_20261121_144716",
+  "jobs": [
+    {
+      "model": "siglip2",
+      "download_job": "91873",
+      "evaluate_job": "91875",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_foundation_20261121_144716/siglip2"
+    },
+    {
+      "model": "dinov2",
+      "download_job": "91877",
+      "evaluate_job": "91879",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_foundation_20261121_144716/dinov2"
+    },
+    {
+      "model": "streetclip",
+      "download_job": "91881",
+      "evaluate_job": "91883",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_foundation_20261121_144716/streetclip"
+    }
+  ]
+}

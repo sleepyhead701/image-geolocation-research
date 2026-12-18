@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-14T14:16:55.961884+07:00",
+  "slurm": {
+    "405558": {
+      "JobId": "405558",
+      "Comment": "crop_contribution_20261214_141600",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:405100(unfulfilled)",
+      "ReqTRES": "cpu=4,mem=16G,node=1",
+      "RunTime": "00:00:00",
+      "StartTime": "Unknown",
+      "TimeLimit": "00:15:00"
+    },
+    "405100": {
+      "JobId": "405100",
+      "Comment": "learned_local_20261214_133200",
+      "JobState": "RUNNING",
+      "Reason": "None",
+      "Dependency": "(null)",
+      "ReqTRES": "cpu=8,mem=48G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1",
+      "RunTime": "00:07:40",
+      "StartTime": "2026-12-14T14:09:15",
+      "TimeLimit": "20:00:00"
+    }
+  }
+}

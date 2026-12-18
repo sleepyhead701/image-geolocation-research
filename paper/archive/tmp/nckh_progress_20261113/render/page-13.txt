@@ -1,0 +1,18 @@
+Trang13
+LAτ=0,5cũngđượcchọnở672×294,đạt86,23%Top-1và59,79%Macro-F1.Sovớicùng
+classifierrefitở504,Top-1tăng1,69điểm,Macro-F1tăng0,82điểm.TuynhiênF1nhóm1–19giảm
+từ33,17%xuống29,72%.Tăngchitiếtgiúptổngthểnhưngvẫncầntheodõitừngnhómlớp.
+LinearCEtựnhiênở672đạtTop-1caonhấttrongnhómthửnghiệmnày,86,82%,nhưngMacro-F1
+chỉ54,93%vàF1nhómcựchiếm16,63%.Nếuchọntheoaccuracychung,hệthốngcóthểbỏqua
+mộtphầnnănglựcnhậnbiếtlớphiếmmàmụctiêunghiêncứuđangưutiên.
+Hình5.Macro-F1testcủabảyclassifiertrênhaiđộphângiải.Mỗiôlàtrungbìnhbaseed;haicộtthểhiệntoànbộ
+nhãncótestvànhóm1–19ảnh.τ=0,5làđiểmcânbằngtốtnhấttronglướiđãthử.
+7 3 Chi phí của độ phân giải lớn hơn
+Kíchthước Patch Ảnhmỗigiây VRAM đỉnhGiB
+504×224 576 64,04 1,26
+672×294 1008 44,96 1,33
+ĐotrênNVIDIAH200MIG2g.35gb,cùng32ảnhvalidationvàbatch4,đầuvào672đạtkhoảng44,96
+ảnh/giâysovới64,04ảnh/giâycủa504,tứcthroughputgiảmkhoảng30%.Phépđogồmresize,
+processor,chuyểntensorvàforwardencoder;đãbỏthờigianđọcảnhtừđĩa.Đâylàmộtlầnđotrong
+cùngallocation,ápdụngchotríchđặctrưngfrozen,chưađạidiệnchiphítoànbộtrainLoRAhoặchệ
+thốngtriểnkhai.

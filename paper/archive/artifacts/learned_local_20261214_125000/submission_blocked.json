@@ -1,0 +1,36 @@
+{
+  "status": "LOCAL_READY_SSH_UNREACHABLE_NOT_SUBMITTED",
+  "checked_at_local": "2026-12-14T12:51:00.281367+07:00",
+  "new_job_id": null,
+  "new_jobs_submitted": 0,
+  "server_preflight_passed": false,
+  "local_tests": "32 passed in 10.96s",
+  "local_test_command": ".venv/Scripts/python.exe -m pytest -q -p no:cacheprovider tests/test_learned_local_evidence.py tests/test_discriminative_local.py tests/test_candidate_study.py",
+  "new_source_sha256": {
+    "geofusion/learned_local_evidence.py": "cf2ad1c3e9f7a5c678c185f6e4e723b9e8032ded155c1d85162406fd987d50b6",
+    "geofusion/local_evidence_data.py": "dcc08f62a08d6ff0fb5fa40e42077a5bd4572fa01541a35993cd2c76e206af4a",
+    "geofusion/learned_local_study.py": "8bd268c1704a4bab0fbc60bbdbad9573f50badce9aed96ea5673a92bad00bc49",
+    "geofusion/learned_local_job_guard.py": "f280fd4ddaa39f1a0284a858fb13738485d8d65877ec1304ec159a9b6957974a",
+    "hpc/deploy_learned_local.py": "b6c1c2c949f1d1fbd191e58f152c4ec133bed428455272c39b99309bd79d4872",
+    "hpc/prepare_learned_local_remote.py": "53570bdf61c2621377d95df70168852ae191bcf5fd98543473e1c5d720ec3047",
+    "tests/test_learned_local_evidence.py": "9f067aa334481fb88f192543a8869c2a655dbc9c40178039ccce8e481f4584b3",
+    "geofusion/discriminative_local.py": "8eed3e2ada383c07e57efde50a0f9174675eab1cf5fd27e835d2797d31d81b38"
+  },
+  "blocked_stage": "Upload failed before server setup; no sbatch executed",
+  "connection_error": "ssh: connect to host hpc.example.invalid port 22: Connection timed out",
+  "connection_attempts": 2,
+  "retry_command": "python hpc/deploy_learned_local.py --stamp 20261214_125000 --submit",
+  "planned_execution": "One MIG 2g.35gb job: Geo E6-E10 then OSV 100k spatial subset E0-E10, sequential",
+  "osv_full_5m_run": false,
+  "osv_compatible_dense_head_available": false,
+  "osv_legacy_views_preserved": true,
+  "scope_audit": "artifacts\\learned_local_20261214_125000\\KIEM_TRA_PHAM_VI.txt",
+  "latest_connection_check": {
+    "checked_at_local": "2026-12-14T13:19:30.513710+07:00",
+    "ssh_result": "Connection timed out before authentication",
+    "target": "hpc.example.invalid:22",
+    "vpn_log_latest_handshake_failure": "2026-12-14T13:14:46+07:00",
+    "vpn_log_last_initialization_completed": "2026-12-13T14:39:57+07:00",
+    "new_job_submitted": false
+  }
+}

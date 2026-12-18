@@ -1,0 +1,84 @@
+{
+  "cases": [
+    {
+      "group": "1-19",
+      "selection": "stratified_before_predictions",
+      "path": "Martinique/canvas_1630014096.jpg"
+    },
+    {
+      "group": "1-19",
+      "selection": "stratified_before_predictions",
+      "path": "Andorra/canvas_1629768327.jpg"
+    },
+    {
+      "group": "1-19",
+      "selection": "stratified_before_predictions",
+      "path": "Madagascar/canvas_1630017983.jpg"
+    },
+    {
+      "group": "20-99",
+      "selection": "stratified_before_predictions",
+      "path": "Serbia/canvas_1630047502.jpg"
+    },
+    {
+      "group": "20-99",
+      "selection": "stratified_before_predictions",
+      "path": "Iceland/canvas_1630282406.jpg"
+    },
+    {
+      "group": "20-99",
+      "selection": "stratified_before_predictions",
+      "path": "Slovenia/canvas_1630106170.jpg"
+    },
+    {
+      "group": "100-499",
+      "selection": "stratified_before_predictions",
+      "path": "Philippines/canvas_1630210878.jpg"
+    },
+    {
+      "group": "100-499",
+      "selection": "stratified_before_predictions",
+      "path": "Greece/canvas_1629567109.jpg"
+    },
+    {
+      "group": "100-499",
+      "selection": "stratified_before_predictions",
+      "path": "Peru/canvas_1629682100.jpg"
+    },
+    {
+      "group": "500+",
+      "selection": "stratified_before_predictions",
+      "path": "Norway/canvas_1629747279.jpg"
+    },
+    {
+      "group": "500+",
+      "selection": "stratified_before_predictions",
+      "path": "Sweden/canvas_1629522354.jpg"
+    },
+    {
+      "group": "500+",
+      "selection": "stratified_before_predictions",
+      "path": "Australia/canvas_1630303061.jpg"
+    },
+    {
+      "group": "rare_fixed",
+      "selection": "selected_by_outcome",
+      "path": "Madagascar/canvas_1629421630.jpg"
+    },
+    {
+      "group": "rare_harmed",
+      "selection": "selected_by_outcome",
+      "path": "China/canvas_1629482473.jpg"
+    },
+    {
+      "group": "any_fixed",
+      "selection": "selected_by_outcome",
+      "path": "Sweden/canvas_1629619946.jpg"
+    },
+    {
+      "group": "any_harmed",
+      "selection": "selected_by_outcome",
+      "path": "Mexico/canvas_1629785634.jpg"
+    }
+  ]
+}

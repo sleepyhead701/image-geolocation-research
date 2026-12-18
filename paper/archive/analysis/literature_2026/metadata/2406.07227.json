@@ -1,0 +1,20 @@
+{
+  "arxiv_id": "2406.07227",
+  "url": "https://arxiv.org/abs/2406.07227",
+  "checked_on": "2026-10-20",
+  "title": "Which Country Is This? Automatic Country Ranking of Street View Photos",
+  "authors": [
+    "Menzner, Tim",
+    "Leidner, Jochen L.",
+    "Mittag, Florian"
+  ],
+  "first_submission": "2024/06/11",
+  "abstract": "Abstract: In this demonstration, we present Country Guesser, a live system that guesses the country that a photo is taken in. In particular, given a Google Street View image, our federated ranking model uses a combination of computer vision, machine learning and text retrieval methods to compute a ranking of likely countries of the location shown in a given image from Street View. Interestingly, using text-based features to probe large pre-trained language models can assist to provide cross-modal supervision. We are not aware of previous country guessing systems informed by visual and textual features.",
+  "history": "Submission history From: Tim Menzner [ view email ] [v1] Tue, 11 Jun 2024 13:06:09 UTC (9,341 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

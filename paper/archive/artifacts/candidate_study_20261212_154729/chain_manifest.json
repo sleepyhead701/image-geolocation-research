@@ -1,0 +1,27 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729",
+  "output_root": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729",
+  "minimum_break_seconds": 14400,
+  "previous_job_id": "379557",
+  "authorization": "Explicit user request on 2026-12-12: one candidate-aware ranking-loss job, one adaptive candidate selection job, and one combining both. Adaptive first as requested preference, then ranking, then combined. Exactly three new jobs, after existing CLAHE pair; one project allocation at a time and >=4h GPU-free between jobs. No requeue or extra Slurm jobs.",
+  "jobs": {
+    "adaptive": {
+      "job_id": "381644",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_adaptive.sbatch",
+      "comment": "candidate_study_20261212_154729_adaptive"
+    },
+    "ranking": {
+      "job_id": "381646",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_ranking.sbatch",
+      "comment": "candidate_study_20261212_154729_ranking"
+    },
+    "combined": {
+      "job_id": "381648",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_combined.sbatch",
+      "comment": "candidate_study_20261212_154729_combined"
+    }
+  },
+  "cron_tag": "phuc_candidate_study_20261212_154729",
+  "expires_at_server_local": "2026-12-27T15:48:56.994611",
+  "automatic_additional_jobs": false
+}

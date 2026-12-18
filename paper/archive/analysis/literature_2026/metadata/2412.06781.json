@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2412.06781",
+  "url": "https://arxiv.org/abs/2412.06781",
+  "checked_on": "2026-10-20",
+  "title": "Around the World in 80 Timesteps: A Generative Approach to Global Visual Geolocation",
+  "authors": [
+    "Dufour, Nicolas",
+    "Picard, David",
+    "Kalogeiton, Vicky",
+    "Landrieu, Loic"
+  ],
+  "first_submission": "2024/12/09",
+  "abstract": "Abstract: Global visual geolocation predicts where an image was captured on Earth. Since images vary in how precisely they can be localized, this task inherently involves a significant degree of ambiguity. However, existing approaches are deterministic and overlook this aspect. In this paper, we aim to close the gap between traditional geolocalization and modern generative methods. We propose the first generative geolocation approach based on diffusion and Riemannian flow matching, where the denoising process operates directly on the Earth's surface. Our model achieves state-of-the-art performance on three visual geolocation benchmarks: OpenStreetView-5M, YFCC-100M, and iNat21. In addition, we introduce the task of probabilistic visual geolocation, where the model predicts a probability distribution over all possible locations instead of a single point. We introduce new metrics and baselines for this task, demonstrating the advantages of our diffusion-based approach. Codes and models will be made available.",
+  "history": "Submission history From: Nicolas Dufour [ view email ] [v1] Mon, 9 Dec 2024 18:59:04 UTC (3,461 KB)",
+  "comments": "Project page: this https URL",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

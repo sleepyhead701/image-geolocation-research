@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2412.08907",
+  "url": "https://arxiv.org/abs/2412.08907",
+  "checked_on": "2026-10-20",
+  "title": "Towards Interactive Global Geolocation Assistant",
+  "authors": [
+    "Dou, Zhiyang",
+    "Wang, Zipeng",
+    "Han, Xumeng",
+    "Li, Guorong",
+    "Huang, Zhipei",
+    "Han, Zhenjun"
+  ],
+  "first_submission": "2024/12/12",
+  "abstract": "Abstract: Global geolocation, which seeks to predict the geographical location of images captured anywhere in the world, is one of the most challenging tasks in the field of computer vision. In this paper, we introduce an innovative interactive global geolocation assistant named GaGA, built upon the flourishing large vision-language models (LVLMs). GaGA uncovers geographical clues within images and combines them with the extensive world knowledge embedded in LVLMs to determine the geolocations while also providing justifications and explanations for the prediction results. We further designed a novel interactive geolocation method that surpasses traditional static inference approaches. It allows users to intervene, correct, or provide clues for the predictions, making the model more flexible and practical. The development of GaGA relies on the newly proposed Multi-modal Global Geolocation (MG-Geo) dataset, a comprehensive collection of 5 million high-quality image-text pairs. GaGA achieves state-of-the-art performance on the GWS15k dataset, improving accuracy by 4.57% at the country level and 2.92% at the city level, setting a new benchmark. These advancements represent a significant leap forward in developing highly accurate, interactive geolocation systems with global applicability.",
+  "history": "Submission history From: Zhiyang Dou [ view email ] [v1] Thu, 12 Dec 2024 03:39:44 UTC (4,431 KB) [v2] Fri, 18 Apr 2025 08:47:39 UTC (4,623 KB) [v3] Thu, 2 Jul 2026 13:52:05 UTC (15,266 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

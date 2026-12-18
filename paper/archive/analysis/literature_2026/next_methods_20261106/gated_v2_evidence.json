@@ -1,0 +1,255 @@
+{
+  "baseline": {
+    "1-19": {
+      "labels": 24,
+      "samples": 36,
+      "f1": 0.15277777777777776,
+      "top1": 0.1388888888888889
+    },
+    "20-99": {
+      "labels": 31,
+      "samples": 267,
+      "f1": 0.2669647409619142,
+      "top1": 0.2546816479400749
+    },
+    "100-499": {
+      "labels": 33,
+      "samples": 1041,
+      "f1": 0.3274234842245737,
+      "top1": 0.356388088376561
+    },
+    "500+": {
+      "labels": 23,
+      "samples": 6158,
+      "f1": 0.6093085542035258,
+      "top1": 0.6921078272166288
+    }
+  },
+  "variants": {
+    "sign_gate": {
+      "1-19": {
+        "macro_f1_mean": 0.15277777777777776,
+        "top1_mean": 0.1388888888888889
+      },
+      "20-99": {
+        "macro_f1_mean": 0.26681474514915676,
+        "top1_mean": 0.2546816479400749
+      },
+      "100-499": {
+        "macro_f1_mean": 0.3279278919721268,
+        "top1_mean": 0.35510726865193726
+      },
+      "500+": {
+        "macro_f1_mean": 0.6096119208800299,
+        "top1_mean": 0.6929197791490743
+      }
+    },
+    "road_gate": {
+      "1-19": {
+        "macro_f1_mean": 0.1111111111111111,
+        "top1_mean": 0.1111111111111111
+      },
+      "20-99": {
+        "macro_f1_mean": 0.2838855994508212,
+        "top1_mean": 0.2446941323345818
+      },
+      "100-499": {
+        "macro_f1_mean": 0.3314715330941586,
+        "top1_mean": 0.32628882484790267
+      },
+      "500+": {
+        "macro_f1_mean": 0.6117356043960194,
+        "top1_mean": 0.713651618490852
+      }
+    },
+    "both_fixed": {
+      "1-19": {
+        "macro_f1_mean": 0.15277777777777776,
+        "top1_mean": 0.1388888888888889
+      },
+      "20-99": {
+        "macro_f1_mean": 0.28203627392978337,
+        "top1_mean": 0.25842696629213485
+      },
+      "100-499": {
+        "macro_f1_mean": 0.33112198088467437,
+        "top1_mean": 0.3464617355107269
+      },
+      "500+": {
+        "macro_f1_mean": 0.6139933289154588,
+        "top1_mean": 0.7047742773627801
+      }
+    },
+    "both_gate": {
+      "1-19": {
+        "macro_f1_mean": 0.11666666666666665,
+        "top1_mean": 0.12037037037037036
+      },
+      "20-99": {
+        "macro_f1_mean": 0.28261442901327716,
+        "top1_mean": 0.2446941323345818
+      },
+      "100-499": {
+        "macro_f1_mean": 0.3297689101358771,
+        "top1_mean": 0.3266090297790586
+      },
+      "500+": {
+        "macro_f1_mean": 0.6132045341734291,
+        "top1_mean": 0.7147342210674461
+      }
+    }
+  },
+  "baseline_metrics": {
+    "samples": 7502,
+    "num_output_labels": 124,
+    "evaluated_labels": 111,
+    "label_coverage": 0.8951612903225806,
+    "unsupported_labels": [
+      "Antarctica",
+      "Armenia",
+      "Belarus",
+      "Gibraltar",
+      "Mozambique",
+      "Nepal",
+      "Pitcairn Islands",
+      "Qatar",
+      "South Georgia and South Sandwich Islands",
+      "South Sudan",
+      "Svalbard and Jan Mayen",
+      "Tanzania",
+      "Venezuela"
+    ],
+    "macro_f1_supported": 0.33118599425745965,
+    "weighted_f1": 0.6238146572344103,
+    "top1_accuracy": 0.6272993868301786,
+    "top3_accuracy": 0.8123167155425219,
+    "top5_accuracy": 0.8760330578512396,
+    "unweighted_nll": 1.713122299276203,
+    "train_majority_label": "United States",
+    "majority_baseline_accuracy": 0.24020261263663023,
+    "cohorts_by_unique_image_count": {
+      "1-19": {
+        "total_labels": 37,
+        "evaluated_labels": 24,
+        "samples": 36,
+        "macro_f1_supported": 0.15277777777777776,
+        "top1_accuracy": 0.1388888888888889,
+        "top3_accuracy": 0.2777777777777778,
+        "top5_accuracy": 0.3611111111111111
+      },
+      "20-99": {
+        "total_labels": 31,
+        "evaluated_labels": 31,
+        "samples": 267,
+        "macro_f1_supported": 0.2669647409619142,
+        "top1_accuracy": 0.2546816479400749,
+        "top3_accuracy": 0.4606741573033708,
+        "top5_accuracy": 0.599250936329588
+      },
+      "100-499": {
+        "total_labels": 33,
+        "evaluated_labels": 33,
+        "samples": 1041,
+        "macro_f1_supported": 0.3274234842245737,
+        "top1_accuracy": 0.356388088376561,
+        "top3_accuracy": 0.5658021133525456,
+        "top5_accuracy": 0.6897214217098944
+      },
+      "500+": {
+        "total_labels": 23,
+        "evaluated_labels": 23,
+        "samples": 6158,
+        "macro_f1_supported": 0.6093085542035258,
+        "top1_accuracy": 0.6921078272166288,
+        "top3_accuracy": 0.8723611562195518,
+        "top5_accuracy": 0.9225397856446899
+      }
+    },
+    "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+    "expected_split_samples": 7502,
+    "gate_statistics": {
+      "sign": {
+        "present": 0,
+        "mean_gate_when_present": null,
+        "mean_absolute_logit_correction_when_present": null
+      },
+      "road": {
+        "present": 0,
+        "mean_gate_when_present": null,
+        "mean_absolute_logit_correction_when_present": null
+      }
+    },
+    "split": "test",
+    "checkpoint_epoch": 14,
+    "variant": "baseline_frozen",
+    "smoke_run": false,
+    "partial_evaluation": false,
+    "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040"
+  },
+  "mean_std": [
+    {
+      "variant": "sign_gate",
+      "seeds": "3",
+      "top1_accuracy_mean": "0.6277881453834533",
+      "top1_accuracy_std": "0.0008465546469056088",
+      "top3_accuracy_mean": "0.8124944459255309",
+      "top3_accuracy_std": "0.00030783805342023303",
+      "top5_accuracy_mean": "0.8765218164045144",
+      "top5_accuracy_std": "0.0008465546469056088",
+      "macro_f1_supported_mean": "0.3313569223568594",
+      "macro_f1_supported_std": "0.0002960561526014755",
+      "weighted_f1_mean": "0.6239688036120291",
+      "weighted_f1_std": "0.00026698935783857266",
+      "unweighted_nll_mean": "1.7133363024622537",
+      "unweighted_nll_std": "0.00037066439122167196"
+    },
+    {
+      "variant": "road_gate",
+      "seeds": "3",
+      "top1_accuracy_mean": "0.6403181373855861",
+      "top1_accuracy_std": "0.00042849243583902306",
+      "top3_accuracy_mean": "0.8178707900115524",
+      "top3_accuracy_std": "0.00020361573335801405",
+      "top5_accuracy_mean": "0.8808762107882343",
+      "top5_accuracy_std": "0.0003847975667753234",
+      "macro_f1_supported_mean": "0.32860900669241255",
+      "macro_f1_supported_std": "0.0015585930710949156",
+      "weighted_f1_mean": "0.6278020010870566",
+      "weighted_f1_std": "0.0006770415382847653",
+      "unweighted_nll_mean": "1.6885814246819475",
+      "unweighted_nll_std": "0.002479810492178263"
+    },
+    {
+      "variant": "both_fixed",
+      "seeds": "3",
+      "top1_accuracy_mean": "0.6364525015551409",
+      "top1_accuracy_std": "0.0004072314667160765",
+      "top3_accuracy_mean": "0.8155602950324359",
+      "top3_accuracy_std": "0.00040723146671607657",
+      "top5_accuracy_mean": "0.8779436594685861",
+      "top5_accuracy_std": "0.00042849243583898273",
+      "macro_f1_supported_mean": "0.3374654332679257",
+      "macro_f1_supported_std": "0.000604044408100949",
+      "weighted_f1_mean": "0.6288683389522515",
+      "weighted_f1_std": "0.00040491280177578845",
+      "unweighted_nll_mean": "1.6910569824177053",
+      "unweighted_nll_std": "0.0005092432005137866"
+    },
+    {
+      "variant": "both_gate",
+      "seeds": "3",
+      "top1_accuracy_mean": "0.6412956544921354",
+      "top1_accuracy_std": "0.0006664889362836268",
+      "top3_accuracy_mean": "0.8177374922242957",
+      "top3_accuracy_std": "0.00027748147153640936",
+      "top5_accuracy_mean": "0.8803874522349595",
+      "top5_accuracy_std": "0.0005549629430728365",
+      "macro_f1_supported_mean": "0.32925338396292253",
+      "macro_f1_supported_std": "0.0016969763005487389",
+      "weighted_f1_mean": "0.6286875209878792",
+      "weighted_f1_std": "0.00035425708254196753",
+      "unweighted_nll_mean": "1.6882767994478207",
+      "unweighted_nll_std": "0.002996617946476809"
+    }
+  ]
+}

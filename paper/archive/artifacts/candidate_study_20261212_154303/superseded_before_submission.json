@@ -1,0 +1,5 @@
+{
+  "submitted": false,
+  "replacement": "candidate_study_20261212_154729",
+  "reason": "Finalized minimal cron environment and tied-score diagnostic before any Slurm submission"
+}

@@ -1,0 +1,3 @@
+relative_path,true_label,predicted_label,top1_score,top5_labels,top5_scores,correct_top1
+Aland/canvas_1630266998.jpg,Aland,Hungary,0.008948835544288158,"[""Hungary"", ""Ghana"", ""Hong Kong"", ""Nigeria"", ""Greenland""]","[0.008948835544288158, 0.00890597514808178, 0.008805989287793636, 0.008767412975430489, 0.008692762814462185]",False
+Albania/canvas_1629751664.jpg,Albania,Nigeria,0.00873847957700491,"[""Nigeria"", ""Egypt"", ""Cambodia"", ""Uganda"", ""Ghana""]","[0.00873847957700491, 0.008628083392977715, 0.008616989478468895, 0.008593284524977207, 0.00858465675264597]",False

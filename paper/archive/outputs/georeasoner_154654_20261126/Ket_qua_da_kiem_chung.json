@@ -1,0 +1,251 @@
+{
+  "job_id": "154654",
+  "samples": 7504,
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "streetclip": {
+    "key": "ours",
+    "name": "StreetCLIP LoRA 672 cosine LA và rerank",
+    "regime": "ours",
+    "runs": 3,
+    "stats": {
+      "top1_accuracy": {
+        "mean": 0.8708244491826581,
+        "std": 0.0006297728713022746
+      },
+      "top5_accuracy": {
+        "mean": 0.9787668798862829,
+        "std": 0.0004071229295447328
+      },
+      "macro_f1_supported": {
+        "mean": 0.643275799622609,
+        "std": 0.003884116669020988
+      },
+      "macro_f1_1-19": {
+        "mean": 0.4121031746031746,
+        "std": 0.01601744804815387
+      },
+      "macro_f1_20-99": {
+        "mean": 0.6132664286384134,
+        "std": 0.010544557839818803
+      }
+    },
+    "per_seed": [
+      {
+        "seed": 406,
+        "top1_accuracy": 0.8715351812366737,
+        "top5_accuracy": 0.978411513859275,
+        "macro_f1_supported": 0.6418336125276314,
+        "macro_f1_1-19": 0.41765873015873006,
+        "macro_f1_20-99": 0.601091576216938
+      },
+      {
+        "seed": 407,
+        "top1_accuracy": 0.8706023454157783,
+        "top5_accuracy": 0.9786780383795309,
+        "macro_f1_supported": 0.6476747233165124,
+        "macro_f1_1-19": 0.4246031746031746,
+        "macro_f1_20-99": 0.6192218456685841
+      },
+      {
+        "seed": 408,
+        "top1_accuracy": 0.8703358208955224,
+        "top5_accuracy": 0.9792110874200426,
+        "macro_f1_supported": 0.640319063023683,
+        "macro_f1_1-19": 0.39404761904761904,
+        "macro_f1_20-99": 0.6194858640297183
+      }
+    ]
+  },
+  "georeasoner": {
+    "native": {
+      "metrics": {
+        "samples": 7504,
+        "num_output_labels": 124,
+        "evaluated_labels": 111,
+        "top1_accuracy": 0.48267590618336886,
+        "top5_accuracy": null,
+        "macro_f1_supported": 0.2482657649766953,
+        "invalid_top1_samples": 1868,
+        "cohorts_by_unique_image_count": {
+          "1-19": {
+            "samples": 36,
+            "total_labels": 37,
+            "evaluated_labels": 24,
+            "macro_f1_supported": 0.0872848200312989,
+            "top1_accuracy": 0.1388888888888889
+          },
+          "20-99": {
+            "samples": 269,
+            "total_labels": 31,
+            "evaluated_labels": 31,
+            "macro_f1_supported": 0.12370944467718661,
+            "top1_accuracy": 0.10408921933085502
+          },
+          "100-499": {
+            "samples": 1040,
+            "total_labels": 33,
+            "evaluated_labels": 33,
+            "macro_f1_supported": 0.28759120453816905,
+            "top1_accuracy": 0.3298076923076923
+          },
+          "500+": {
+            "samples": 6159,
+            "total_labels": 23,
+            "evaluated_labels": 23,
+            "macro_f1_supported": 0.5277026824743324,
+            "top1_accuracy": 0.5270336093521676
+          }
+        },
+        "track": "native",
+        "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+        "normalization": "fixed_aliases",
+        "top5_status": "not_provided_by_original_pipeline"
+      },
+      "journal_sha256_verified": true,
+      "prediction_rows_verified": 7504,
+      "versions": {
+        "python": "3.11.14",
+        "torch": "2.6.0+cu124",
+        "transformers": "4.33.0",
+        "peft": "0.7.1",
+        "qwen-vl-utils": null,
+        "vllm": null,
+        "Pillow": "11.3.0"
+      },
+      "loading_proof": {
+        "composition": "literal_author_nested_PeftModel_from_pretrained",
+        "reasoning_tensors_before": 256,
+        "reasoning_tensors_preserved": 0,
+        "active_lora_tensors_after": 256,
+        "both_simultaneously_preserved": false,
+        "training_lineage_not_verified": true
+      },
+      "adapter_values_verified": {
+        "reasoning_load": true,
+        "location_load": true
+      },
+      "unmapped_country_text_counts": [
+        [
+          "",
+          1263
+        ],
+        [
+          "None",
+          585
+        ],
+        [
+          "Morocco",
+          6
+        ],
+        [
+          "Saudi Arabia",
+          3
+        ],
+        [
+          "Cameroon",
+          2
+        ],
+        [
+          "Maldives",
+          2
+        ],
+        [
+          "Scotland",
+          2
+        ],
+        [
+          "Middle East",
+          1
+        ],
+        [
+          "Honduras",
+          1
+        ],
+        [
+          "蒙古",
+          1
+        ],
+        [
+          "Barbados",
+          1
+        ],
+        [
+          "Georgia",
+          1
+        ]
+      ],
+      "unmapped_output_examples": [
+        "{'country': 'Turkey', 'city': 'Istanbul', 'reasons': ['The image shows a winding road in a mountainous area, which is a common feature of Istanbul's Black Sea coast.']}",
+        "{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'country': '{'countr",
+        "{'country': '', 'city': '', 'reasons': []}"
+      ]
+    },
+    "likelihood124": {
+      "metrics": {
+        "samples": 7504,
+        "num_output_labels": 124,
+        "evaluated_labels": 111,
+        "top1_accuracy": 0.6052771855010661,
+        "top5_accuracy": 0.86340618336887,
+        "macro_f1_supported": 0.32457623775506217,
+        "invalid_top1_samples": 0,
+        "cohorts_by_unique_image_count": {
+          "1-19": {
+            "samples": 36,
+            "total_labels": 37,
+            "evaluated_labels": 24,
+            "macro_f1_supported": 0.14267676767676765,
+            "top1_accuracy": 0.16666666666666666
+          },
+          "20-99": {
+            "samples": 269,
+            "total_labels": 31,
+            "evaluated_labels": 31,
+            "macro_f1_supported": 0.2627788930445477,
+            "top1_accuracy": 0.21561338289962825
+          },
+          "100-499": {
+            "samples": 1040,
+            "total_labels": 33,
+            "evaluated_labels": 33,
+            "macro_f1_supported": 0.3326750469872376,
+            "top1_accuracy": 0.4173076923076923
+          },
+          "500+": {
+            "samples": 6159,
+            "total_labels": 23,
+            "evaluated_labels": 23,
+            "macro_f1_supported": 0.5860564231134631,
+            "top1_accuracy": 0.6566000974184121
+          }
+        },
+        "track": "likelihood124",
+        "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+        "normalization": "fixed_aliases"
+      },
+      "journal_sha256_verified": true,
+      "prediction_rows_verified": 7504,
+      "versions": {
+        "python": "3.11.14",
+        "torch": "2.6.0+cu124",
+        "transformers": "4.33.0",
+        "peft": "0.7.1",
+        "qwen-vl-utils": null,
+        "vllm": null,
+        "Pillow": "11.3.0"
+      },
+      "loading_proof": {
+        "composition": "literal_author_nested_PeftModel_from_pretrained",
+        "reasoning_tensors_before": 256,
+        "reasoning_tensors_preserved": 0,
+        "active_lora_tensors_after": 256,
+        "both_simultaneously_preserved": false,
+        "training_lineage_not_verified": true
+      },
+      "adapter_values_verified": {
+        "reasoning_load": true,
+        "location_load": true
+      }
+    }
+  }
+}

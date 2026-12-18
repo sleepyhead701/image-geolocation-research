@@ -1,0 +1,26 @@
+{
+  "approved_at_local": "2026-12-10T15:39:31.027018+07:00",
+  "authorization": "User approved the single-arm geographic-cue pilot and requested submission with Slurm walltime 24 hours",
+  "previous_review_archive_sha256": "6113ee39ea2c0825899796c83a4120caf585859e88aa4a6a1a686136de23acaf",
+  "approved_archive_sha256": "11224f52a215faa37fbd8c5bcf1b9bbb9f26600ffb3d735c0be7d336f8e3cfce",
+  "changes_since_review": [
+    "Slurm walltime 20h -> 24h",
+    "submission status changed to user approved"
+  ],
+  "train_arms": [
+    "geographic_cues"
+  ],
+  "baseline_retraining": false,
+  "slurm_time_limit": "24:00:00",
+  "user_approval_required_again": false,
+  "submission_attempt_result": "SUBMITTED",
+  "job_id": "352287",
+  "config_and_bundle_checks": "passed",
+  "bash_syntax_check": "passed",
+  "targeted_cpu_tests": "2 passed",
+  "compatibility_fix": "Preserve byte-identical prepared dataset metadata, including CRLF; isolated source/output snapshot v2",
+  "training_implementation_unchanged": true,
+  "current_status": "RUNNING",
+  "submitted_at_utc": "2026-12-10T09:03:11.857516+00:00",
+  "deployment_receipt": "artifacts/geographic_cue_pilot_20261210.deployment.json"
+}

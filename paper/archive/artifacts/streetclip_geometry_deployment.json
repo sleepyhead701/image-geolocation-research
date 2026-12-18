@@ -1,0 +1,12 @@
+{
+  "source": "/datastore/binhvp/phucdt/projects/geoguessr_streetclip_geometry_20261110_185627",
+  "jobs": {
+    "geometry": {
+      "job_id": "12401",
+      "output": "/datastore/binhvp/phucdt/runs/streetclip_geometry_20261110_185627/geometry",
+      "log": "/datastore/binhvp/phucdt/logs/streetclip_geometry_20261110_185627_geometry_12401.out",
+      "queue": "12401|PENDING|(Dependency)"
+    }
+  },
+  "visual_manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68"
+}

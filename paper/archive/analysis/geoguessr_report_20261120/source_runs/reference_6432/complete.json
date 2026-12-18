@@ -1,0 +1,131 @@
+{
+  "plan": {
+    "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "checkpoint_sha256": {
+      "406": "1187580fc75e9c4782711e1ea23affed3bc7a6a949f91730e176f88fe061069c",
+      "407": "00e4b057688114a0a4f07cd68c6fb698b4da4bfe1765d9573da3270c2892f1a9",
+      "408": "0218cbfad1b4ea10da3ab80bc26c15a581fc16aa73ca727280bb5dfafae58ee8"
+    },
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "config": {
+      "epochs": 60,
+      "batch_size": 512,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "eta_min": 1e-05,
+      "train_weight": 0.5,
+      "tau": 0.5,
+      "method": "classwise"
+    },
+    "global_width_height": [
+      672,
+      294
+    ],
+    "local_view": "four E2 crops 336 x 336 using the same adapted encoder per seed",
+    "subsampled": false,
+    "split_counts": {
+      "train": 34997,
+      "val": 7495,
+      "test": 7504
+    },
+    "source_sha256": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+    "views_sha256": "4ba5d4e294a0b68e39585339f219f239b159e52df0068881ad7536d0174431fe",
+    "policy": "Train local head on train; select epoch/lambda on validation; evaluate the fixed test once",
+    "top5_policy": "Candidate set fixed by the LoRA global head; Top-5 cannot change"
+  },
+  "results": [
+    {
+      "variant": "lora_global",
+      "runs": 3,
+      "test_images": 7504,
+      "top1_accuracy_mean": 0.8647832267235253,
+      "top1_accuracy_std": 0.0007808455859650929,
+      "top5_accuracy_mean": 0.9787668798862829,
+      "top5_accuracy_std": 0.0004071229295447328,
+      "macro_f1_supported_mean": 0.620921307505529,
+      "macro_f1_supported_std": 0.0025676987273296433,
+      "samples_1-19": 36,
+      "labels_1-19": 24,
+      "macro_f1_1-19_mean": 0.3763227513227513,
+      "macro_f1_1-19_std": 0.005067622421822872,
+      "samples_20-99": 269,
+      "labels_20-99": 31,
+      "macro_f1_20-99_mean": 0.5764277836722105,
+      "macro_f1_20-99_std": 0.0025820527323689745,
+      "samples_100-499": 1040,
+      "labels_100-499": 33,
+      "macro_f1_100-499_mean": 0.671047363983419,
+      "macro_f1_100-499_std": 0.002449972926305292,
+      "samples_500+": 6159,
+      "labels_500+": 23,
+      "macro_f1_500+_mean": 0.8642041215685359,
+      "macro_f1_500+_std": 0.0014516908995731918
+    },
+    {
+      "variant": "lora_classwise_rerank",
+      "runs": 3,
+      "test_images": 7504,
+      "top1_accuracy_mean": 0.8707800284292821,
+      "top1_accuracy_std": 0.000780845585965156,
+      "top5_accuracy_mean": 0.9787668798862829,
+      "top5_accuracy_std": 0.0004071229295447328,
+      "macro_f1_supported_mean": 0.6431823491865656,
+      "macro_f1_supported_std": 0.003799317990251275,
+      "samples_1-19": 36,
+      "labels_1-19": 24,
+      "macro_f1_1-19_mean": 0.4121031746031746,
+      "macro_f1_1-19_std": 0.01601744804815387,
+      "samples_20-99": 269,
+      "labels_20-99": 31,
+      "macro_f1_20-99_mean": 0.6132639724189239,
+      "macro_f1_20-99_std": 0.010266415369250811,
+      "samples_100-499": 1040,
+      "labels_100-499": 33,
+      "macro_f1_100-499_mean": 0.6817010093214284,
+      "macro_f1_100-499_std": 0.002061659033785188,
+      "samples_500+": 6159,
+      "labels_500+": 23,
+      "macro_f1_500+_mean": 0.8693673094190785,
+      "macro_f1_500+_std": 0.0010475526472823683
+    }
+  ],
+  "comparison_five_metrics": [
+    {
+      "metric": "top1_accuracy",
+      "lora_global_mean": 0.8647832267235253,
+      "lora_rerank_mean": 0.8707800284292821,
+      "change_percentage_points": 0.5996801705756893
+    },
+    {
+      "metric": "top5_accuracy",
+      "lora_global_mean": 0.9787668798862829,
+      "lora_rerank_mean": 0.9787668798862829,
+      "change_percentage_points": 0.0
+    },
+    {
+      "metric": "macro_f1_supported",
+      "lora_global_mean": 0.620921307505529,
+      "lora_rerank_mean": 0.6431823491865656,
+      "change_percentage_points": 2.2261041681036597
+    },
+    {
+      "metric": "macro_f1_1-19",
+      "lora_global_mean": 0.3763227513227513,
+      "lora_rerank_mean": 0.4121031746031746,
+      "change_percentage_points": 3.57804232804233
+    },
+    {
+      "metric": "macro_f1_20-99",
+      "lora_global_mean": 0.5764277836722105,
+      "lora_rerank_mean": 0.6132639724189239,
+      "change_percentage_points": 3.683618874671346
+    }
+  ],
+  "original_checkpoints_unchanged": true,
+  "global_replay_passed_all_seeds": true,
+  "top5_preserved_all_seeds": true
+}

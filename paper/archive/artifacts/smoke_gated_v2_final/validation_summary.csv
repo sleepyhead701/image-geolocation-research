@@ -1,0 +1,5 @@
+variant,seed,directory,val_macro_f1,val_top1,checkpoint_epoch,baseline_candidate_selected
+sign_gate,406,F:\geoguessr\artifacts\smoke_gated_v2_final\sign_gate\seed_406,0.16666666666666666,0.125,0,True
+road_gate,406,F:\geoguessr\artifacts\smoke_gated_v2_final\road_gate\seed_406,0.16666666666666666,0.125,0,True
+both_fixed,406,F:\geoguessr\artifacts\smoke_gated_v2_final\both_fixed\seed_406,0.16666666666666666,0.125,0,True
+both_gate,406,F:\geoguessr\artifacts\smoke_gated_v2_final\both_gate\seed_406,0.16666666666666666,0.125,0,True

@@ -1,0 +1,69 @@
+{
+  "review_date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "scope": "Read user-provided PDFs and assess transfer to StreetCLIP country classification; no new training jobs submitted in this review",
+  "papers": [
+    {
+      "title": "MAGCS-AFF: A Graph-Cut and Attention Fusion Framework for Object Recognition in Complex Natural Scenes",
+      "path": "F:/MAGCS-AFF-A-Graph-Cut-and-Attention-Fusion-Framework-for-Object-Recognition-in-Complex-Natural-Scenes.pdf",
+      "sha256": "048d8b1e5c5ef6872deff8203b1f8b4922cbfc0131a0e46b196994d118002403",
+      "pages": 6,
+      "relevant_pages": [2, 3, 4, 5],
+      "reported_methods": ["Adaptive Weighted Median Filtering", "Multi-Scale Adaptive Graph Cut Segmentation", "Spectral Graph Wavelet Signatures", "Wasserstein Distance-based Texture Descriptors", "Attention-Based Feature Fusion", "MLP"],
+      "reproducibility_notes": ["Methods describe MAGCS while experimental setup states K-means segmentation", "Corel-1K and Corel-10K are both named", "SGWS and WD-TD names change in the fusion paragraph", "No isolated ablation establishes the gain of each preprocessing or descriptor component"],
+      "transfer_inference": "Consider complementary local/global features and conditional fusion. Do not copy the full graph pipeline or treat unsupervised segments as semantic road/sign masks."
+    },
+    {
+      "title": "Transformer-assisted convolutional feature extraction with deep representation learning models for lung and colon cancer diagnosis using histopathological images",
+      "path": "F:/s41598-025-34160-7.pdf",
+      "sha256": "48392e49b34ecb92eb758e9038466c6195cb9b57848af1a867ba73e183a63508",
+      "doi": "10.1038/s41598-025-34160-7",
+      "publication_year": 2026,
+      "pages": 23,
+      "relevant_pages": [3, 4, 5, 6, 9, 12, 20],
+      "reported_methods": ["Guided image filtering", "CoAtNet", "BiTCN on spatial feature token sequences", "Adan optimizer"],
+      "evidence_notes": ["Five-class histopathology dataset", "Table 10 ablates CoAtNet and optimizer, not guided filtering independently", "Adan is an optimizer, not image preprocessing or a feature extractor"],
+      "transfer_inference": "Test mild edge-preserving filtering separately. A convolutional patch-feature branch can borrow the local/global principle but is not a reproduction of CoAtNet or BiTCN."
+    },
+    {
+      "title": "Attention-driven deep object detection for improved gallbladder cancer diagnosis from ultrasound images",
+      "path": "F:/1-s2.0-S0952197626010390-main.pdf",
+      "sha256": "70b3f47ecaeb010c0dd111a656d79085a0e215afa03b040110c0c3f1b9192504",
+      "doi": "10.1016/j.engappai.2026.114757",
+      "pages": 16,
+      "relevant_pages": [3, 4, 5, 6, 7, 8, 10, 11, 15],
+      "reported_methods": ["Median filtering", "CLAHE", "NAM", "GAM", "Modified YOLOv7"],
+      "evidence_notes": ["Ultrasound object detection with annotated bounding boxes differs from country classification", "Table 1 applies preprocessing to all compared detector models", "Table 2 compares runtime with/without preprocessing rather than isolated detection accuracy gains from CLAHE", "NAM uses BatchNorm-derived weights; StreetCLIP uses LayerNorm"],
+      "transfer_inference": "Test mild CLAHE on luminance only, preserving an original-image global route. Channel/spatial weighting needs an adapted auxiliary design, not a direct NAM transplant."
+    },
+    {
+      "title": "Visual perception based deep learning transformers for classifying paintings and photographs through feature extraction",
+      "path": "F:/s41598-026-36298-4.pdf",
+      "sha256": "8d0097c0117f834d8327e112e6e9465c89b4a4817392354072f00fcaee88cc2c",
+      "doi": "10.1038/s41598-026-36298-4",
+      "pages": 14,
+      "relevant_pages": [3, 4, 5, 8, 9, 11, 12],
+      "reported_methods": ["224x224 resizing and center crop", "Horizontal and vertical flips", "Rotation", "Brightness augmentation", "Gaussian denoising", "ViT with CLS classification"],
+      "evidence_notes": ["Two-class paintings-versus-photographs task", "Table 5 includes no-preprocessing, no-augmentation and no-denoising ablations", "StreetCLIP already has a ViT backbone", "Flips can reverse text/driving side, and center cropping can discard geographic cues"],
+      "transfer_inference": "Retain mild photometric augmentation as an optional train-only study; do not copy geometry, patch size or square crop settings into the existing rectangular StreetCLIP pipeline."
+    }
+  ],
+  "project_code_checked": ["geofusion/streetclip_rerank.py", "geofusion/streetclip_xai_regions.py", "geofusion/streetclip_xai_rerank.py"],
+  "priority_proposals": [
+    {"name": "luminance_CLAHE", "kind": "preprocessing", "design": "Keep original global head/Top-5 fixed; re-encode the same four local crops after mild luminance CLAHE; retrain local head with matched protocol", "controls": ["Original crops", "Same number of views", "Same seeds and validation selection"], "needs_new_features": true},
+    {"name": "context_quality_conditioned_crop_fusion", "kind": "feature aggregation", "design": "Learn crop weighting using global context, crop feature and optionally quality, conditioned on predicted candidates; compare against existing log-mean-exp", "controls": ["Mean pooling", "Existing classwise log-mean-exp", "Matched extra-head capacity", "Lambda zero"], "needs_new_features": false},
+    {"name": "local_convolution_on_patch_grid", "kind": "feature extraction adaptation", "design": "Small depthwise/pointwise convolution branch on valid patch tokens, fused as an auxiliary residual score", "controls": ["Uniform dense pooling", "MLP with comparable capacity", "Convolution without attention", "Attention without convolution"], "needs_new_features": true},
+    {"name": "mild_guided_filter", "kind": "preprocessing", "design": "Separate edge-preserving denoising branch; avoid combining denoising and CLAHE in the first experiment", "controls": ["Identity processing", "Matched training/inference preprocessing"], "needs_new_features": true}
+  ],
+  "evaluation": {"selection": "Validation only; do not choose a new method from test maxima", "seeds": [406, 407, 408], "metrics": ["Top-1", "Top-5", "supported Macro-F1", "F1 1-19", "F1 20-99"], "top5": "Fixed only for variants that retain the same original global candidate set", "resources": "At most one ordinary MIG H200 35GB experiment job when separately requested", "expected_gain": "Unknown; not measured"},
+  "primary_sources_checked": [
+    "https://www.nature.com/articles/s41598-025-34160-7",
+    "https://www.nature.com/articles/s41598-026-36298-4",
+    "https://www.sciencedirect.com/science/article/pii/S0952197626010390",
+    "https://www.imcresearch.org/publications",
+    "https://arxiv.org/abs/2106.04803",
+    "https://people.csail.mit.edu/kaiming/eccv10/index.html",
+    "https://arxiv.org/abs/2111.12419",
+    "https://docs.opencv.org/4.x/d5/daf/tutorial_py_histogram_equalization.html"
+  ]
+}

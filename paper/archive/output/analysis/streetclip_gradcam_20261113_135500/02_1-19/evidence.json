@@ -1,0 +1,46 @@
+{
+  "query": "Andorra/canvas_1629768327.jpg",
+  "true_label": "Andorra",
+  "group": "1-19",
+  "selection": "stratified_before_predictions",
+  "path": "Andorra/canvas_1629768327.jpg",
+  "prediction": "Spain",
+  "runner_up": "Andorra",
+  "target_layer": "vision_model.encoder.layers[-1].layer_norm1",
+  "patch_grid_height_width": [
+    21,
+    48
+  ],
+  "canvas_width_height": [
+    672,
+    294
+  ],
+  "unletterbox_xyxy": [
+    0,
+    2,
+    672,
+    292
+  ],
+  "gradient_checks": {
+    "class_logit": {
+      "patch_gradient_l1": 52.015464782714844,
+      "raw_positive_max": 0.010124655440449715,
+      "zero_positive_map": false
+    },
+    "contrastive_margin": {
+      "patch_gradient_l1": 62.44183349609375,
+      "raw_positive_max": 0.004570026881992817,
+      "zero_positive_map": false
+    }
+  },
+  "attribution_vs_inference_max_logit_difference": 0.0,
+  "gradcam_margin_top3_tiles": [
+    4,
+    5,
+    8
+  ],
+  "gradcam_margin_top3_joint_drop": -0.5900535583496094,
+  "occlusion_top3_joint_drop": 0.3279905319213867,
+  "random_mean_joint_drop": -0.36953818798065186,
+  "interpretation": "Class-logit Grad-CAM is standard positive gradient-weighted activation. The contrastive variant targets top1 minus runnerup to match occlusion. Each CAM is independently normalized from zero to one. Occlusion is signed and uses logit units. Do not compare colors numerically between the methods. These are descriptive local attributions, not semantic segmentation or proof of causal reliance. Top3 checks use the existing illustrative subset."
+}

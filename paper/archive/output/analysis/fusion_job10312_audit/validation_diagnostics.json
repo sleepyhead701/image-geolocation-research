@@ -1,0 +1,759 @@
+{
+  "description": "Inference-time perturbations on held-out validation, no retraining or checkpoint selection.",
+  "limitations": [
+    "Zeroing/permutation creates distribution shifts and does not identify trained-ablation gains.",
+    "Bootstrap intervals condition on this fixed checkpoint; they omit training-seed and geographic-group uncertainty.",
+    "Validation has already been used to select this checkpoint; this audit is exploratory."
+  ],
+  "split": "val",
+  "samples": 7497,
+  "checkpoint_epoch": 9,
+  "source_and_image_sha256_verified": true,
+  "config": {
+    "seed": 406,
+    "epochs": 30,
+    "head_only_epochs": 2,
+    "batch_size": 24,
+    "num_workers": 4,
+    "width": 512,
+    "height": 256,
+    "crop_size": 160,
+    "lr_head": 0.0005,
+    "lr_backbone": 3e-05,
+    "weight_decay": 0.0001,
+    "patience": 5,
+    "amp": true,
+    "pretrained": true,
+    "use_signs": true,
+    "use_road": true,
+    "gradient_clip": 1.0
+  },
+  "elapsed_seconds": 217.8119999999908,
+  "local_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "amp_control_max_abs_logit_difference": 0.04030609130859375,
+  "sign_crop_min_side_pixels_quantiles": {
+    "min": 7.999969482421875,
+    "q25": 16.000030517578125,
+    "median": 22.0,
+    "q75": 33.0,
+    "max": 135.0
+  },
+  "variants": {
+    "full_original_amp": {
+      "samples": 7497,
+      "num_output_labels": 124,
+      "evaluated_labels": 106,
+      "label_coverage": 0.8548387096774194,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Iraq",
+        "Martinique",
+        "Monaco",
+        "Mozambique",
+        "Myanmar",
+        "Nepal",
+        "Paraguay",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.3167562663531889,
+      "weighted_f1": 0.5808745599157487,
+      "top1_accuracy": 0.5875683606776044,
+      "top3_accuracy": 0.7841803388021875,
+      "top5_accuracy": 0.8574096305188742,
+      "unweighted_nll": 1.6018493334833934,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24036281179138322,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 19,
+          "samples": 31,
+          "macro_f1_supported": 0.16666666666666666,
+          "top1_accuracy": 0.12903225806451613,
+          "top3_accuracy": 0.22580645161290322,
+          "top5_accuracy": 0.25806451612903225
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 267,
+          "macro_f1_supported": 0.25518194414499107,
+          "top1_accuracy": 0.23595505617977527,
+          "top3_accuracy": 0.3895131086142322,
+          "top5_accuracy": 0.46441947565543074
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1041,
+          "macro_f1_supported": 0.29159702004597626,
+          "top1_accuracy": 0.2968299711815562,
+          "top3_accuracy": 0.5206532180595581,
+          "top5_accuracy": 0.633045148895293
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6158,
+          "macro_f1_supported": 0.5598328537721483,
+          "top1_accuracy": 0.6542708671646639,
+          "top3_accuracy": 0.8486521597921403,
+          "top5_accuracy": 0.9153946086391685
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "top1_delta_pp_vs_control": 0.0,
+      "macro_f1_delta_vs_control": 2.8939100119196315e-05,
+      "subset_top1": {
+        "sign_present": {
+          "samples": 806,
+          "top1_accuracy": 0.5942928039702233
+        },
+        "sign_absent": {
+          "samples": 6691,
+          "top1_accuracy": 0.5867583320878792
+        },
+        "road_present": {
+          "samples": 7158,
+          "top1_accuracy": 0.5917854149203688
+        },
+        "road_absent": {
+          "samples": 339,
+          "top1_accuracy": 0.49852507374631266
+        }
+      }
+    },
+    "full_fp32_head_control": {
+      "samples": 7497,
+      "num_output_labels": 124,
+      "evaluated_labels": 106,
+      "label_coverage": 0.8548387096774194,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Iraq",
+        "Martinique",
+        "Monaco",
+        "Mozambique",
+        "Myanmar",
+        "Nepal",
+        "Paraguay",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.3167273272530697,
+      "weighted_f1": 0.580883680096289,
+      "top1_accuracy": 0.5875683606776044,
+      "top3_accuracy": 0.784046952114179,
+      "top5_accuracy": 0.8574096305188742,
+      "unweighted_nll": 1.6018493334833934,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24036281179138322,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 19,
+          "samples": 31,
+          "macro_f1_supported": 0.16666666666666666,
+          "top1_accuracy": 0.12903225806451613,
+          "top3_accuracy": 0.22580645161290322,
+          "top5_accuracy": 0.25806451612903225
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 267,
+          "macro_f1_supported": 0.25518194414499107,
+          "top1_accuracy": 0.23595505617977527,
+          "top3_accuracy": 0.3895131086142322,
+          "top5_accuracy": 0.46441947565543074
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1041,
+          "macro_f1_supported": 0.29159702004597626,
+          "top1_accuracy": 0.2968299711815562,
+          "top3_accuracy": 0.5196926032660903,
+          "top5_accuracy": 0.633045148895293
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6158,
+          "macro_f1_supported": 0.5596994822672513,
+          "top1_accuracy": 0.6542708671646639,
+          "top3_accuracy": 0.8486521597921403,
+          "top5_accuracy": 0.9153946086391685
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "top1_delta_pp_vs_control": 0.0,
+      "macro_f1_delta_vs_control": 0.0,
+      "subset_top1": {
+        "sign_present": {
+          "samples": 806,
+          "top1_accuracy": 0.5942928039702233
+        },
+        "sign_absent": {
+          "samples": 6691,
+          "top1_accuracy": 0.5867583320878792
+        },
+        "road_present": {
+          "samples": 7158,
+          "top1_accuracy": 0.5917854149203688
+        },
+        "road_absent": {
+          "samples": 339,
+          "top1_accuracy": 0.49852507374631266
+        }
+      }
+    },
+    "sign_zeroed": {
+      "samples": 7497,
+      "num_output_labels": 124,
+      "evaluated_labels": 106,
+      "label_coverage": 0.8548387096774194,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Iraq",
+        "Martinique",
+        "Monaco",
+        "Mozambique",
+        "Myanmar",
+        "Nepal",
+        "Paraguay",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.3189214638242149,
+      "weighted_f1": 0.5827323989810655,
+      "top1_accuracy": 0.5889022275576897,
+      "top3_accuracy": 0.7851140456182473,
+      "top5_accuracy": 0.8592770441509937,
+      "unweighted_nll": 1.5828714298219289,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24036281179138322,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 19,
+          "samples": 31,
+          "macro_f1_supported": 0.16666666666666666,
+          "top1_accuracy": 0.12903225806451613,
+          "top3_accuracy": 0.22580645161290322,
+          "top5_accuracy": 0.25806451612903225
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 267,
+          "macro_f1_supported": 0.2516034278836009,
+          "top1_accuracy": 0.24344569288389514,
+          "top3_accuracy": 0.3895131086142322,
+          "top5_accuracy": 0.48314606741573035
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1041,
+          "macro_f1_supported": 0.3002086760235241,
+          "top1_accuracy": 0.30931796349663787,
+          "top3_accuracy": 0.5244956772334294,
+          "top5_accuracy": 0.6368876080691642
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6158,
+          "macro_f1_supported": 0.5622789532840085,
+          "top1_accuracy": 0.6534589152322182,
+          "top3_accuracy": 0.8491393309516077,
+          "top5_accuracy": 0.9162065605716142
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "top1_delta_pp_vs_control": 0.13338668800852993,
+      "macro_f1_delta_vs_control": 0.0021941365711452,
+      "subset_top1": {
+        "sign_present": {
+          "samples": 806,
+          "top1_accuracy": 0.6066997518610422
+        },
+        "sign_absent": {
+          "samples": 6691,
+          "top1_accuracy": 0.5867583320878792
+        },
+        "road_present": {
+          "samples": 7158,
+          "top1_accuracy": 0.5931824531992177
+        },
+        "road_absent": {
+          "samples": 339,
+          "top1_accuracy": 0.49852507374631266
+        }
+      }
+    },
+    "road_zeroed": {
+      "samples": 7497,
+      "num_output_labels": 124,
+      "evaluated_labels": 106,
+      "label_coverage": 0.8548387096774194,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Iraq",
+        "Martinique",
+        "Monaco",
+        "Mozambique",
+        "Myanmar",
+        "Nepal",
+        "Paraguay",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.3115545359134965,
+      "weighted_f1": 0.5757063588133239,
+      "top1_accuracy": 0.5826330532212886,
+      "top3_accuracy": 0.7855142056822729,
+      "top5_accuracy": 0.8571428571428571,
+      "unweighted_nll": 1.63214699942477,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24036281179138322,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 19,
+          "samples": 31,
+          "macro_f1_supported": 0.16666666666666666,
+          "top1_accuracy": 0.12903225806451613,
+          "top3_accuracy": 0.22580645161290322,
+          "top5_accuracy": 0.25806451612903225
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 267,
+          "macro_f1_supported": 0.24489413538549662,
+          "top1_accuracy": 0.2209737827715356,
+          "top3_accuracy": 0.36704119850187267,
+          "top5_accuracy": 0.45692883895131087
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1041,
+          "macro_f1_supported": 0.2892314329824382,
+          "top1_accuracy": 0.2920268972142171,
+          "top3_accuracy": 0.5283381364073007,
+          "top5_accuracy": 0.6301633045148896
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6158,
+          "macro_f1_supported": 0.553119941512744,
+          "top1_accuracy": 0.6497239363429685,
+          "top3_accuracy": 0.8499512828840533,
+          "top5_accuracy": 0.9158817797986359
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "top1_delta_pp_vs_control": -0.4935307456315874,
+      "macro_f1_delta_vs_control": -0.005172791339573157,
+      "subset_top1": {
+        "sign_present": {
+          "samples": 806,
+          "top1_accuracy": 0.598014888337469
+        },
+        "sign_absent": {
+          "samples": 6691,
+          "top1_accuracy": 0.5807801524435809
+        },
+        "road_present": {
+          "samples": 7158,
+          "top1_accuracy": 0.5866163732886281
+        },
+        "road_absent": {
+          "samples": 339,
+          "top1_accuracy": 0.49852507374631266
+        }
+      }
+    },
+    "both_zeroed": {
+      "samples": 7497,
+      "num_output_labels": 124,
+      "evaluated_labels": 106,
+      "label_coverage": 0.8548387096774194,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Iraq",
+        "Martinique",
+        "Monaco",
+        "Mozambique",
+        "Myanmar",
+        "Nepal",
+        "Paraguay",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.3201460574604095,
+      "weighted_f1": 0.577534774353537,
+      "top1_accuracy": 0.5839669201013739,
+      "top3_accuracy": 0.7861811391223156,
+      "top5_accuracy": 0.8575430172068828,
+      "unweighted_nll": 1.610724107351274,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24036281179138322,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 19,
+          "samples": 31,
+          "macro_f1_supported": 0.19298245614035087,
+          "top1_accuracy": 0.16129032258064516,
+          "top3_accuracy": 0.22580645161290322,
+          "top5_accuracy": 0.25806451612903225
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 267,
+          "macro_f1_supported": 0.24723835313718467,
+          "top1_accuracy": 0.22846441947565543,
+          "top3_accuracy": 0.3707865168539326,
+          "top5_accuracy": 0.4756554307116105
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1041,
+          "macro_f1_supported": 0.29797611029790905,
+          "top1_accuracy": 0.30643611911623436,
+          "top3_accuracy": 0.5331412103746398,
+          "top5_accuracy": 0.633045148895293
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6158,
+          "macro_f1_supported": 0.5552702103066534,
+          "top1_accuracy": 0.6484248132510555,
+          "top3_accuracy": 0.8497888924975642,
+          "top5_accuracy": 0.9150698278661903
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "top1_delta_pp_vs_control": -0.36014405762305746,
+      "macro_f1_delta_vs_control": 0.0034187302073398484,
+      "subset_top1": {
+        "sign_present": {
+          "samples": 806,
+          "top1_accuracy": 0.6104218362282878
+        },
+        "sign_absent": {
+          "samples": 6691,
+          "top1_accuracy": 0.5807801524435809
+        },
+        "road_present": {
+          "samples": 7158,
+          "top1_accuracy": 0.588013411567477
+        },
+        "road_absent": {
+          "samples": 339,
+          "top1_accuracy": 0.49852507374631266
+        }
+      }
+    },
+    "sign_permuted_among_present": {
+      "samples": 7497,
+      "num_output_labels": 124,
+      "evaluated_labels": 106,
+      "label_coverage": 0.8548387096774194,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Iraq",
+        "Martinique",
+        "Monaco",
+        "Mozambique",
+        "Myanmar",
+        "Nepal",
+        "Paraguay",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.3077440955960222,
+      "weighted_f1": 0.5742722552757076,
+      "top1_accuracy": 0.581032412965186,
+      "top3_accuracy": 0.778578097905829,
+      "top5_accuracy": 0.8534080298786181,
+      "unweighted_nll": 1.64039287590036,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24036281179138322,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 19,
+          "samples": 31,
+          "macro_f1_supported": 0.16666666666666666,
+          "top1_accuracy": 0.12903225806451613,
+          "top3_accuracy": 0.1935483870967742,
+          "top5_accuracy": 0.22580645161290322
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 267,
+          "macro_f1_supported": 0.22996030557614242,
+          "top1_accuracy": 0.21722846441947566,
+          "top3_accuracy": 0.36329588014981273,
+          "top5_accuracy": 0.45318352059925093
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1041,
+          "macro_f1_supported": 0.2907633421570904,
+          "top1_accuracy": 0.2929875120076849,
+          "top3_accuracy": 0.5081652257444764,
+          "top5_accuracy": 0.6234390009606148
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6158,
+          "macro_f1_supported": 0.553489030542056,
+          "top1_accuracy": 0.6477752517050991,
+          "top3_accuracy": 0.8452419616758687,
+          "top5_accuracy": 0.9127963624553427
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "top1_delta_pp_vs_control": -0.6535947712418388,
+      "macro_f1_delta_vs_control": -0.008983231657047452,
+      "subset_top1": {
+        "sign_present": {
+          "samples": 806,
+          "top1_accuracy": 0.533498759305211
+        },
+        "sign_absent": {
+          "samples": 6691,
+          "top1_accuracy": 0.5867583320878792
+        },
+        "road_present": {
+          "samples": 7158,
+          "top1_accuracy": 0.5853590388376642
+        },
+        "road_absent": {
+          "samples": 339,
+          "top1_accuracy": 0.4896755162241888
+        }
+      }
+    },
+    "road_permuted_among_present": {
+      "samples": 7497,
+      "num_output_labels": 124,
+      "evaluated_labels": 106,
+      "label_coverage": 0.8548387096774194,
+      "unsupported_labels": [
+        "Antarctica",
+        "Armenia",
+        "Belarus",
+        "Gibraltar",
+        "Iraq",
+        "Martinique",
+        "Monaco",
+        "Mozambique",
+        "Myanmar",
+        "Nepal",
+        "Paraguay",
+        "Pitcairn Islands",
+        "Qatar",
+        "South Georgia and South Sandwich Islands",
+        "South Sudan",
+        "Svalbard and Jan Mayen",
+        "Tanzania",
+        "Venezuela"
+      ],
+      "macro_f1_supported": 0.30815527272908705,
+      "weighted_f1": 0.5728716626985001,
+      "top1_accuracy": 0.5783646792050153,
+      "top3_accuracy": 0.7828464719221022,
+      "top5_accuracy": 0.8559423769507803,
+      "unweighted_nll": 1.6086504914465787,
+      "train_majority_label": "United States",
+      "majority_baseline_accuracy": 0.24036281179138322,
+      "cohorts_by_unique_image_count": {
+        "1-19": {
+          "total_labels": 37,
+          "evaluated_labels": 19,
+          "samples": 31,
+          "macro_f1_supported": 0.14035087719298245,
+          "top1_accuracy": 0.0967741935483871,
+          "top3_accuracy": 0.22580645161290322,
+          "top5_accuracy": 0.22580645161290322
+        },
+        "20-99": {
+          "total_labels": 31,
+          "evaluated_labels": 31,
+          "samples": 267,
+          "macro_f1_supported": 0.24832509491920735,
+          "top1_accuracy": 0.2247191011235955,
+          "top3_accuracy": 0.3857677902621723,
+          "top5_accuracy": 0.46441947565543074
+        },
+        "100-499": {
+          "total_labels": 33,
+          "evaluated_labels": 33,
+          "samples": 1041,
+          "macro_f1_supported": 0.29474356172934724,
+          "top1_accuracy": 0.297790585975024,
+          "top3_accuracy": 0.5120076849183477,
+          "top5_accuracy": 0.6349663784822286
+        },
+        "500+": {
+          "total_labels": 23,
+          "evaluated_labels": 23,
+          "samples": 6158,
+          "macro_f1_supported": 0.5466598592631595,
+          "top1_accuracy": 0.6435531016563819,
+          "top3_accuracy": 0.8486521597921403,
+          "top5_accuracy": 0.9134459240012991
+        }
+      },
+      "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+      "top1_delta_pp_vs_control": -0.9203681472589098,
+      "macro_f1_delta_vs_control": -0.00857205452398263,
+      "subset_top1": {
+        "sign_present": {
+          "samples": 806,
+          "top1_accuracy": 0.5967741935483871
+        },
+        "sign_absent": {
+          "samples": 6691,
+          "top1_accuracy": 0.5761470632192497
+        },
+        "road_present": {
+          "samples": 7158,
+          "top1_accuracy": 0.5821458507963119
+        },
+        "road_absent": {
+          "samples": 339,
+          "top1_accuracy": 0.49852507374631266
+        }
+      }
+    }
+  },
+  "paired_comparisons": {
+    "full_original_amp": {
+      "lost_correct": 0,
+      "gained_correct": 0,
+      "top1_delta_pp": 0.0,
+      "paired_bootstrap_95_percentile_interval_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "full_fp32_head_control": {
+      "lost_correct": 0,
+      "gained_correct": 0,
+      "top1_delta_pp": 0.0,
+      "paired_bootstrap_95_percentile_interval_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "sign_zeroed": {
+      "lost_correct": 54,
+      "gained_correct": 64,
+      "top1_delta_pp": 0.13338668800853673,
+      "paired_bootstrap_95_percentile_interval_pp": [
+        -0.1734026944110978,
+        0.41349873282646393
+      ]
+    },
+    "road_zeroed": {
+      "lost_correct": 135,
+      "gained_correct": 98,
+      "top1_delta_pp": -0.493530745631586,
+      "paired_bootstrap_95_percentile_interval_pp": [
+        -0.8673469387755101,
+        -0.11971455248766204
+      ]
+    },
+    "both_zeroed": {
+      "lost_correct": 182,
+      "gained_correct": 155,
+      "top1_delta_pp": -0.36014405762304924,
+      "paired_bootstrap_95_percentile_interval_pp": [
+        -0.8403361344537815,
+        0.09337068160597572
+      ]
+    },
+    "sign_permuted_among_present": {
+      "lost_correct": 95,
+      "gained_correct": 46,
+      "top1_delta_pp": -0.6535947712418301,
+      "paired_bootstrap_95_percentile_interval_pp": [
+        -0.987061491263172,
+        -0.3468053888221956
+      ]
+    },
+    "road_permuted_among_present": {
+      "lost_correct": 166,
+      "gained_correct": 97,
+      "top1_delta_pp": -0.9203681472589036,
+      "paired_bootstrap_95_percentile_interval_pp": [
+        -1.3472055488862211,
+        -0.4668534080298786
+      ]
+    }
+  }
+}

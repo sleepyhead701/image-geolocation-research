@@ -1,0 +1,14 @@
+{
+  "encoders": ["siglip2", "streetclip", "dinov2"],
+  "seeds": [406, 407, 408],
+  "epochs": 100,
+  "patience": 10,
+  "batch_size": 512,
+  "image_batch_size": 16,
+  "num_workers": 4,
+  "lr_linear": 0.003,
+  "lr_cosine": 0.001,
+  "weight_decay": 0.0001,
+  "cosine_scale": 25.0,
+  "deterministic": true
+}

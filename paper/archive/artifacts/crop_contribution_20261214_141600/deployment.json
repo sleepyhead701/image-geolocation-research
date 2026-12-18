@@ -1,0 +1,27 @@
+{
+  "job_id": "405558",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/crop_contribution_20261214_141600",
+  "batch": "/datastore/binhvp/DinhThienPhuc/projects/crop_contribution_20261214_141600/run_crop_contribution.sbatch",
+  "comment": "crop_contribution_20261214_141600",
+  "output_root": "/datastore/binhvp/DinhThienPhuc/runs/crop_contribution_20261214_141600",
+  "dependency_job_ids": [
+    "405100"
+  ],
+  "gpu_requested": false,
+  "cpus": 4,
+  "memory": "16G",
+  "max_walltime_minutes": 15,
+  "source_snapshot_sha256": "19e108e260ade63a4bad8cdf50a464538aab475b64dc0b90264ef2516c704998",
+  "validation_smoke": {
+    "input_checks_passed": true,
+    "verified_validation_images": 144,
+    "validation_by_country": {
+      "Vietnam": 2,
+      "Thailand": 142
+    },
+    "test_predictions_evaluated": false
+  },
+  "tests": "...                                                                      [100%]\n3 passed in 5.52s",
+  "submitted_at": "2026-12-14T14:16:36.563902+07:00",
+  "released": true
+}

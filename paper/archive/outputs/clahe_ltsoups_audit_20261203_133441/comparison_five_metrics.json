@@ -1,0 +1,146 @@
+{
+  "checked_at_utc": "2026-12-03T06:34:36.716865+00:00",
+  "units": "percent; delta values are percentage points",
+  "aggregation": "mean and sample standard deviation across seeds 406,407,408",
+  "test_images_per_seed": 7504,
+  "primary_metric": "macro_f1_supported",
+  "variants": {
+    "baseline_current": {
+      "top1_accuracy": {
+        "mean": 87.08244491826581,
+        "sample_std": 0.06297728713022746,
+        "delta_vs_current_baseline_pp": 0.0
+      },
+      "top5_accuracy": {
+        "mean": 97.87668798862829,
+        "sample_std": 0.04071229295447328,
+        "delta_vs_current_baseline_pp": 0.0
+      },
+      "macro_f1_supported": {
+        "mean": 64.32757996226088,
+        "sample_std": 0.38841166690208406,
+        "delta_vs_current_baseline_pp": 0.0
+      },
+      "macro_f1_1-19": {
+        "mean": 41.210317460317455,
+        "sample_std": 1.601744804815388,
+        "delta_vs_current_baseline_pp": 0.0
+      },
+      "macro_f1_20-99": {
+        "mean": 61.32664286384134,
+        "sample_std": 1.054455783981877,
+        "delta_vs_current_baseline_pp": 0.0
+      }
+    },
+    "clahe_crops": {
+      "top1_accuracy": {
+        "mean": 87.18017057569296,
+        "sample_std": 0.16212053652180367,
+        "delta_vs_current_baseline_pp": 0.09772565742715011
+      },
+      "top5_accuracy": {
+        "mean": 97.87668798862829,
+        "sample_std": 0.04071229295447328,
+        "delta_vs_current_baseline_pp": 0.0
+      },
+      "macro_f1_supported": {
+        "mean": 64.49662409145071,
+        "sample_std": 0.4986634136687432,
+        "delta_vs_current_baseline_pp": 0.16904412918983258
+      },
+      "macro_f1_1-19": {
+        "mean": 40.886243386243386,
+        "sample_std": 0.5613127617121342,
+        "delta_vs_current_baseline_pp": -0.3240740740740711
+      },
+      "macro_f1_20-99": {
+        "mean": 61.693422993121786,
+        "sample_std": 0.8254663522533784,
+        "delta_vs_current_baseline_pp": 0.3667801292804418
+      }
+    },
+    "ltsoups_rerank": {
+      "top1_accuracy": {
+        "mean": 86.97583511016347,
+        "sample_std": 0.23475853343503297,
+        "delta_vs_current_baseline_pp": -0.10660980810234255
+      },
+      "top5_accuracy": {
+        "mean": 96.55294953802417,
+        "sample_std": 0.14618410333959242,
+        "delta_vs_current_baseline_pp": -1.3237384506041172
+      },
+      "macro_f1_supported": {
+        "mean": 62.44426963861315,
+        "sample_std": 1.167692305948031,
+        "delta_vs_current_baseline_pp": -1.8833103236477355
+      },
+      "macro_f1_1-19": {
+        "mean": 36.9047619047619,
+        "sample_std": 3.1823442326082225,
+        "delta_vs_current_baseline_pp": -4.305555555555557
+      },
+      "macro_f1_20-99": {
+        "mean": 59.16918296274998,
+        "sample_std": 1.2691620691957064,
+        "delta_vs_current_baseline_pp": -2.157459901091363
+      }
+    },
+    "baseline_global": {
+      "top1_accuracy": {
+        "mean": 86.48720682302772,
+        "sample_std": 0.08322225477609915,
+        "delta_vs_current_baseline_pp": -0.5952380952380931
+      },
+      "top5_accuracy": {
+        "mean": 97.87668798862829,
+        "sample_std": 0.04071229295447328,
+        "delta_vs_current_baseline_pp": 0.0
+      },
+      "macro_f1_supported": {
+        "mean": 62.09918956615801,
+        "sample_std": 0.260785035283706,
+        "delta_vs_current_baseline_pp": -2.228390396102875
+      },
+      "macro_f1_1-19": {
+        "mean": 37.63227513227513,
+        "sample_std": 0.5067622421822872,
+        "delta_vs_current_baseline_pp": -3.578042328042325
+      },
+      "macro_f1_20-99": {
+        "mean": 57.64277836722105,
+        "sample_std": 0.25820527323689757,
+        "delta_vs_current_baseline_pp": -3.6838644966202927
+      }
+    },
+    "ltsoups_global": {
+      "top1_accuracy": {
+        "mean": 81.94296375266525,
+        "sample_std": 0.2542481880109135,
+        "delta_vs_current_baseline_pp": -5.139481165600568
+      },
+      "top5_accuracy": {
+        "mean": 96.55294953802417,
+        "sample_std": 0.14618410333959242,
+        "delta_vs_current_baseline_pp": -1.3237384506041172
+      },
+      "macro_f1_supported": {
+        "mean": 56.6809990348906,
+        "sample_std": 0.49853031058246833,
+        "delta_vs_current_baseline_pp": -7.646580927370284
+      },
+      "macro_f1_1-19": {
+        "mean": 26.417206191673,
+        "sample_std": 3.3046989591415477,
+        "delta_vs_current_baseline_pp": -14.79311126864446
+      },
+      "macro_f1_20-99": {
+        "mean": 52.372283204249825,
+        "sample_std": 0.6665643657312657,
+        "delta_vs_current_baseline_pp": -8.954359659591516
+      }
+    }
+  },
+  "clahe_validation_winner": "original_crops_retrained",
+  "test_used_for_selection": false
+}

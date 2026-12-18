@@ -1,0 +1,28 @@
+{
+  "client_date": "2026-10-22",
+  "problem": "Original worker-only 10-hour budget ignored setup; user log ends near 43209 seconds without export.",
+  "observed_user_output": "Screenshot shows images.json, vlm_run.json, predictions.rank0.jsonl, predictions.rank1.jsonl and runtime files.",
+  "fix": {
+    "worker_max_seconds": 32400,
+    "whole_notebook_soft_deadline_seconds": 39600,
+    "timer_starts_before_dependencies_and_preparation": true,
+    "worker_budget_recomputed_after_model_download": true,
+    "resume_variant_requires_existing_predictions": true
+  },
+  "tests": {
+    "passed": 28,
+    "failed": 0,
+    "command": ".venv-vlm-check/Scripts/python.exe -m pytest -q tests/test_qwen_notebook_budget.py tests/test_vlm_protocol.py tests/test_vlm_benchmark.py tests/test_vlm_worker.py"
+  },
+  "inference_implementation_unchanged": true,
+  "inference_source_sha256": {
+    "vlm_protocol.py": "da79734479595711e9ae900fea7b9381b68efdb3134a56cedecf29c674d1ab9c",
+    "vlm_benchmark.py": "48f1036e06b29652c3949bc8ed42a4c97e6523756852ce3bedad136f31a148e2",
+    "preprocessing.py": "0ae6a8720be5e9352b1adcf8e4c1eeb190df543d1f32b4d5459461546bc5149b"
+  },
+  "limitations": [
+    "Soft deadline is not protection against infrastructure failure or a hung operation.",
+    "Actual saved prediction count must be read from the user journals; log prints only every 20 images.",
+    "Updated notebook has not been run for a full Kaggle session here."
+  ]
+}

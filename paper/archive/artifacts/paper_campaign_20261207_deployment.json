@@ -1,0 +1,51 @@
+{
+  "name": "paper_pipelines_20261207_214330",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/paper_pipelines_20261207_214330",
+  "jobs": [
+    {
+      "phase": "prepare",
+      "job_id": "311672",
+      "depends_afterany": "308698",
+      "script": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330/prepare.sbatch"
+    },
+    {
+      "phase": "evaluate",
+      "job_id": "311674",
+      "depends_afterany": "311672",
+      "script": "/datastore/binhvp/DinhThienPhuc/projects/paper_pipelines_20261207_214330/evaluate.sbatch"
+    }
+  ],
+  "pipelines": [
+    "qwen2_resume",
+    "llava_vicuna",
+    "llava_llama3",
+    "internvl1",
+    "internvl4",
+    "internvl8",
+    "streetclip_zeroshot",
+    "siglip2_matched_probe",
+    "dinov2_matched_probe",
+    "geoclip",
+    "plonk",
+    "gaea_native",
+    "globe_native",
+    "hologeo_native",
+    "geoagent_native"
+  ],
+  "max_concurrent_gpus": 1,
+  "prior_jobs_unchanged": [
+    [
+      "308698",
+      "phuc_lt_random",
+      "PENDING"
+    ],
+    [
+      "308696",
+      "phuc_lt_full_train",
+      "RUNNING"
+    ]
+  ],
+  "cpu_preflight": ".................................                                        [100%]\n33 passed in 10.61s\n",
+  "submitted_at_utc": "2026-12-07T14:43:56.462586+00:00"
+}

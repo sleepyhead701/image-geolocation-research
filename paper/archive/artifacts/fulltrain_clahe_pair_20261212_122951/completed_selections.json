@@ -1,0 +1,164 @@
+{
+  "406": {
+    "selection": {
+      "spec": {
+        "seed": 406,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "version": "fulltrain6529-clahe-frozen-fusion-v1",
+          "base_sha256": "31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52",
+          "clahe": {
+            "clip_limit": 2.0,
+            "tile_grid": [
+              8,
+              8
+            ],
+            "luminance_blend": 0.5,
+            "color_space": "OpenCV RGB-Lab; modify L only before inverse conversion",
+            "ui": "Mask once before crop; restore original masked pixels after conversion",
+            "padding": "CLAHE before 336x336 letterbox, so no padding in histograms"
+          }
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 0,
+      "weight": 0.0,
+      "val_macro_f1": 0.6947531079066943,
+      "val_top1": 0.8756504336224149,
+      "checkpoint_sha256": "b5167210270c09e9c8193c1124529e063bfde9ccc4a58ed5710b53b7e470fdd1"
+    },
+    "last_epoch": {
+      "epoch": "60",
+      "weight": "0.0",
+      "val_macro_f1": "0.6947531079066943",
+      "val_top1": "0.8756504336224149"
+    },
+    "epochs": 60
+  },
+  "407": {
+    "selection": {
+      "spec": {
+        "seed": 407,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "version": "fulltrain6529-clahe-frozen-fusion-v1",
+          "base_sha256": "b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a",
+          "clahe": {
+            "clip_limit": 2.0,
+            "tile_grid": [
+              8,
+              8
+            ],
+            "luminance_blend": 0.5,
+            "color_space": "OpenCV RGB-Lab; modify L only before inverse conversion",
+            "ui": "Mask once before crop; restore original masked pixels after conversion",
+            "padding": "CLAHE before 336x336 letterbox, so no padding in histograms"
+          }
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 0,
+      "weight": 0.0,
+      "val_macro_f1": 0.6938272671303071,
+      "val_top1": 0.8745830553702468,
+      "checkpoint_sha256": "649f8e8dd6aa6fbd2cb14baf099e24c3bb3808515708436f2e9b26f06cd333b9"
+    },
+    "last_epoch": {
+      "epoch": "60",
+      "weight": "0.0",
+      "val_macro_f1": "0.6938272671303071",
+      "val_top1": "0.8745830553702468"
+    },
+    "epochs": 60
+  },
+  "408": {
+    "selection": {
+      "spec": {
+        "seed": 408,
+        "config": {
+          "epochs": 60,
+          "batch_size": 512,
+          "lr": 0.001,
+          "weight_decay": 0.0001,
+          "eta_min": 1e-05,
+          "train_weight": 0.5,
+          "tau": 0.5,
+          "method": "classwise"
+        },
+        "weights": [
+          0.0,
+          0.125,
+          0.25,
+          0.5,
+          0.75,
+          1.0,
+          1.5
+        ],
+        "provenance": {
+          "version": "fulltrain6529-clahe-frozen-fusion-v1",
+          "base_sha256": "31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae",
+          "clahe": {
+            "clip_limit": 2.0,
+            "tile_grid": [
+              8,
+              8
+            ],
+            "luminance_blend": 0.5,
+            "color_space": "OpenCV RGB-Lab; modify L only before inverse conversion",
+            "ui": "Mask once before crop; restore original masked pixels after conversion",
+            "padding": "CLAHE before 336x336 letterbox, so no padding in histograms"
+          }
+        },
+        "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+      },
+      "epoch": 0,
+      "weight": 0.0,
+      "val_macro_f1": 0.6970250722434155,
+      "val_top1": 0.8788525683789192,
+      "checkpoint_sha256": "9274318e2e716172939666b0220f6b11bf0a452bd96097ce2d933b52da237019"
+    },
+    "last_epoch": {
+      "epoch": "60",
+      "weight": "0.0",
+      "val_macro_f1": "0.6970250722434155",
+      "val_top1": "0.8788525683789192"
+    },
+    "epochs": 60
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "scope": "Dominant observable scene attributes; weak semantic supervision, not country-specific reasoning ground truth",
+  "country_names_in_prompts": false,
+  "groups": [
+    {
+      "id": "scene",
+      "description": "Dominant scene context",
+      "choices": [
+        {
+          "id": "dense_urban",
+          "description": "Dense urban street",
+          "prompts": [
+            "a street in a dense city center with many buildings",
+            "a busy densely built urban street"
+          ]
+        },
+        {
+          "id": "suburban",
+          "description": "Suburban residential scene",
+          "prompts": [
+            "a suburban residential street with houses",
+            "a quiet residential neighborhood street"
+          ]
+        },
+        {
+          "id": "rural",
+          "description": "Rural inhabited scene",
+          "prompts": [
+            "a rural country road near farms and fields",
+            "a countryside street in a rural village"
+          ]
+        },
+        {
+          "id": "natural",
+          "description": "Mostly natural landscape",
+          "prompts": [
+            "a road surrounded mostly by natural landscape",
+            "a street view dominated by wild natural scenery"
+          ]
+        },
+        {
+          "id": "scene_unknown",
+          "description": "Unobservable or ambiguous",
+          "prompts": [
+            "an unclear street scene with no identifiable urban or rural context"
+          ],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "vegetation",
+      "description": "Dominant visible vegetation",
+      "choices": [
+        {
+          "id": "conifer",
+          "description": "Conifer trees",
+          "prompts": [
+            "a street view with a forest of conifer and pine trees",
+            "a road bordered by evergreen needle leaf trees"
+          ]
+        },
+        {
+          "id": "broadleaf",
+          "description": "Broadleaf trees",
+          "prompts": [
+            "a street view dominated by broadleaf deciduous trees",
+            "a road bordered by leafy broadleaf trees"
+          ]
+        },
+        {
+          "id": "palms",
+          "description": "Palm vegetation",
+          "prompts": [
+            "a street view with many palm trees",
+            "a road lined with tropical palm vegetation"
+          ]
+        },
+        {
+          "id": "grassland",
+          "description": "Grass or open fields",
+          "prompts": [
+            "a street view dominated by grassy fields",
+            "a road through open grassland"
+          ]
+        },
+        {
+          "id": "dry_sparse",
+          "description": "Sparse dry vegetation",
+          "prompts": [
+            "a street view with dry scrub and sparse vegetation",
+            "a road through dry arid scrubland"
+          ]
+        },
+        {
+          "id": "vegetation_unknown",
+          "description": "Unobservable or ambiguous",
+          "prompts": [
+            "a street scene without enough visible vegetation to identify its type"
+          ],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "terrain",
+      "description": "Dominant visible terrain",
+      "choices": [
+        {
+          "id": "flat",
+          "description": "Flat terrain",
+          "prompts": [
+            "a road across flat terrain with a level horizon",
+            "a street view on a flat plain"
+          ]
+        },
+        {
+          "id": "hilly",
+          "description": "Rolling hills",
+          "prompts": [
+            "a street view with rolling hills",
+            "a road through a gently hilly landscape"
+          ]
+        },
+        {
+          "id": "mountain",
+          "description": "Mountain terrain",
+          "prompts": [
+            "a street view with steep mountains",
+            "a road in a mountainous landscape"
+          ]
+        },
+        {
+          "id": "terrain_unknown",
+          "description": "Unobservable or ambiguous",
+          "prompts": [
+            "a street scene where surrounding terrain is hidden or impossible to determine"
+          ],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "surface",
+      "description": "Visible road surface",
+      "choices": [
+        {
+          "id": "paved",
+          "description": "Paved road",
+          "prompts": [
+            "a street with an asphalt or concrete paved roadway",
+            "a road with a paved surface"
+          ]
+        },
+        {
+          "id": "unpaved",
+          "description": "Unpaved road",
+          "prompts": [
+            "a road with a dirt or gravel surface",
+            "an unpaved dirt road"
+          ]
+        },
+        {
+          "id": "surface_unknown",
+          "description": "Unobservable or ambiguous",
+          "prompts": [
+            "a scene where the road surface is not visible or is unclear"
+          ],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "markings",
+      "description": "Dominant center marking on a visible road",
+      "choices": [
+        {
+          "id": "white_center",
+          "description": "White center lines",
+          "prompts": [
+            "a paved road with white center lane markings",
+            "a roadway divided by white central painted lines"
+          ]
+        },
+        {
+          "id": "yellow_center",
+          "description": "Yellow center lines",
+          "prompts": [
+            "a paved road with yellow center lane markings",
+            "a roadway divided by yellow central painted lines"
+          ]
+        },
+        {
+          "id": "unmarked_road",
+          "description": "Visible unmarked road",
+          "prompts": [
+            "a clearly visible road without painted center lines",
+            "a roadway with no center lane markings"
+          ]
+        },
+        {
+          "id": "markings_unknown",
+          "description": "Unobservable or ambiguous",
+          "prompts": [
+            "a street scene where center lane markings cannot be observed"
+          ],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "roof",
+      "description": "Dominant visible roofing material",
+      "choices": [
+        {
+          "id": "red_tile",
+          "description": "Red or terracotta tiles",
+          "prompts": [
+            "buildings with red terracotta tiled roofs",
+            "a street lined with houses with red tile roofing"
+          ]
+        },
+        {
+          "id": "dark_slate",
+          "description": "Dark slate or shingles",
+          "prompts": [
+            "houses with dark slate or shingle roofs",
+            "buildings with dark shingled roofing"
+          ]
+        },
+        {
+          "id": "metal_roof",
+          "description": "Metal sheet roofs",
+          "prompts": [
+            "buildings with corrugated metal sheet roofs",
+            "a street with houses with metal roofing"
+          ]
+        },
+        {
+          "id": "concrete_roof",
+          "description": "Concrete flat roofs",
+          "prompts": [
+            "buildings with flat concrete roofs",
+            "a street with flat roofed concrete buildings"
+          ]
+        },
+        {
+          "id": "roof_unknown",
+          "description": "Unobservable or ambiguous",
+          "prompts": [
+            "a street scene without clearly visible roofs or with ambiguous roofing materials"
+          ],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "buildings",
+      "description": "Dominant built form",
+      "choices": [
+        {
+          "id": "detached_houses",
+          "description": "Detached houses",
+          "prompts": [
+            "a street with detached individual houses",
+            "a residential road with separate standalone homes"
+          ]
+        },
+        {
+          "id": "apartment_blocks",
+          "description": "Apartment blocks",
+          "prompts": [
+            "a street with multi story apartment blocks",
+            "a road between large residential apartment buildings"
+          ]
+        },
+        {
+          "id": "commercial",
+          "description": "Commercial storefronts",
+          "prompts": [
+            "a street lined with commercial storefronts and shops",
+            "a shopping street with many shops and commercial facades"
+          ]
+        },
+        {
+          "id": "buildings_unknown",
+          "description": "Unobservable or ambiguous",
+          "prompts": [
+            "a scene without a clearly visible dominant building type"
+          ],
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "snow",
+      "description": "Visible ground snow condition",
+      "choices": [
+        {
+          "id": "snow_ground",
+          "description": "Snow on ground",
+          "prompts": [
+            "a street scene with snow covering the ground",
+            "a road in a snowy landscape"
+          ]
+        },
+        {
+          "id": "snow_free",
+          "description": "Visible snow-free ground",
+          "prompts": [
+            "a street scene with clearly visible snow free ground",
+            "a road and surrounding ground without snow"
+          ]
+        },
+        {
+          "id": "snow_unknown",
+          "description": "Unobservable or ambiguous",
+          "prompts": [
+            "a scene where the ground and snow condition cannot be determined"
+          ],
+          "abstain": true
+        }
+      ]
+    }
+  ]
+}

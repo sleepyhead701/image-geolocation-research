@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+#SBATCH --account=uit
+#SBATCH --partition=normal
+#SBATCH --qos=mig2-35
+#SBATCH --gres=gpu:2g.35gb:1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=16G
+#SBATCH --time=00:30:00
+#SBATCH --chdir=/datastore/binhvp/DinhThienPhuc
+
+set -eo pipefail
+: "${GEO_ROOT:?Missing authorized workspace}"
+: "${GEO_CODE_DIR:?Missing immutable source}"
+: "${GEO_GRADCAM_OUTPUT:?Missing isolated output}"
+source "$GEO_ROOT/projects/geoguessr/hpc/environment.sh"
+export PYTHONPATH="$GEO_CODE_DIR${PYTHONPATH:+:$PYTHONPATH}"
+export TOKENIZERS_PARALLELISM=false MPLBACKEND=Agg HF_HUB_OFFLINE=1
+export HF_HUB_DISABLE_PROGRESS_BARS=1 CUBLAS_WORKSPACE_CONFIG=:4096:8
+cd "$GEO_CODE_DIR"
+mkdir -p "$GEO_GRADCAM_OUTPUT"
+exec 9>"$GEO_GRADCAM_OUTPUT/.run.lock"
+flock -n 9 || { echo 'This Grad-CAM export is already running'; exit 1; }
+exec "$GEO_ROOT/envs/foundation_v3/bin/python" -u -m geofusion.streetclip_gradcam \
+    --root "$GEO_ROOT" --prepared "$GEO_CODE_DIR/artifacts/visual_split" \
+    --suite "$GEO_ROOT/runs/streetclip_extensions_20261112_141508/adapt_selected" \
+    --models-root "$GEO_ROOT/models/foundation_v3" \
+    --occlusion "$GEO_ROOT/runs/streetclip_lora_xai_20261113_085857" \
+    --output "$GEO_GRADCAM_OUTPUT"

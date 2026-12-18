@@ -1,0 +1,193 @@
+{
+  "deleted_path": "/datastore/binhvp/DinhThienPhuc/tmp/pip-unpack-m8rtcqdn",
+  "scope": "Abandoned pip wheel downloads, not installed environment, model, checkpoint or result",
+  "files": [
+    {
+      "name": "nvidia_cuda_cupti-13.2.86-py3-none-manylinux_2_25_x86_64.whl",
+      "bytes": 11988600,
+      "mtime": 1793817937.087144
+    },
+    {
+      "name": "pluggy-1.7.0-py3-none-any.whl",
+      "bytes": 27082,
+      "mtime": 1793817958.184635
+    },
+    {
+      "name": "nvidia_cusolver-12.2.0.11-py3-none-manylinux_2_27_x86_64.whl",
+      "bytes": 227913465,
+      "mtime": 1793817951.907656
+    },
+    {
+      "name": "pyparsing-3.3.3-py3-none-any.whl",
+      "bytes": 126420,
+      "mtime": 1793817958.403661
+    },
+    {
+      "name": "nvidia_cuda_nvrtc-13.2.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "bytes": 47018468,
+      "mtime": 1793817938.467298
+    },
+    {
+      "name": "fonttools-4.68.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 5443448,
+      "mtime": 1793817957.82919
+    },
+    {
+      "name": "nvidia_cuda_runtime-13.2.86-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 2323576,
+      "mtime": 1793817938.604501
+    },
+    {
+      "name": "kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 1477929,
+      "mtime": 1793817958.022415
+    },
+    {
+      "name": "python_dateutil-4.0.0-py3-none-any.whl",
+      "bytes": 92853,
+      "mtime": 1793817958.501338
+    },
+    {
+      "name": "pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 807870,
+      "mtime": 1793817958.602687
+    },
+    {
+      "name": "pytest-9.2.0-py3-none-any.whl",
+      "bytes": 411776,
+      "mtime": 1793817957.268127
+    },
+    {
+      "name": "pygments-2.21.0-py3-none-any.whl",
+      "bytes": 1250147,
+      "mtime": 1793817958.276743
+    },
+    {
+      "name": "cycler-0.12.1-py3-none-any.whl",
+      "bytes": 8321,
+      "mtime": 1793817957.628466
+    },
+    {
+      "name": "matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 9860353,
+      "mtime": 1793817957.176931
+    },
+    {
+      "name": "torch-2.15.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+      "bytes": 539172785,
+      "mtime": 1793817882.104514
+    },
+    {
+      "name": "nvidia_cusparse-12.7.10.12-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 150999307,
+      "mtime": 1793817956.023127
+    },
+    {
+      "name": "pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 6940830,
+      "mtime": 1793817956.828246
+    },
+    {
+      "name": "scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 35344199,
+      "mtime": 1793817959.558191
+    },
+    {
+      "name": "nvidia_nvtx-13.2.86-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl",
+      "bytes": 153463,
+      "mtime": 1793817956.110283
+    },
+    {
+      "name": "cuda_bindings-13.4.4-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 7172184,
+      "mtime": 1793817957.566326
+    },
+    {
+      "name": "torchvision-0.29.2-py3-none-manylinux_2_28_x86_64.whl",
+      "bytes": 7585493,
+      "mtime": 1793817956.539136
+    },
+    {
+      "name": "triton-3.9.0-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 156499968,
+      "mtime": 1793817962.802834
+    },
+    {
+      "name": "packaging-26.3-py3-none-any.whl",
+      "bytes": 129956,
+      "mtime": 1793817958.110862
+    },
+    {
+      "name": "nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl",
+      "bytes": 215965170,
+      "mtime": 1793817920.274887
+    },
+    {
+      "name": "contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 383243,
+      "mtime": 1793817957.343082
+    },
+    {
+      "name": "nvidia_cudnn_cu13-9.26.0.51-py3-none-manylinux_2_27_x86_64.whl",
+      "bytes": 519150073,
+      "mtime": 1793817908.783194
+    },
+    {
+      "name": "opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 62548253,
+      "mtime": 1793817863.022252
+    },
+    {
+      "name": "nvidia_nvshmem_cu13-3.7.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 135397797,
+      "mtime": 1793817924.864687
+    },
+    {
+      "name": "nvidia_cublas-13.4.1.3-py3-none-manylinux_2_27_x86_64.whl",
+      "bytes": 404870805,
+      "mtime": 1793817936.680072
+    },
+    {
+      "name": "cuda_toolkit-13.2.2-py2.py3-none-any.whl",
+      "bytes": 2607,
+      "mtime": 1793817882.267466
+    },
+    {
+      "name": "nvidia_cufile-1.17.1.22-py3-none-manylinux_2_27_x86_64.whl",
+      "bytes": 1387670,
+      "mtime": 1793817945.159558
+    },
+    {
+      "name": "nvidia_cufft-12.2.0.57-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 218258101,
+      "mtime": 1793817945.05749
+    },
+    {
+      "name": "iniconfig-2.3.1-py3-none-any.whl",
+      "bytes": 7552,
+      "mtime": 1793817957.902131
+    },
+    {
+      "name": "requests-2.34.2-py3-none-any.whl",
+      "bytes": 73075,
+      "mtime": 1793817958.667678
+    },
+    {
+      "name": "ultralytics-8.3.221-py3-none-any.whl",
+      "bytes": 1077916,
+      "mtime": 1793817861.04468
+    },
+    {
+      "name": "nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl",
+      "bytes": 170148586,
+      "mtime": 1793817913.624212
+    }
+  ],
+  "bytes_reclaimed": 2942019341,
+  "at_utc": "2026-12-07T09:48:04.266691+00:00",
+  "state": "cleanup_complete",
+  "capacity_probe": {
+    "passed": true,
+    "write_fsync_bytes": 6442450944
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "as_of_utc": "2026-11-21T12:42:02.482719+00:00",
+  "job_id": "92171",
+  "changes": [
+    {
+      "file": "geofusion/geobench_report.py",
+      "old_sha256": "13ff72ce343a215d05a5d5dd5297fe0eb312819097caf490cf24fa6f7d33530a",
+      "new_sha256": "d079b4fe508afb0f23d3a7e964201083c19bb81d7fcfb1ead4c9c446c680de44"
+    },
+    {
+      "file": "geofusion/geobench_audit.py",
+      "old_sha256": "0a4a21b715b319baa7dd0918d09f4f8af55111de900544d799b8027ee2d95bbd",
+      "new_sha256": "0a4a21b715b319baa7dd0918d09f4f8af55111de900544d799b8027ee2d95bbd"
+    },
+    {
+      "file": "tests/test_geobench_report.py",
+      "old_sha256": "f65dc03698e62e7a8c491b7e80200891533f35d62ebdb53d39d96ef3eeb4216e",
+      "new_sha256": "70514e50fd6d7b323555adbda00d3c9aebcdda5ddac3381ba81d42aaaf02763b"
+    },
+    {
+      "file": "tests/test_geobench_audit.py",
+      "old_sha256": "4ced5e8cde0cff61fae322dc7fc4b7fffb6381edad04c12403a76592753e85db",
+      "new_sha256": "4ced5e8cde0cff61fae322dc7fc4b7fffb6381edad04c12403a76592753e85db"
+    }
+  ],
+  "tests": "...........                                                              [100%]\n11 passed in 1.20s",
+  "real_outputs": {
+    "audited_completed_seeds": [
+      406,
+      407
+    ],
+    "five_metrics_match_saved_predictions": true,
+    "partial_audit": true,
+    "preview": "/datastore/binhvp/DinhThienPhuc/tmp/geobench_report_qa/pipeline.png",
+    "preview_sha256": "926b16ba79bfde2a7089c803c4232188b2d38bf622d122d767421d48869c5a73"
+  },
+  "policy": "Report-only improvements; no training, image inference, predictions or scores modified"
+}

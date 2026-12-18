@@ -1,0 +1,14 @@
+Trang18
+Hình8.ĐánhđổigiữaTop-1vàMacro-F1củabốncấuhìnhchínhtrêncùngtest.Sựthayđổicủahaichỉsốđược
+xemđồngthờikhiđánhgiámộthướngcảitiến.
+9 1 Các lớp ít ảnh
+Hình9.Macro-F1theobốnnhómsốảnhduynhấtmỗilớp.Nhóm1–19có36ảnhtest,nhóm20–99có269ảnhtest;
+hainhómcònlạicó1.040và6.159ảnhtest.F1củamỗilớptínhcảfalsepositivetừnhữngnhómkhác.
+Sovớirerank504,LoRA672tăngF1nhóm1–19từ37,49%lên37,63%,chỉ0,14điểm;nhóm20–99
+tăngtừ57,34%lên57,64%,khoảng0,31điểm.VìvậychưađủcơsởđểnóiLoRAđãvượtrerankrõ
+rệtởnhómcựchiếm.LợithếMacro-F1toàntậpcònđếntừnhóm100–499và500+ảnh,vốnđạtlần
+lượt67,10%và86,42%ởLoRA672.
+Pairedcomparisonvớicheckpoint672trướcadaptationchothấyLoRAsửathêmròng14,25và18
+dựđoántrêntoàntestởbaseed.Trongnhóm1–19,cácmứcrònglà5,4và4ảnhđúngthêm;ở
+nhóm20–99là10,12và11.ChênhlệchaccuracycóthểnhỏtrongkhiMacro-F1tăng,vìsốlỗi,false
+positivevàtruepositiveđượcphânbốlạigiữacácnhãn.

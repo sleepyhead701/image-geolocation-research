@@ -1,0 +1,1089 @@
+true_label,predicted_label,count
+Canada,United States,75
+France,United Kingdom,69
+United States,Canada,62
+United Kingdom,France,34
+United States,France,33
+United States,Poland,31
+France,United States,29
+United States,Australia,28
+Russia,Poland,26
+Spain,France,25
+United States,Mexico,25
+Sweden,Finland,23
+France,Poland,22
+Brazil,Thailand,21
+United States,Spain,21
+Australia,New Zealand,17
+Australia,South Africa,17
+Australia,United States,17
+New Zealand,Australia,17
+United Kingdom,United States,17
+Spain,Italy,16
+Spain,United States,16
+Ireland,United Kingdom,15
+Italy,France,15
+Japan,Taiwan,15
+Italy,Spain,14
+Mexico,Brazil,14
+Taiwan,Thailand,14
+United States,United Kingdom,14
+Brazil,Mexico,13
+South Africa,Brazil,13
+United Kingdom,Ireland,13
+United Kingdom,Poland,13
+United States,Austria,13
+United States,Finland,13
+United States,Russia,13
+France,Italy,12
+Mexico,United States,12
+Netherlands,United Kingdom,12
+Russia,United States,12
+United States,Brazil,12
+United States,South Africa,12
+Brazil,Australia,11
+France,Germany,11
+Switzerland,Japan,11
+Argentina,United States,10
+Austria,France,10
+Belgium,United Kingdom,10
+Czechia,France,10
+France,Netherlands,10
+France,Spain,10
+Indonesia,Thailand,10
+Japan,France,10
+Mexico,Spain,10
+Netherlands,Poland,10
+Singapore,Malaysia,10
+Thailand,Brazil,10
+United States,Netherlands,10
+United States,Thailand,10
+Canada,Russia,9
+France,Japan,9
+Mexico,Thailand,9
+Poland,United States,9
+Sweden,Norway,9
+Taiwan,Japan,9
+United Kingdom,Netherlands,9
+United States,Japan,9
+Australia,Brazil,8
+Brazil,South Africa,8
+Brazil,United States,8
+Finland,Sweden,8
+Italy,United Kingdom,8
+Japan,United States,8
+Lithuania,Poland,8
+Russia,Romania,8
+Sweden,Poland,8
+Sweden,Russia,8
+United States,Italy,8
+United States,Norway,8
+United States,Sweden,8
+Chile,Brazil,7
+Colombia,Brazil,7
+Czechia,Poland,7
+Finland,Canada,7
+France,Austria,7
+Japan,Thailand,7
+Mexico,Argentina,7
+Russia,France,7
+South Africa,United States,7
+South Korea,Japan,7
+Sweden,United Kingdom,7
+Sweden,United States,7
+Ukraine,Russia,7
+Argentina,Brazil,6
+Belgium,Poland,6
+Botswana,South Africa,6
+Chile,Argentina,6
+France,Ireland,6
+France,Norway,6
+Ireland,France,6
+Italy,Poland,6
+Japan,Spain,6
+Latvia,Russia,6
+Norway,France,6
+Norway,Sweden,6
+Poland,France,6
+Portugal,Italy,6
+Portugal,Spain,6
+Slovakia,Poland,6
+South Africa,Australia,6
+Spain,Mexico,6
+Sweden,Canada,6
+Thailand,Philippines,6
+Argentina,Australia,5
+Argentina,Chile,5
+Brazil,Ghana,5
+Canada,France,5
+Canada,United Kingdom,5
+Denmark,United Kingdom,5
+France,Belgium,5
+France,Russia,5
+Germany,Japan,5
+Greece,Italy,5
+Greece,Spain,5
+Israel,Spain,5
+Italy,United States,5
+Japan,United Kingdom,5
+Kenya,Brazil,5
+Latvia,Poland,5
+Malaysia,Singapore,5
+Malaysia,Thailand,5
+Norway,Finland,5
+Peru,Brazil,5
+Philippines,Thailand,5
+Romania,United States,5
+Russia,Finland,5
+Spain,Israel,5
+Sweden,Denmark,5
+Taiwan,Brazil,5
+Thailand,Mexico,5
+Thailand,Taiwan,5
+Thailand,United States,5
+United States,Turkey,5
+Argentina,South Africa,4
+Australia,Chile,4
+Australia,United Kingdom,4
+Brazil,Japan,4
+Brazil,New Zealand,4
+Bulgaria,France,4
+Bulgaria,United States,4
+Cambodia,Thailand,4
+Canada,Finland,4
+Chile,Australia,4
+Colombia,Mexico,4
+Czechia,United States,4
+Denmark,Austria,4
+Estonia,Poland,4
+Finland,Germany,4
+France,Canada,4
+France,Denmark,4
+France,Thailand,4
+Germany,United Kingdom,4
+Hungary,Poland,4
+Indonesia,Brazil,4
+Israel,Tunisia,4
+Italy,Greece,4
+Laos,Thailand,4
+Lithuania,Russia,4
+Malaysia,United States,4
+Mexico,South Africa,4
+Netherlands,France,4
+Netherlands,Germany,4
+Netherlands,United States,4
+Norway,Denmark,4
+Norway,United States,4
+Poland,Latvia,4
+Poland,United Kingdom,4
+Portugal,France,4
+Russia,Italy,4
+Slovenia,Poland,4
+South Africa,United Kingdom,4
+Spain,Australia,4
+Spain,Brazil,4
+Sweden,Netherlands,4
+Thailand,Japan,4
+Turkey,Spain,4
+United Kingdom,South Africa,4
+United States,Argentina,4
+United States,Bulgaria,4
+United States,Chile,4
+United States,Croatia,4
+United States,Germany,4
+United States,New Zealand,4
+United States,Romania,4
+Argentina,Mexico,3
+Australia,Argentina,3
+Australia,France,3
+Australia,Japan,3
+Austria,Poland,3
+Belgium,France,3
+Belgium,United States,3
+Brazil,Colombia,3
+Brazil,Singapore,3
+Brazil,Taiwan,3
+Brazil,Uganda,3
+Brazil,United Kingdom,3
+Bulgaria,Mexico,3
+Cambodia,Ghana,3
+Canada,Kyrgyzstan,3
+Colombia,Argentina,3
+Colombia,Philippines,3
+Croatia,Poland,3
+Denmark,France,3
+Ecuador,Colombia,3
+Finland,France,3
+Finland,Russia,3
+France,Croatia,3
+France,Greece,3
+France,Hungary,3
+France,Mexico,3
+France,Singapore,3
+France,South Africa,3
+Germany,United States,3
+Greece,France,3
+Guatemala,Brazil,3
+Hungary,United States,3
+Israel,Italy,3
+Israel,Turkey,3
+Israel,United States,3
+Italy,Ireland,3
+Italy,Turkey,3
+Japan,Germany,3
+Japan,Switzerland,3
+Lesotho,Brazil,3
+Lesotho,South Africa,3
+Malaysia,Brazil,3
+Malaysia,Mexico,3
+Malaysia,Philippines,3
+Mexico,France,3
+Mexico,Philippines,3
+Mexico,Romania,3
+Montenegro,Croatia,3
+Netherlands,Japan,3
+New Zealand,Japan,3
+New Zealand,Malaysia,3
+New Zealand,United Kingdom,3
+New Zealand,United States,3
+Pakistan,India,3
+Palestine,Israel,3
+Peru,Chile,3
+Peru,Mexico,3
+Poland,Austria,3
+Poland,Netherlands,3
+Portugal,Japan,3
+Portugal,United States,3
+Romania,Croatia,3
+Romania,Russia,3
+Russia,Canada,3
+Russia,Latvia,3
+Russia,Slovakia,3
+Russia,Spain,3
+Russia,Thailand,3
+Singapore,Thailand,3
+Slovakia,Romania,3
+South Africa,Botswana,3
+South Africa,Chile,3
+South Africa,Mexico,3
+South Africa,New Zealand,3
+South Korea,Mexico,3
+South Korea,Taiwan,3
+Spain,Greece,3
+Spain,Japan,3
+Spain,Romania,3
+Sri Lanka,Thailand,3
+Sweden,Lithuania,3
+Taiwan,France,3
+Turkey,Tunisia,3
+Turkey,United States,3
+Ukraine,Poland,3
+United Kingdom,Germany,3
+United Kingdom,Japan,3
+United Kingdom,New Zealand,3
+United Kingdom,Russia,3
+United Kingdom,Spain,3
+United States,Greece,3
+United States,Lithuania,3
+United States,Singapore,3
+Uruguay,Argentina,3
+Argentina,Colombia,2
+Argentina,France,2
+Argentina,Poland,2
+Australia,Spain,2
+Austria,Spain,2
+Austria,Switzerland,2
+Bangladesh,Ghana,2
+Belgium,Austria,2
+Belgium,Germany,2
+Bolivia,Argentina,2
+Bolivia,Chile,2
+Bolivia,Peru,2
+Botswana,Brazil,2
+Brazil,Argentina,2
+Brazil,Botswana,2
+Brazil,France,2
+Brazil,Kenya,2
+Brazil,Portugal,2
+Brazil,Spain,2
+Brazil,Sri Lanka,2
+Bulgaria,Italy,2
+Bulgaria,Russia,2
+Cambodia,United States,2
+Canada,Austria,2
+Canada,Bulgaria,2
+Canada,Poland,2
+Chile,South Africa,2
+Chile,Spain,2
+Chile,United States,2
+Colombia,Chile,2
+Colombia,United Kingdom,2
+Croatia,Bulgaria,2
+Croatia,Spain,2
+Czechia,Bulgaria,2
+Czechia,Hungary,2
+Czechia,Norway,2
+Denmark,Ireland,2
+Denmark,Japan,2
+Denmark,Netherlands,2
+Ecuador,Australia,2
+Ecuador,Brazil,2
+Estonia,Russia,2
+Estonia,United States,2
+Eswatini,Botswana,2
+Eswatini,Chile,2
+Finland,United Kingdom,2
+France,Australia,2
+France,Brazil,2
+France,Israel,2
+France,New Zealand,2
+France,Romania,2
+France,Slovakia,2
+Germany,Finland,2
+Germany,France,2
+Ghana,Mexico,2
+Ghana,Thailand,2
+Greece,Jordan,2
+Greece,Malta,2
+Greece,Romania,2
+Greece,United States,2
+Guatemala,Bolivia,2
+Guatemala,Mexico,2
+Guatemala,Philippines,2
+Hungary,France,2
+Hungary,Slovakia,2
+Iceland,Norway,2
+India,Poland,2
+India,Thailand,2
+Indonesia,Bangladesh,2
+Indonesia,Malaysia,2
+Indonesia,Philippines,2
+Ireland,Japan,2
+Ireland,Norway,2
+Isle of Man,United Kingdom,2
+Israel,Japan,2
+Israel,Jordan,2
+Italy,Germany,2
+Italy,Japan,2
+Italy,Portugal,2
+Italy,Russia,2
+Italy,South Africa,2
+Japan,Australia,2
+Japan,Mexico,2
+Japan,Poland,2
+Kenya,Ghana,2
+Kenya,Uganda,2
+Kyrgyzstan,Finland,2
+Kyrgyzstan,Russia,2
+Latvia,United States,2
+Lesotho,Bolivia,2
+Malaysia,France,2
+Malaysia,Indonesia,2
+Malaysia,Poland,2
+Malaysia,Taiwan,2
+Mexico,Chile,2
+Mexico,Colombia,2
+Mexico,India,2
+Mexico,Japan,2
+Mexico,New Zealand,2
+Mexico,Peru,2
+Mexico,Russia,2
+Mexico,Turkey,2
+Mongolia,Russia,2
+Mongolia,United States,2
+Netherlands,Denmark,2
+Netherlands,Singapore,2
+New Zealand,Chile,2
+New Zealand,Finland,2
+New Zealand,South Africa,2
+Nigeria,Brazil,2
+Nigeria,Ghana,2
+Norway,Canada,2
+Norway,Italy,2
+Norway,Japan,2
+Peru,Japan,2
+Peru,South Korea,2
+Philippines,Brazil,2
+Philippines,Colombia,2
+Philippines,Malaysia,2
+Poland,Romania,2
+Poland,Russia,2
+Poland,Slovakia,2
+Poland,Spain,2
+Portugal,Austria,2
+Romania,Poland,2
+Romania,Slovakia,2
+Russia,Argentina,2
+Russia,Brazil,2
+Russia,Chile,2
+Russia,Croatia,2
+Russia,Lithuania,2
+Russia,South Africa,2
+Russia,Taiwan,2
+Russia,United Kingdom,2
+Senegal,Mexico,2
+Serbia,Croatia,2
+Serbia,Poland,2
+Singapore,Netherlands,2
+Singapore,South Africa,2
+Slovenia,Slovakia,2
+South Africa,Peru,2
+South Africa,Spain,2
+Spain,Canada,2
+Spain,Poland,2
+Spain,South Africa,2
+Sri Lanka,Brazil,2
+Sri Lanka,Philippines,2
+Sweden,France,2
+Sweden,New Zealand,2
+Switzerland,Germany,2
+Switzerland,United Kingdom,2
+Taiwan,Indonesia,2
+Taiwan,Mexico,2
+Taiwan,New Zealand,2
+Taiwan,United States,2
+Thailand,Colombia,2
+Thailand,Poland,2
+Thailand,Sri Lanka,2
+Tunisia,Jordan,2
+Tunisia,United States,2
+Turkey,Canada,2
+Turkey,France,2
+Turkey,Italy,2
+Turkey,Thailand,2
+Ukraine,France,2
+United Arab Emirates,Israel,2
+United Kingdom,Lithuania,2
+United Kingdom,Romania,2
+United Kingdom,Sweden,2
+United States,Colombia,2
+United States,India,2
+United States,Malaysia,2
+United States,Slovakia,2
+United States,Switzerland,2
+United States,Tunisia,2
+Aland,Lithuania,1
+Albania,Argentina,1
+Albania,Austria,1
+Albania,Romania,1
+Albania,Russia,1
+American Samoa,Sri Lanka,1
+Andorra,Japan,1
+Andorra,Kyrgyzstan,1
+Argentina,Botswana,1
+Argentina,Eswatini,1
+Argentina,Italy,1
+Argentina,Lesotho,1
+Argentina,New Zealand,1
+Argentina,Palestine,1
+Argentina,Peru,1
+Argentina,Russia,1
+Argentina,Singapore,1
+Argentina,Taiwan,1
+Argentina,Tunisia,1
+Argentina,Turkey,1
+Australia,Finland,1
+Australia,Hong Kong,1
+Australia,Kenya,1
+Australia,Malaysia,1
+Australia,Mexico,1
+Australia,Peru,1
+Australia,Russia,1
+Australia,Senegal,1
+Australia,Singapore,1
+Australia,Thailand,1
+Austria,Czechia,1
+Austria,Norway,1
+Austria,Romania,1
+Austria,Russia,1
+Austria,Slovakia,1
+Austria,Slovenia,1
+Austria,Taiwan,1
+Bangladesh,Brazil,1
+Bangladesh,Chile,1
+Bangladesh,Malaysia,1
+Bangladesh,Philippines,1
+Bangladesh,South Korea,1
+Bangladesh,Thailand,1
+Bangladesh,United States,1
+Belgium,Denmark,1
+Belgium,Finland,1
+Belgium,Ireland,1
+Belgium,Netherlands,1
+Bermuda,Brazil,1
+Bhutan,Greece,1
+Bhutan,Peru,1
+Bhutan,Turkey,1
+Bolivia,Australia,1
+Bolivia,Brazil,1
+Bolivia,Colombia,1
+Bolivia,France,1
+Bolivia,Laos,1
+Bolivia,Mexico,1
+Bolivia,Uganda,1
+Bolivia,United States,1
+Botswana,Cambodia,1
+Botswana,Eswatini,1
+Botswana,Kenya,1
+Brazil,Austria,1
+Brazil,Bolivia,1
+Brazil,Cambodia,1
+Brazil,Ecuador,1
+Brazil,Eswatini,1
+Brazil,Germany,1
+Brazil,Guatemala,1
+Brazil,India,1
+Brazil,Indonesia,1
+Brazil,Italy,1
+Brazil,Malaysia,1
+Brazil,Mongolia,1
+Brazil,Romania,1
+Brazil,Tunisia,1
+Brazil,Vietnam,1
+Bulgaria,Albania,1
+Bulgaria,Croatia,1
+Bulgaria,Hungary,1
+Bulgaria,Jordan,1
+Bulgaria,Romania,1
+Bulgaria,Ukraine,1
+Cambodia,Bangladesh,1
+Cambodia,Bulgaria,1
+Cambodia,France,1
+Cambodia,Indonesia,1
+Cambodia,Laos,1
+Cambodia,Mexico,1
+Cambodia,Nigeria,1
+Cambodia,Spain,1
+Cambodia,Uganda,1
+Canada,Argentina,1
+Canada,Australia,1
+Canada,Chile,1
+Canada,Croatia,1
+Canada,Germany,1
+Canada,Indonesia,1
+Canada,Ireland,1
+Canada,Japan,1
+Canada,Latvia,1
+Canada,Lithuania,1
+Canada,Mexico,1
+Canada,Netherlands,1
+Canada,Norway,1
+Canada,South Africa,1
+Canada,Sweden,1
+Canada,Thailand,1
+Chile,Germany,1
+Chile,Israel,1
+Chile,Italy,1
+Chile,New Zealand,1
+Chile,Peru,1
+Chile,Poland,1
+Chile,Portugal,1
+Chile,Russia,1
+Chile,Turkey,1
+China,Peru,1
+China,South Korea,1
+Colombia,Denmark,1
+Colombia,Ecuador,1
+Colombia,France,1
+Colombia,Germany,1
+Colombia,Indonesia,1
+Colombia,New Zealand,1
+Colombia,South Africa,1
+Colombia,Sri Lanka,1
+Colombia,Thailand,1
+Colombia,Turkey,1
+Colombia,United States,1
+Costa Rica,Poland,1
+Costa Rica,Thailand,1
+Costa Rica,United Kingdom,1
+Costa Rica,United States,1
+Croatia,Canada,1
+Croatia,Greece,1
+Croatia,Hungary,1
+Croatia,Israel,1
+Croatia,Italy,1
+Croatia,Romania,1
+Croatia,Slovakia,1
+Croatia,South Africa,1
+Curacao,Mexico,1
+Czechia,Belgium,1
+Czechia,Croatia,1
+Czechia,Germany,1
+Czechia,Italy,1
+Czechia,Russia,1
+Czechia,Serbia,1
+Czechia,Slovakia,1
+Czechia,Sweden,1
+Czechia,United Kingdom,1
+Denmark,Canada,1
+Denmark,Croatia,1
+Denmark,Norway,1
+Denmark,Poland,1
+Denmark,Spain,1
+Denmark,United States,1
+Dominican Republic,Colombia,1
+Dominican Republic,India,1
+Dominican Republic,Philippines,1
+Ecuador,Bolivia,1
+Ecuador,France,1
+Ecuador,Ghana,1
+Ecuador,Peru,1
+Ecuador,Philippines,1
+Ecuador,Portugal,1
+Ecuador,United States,1
+Egypt,Argentina,1
+Egypt,Pakistan,1
+Estonia,Bulgaria,1
+Estonia,Canada,1
+Estonia,Lithuania,1
+Estonia,Sweden,1
+Estonia,Ukraine,1
+Estonia,United Kingdom,1
+Eswatini,Australia,1
+Eswatini,Kenya,1
+Faroe Islands,Japan,1
+Finland,Australia,1
+Finland,Belgium,1
+Finland,Japan,1
+Finland,Netherlands,1
+Finland,Norway,1
+Finland,Poland,1
+Finland,Switzerland,1
+Finland,United States,1
+France,Argentina,1
+France,Bulgaria,1
+France,Guatemala,1
+France,Macao,1
+France,Malaysia,1
+France,Mongolia,1
+France,Philippines,1
+France,Portugal,1
+France,Senegal,1
+France,Sweden,1
+France,Turkey,1
+Germany,Australia,1
+Germany,Italy,1
+Germany,Mexico,1
+Germany,New Zealand,1
+Germany,Portugal,1
+Germany,South Africa,1
+Ghana,Botswana,1
+Ghana,Brazil,1
+Ghana,Indonesia,1
+Ghana,Nigeria,1
+Ghana,United Arab Emirates,1
+Greece,Austria,1
+Greece,Bulgaria,1
+Greece,Croatia,1
+Greece,Germany,1
+Greece,India,1
+Greece,Israel,1
+Greece,Japan,1
+Greece,Russia,1
+Greenland,Norway,1
+Guam,United States,1
+Guatemala,Peru,1
+Hong Kong,Australia,1
+Hong Kong,Colombia,1
+Hong Kong,France,1
+Hong Kong,Netherlands,1
+Hong Kong,Singapore,1
+Hong Kong,Spain,1
+Hong Kong,Taiwan,1
+Hong Kong,Turkey,1
+Hong Kong,United States,1
+Hungary,Argentina,1
+Hungary,Austria,1
+Hungary,Brazil,1
+Hungary,Bulgaria,1
+Hungary,Chile,1
+Hungary,Czechia,1
+Hungary,Italy,1
+Hungary,Romania,1
+Hungary,Spain,1
+Hungary,Thailand,1
+Hungary,United Kingdom,1
+Iceland,Argentina,1
+Iceland,Belgium,1
+Iceland,Canada,1
+Iceland,Finland,1
+Iceland,Spain,1
+India,Brazil,1
+India,Israel,1
+India,Malaysia,1
+India,Mongolia,1
+India,Philippines,1
+India,Singapore,1
+India,Spain,1
+India,Sri Lanka,1
+India,Taiwan,1
+India,Tunisia,1
+India,United States,1
+Indonesia,Cambodia,1
+Indonesia,Chile,1
+Indonesia,Mexico,1
+Indonesia,Poland,1
+Indonesia,Singapore,1
+Indonesia,South Korea,1
+Indonesia,Sri Lanka,1
+Indonesia,Taiwan,1
+Indonesia,United Kingdom,1
+Indonesia,United States,1
+Iraq,Mexico,1
+Ireland,Belgium,1
+Ireland,Finland,1
+Ireland,Israel,1
+Ireland,Italy,1
+Ireland,Sweden,1
+Israel,Mexico,1
+Israel,Mongolia,1
+Israel,Nigeria,1
+Israel,Palestine,1
+Israel,South Africa,1
+Israel,United Arab Emirates,1
+Italy,Australia,1
+Italy,Austria,1
+Italy,Bulgaria,1
+Italy,Chile,1
+Italy,Croatia,1
+Italy,Czechia,1
+Italy,Denmark,1
+Italy,Malaysia,1
+Italy,Malta,1
+Italy,Norway,1
+Italy,Romania,1
+Italy,Slovakia,1
+Italy,Taiwan,1
+Japan,Bulgaria,1
+Japan,Canada,1
+Japan,Hungary,1
+Japan,Israel,1
+Japan,Italy,1
+Japan,Malaysia,1
+Japan,New Zealand,1
+Japan,Norway,1
+Japan,Russia,1
+Japan,Singapore,1
+Jersey,Ireland,1
+Jersey,United Kingdom,1
+Jordan,Bolivia,1
+Jordan,Egypt,1
+Jordan,Israel,1
+Jordan,Tunisia,1
+Jordan,United Arab Emirates,1
+Kenya,Australia,1
+Kenya,Chile,1
+Kenya,Colombia,1
+Kenya,Eswatini,1
+Kenya,Malta,1
+Kenya,South Africa,1
+Kenya,Spain,1
+Kenya,Sri Lanka,1
+Kenya,Thailand,1
+Kyrgyzstan,Croatia,1
+Kyrgyzstan,Israel,1
+Kyrgyzstan,Turkey,1
+Laos,Malaysia,1
+Laos,Mexico,1
+Laos,Sri Lanka,1
+Latvia,Estonia,1
+Latvia,Ghana,1
+Latvia,Ireland,1
+Latvia,Lithuania,1
+Latvia,Slovakia,1
+Lebanon,Tunisia,1
+Lesotho,Kenya,1
+Lesotho,Mexico,1
+Lithuania,Argentina,1
+Lithuania,Belgium,1
+Lithuania,Canada,1
+Lithuania,Estonia,1
+Lithuania,Latvia,1
+Luxembourg,France,1
+Luxembourg,Germany,1
+Luxembourg,Ireland,1
+Luxembourg,United Kingdom,1
+Macao,Germany,1
+Macao,Japan,1
+Madagascar,Bangladesh,1
+Madagascar,Spain,1
+Malaysia,American Samoa,1
+Malaysia,Australia,1
+Malaysia,Cambodia,1
+Malaysia,Chile,1
+Malaysia,Colombia,1
+Malaysia,Laos,1
+Malaysia,Netherlands,1
+Malaysia,South Africa,1
+Malaysia,Spain,1
+Malaysia,United Kingdom,1
+Malta,Spain,1
+Malta,Tunisia,1
+Malta,United States,1
+Martinique,Japan,1
+Mexico,Austria,1
+Mexico,Greece,1
+Mexico,Israel,1
+Mexico,Kenya,1
+Mexico,Malta,1
+Mexico,Mongolia,1
+Mexico,Poland,1
+Mexico,Sri Lanka,1
+Mexico,Ukraine,1
+Mexico,United Kingdom,1
+Monaco,Israel,1
+Mongolia,Kyrgyzstan,1
+Mongolia,Lesotho,1
+Mongolia,Romania,1
+Mongolia,Spain,1
+Montenegro,Belgium,1
+Montenegro,France,1
+Myanmar,Thailand,1
+Netherlands,Australia,1
+Netherlands,Belgium,1
+Netherlands,Finland,1
+Netherlands,Italy,1
+Netherlands,Lithuania,1
+Netherlands,Russia,1
+Netherlands,Spain,1
+Netherlands,Sweden,1
+Netherlands,Thailand,1
+New Zealand,Austria,1
+New Zealand,Belgium,1
+New Zealand,Bhutan,1
+New Zealand,Colombia,1
+New Zealand,Denmark,1
+New Zealand,India,1
+New Zealand,Italy,1
+New Zealand,Mexico,1
+New Zealand,Netherlands,1
+New Zealand,South Korea,1
+New Zealand,Spain,1
+Nigeria,Israel,1
+Nigeria,Poland,1
+Nigeria,Russia,1
+Nigeria,Spain,1
+North Macedonia,Croatia,1
+North Macedonia,Poland,1
+North Macedonia,Romania,1
+North Macedonia,Spain,1
+North Macedonia,United States,1
+Northern Mariana Islands,United States,1
+Norway,Austria,1
+Norway,Belgium,1
+Norway,Chile,1
+Norway,Netherlands,1
+Norway,New Zealand,1
+Norway,Poland,1
+Norway,South Africa,1
+Palestine,Jordan,1
+Palestine,Malta,1
+Palestine,Russia,1
+Palestine,Tunisia,1
+Paraguay,Australia,1
+Peru,Argentina,1
+Peru,Bangladesh,1
+Peru,Bolivia,1
+Peru,Colombia,1
+Peru,France,1
+Peru,Indonesia,1
+Peru,Israel,1
+Peru,Italy,1
+Peru,Lesotho,1
+Peru,Malaysia,1
+Peru,Malta,1
+Peru,Tunisia,1
+Philippines,Argentina,1
+Philippines,Costa Rica,1
+Philippines,Greece,1
+Philippines,Indonesia,1
+Philippines,Kenya,1
+Philippines,Poland,1
+Philippines,Russia,1
+Philippines,United States,1
+Poland,Bulgaria,1
+Poland,Eswatini,1
+Poland,Finland,1
+Poland,Hungary,1
+Poland,Japan,1
+Poland,Slovenia,1
+Poland,Sweden,1
+Poland,Ukraine,1
+Portugal,Brazil,1
+Portugal,Canada,1
+Portugal,Croatia,1
+Portugal,Ireland,1
+Portugal,Kenya,1
+Portugal,Singapore,1
+Portugal,Turkey,1
+Puerto Rico,Brazil,1
+Puerto Rico,Malaysia,1
+Puerto Rico,Mexico,1
+Puerto Rico,New Zealand,1
+Puerto Rico,Romania,1
+Puerto Rico,Thailand,1
+Puerto Rico,United States,1
+Reunion,Australia,1
+Reunion,Chile,1
+Reunion,Malaysia,1
+Reunion,New Zealand,1
+Romania,Brazil,1
+Romania,France,1
+Romania,Germany,1
+Romania,Italy,1
+Romania,Montenegro,1
+Romania,Slovenia,1
+Romania,Spain,1
+Romania,Taiwan,1
+Romania,Thailand,1
+Romania,Turkey,1
+Russia,Australia,1
+Russia,Bulgaria,1
+Russia,Cambodia,1
+Russia,Estonia,1
+Russia,Germany,1
+Russia,Hungary,1
+Russia,Mongolia,1
+Russia,Netherlands,1
+Russia,Peru,1
+Russia,Sri Lanka,1
+Russia,Tunisia,1
+Russia,Turkey,1
+Russia,Ukraine,1
+San Marino,Croatia,1
+Senegal,Nigeria,1
+Senegal,Spain,1
+Senegal,Thailand,1
+Senegal,Tunisia,1
+Senegal,United States,1
+Serbia,France,1
+Serbia,Hungary,1
+Serbia,India,1
+Serbia,Romania,1
+Singapore,Brazil,1
+Singapore,Colombia,1
+Singapore,France,1
+Singapore,Italy,1
+Singapore,Japan,1
+Singapore,Poland,1
+Singapore,United States,1
+Slovakia,Austria,1
+Slovakia,Croatia,1
+Slovakia,Italy,1
+Slovakia,Mexico,1
+Slovakia,Russia,1
+Slovakia,Spain,1
+Slovenia,Chile,1
+Slovenia,Croatia,1
+Slovenia,Norway,1
+Slovenia,United States,1
+South Africa,Colombia,1
+South Africa,Finland,1
+South Africa,France,1
+South Africa,Ghana,1
+South Africa,Greece,1
+South Africa,India,1
+South Africa,Japan,1
+South Korea,Belgium,1
+South Korea,Brazil,1
+South Korea,Hong Kong,1
+South Korea,Israel,1
+South Korea,Italy,1
+South Korea,Jordan,1
+South Korea,Philippines,1
+South Korea,Romania,1
+South Korea,Spain,1
+South Korea,Thailand,1
+South Korea,United States,1
+Spain,Austria,1
+Spain,Bolivia,1
+Spain,Chile,1
+Spain,Croatia,1
+Spain,Germany,1
+Spain,Portugal,1
+Spain,Russia,1
+Spain,Slovakia,1
+Spain,Sweden,1
+Spain,Thailand,1
+Spain,United Kingdom,1
+Sri Lanka,Cambodia,1
+Sri Lanka,Ecuador,1
+Sri Lanka,Ghana,1
+Sri Lanka,Italy,1
+Sweden,Austria,1
+Sweden,Estonia,1
+Switzerland,France,1
+Switzerland,Greece,1
+Taiwan,Israel,1
+Taiwan,Philippines,1
+Taiwan,Singapore,1
+Taiwan,South Africa,1
+Taiwan,Spain,1
+Thailand,Argentina,1
+Thailand,France,1
+Thailand,Ghana,1
+Thailand,Indonesia,1
+Thailand,Uganda,1
+Thailand,United Kingdom,1
+Tunisia,Argentina,1
+Tunisia,Israel,1
+Tunisia,Japan,1
+Tunisia,Mexico,1
+Tunisia,Peru,1
+Tunisia,Romania,1
+Turkey,Guatemala,1
+Turkey,Israel,1
+Turkey,Japan,1
+Turkey,Mexico,1
+Turkey,Peru,1
+Turkey,Russia,1
+Turkey,Slovakia,1
+Turkey,Uruguay,1
+Turkey,Vietnam,1
+US Virgin Islands,Israel,1
+Uganda,Brazil,1
+Uganda,Nigeria,1
+Uganda,South Africa,1
+Ukraine,Brazil,1
+Ukraine,Hungary,1
+Ukraine,Nigeria,1
+Ukraine,United States,1
+United Arab Emirates,Italy,1
+United Arab Emirates,Philippines,1
+United Arab Emirates,Senegal,1
+United Arab Emirates,Tunisia,1
+United Arab Emirates,United States,1
+United Kingdom,Australia,1
+United Kingdom,Belgium,1
+United Kingdom,Brazil,1
+United Kingdom,Bulgaria,1
+United Kingdom,Canada,1
+United Kingdom,Croatia,1
+United Kingdom,Faroe Islands,1
+United Kingdom,Finland,1
+United Kingdom,Iceland,1
+United Kingdom,Italy,1
+United Kingdom,Slovakia,1
+United States,Belgium,1
+United States,Czechia,1
+United States,Eswatini,1
+United States,Hong Kong,1
+United States,Hungary,1
+United States,Israel,1
+United States,Jordan,1
+United States,Latvia,1
+United States,Malta,1
+United States,Mongolia,1
+United States,Nigeria,1
+United States,Puerto Rico,1
+United States,Senegal,1
+United States,Slovenia,1
+United States,Taiwan,1
+United States,Ukraine,1
+Uruguay,Australia,1
+Uruguay,Canada,1
+Uruguay,India,1
+Uruguay,South Africa,1
+Uruguay,South Korea,1
+Uruguay,United States,1
+Vietnam,Thailand,1

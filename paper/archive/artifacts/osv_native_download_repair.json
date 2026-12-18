@@ -1,0 +1,31 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_osv_download_repair_20261120_212429",
+  "prepared": "/datastore/binhvp/DinhThienPhuc/runs/osv100k_data_repair_20261120_212429",
+  "images": "/datastore/binhvp/DinhThienPhuc/data/osv100k_images_20261120_140609",
+  "cached_images_retained": 126702,
+  "candidate_sha256": "3bbd98ae05b07067b06168810145c8c2ca2e132c2f4e4e8a19d15ab3344637b2",
+  "test_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f",
+  "tests": "................................                                         [100%]\n32 passed in 22.40s",
+  "sampling_unchanged": true,
+  "pretrained_weights_unchanged": true,
+  "jobs": {
+    "prepare": "81243",
+    "train": "81245"
+  },
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429",
+  "replaces_jobs": {
+    "prepare": "76768",
+    "train": "77504"
+  },
+  "submitted": true,
+  "submission_record": "/datastore/binhvp/DinhThienPhuc/logs/osv_native_download_repair_20261120_212429.submission.json",
+  "initialization": "original-streetclip-pretrained-osv-only",
+  "geoguessr_checkpoints_loaded": false,
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "stamp": "20261120_212429",
+  "source_archive_sha256": "8741f52076944652315aebbcdd2071ce7625e7788ab602e23a9a7f1831110722"
+}

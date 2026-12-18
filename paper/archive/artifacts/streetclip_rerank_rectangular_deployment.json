@@ -1,0 +1,12 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_streetclip_rerank_rectangular_20261111_175051",
+  "jobs": {
+    "rerank_rectangular": {
+      "job_id": "12718",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_rerank_rectangular_20261111_175051/rerank_rectangular",
+      "log": "/datastore/binhvp/DinhThienPhuc/logs/streetclip_rerank_rectangular_20261111_175051_rerank_rectangular_12718.out",
+      "queue": "12718|PENDING|(Priority)"
+    }
+  },
+  "visual_manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68"
+}

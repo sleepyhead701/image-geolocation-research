@@ -1,0 +1,5 @@
+{
+  "code": 0,
+  "out": "{\"mapped\": [\"France\", \"Japan\", \"Vietnam\", \"United States\", null, \"Aland\", \"Curacao\", null], \"geojson_labels\": 124}\n",
+  "err": ""
+}

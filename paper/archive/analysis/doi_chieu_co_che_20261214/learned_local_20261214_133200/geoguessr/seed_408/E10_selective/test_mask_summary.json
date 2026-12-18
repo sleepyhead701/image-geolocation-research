@@ -1,0 +1,8 @@
+{
+  "fraction_reranked": 0.06676439232409381,
+  "images_reranked": 501,
+  "labels_used_for_mask": false,
+  "gate_images_evaluated": 501,
+  "gate_execution_is_selective": true,
+  "note": "This experiment also evaluates full E9 as a separate ablation; that extra audit cost is not an E10 inference requirement"
+}

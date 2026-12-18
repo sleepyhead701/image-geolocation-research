@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-22",
+  "active_campaign": "F:\\geoguessr\\analysis\\geoguessr_report_20261120\\campaign_reduced_20261122.json",
+  "original_campaign_preserved": "F:\\geoguessr\\analysis\\geoguessr_report_20261120\\campaign.json",
+  "running_jobs_retained": [
+    "91730",
+    "91734"
+  ],
+  "cancelled_ids": [
+    "92171",
+    "91740",
+    "91742",
+    "91744",
+    "91746",
+    "91748",
+    "91750",
+    "91781",
+    "91783",
+    "91785",
+    "91787",
+    "91789",
+    "91791",
+    "91793",
+    "91845",
+    "91847",
+    "91849",
+    "91851",
+    "91873",
+    "91875",
+    "91877",
+    "91879",
+    "91881",
+    "91883",
+    "91965",
+    "91967",
+    "91969",
+    "94874"
+  ],
+  "automatic_full_report_cancelled": "92171",
+  "submit_more_jobs": false,
+  "instruction": "Finish the two current jobs. Do not resubmit postponed benchmark jobs without a new user request.",
+  "retained_models": [
+    "ours",
+    "llava_mistral",
+    "qwen4",
+    "qwen8"
+  ],
+  "additional_explicit_authorization_20261122": {
+    "job_id": "111559",
+    "task": "OSV-only training using configuration transferred from the best observed GeoGuessr StreetCLIP variant",
+    "one_job_only": true,
+    "wait_for_existing_jobs": [
+      "91734"
+    ],
+    "postponed_geoguessr_benchmarks_stay_cancelled": true,
+    "status": "CANCELLED_AT_USER_REQUEST",
+    "cancellation_date": "2026-11-23",
+    "resubmit_only_on_new_user_request": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-14T13:32:14.721014+07:00",
+  "slurm": {
+    "JobId": "405100",
+    "JobState": "PENDING",
+    "Reason": "Priority",
+    "SubmitTime": "2026-12-14T13:31:49",
+    "StartTime": "Unknown",
+    "EndTime": "Unknown",
+    "RunTime": "00:00:00",
+    "TimeLimit": "20:00:00",
+    "ReqTRES": "cpu=8,mem=48G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1",
+    "AllocTRES": "(null)",
+    "ExitCode": "0:0"
+  },
+  "logs": {}
+}

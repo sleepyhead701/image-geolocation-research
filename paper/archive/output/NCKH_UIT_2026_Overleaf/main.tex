@@ -1,0 +1,77 @@
+% !TeX program = pdflatex
+% Mẫu Overleaf do nhóm cung cấp, đối chiếu mẫu K01.KHCN.D02-NCKH-SV-TMĐT.
+% Năm, kinh phí và mốc tính 06 tháng theo thông báo UIT 13/08/2026.
+% Cập nhật thông tin sinh viên trong thong-tin.tex. Thư mục dự án có ref.bib.
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,graphicx,xcolor}
+\usepackage{array,tabularx,booktabs}
+\usepackage[left=25mm,right=20mm,top=18mm,bottom=20mm,footskip=10mm]{geometry}
+\usepackage{titlesec,enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[backend=biber,style=numeric,sorting=none,giveninits=true,
+  maxbibnames=4,minbibnames=1,doi=false,isbn=false,url=false]{biblatex}
+\addbibresource{ref.bib}
+\usepackage[unicode,hidelinks]{hyperref}
+\input{thong-tin}
+\hypersetup{pdftitle={\TenViet},pdfsubject={Thuyết minh đề tài nghiên cứu khoa học sinh viên UIT năm 2026},pdflang={vi-VN}}
+\definecolor{uit}{HTML}{114B82}
+\definecolor{lineblue}{HTML}{87A4C0}
+\definecolor{ink}{HTML}{182E43}
+\definecolor{pale}{HTML}{EFF5FA}
+\definecolor{muted}{HTML}{40576B}
+\definecolor{teal}{HTML}{116B65}
+\definecolor{lightteal}{HTML}{EAF6F3}
+\setcounter{secnumdepth}{-1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.06}
+\raggedbottom
+\titleformat{\section}{\Large\bfseries\color{uit}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\color{uit}}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{uit}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{7pt}{2pt}
+\setlist{leftmargin=1.7em,topsep=2pt,itemsep=3pt,parsep=0pt}
+\setlist[enumerate]{label=\textbf{\arabic*.}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\tieu}[1]{{\leavevmode\bfseries\color{ink}#1}}
+\newcommand{\ghichu}[1]{\par{\small\color{muted}#1\par}}
+\newcommand{\dien}[1]{\ifx#1\empty\dotfill\else #1\fi}
+\newcommand{\oDien}[2]{\makebox[#1][l]{\dien{#2}}}
+\newcommand{\ketqua}{\tieu{Kết quả dự kiến.} }
+\newcommand{\pp}{\tieu{Phương pháp thực hiện.} }
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\DeclareFieldFormat{title}{\href{\thefield{url}}{\textit{#1}}}
+\DeclareFieldFormat[inproceedings,misc]{title}{\href{\thefield{url}}{\textit{#1}}}
+\DeclareFieldFormat{booktitle}{#1}
+\renewbibmacro{in:}{}
+\renewcommand*{\bibfont}{\small}
+\setlength{\bibitemsep}{3pt}
+\setlength{\biblabelsep}{0.6em}
+\makeatletter
+\def\ps@uitpage{\def\@oddhead{}\let\@evenhead\@oddhead
+  \def\@oddfoot{\small\color{muted}\rlap{\raisebox{13pt}{\color{lineblue}\rule{\textwidth}{0.4pt}}}%
+  UIT\enspace\textbar\enspace Nghiên cứu khoa học sinh viên 2026\hfil\thepage}
+  \let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{uitpage}
+
+\begin{document}
+\input{phan-a}
+\clearpage
+\input{gioi-thieu}
+\clearpage
+\input{phuong-phap}
+\clearpage
+\input{kiem-chung}
+\clearpage
+\input{ke-hoach}
+\end{document}

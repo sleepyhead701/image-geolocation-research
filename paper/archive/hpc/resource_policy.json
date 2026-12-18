@@ -1,0 +1,672 @@
+{
+  "updated_on": "2026-12-13",
+  "source": "Explicit user instruction in this conversation",
+  "target_runtime_hours": [
+    18,
+    20
+  ],
+  "maximum_walltime_hours": 20,
+  "maximum_concurrent_project_jobs": 1,
+  "maximum_concurrent_gpus": 1,
+  "automatic_back_to_back_jobs": true,
+  "automatic_dependency_chains": false,
+  "automatic_requeue_or_resubmission": false,
+  "split_long_pipeline_into_automatic_jobs": false,
+  "next_run_requires_user_request": true,
+  "selection_rule": "Only choose pipelines with measured or credible estimated total runtime within 20 hours. A 20-hour timeout alone does not make an oversized pipeline suitable.",
+  "current_paper_campaign": {
+    "prepare_job": "311672",
+    "evaluate_job": "311674",
+    "status": "cancelled_before_start",
+    "reason": "Replace the automatic 15-pipeline chain with individually requested short runs"
+  },
+  "existing_lt_soups": {
+    "running_job": null,
+    "running_job_walltime_hours": 20,
+    "running_job_requeue": false,
+    "pending_job": "308698",
+    "pending_job_status": "held_by_user",
+    "pending_job_walltime_hours": 20,
+    "failed_job": "308696",
+    "failed_job_state": "FAILED",
+    "failure": "Three empty seed_407/features metadata files caused JSONDecodeError",
+    "recovery_job": "322256",
+    "recovery_status_at_submission": "PENDING",
+    "recovery_not_before_server_local": "2026-12-10T00:22:45",
+    "recovery_current_status": "COMPLETED"
+  },
+  "current_single_short_run": {
+    "job_id": "311897",
+    "pipeline": "streetclip_zeroshot",
+    "not_before_server_local": "2026-12-08T17:11:50",
+    "minimum_break_hours": 4,
+    "walltime_hours": 20,
+    "execution_budget_hours": 18,
+    "automatic_next_job": false,
+    "requeue": false,
+    "dependency": null,
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/streetclip_zeroshot_short_20261207_220538",
+    "output": "/datastore/binhvp/DinhThienPhuc/runs/streetclip_zeroshot_short_20261207_220538",
+    "authorization": "Explicit latest user request: redesign the job and run it",
+    "status_at_submission": "PENDING"
+  },
+  "recent_papers_request": {
+    "status": "not_submitted_disk_quota",
+    "new_job_ids": [],
+    "plonk_cpu_ready": true,
+    "gaea_download_failed_disk_quota": true,
+    "automatic_retry": false,
+    "preparation_receipt": "artifacts/recent_papers_short_20261207_preparation.json"
+  },
+  "lt_full_train_recovery": {
+    "job_id": "322256",
+    "failed_job": "308696",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948",
+    "output": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train",
+    "not_before_server_local": "2026-12-10T00:22:45",
+    "walltime_hours": 20,
+    "execution_budget_hours": 18,
+    "minimum_break_hours": 4,
+    "requeue": false,
+    "dependency": null,
+    "automatic_next_job": false,
+    "runtime_estimate_hours": [
+      5,
+      10
+    ],
+    "authorization": "Explicit user request on 2026-12-08: fix and resubmit if possible",
+    "current_status": "COMPLETED",
+    "latest_scheduling_receipt": "artifacts/lt_recovery_start_requested_20261209.json",
+    "latest_authorization": "User requested job 322256 to run first if its remaining runtime is short enough",
+    "started_at_server_local": "2026-12-10T00:30:16",
+    "ended_at_server_local": "2026-12-10T05:09:53",
+    "elapsed": "04:39:37",
+    "exit_code": "0:0"
+  },
+  "consistency_pilot": {
+    "job_id": "322883",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340",
+    "output": "/datastore/binhvp/DinhThienPhuc/runs/consistency_pilot_20261208_155340",
+    "seed": 406,
+    "arms": [
+      "baseline",
+      "consistency"
+    ],
+    "pilot_single_seed": true,
+    "execution_budget_hours": 18,
+    "walltime_hours": 20,
+    "minimum_break_hours": 4,
+    "requeue": false,
+    "dependency": null,
+    "automatic_next_job": false,
+    "not_before_server_local": "2026-12-09T11:41:30",
+    "distillation": false,
+    "authorization": "Explicit user request on 2026-12-08: run original baseline plus consistency in one job; distillation later",
+    "status_at_submission": "PENDING",
+    "current_status": "COMPLETED",
+    "started_at_server_local": "2026-12-09T11:41:31",
+    "maximum_end_at_server_local": "2026-12-10T07:41:31",
+    "node": "h200node02",
+    "latest_scheduling_receipt": "artifacts/job_order_consistency_first_20261209.json",
+    "latest_authorization": "Explicit user request on 2026-12-09: start job 322883 first",
+    "ended_at_server_local": "2026-12-09T20:20:45",
+    "elapsed": "08:39:14",
+    "exit_code": "0:0",
+    "results": "outputs/consistency_regularization_20261208/results/comparison.json",
+    "results_verification": "outputs/consistency_regularization_20261208/results/independent_verification.json"
+  },
+  "geographic_cue_pilot": {
+    "job_id": "352287",
+    "status": "COMPLETED",
+    "train_arms": [
+      "geographic_cues"
+    ],
+    "baseline_retraining": false,
+    "walltime_hours": 24,
+    "runtime_admission_gate": false,
+    "internal_timeout": null,
+    "gpu_count": 1,
+    "minimum_break_hours": 4,
+    "requeue": false,
+    "dependency": null,
+    "automatic_next_job": false,
+    "authorization": "Explicit user approval and 24-hour walltime instruction on 2026-12-10",
+    "approved_archive_sha256": "11224f52a215faa37fbd8c5bcf1b9bbb9f26600ffb3d735c0be7d336f8e3cfce",
+    "pending_receipt": "artifacts/geographic_cue_pilot_20261210.pending_submission.json",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2",
+    "output": "/datastore/binhvp/DinhThienPhuc/runs/geographic_cue_pilot_20261210_review_v2",
+    "submitted_at_utc": "2026-12-10T09:03:11.857516+00:00",
+    "started_at_server_local": "2026-12-10T16:03:26",
+    "maximum_end_at_server_local": "2026-12-11T16:03:26",
+    "node": "h200node02",
+    "deployment_receipt": "artifacts/geographic_cue_pilot_20261210.deployment.json",
+    "latest_status_receipt": "artifacts/geographic_cue_pilot_20261210.status.json",
+    "last_checked_at_local": "2026-12-10T16:06:41.391391+07:00",
+    "walltime_override": "Explicit user instruction: Slurm 24 hours for this job; no runtime forecasting or internal timeout",
+    "ended_at_server_local": "2026-12-10T19:34:01",
+    "elapsed": "03:30:35"
+  },
+  "explicit_ordered_dense_pair": {
+    "authorization": "User explicitly requested creation and submission of exactly two ordered jobs in this conversation on 2026-12-11",
+    "uniform_job": "369705",
+    "xai_job": "369707",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500",
+    "output_root": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500",
+    "baseline_run": "lt_soups_matched_ablations_20261207_164003_full_train",
+    "baseline_macro_f1_mean": 0.6528757056427338,
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "trainable": "New dense auxiliary head only; frozen encoder/global head/local reranker",
+    "maximum_concurrent_gpus": 1,
+    "gpu_profile": "2g.35gb",
+    "walltime_hours_each": 20,
+    "execution_budget_hours_each": 18,
+    "minimum_break_hours": 4,
+    "release_guard_minutes": 5,
+    "xai_dependency": "afterok:369705",
+    "xai_initially_held": true,
+    "xai_release": "Uniform successful completion releases the already submitted XAI job with delayed eligibility; XAI startup also checks >=4h since uniform EndTime",
+    "general_automatic_chain_restriction_unchanged": true,
+    "automatic_additional_jobs": false,
+    "requeue": false,
+    "node_local_ephemeral_caches": true,
+    "permanent_outputs": "Heads, predictions, metrics, validation selections and feature hash manifests",
+    "startup_status_receipt": "artifacts\\fulltrain_dense_pair_20261211_204500\\startup_status.json",
+    "deployment_receipt": "artifacts\\fulltrain_dense_pair_20261211_204500\\deployment.json",
+    "uniform_status_at_check": "COMPLETED",
+    "xai_status_at_check": "COMPLETED",
+    "old_random_308698_untouched": true,
+    "latest_status_receipt": "artifacts/slurm_status_20261212/results_and_logs.json"
+  },
+  "quota_cleanup_authorization": {
+    "authorization": "User instruction on 2026-12-11: if disk quota is exceeded, consider removing unnecessary files",
+    "scope": "Project-owned temporary/download caches and staging archives after inspection",
+    "preserve": [
+      "datasets",
+      "usable model weights",
+      "trained checkpoints",
+      "predictions and metrics",
+      "research reports",
+      "installed environments",
+      "source snapshots and current/held job inputs"
+    ],
+    "last_cleanup_receipt": "analysis/quota_cleanup_20261211/receipt.json",
+    "last_cleanup_at_utc": "2026-12-11T13:48:23.161390+00:00",
+    "files_removed": 182,
+    "allocated_bytes_removed": 154640384,
+    "staging_archive_rule": "Deleted server copies only after confirming SHA256-identical local backups; active pair and held Random staging retained",
+    "pip_rule": "Only download/wheel cache files older than 72h; package installation directories untouched",
+    "automatic_background_cleanup_created": false
+  },
+  "explicit_ordered_clahe_pair": {
+    "authorization": "Explicit user request on 2026-12-12: (3) 65.29% + CLAHE, then (4) uniform dense + CLAHE. Exactly two jobs; one MIG 35GB at a time, at least 4h GPU-free between them, 20h walltime each, no automatic additional jobs or requeue.",
+    "clahe_job": "379555",
+    "uniform_clahe_job": "379557",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_pair_20261212_122951",
+    "output_root": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_clahe_pair_20261212_122951",
+    "baseline_macro_f1_mean": 0.6528757056427338,
+    "uniform_reference_job": "369705",
+    "uniform_reference_macro_f1_mean": 0.6571529705982385,
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "trainable": {
+      "clahe": "Only a new CLAHE auxiliary head; original encoder and heads frozen",
+      "uniform_clahe": "No training; reuse completed uniform head and new CLAHE head; choose fusion weights on validation"
+    },
+    "maximum_concurrent_gpus": 1,
+    "gpu_profile": "2g.35gb",
+    "walltime_hours_each": 20,
+    "execution_budget_hours_each": 18,
+    "minimum_break_hours": 4,
+    "release_guard_minutes": 5,
+    "second_dependency": "afterok:379555",
+    "second_initially_held": true,
+    "previous_job": "369707",
+    "first_stage_also_checks_four_hour_break_after_previous_job": true,
+    "second_release": "After successful CLAHE job: afterok dependency, delayed eligibility by 4h05m; startup independently checks >=4h after the actual EndTime.",
+    "requeue": false,
+    "automatic_additional_jobs": false,
+    "node_local_ephemeral_caches": true,
+    "permanent_outputs": "Heads, predictions, metrics, CLAHE validation/test class scores and feature hash manifests",
+    "old_random_308698_untouched": true,
+    "deployment_receipt": "artifacts/fulltrain_clahe_pair_20261212_122951/deployment.json",
+    "cpu_preflight_tests_passed": 29,
+    "submitted_at_server_local": "2026-12-12T12:31:25.566739",
+    "clahe_status_at_check": "COMPLETED",
+    "uniform_clahe_status_at_check": "COMPLETED",
+    "startup_status_receipt": "artifacts\\fulltrain_clahe_pair_20261212_122951\\startup_status.json",
+    "last_checked_at_server_local": "2026-12-13T00:16:15.031526+07:00",
+    "clahe_ended_at_server_local": "2026-12-12T19:42:17",
+    "clahe_elapsed": "04:54:37",
+    "clahe_macro_f1_mean": 0.6528757056427338,
+    "clahe_selected_weights": {
+      "406": 0.0,
+      "407": 0.0,
+      "408": 0.0
+    },
+    "clahe_selected_epochs": {
+      "406": 0,
+      "407": 0,
+      "408": 0
+    },
+    "uniform_clahe_not_before_server_local": "2026-12-12T23:47:17",
+    "latest_status_receipt": "artifacts/job_status_checks/status_20261213_001614.json",
+    "uniform_clahe_ended_at_server_local": "2026-12-13T00:12:14",
+    "uniform_clahe_elapsed": "00:24:38",
+    "uniform_clahe_reported_macro_f1_mean": 0.6606416399956396,
+    "uniform_clahe_result_status": "provisional_checkpoint_selection_issue",
+    "uniform_clahe_audit": "artifacts/fulltrain_clahe_pair_20261212_122951/combination_interpretation_20261213.json",
+    "superseded_by_retry_pair": [
+      "387106",
+      "387108"
+    ]
+  },
+  "explicit_candidate_study_20261212": {
+    "authorization": "Explicit user request on 2026-12-12: one candidate-aware ranking-loss job, one adaptive candidate selection job, and one combining both. Adaptive first as requested preference, then ranking, then combined. Exactly three new jobs, after existing CLAHE pair; one project allocation at a time and >=4h GPU-free between jobs. No requeue or extra Slurm jobs.",
+    "jobs": {
+      "adaptive": {
+        "job_id": "381644",
+        "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_adaptive.sbatch",
+        "comment": "candidate_study_20261212_154729_adaptive"
+      },
+      "ranking": {
+        "job_id": "381646",
+        "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_ranking.sbatch",
+        "comment": "candidate_study_20261212_154729_ranking"
+      },
+      "combined": {
+        "job_id": "381648",
+        "batch": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/run_combined.sbatch",
+        "comment": "candidate_study_20261212_154729_combined"
+      }
+    },
+    "order": [
+      "adaptive",
+      "ranking",
+      "combined"
+    ],
+    "previous_job": "387108",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729",
+    "output_root": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729",
+    "baseline_macro_f1_mean": 0.6571529705982385,
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "encoder_retraining": false,
+    "ranking_arms": [
+      "la_control",
+      "listwise",
+      "pairwise"
+    ],
+    "ranking_alpha": 0.5,
+    "ranking_margin": 1.0,
+    "hard_negatives": 2,
+    "epochs_per_ranking_arm": 60,
+    "candidate_policies": [
+      "B0_top5",
+      "B1_top10",
+      "B2_top20",
+      "B3_all124",
+      "B4_adaptive"
+    ],
+    "candidate_pools": "Global prefixes reranked by G+lambda*L+beta*D; all return five predictions",
+    "adaptive_is_heuristic": true,
+    "conformal_coverage_guarantee": false,
+    "gpu_profile": "One MIG 2g.35gb for adaptive/ranking; combined is CPU-only",
+    "maximum_concurrent_project_jobs": 1,
+    "maximum_concurrent_gpus": 1,
+    "walltime_hours_each": 20,
+    "execution_budget_hours_each": 18,
+    "minimum_break_hours": 0,
+    "release_guard_minutes": 0,
+    "requeue": false,
+    "automatic_additional_slurm_jobs": false,
+    "scheduler_tag": "phuc_candidate_study_20261212_154729",
+    "scheduler_expiry": "2026-12-27T15:48:56.994611",
+    "scheduler_gpu_used": false,
+    "scheduler_scope": "Native Slurm afterok dependencies; no artificial cooldown; original cron entry removed",
+    "scheduler_registration": {
+      "registered": false,
+      "mechanism": "native Slurm afterok",
+      "old_cron_entry_removed": true
+    },
+    "cpu_tests_passed": 43,
+    "deployment_receipt": "artifacts\\candidate_study_20261212_154729\\deployment.json",
+    "submitted_at_server_local": "2026-12-12T15:48:57.508272",
+    "last_checked_at_server_local": "2026-12-13T12:27:13.203882+07:00",
+    "status_receipt": "artifacts\\job_status_checks\\status_20261213_122713.json",
+    "states": {
+      "381644": "COMPLETED",
+      "381646": "COMPLETED",
+      "381648": "COMPLETED"
+    },
+    "scheduling_update": "Latest user instruction on 2026-12-13: after the two corrected CLAHE jobs, continue the three remaining candidate jobs without four-hour breaks; still one project allocation / one MIG at a time.",
+    "candidate_gate_receipt": "artifacts\\fulltrain_clahe_v2_pair_20261213_003250\\deployment.json",
+    "user_waived_four_hour_break": true,
+    "initial_scheduler_registration": {
+      "registered": true,
+      "unrelated_entries_unchanged": true,
+      "prior_crontab_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tag": "phuc_candidate_study_20261212_154729",
+      "new_slurm_jobs_submitted": 0,
+      "gpu_used": false
+    },
+    "no_break_receipt": "artifacts\\candidate_study_20261212_154729\\no_break_20261213_004228\\receipt.json",
+    "completion_accounting": {
+      "381644": {
+        "JobIDRaw": "381644",
+        "JobName": "phuc_cand_adaptive",
+        "State": "COMPLETED",
+        "Start": "2026-12-13T05:35:05",
+        "End": "2026-12-13T05:58:35",
+        "Elapsed": "00:23:30",
+        "ExitCode": "0:0"
+      },
+      "381646": {
+        "JobIDRaw": "381646",
+        "JobName": "phuc_cand_ranking",
+        "State": "COMPLETED",
+        "Start": "2026-12-13T05:59:05",
+        "End": "2026-12-13T07:19:43",
+        "Elapsed": "01:20:38",
+        "ExitCode": "0:0"
+      },
+      "381648": {
+        "JobIDRaw": "381648",
+        "JobName": "phuc_cand_combined",
+        "State": "COMPLETED",
+        "Start": "2026-12-13T07:19:43",
+        "End": "2026-12-13T07:19:58",
+        "Elapsed": "00:00:15",
+        "ExitCode": "0:0"
+      }
+    },
+    "all_requested_jobs_completed": true
+  },
+  "explicit_clahe_retry_20261213": {
+    "authorization": "Explicit user request on 2026-12-13: fix the epoch-zero CLAHE component bug, rerun both CLAHE jobs and let validation reselect weights; submit and run immediately with no four-hour break. Exactly two retry jobs, sequential, one MIG 35GB at a time. Prioritize these before the held candidate jobs. The no-break exception applies to this retry pair.",
+    "jobs": {
+      "clahe": {
+        "job_id": "387106",
+        "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_v2_pair_20261213_003250/run_clahe.sbatch",
+        "comment": "fulltrain_clahe_v2_pair_20261213_003250_clahe"
+      },
+      "uniform_clahe": {
+        "job_id": "387108",
+        "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_v2_pair_20261213_003250/run_uniform_clahe.sbatch",
+        "comment": "fulltrain_clahe_v2_pair_20261213_003250_uniform_clahe"
+      }
+    },
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_v2_pair_20261213_003250",
+    "output_root": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_clahe_v2_pair_20261213_003250",
+    "supersedes_jobs": [
+      "379555",
+      "379557"
+    ],
+    "minimum_break_seconds": 0,
+    "user_waived_four_hour_break": true,
+    "no_break_override_scope": "Latest user extends zero-break sequence through the three candidate jobs",
+    "maximum_concurrent_project_jobs": 1,
+    "maximum_concurrent_gpus": 1,
+    "gpu_profile": "2g.35gb",
+    "walltime_hours_each": 20,
+    "execution_budget_hours_each": 18,
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "encoder_retraining": false,
+    "uniform_retraining": false,
+    "clahe_head_epochs": 60,
+    "bug_fix": "Select and retain a trained CLAHE head independently of lambda0 deployment fallback; reject epoch0/zero-step/unchanged-initialization components before inference and fusion",
+    "validation_selection": "Positive-weight validation chooses best trained epoch; standalone and joint weights are selected by validation with lambda0 still allowed; all three seeds sealed before test",
+    "second_dependency": "afterok:387106",
+    "both_jobs_released": true,
+    "requeue": false,
+    "automatic_additional_jobs": false,
+    "candidate_chain_new_predecessor": "387108",
+    "candidate_schedule_gate": {
+      "candidate_jobs": [
+        "381644",
+        "381646",
+        "381648"
+      ],
+      "new_predecessor": "387108",
+      "candidate_first_job": "381644",
+      "candidate_chain_backup": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729/schedule_before_fulltrain_clahe_v2_pair_20261213_003250.json",
+      "candidate_algorithm_unchanged": true,
+      "unrelated_jobs_modified": false
+    },
+    "cpu_tests_passed": 52,
+    "actual_epoch0_components_rejected": [
+      406,
+      407,
+      408
+    ],
+    "old_results_unchanged": true,
+    "old_random_308698_untouched": true,
+    "deployment_receipt": "artifacts\\fulltrain_clahe_v2_pair_20261213_003250\\deployment.json",
+    "submitted_at_server_local": "2026-12-13T00:34:37.658794",
+    "last_checked_at_server_local": "2026-12-13T12:27:13.203882+07:00",
+    "states": {
+      "387106": "COMPLETED",
+      "387108": "COMPLETED"
+    },
+    "startup_status_receipt": "artifacts\\fulltrain_clahe_v2_pair_20261213_003250\\startup_status.json",
+    "later_override_receipt": "artifacts\\candidate_study_20261212_154729\\no_break_20261213_004228\\receipt.json",
+    "status_receipt": "artifacts\\job_status_checks\\status_20261213_122713.json",
+    "completion_accounting": {
+      "387106": {
+        "JobIDRaw": "387106",
+        "JobName": "phuc_clahe_v2",
+        "State": "COMPLETED",
+        "Start": "2026-12-13T00:35:06",
+        "End": "2026-12-13T05:10:51",
+        "Elapsed": "04:35:45",
+        "ExitCode": "0:0"
+      },
+      "387108": {
+        "JobIDRaw": "387108",
+        "JobName": "phuc_uni_clahe_v2",
+        "State": "COMPLETED",
+        "Start": "2026-12-13T05:11:05",
+        "End": "2026-12-13T05:34:53",
+        "Elapsed": "00:23:48",
+        "ExitCode": "0:0"
+      }
+    },
+    "all_requested_jobs_completed": true
+  },
+  "back_to_back_authorized_scope": [
+    "387106",
+    "387108",
+    "381644",
+    "381646",
+    "381648"
+  ],
+  "latest_break_override": {
+    "authorization": "Latest user instruction on 2026-12-13: after the two corrected CLAHE jobs, continue the three remaining candidate jobs without four-hour breaks; still one project allocation / one MIG at a time.",
+    "minimum_break_seconds": 0,
+    "scope": "Remaining already-authorized five-job sequence; no new job submissions or automatic retries",
+    "receipt": "artifacts\\candidate_study_20261212_154729\\no_break_20261213_004228\\receipt.json"
+  },
+  "current_baseline": {
+    "baseline_id": "streetclip_fulltrain_ema_uniform_top10_20261213",
+    "status": "frozen_current_baseline",
+    "authorization": "User explicitly requested to finalize the highest current baseline on 2026-12-13",
+    "config": "configs/current_best_baseline.json",
+    "manifest": "artifacts/current_baseline_top10_20261213/baseline_manifest.json",
+    "job_id": "381644",
+    "policy": "B1_top10",
+    "macro_f1_mean": 0.6572750820143741,
+    "macro_f1_sample_sd": 0.0029160609889093314,
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "test_images": 7504,
+    "independent_prediction_audit": "artifacts/current_baseline_top10_20261213/independent_audit.json",
+    "frozen_at_server_local": "2026-12-13T12:42:53.205220+07:00"
+  },
+  "research_direction_decision": {
+    "adaptive_candidate_selection": "Closed as independent direction by user; preserve completed experiments as evidence",
+    "decision_file": "configs/research_decisions_20261213.json",
+    "next_focus": "Visual evidence for candidate discrimination; no new jobs authorized by this conclusion",
+    "frozen_baseline_unchanged": "streetclip_fulltrain_ema_uniform_top10_20261213"
+  },
+  "discriminative_local_evidence_phase1": {
+    "authorization": "User request on 2026-12-13: read the local-evidence illustration, find related papers, implement and submit hypothesis-testing experiments. Phase 1 E0-E5 runs first without neural attention training, using frozen Top10 baseline/three seeds/cache. This authorizes exactly one CPU-only Slurm study now, no automatic follow-up jobs.",
+    "job_id": "391711",
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/discriminative_local_20261213_154254",
+    "output_root": "/datastore/binhvp/DinhThienPhuc/runs/discriminative_local_20261213_154254",
+    "baseline_id": "streetclip_fulltrain_ema_uniform_top10_20261213",
+    "baseline_macro_f1_mean": 0.6572750820143741,
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "candidate_count": 10,
+    "final_prediction_count": 5,
+    "variants": [
+      "E0_baseline",
+      "E0_retuned",
+      "E1_mean",
+      "E2_max",
+      "E3_pair_uniform",
+      "E4_pair_softmax",
+      "E5_pair_softmax_plus_lme"
+    ],
+    "gpu_requested": false,
+    "cpus": 4,
+    "memory": "16G",
+    "walltime_hours": 20,
+    "execution_budget_hours": 18,
+    "no_encoder_or_head_training": true,
+    "no_new_image_extraction": true,
+    "test_used_for_selection": false,
+    "cpu_tests_passed": 22,
+    "actual_validation_timing_probe": {
+      "real_validation_images": 7495,
+      "crop_logit_shape": [
+        7495,
+        4,
+        10
+      ],
+      "validation_load_seconds": 1.5283192379865795,
+      "grid_candidates_timed": 49,
+      "grid_seconds": 0.25553071103058755,
+      "conservative_total_seconds": 169.00351617950946,
+      "test_data_used": false,
+      "cpu_only": true,
+      "e3_uniform_identity_passed": true,
+      "max_cpu_lme_roundoff": 4.969818592215347e-07
+    },
+    "no_requeue": true,
+    "automatic_follow_up_jobs": false,
+    "old_random_308698_untouched": true,
+    "deployment_receipt": "artifacts\\discriminative_local_20261213_154254\\deployment.json",
+    "literature_note": "research/discriminative_local_evidence_20261213.txt",
+    "submitted_at_server_local": "2026-12-13T15:44:20.393428+07:00",
+    "status_at_check": "COMPLETED",
+    "started_at_server_local": "2026-12-13T15:44:44",
+    "last_checked_at_server_local": "2026-12-13T15:45:50.781047+07:00",
+    "startup_status_receipt": "artifacts\\discriminative_local_20261213_154254\\startup_status.json",
+    "exit_code": "0:0",
+    "ended_at_server_local": "2026-12-13T15:45:09",
+    "elapsed": "00:00:25",
+    "completion_receipt": "artifacts\\discriminative_local_20261213_154254\\complete.json",
+    "latest_status_receipt": "artifacts\\discriminative_local_20261213_154254\\latest_status.json",
+    "independent_audit_receipt": "artifacts\\discriminative_local_20261213_154254\\independent_results_audit.json",
+    "prediction_rows_independently_checked": 157584,
+    "result_summary": {
+      "E0_baseline": {
+        "macro_f1_supported_mean": 0.6572750820143741,
+        "macro_f1_supported_std": 0.0029160609889093314,
+        "top1_accuracy_mean": 0.8782427149964463,
+        "top5_accuracy_mean": 0.9819651741293532,
+        "macro_f1_1-19_mean": 0.4259920634920635
+      },
+      "E1_mean": {
+        "macro_f1_supported_mean": 0.6518976066983071,
+        "macro_f1_supported_std": 0.0076848524880014256,
+        "top1_accuracy_mean": 0.8776208244491827,
+        "top5_accuracy_mean": 0.9822316986496091,
+        "macro_f1_1-19_mean": 0.41488095238095235
+      },
+      "E2_max": {
+        "macro_f1_supported_mean": 0.6553989494800857,
+        "macro_f1_supported_std": 0.004711608813272747,
+        "top1_accuracy_mean": 0.8780206112295664,
+        "top5_accuracy_mean": 0.9815653873489695,
+        "macro_f1_1-19_mean": 0.419047619047619
+      },
+      "E3_pair_uniform": {
+        "macro_f1_supported_mean": 0.6518976066983071,
+        "macro_f1_supported_std": 0.0076848524880014256,
+        "top1_accuracy_mean": 0.8776208244491827,
+        "top5_accuracy_mean": 0.9822316986496091,
+        "macro_f1_1-19_mean": 0.41488095238095235
+      },
+      "E4_pair_softmax": {
+        "macro_f1_supported_mean": 0.6554849250787252,
+        "macro_f1_supported_std": 0.0009832048851891137,
+        "top1_accuracy_mean": 0.8781094527363184,
+        "top5_accuracy_mean": 0.9820095948827292,
+        "macro_f1_1-19_mean": 0.42876984126984125
+      },
+      "E5_pair_softmax_plus_lme": {
+        "macro_f1_supported_mean": 0.6562740738754418,
+        "macro_f1_supported_std": 0.0025449304019867208,
+        "top1_accuracy_mean": 0.8779317697228145,
+        "top5_accuracy_mean": 0.9818763326226012,
+        "macro_f1_1-19_mean": 0.4283068783068783
+      },
+      "E0_retuned": {
+        "macro_f1_supported_mean": 0.6572750820143741,
+        "macro_f1_supported_std": 0.0029160609889093314,
+        "top1_accuracy_mean": 0.8782427149964463,
+        "top5_accuracy_mean": 0.9819651741293532,
+        "macro_f1_1-19_mean": 0.4259920634920635
+      }
+    },
+    "selected_method_by_validation": "E5_pair_softmax_plus_lme",
+    "baseline_promoted": false,
+    "baseline_retained_macro_f1_mean": 0.6572750820143741,
+    "result_note": "artifacts\\discriminative_local_20261213_154254\\KET_QUA_VA_CACH_DOC.txt"
+  },
+  "learned_local_evidence_phase2": {
+    "authorization": "Complete the original E6-E10/OSV scope after user challenged the E0-E5-only execution. Prior one-CPU-only restriction was agent interpretation, not a user cancellation.",
+    "status": "PENDING",
+    "job_id": "405100",
+    "new_jobs_submitted": 1,
+    "one_mig_profile": "2g.35gb",
+    "maximum_concurrent_project_jobs": 1,
+    "walltime_hours": 20,
+    "execution_timeout_hours": 18,
+    "no_requeue": true,
+    "automatic_extra_jobs": false,
+    "baseline_unchanged": true,
+    "osv_scope": "Existing spatial 100k/10k/10k subset, no compatible dense head, legacy views preserved; not full OSV-5M",
+    "local_tests_passed": 32,
+    "receipt": "artifacts/learned_local_20261214_133200/deployment.json",
+    "scope_audit": "artifacts\\learned_local_20261214_125000\\KIEM_TRA_PHAM_VI.txt",
+    "preflight_passed": true,
+    "source": "/datastore/binhvp/DinhThienPhuc/projects/learned_local_20261214_133200",
+    "output_root": "/datastore/binhvp/DinhThienPhuc/runs/learned_local_20261214_133200",
+    "submitted_at_server_local": "2026-12-14T13:31:49.001811+07:00",
+    "latest_status": "artifacts/learned_local_20261214_133200/latest_status.json",
+    "snapshot_sha256": "f263c6ed63de24a9c538eb45b76dc080802ebfa216860bd77e177d32a5085cdd",
+    "osv_checkpoint_restore_verified": true
+  }
+}

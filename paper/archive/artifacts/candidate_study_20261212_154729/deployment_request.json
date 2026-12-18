@@ -1,0 +1,124 @@
+{
+  "root": "/datastore/binhvp/DinhThienPhuc",
+  "base_run": "/datastore/binhvp/DinhThienPhuc/runs/lt_soups_matched_ablations_20261207_164003_full_train",
+  "uniform_run": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_dense_pair_20261211_204500/uniform_dense",
+  "expected_uniform": {
+    "406": {
+      "inference.pt": {
+        "sha256": "b9734e38b64f07e6ea8d9d87c0bf20fe4b4156248a5a1d9346572eef6e8b1635",
+        "bytes": 384937
+      },
+      "auxiliary/best.pt": {
+        "sha256": "ede0cd15dcad779930edc3a4615b964182a714b3e7fac11ff7999586faccfde2",
+        "bytes": 383401
+      },
+      "selection_sealed_before_test.json": {
+        "sha256": "c763ff7f4dc0db7e4841684db3773e1fb25788aaeffe7c3816e14793a0bae9ea",
+        "bytes": 897
+      },
+      "uniform_dense/test/predictions.csv": {
+        "sha256": "20953f066c6526dc6c62c9acdef92e5310f59c177e28b64870e5b8d7ed67f72d",
+        "bytes": 1961414
+      },
+      "uniform_dense/test/metrics.json": {
+        "sha256": "9003c8352b8704c2f90ecbbacb5462da35cb1f28445bab8b0faa9cb6d2da5708",
+        "bytes": 2432
+      }
+    },
+    "407": {
+      "inference.pt": {
+        "sha256": "15d920a2a1f43b1fdfa550bbef66a990e02433cb1efd06a4c7ef5f3ff86608fe",
+        "bytes": 384937
+      },
+      "auxiliary/best.pt": {
+        "sha256": "6c03b84d2c2e7b977923648c6f9841b442aab63c080d407a1425f1bc776e21ee",
+        "bytes": 383401
+      },
+      "selection_sealed_before_test.json": {
+        "sha256": "d9882e8530eda3f0b0a7236ed0f75c76fbf0f92a2c3eec7e55a8fc6b0fb9b8db",
+        "bytes": 895
+      },
+      "uniform_dense/test/predictions.csv": {
+        "sha256": "ecae763f63f38e5d818e6a2184086b5f08dc1f8dff5c98134e2e067261f6a32e",
+        "bytes": 1966014
+      },
+      "uniform_dense/test/metrics.json": {
+        "sha256": "fabfe93a43bc90d9afa4431e981e59601f4df835e3ceb6133e2cde74c094f7f4",
+        "bytes": 2430
+      }
+    },
+    "408": {
+      "inference.pt": {
+        "sha256": "60ce44805e36d90383e52bf59a2ebb0658663d497343e6ce1dd50a6f28c594ae",
+        "bytes": 384937
+      },
+      "auxiliary/best.pt": {
+        "sha256": "d607f12f60881d0812c7afe18b61cf0ce91b6a90bcc22e6123e18ec480ebf784",
+        "bytes": 383401
+      },
+      "selection_sealed_before_test.json": {
+        "sha256": "4d2c17206a1e6aee489af1f7d9750789861446887b2771af74ee836a7bd69ac4",
+        "bytes": 897
+      },
+      "uniform_dense/test/predictions.csv": {
+        "sha256": "31118941c6f79400de37b93076263313560047625d719ddedfe401b429375b0a",
+        "bytes": 1961622
+      },
+      "uniform_dense/test/metrics.json": {
+        "sha256": "239a327d25cd064941431f00a99605f8bc19ceb7c76df22037c73a483dabb0d3",
+        "bytes": 2434
+      }
+    }
+  },
+  "expected_inputs": {
+    "406": {
+      "inference.pt": "31c13617e28bdfb40d0f61445e9f122f1c21fbce9a934625053b96a2e3ee7b52",
+      "features/global.npy": "ab442a120b6e145a8973ef02733ff0afb1eec99d9285c09c2d2c2fd0784c05f6",
+      "features/crops.npy": "6cce89bcc400548608d716d620a54b0a13b316aad44c2b93f639df336b5aef3a",
+      "features/paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d",
+      "features/complete.json": "f3512567837229d525a6f3a4edda63a568c142ba66fd4728c840b23ad9041166",
+      "features/spec.json": "969a390076f7fbb20511ede659f8d2fa9a2aec51fb2793fe4ecd7ef0c3bf6fdf",
+      "training_complete.json": "0c8815bffd8d7a9c01632ee3ca437dea63707d4dedef264cb563f392c2f2dce4",
+      "ltsoups_rerank/test/metrics.json": "04f762c6cb219919291b42045b2e43d386f7912a247f4cb9f4068f06d5ca60e6",
+      "ltsoups_rerank/test/predictions.csv": "59cf574d23d56301c2129ebc2fe711670b502767045072b1b64e95c2908f812e"
+    },
+    "407": {
+      "inference.pt": "b8aa0201411432daa81d4480700265fbedff8781fddd9035d9b272197c120a6a",
+      "features/global.npy": "aaf0a7a73df57cc4f792d898b0db2a7667034257a632e40aae4d5fbaec16be67",
+      "features/crops.npy": "2f14848206766d7afe92c255facffe733b39bdcad01dcb810fc462c8151339e9",
+      "features/paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d",
+      "features/complete.json": "d9eee6a05a962e4268fda1df4114d8265fe17142776ee0d13e968e5179e7ce0d",
+      "features/spec.json": "84df2c894b438f1f86316065f5fcca04c06daeb09f2ede8c0d9ebabd99762d94",
+      "training_complete.json": "d4aacd8ff8519248f2086027a6fee9817d7d56927da061716c46300074436e5e",
+      "ltsoups_rerank/test/metrics.json": "a31a7a391e1fd85e7735ee4fb8fd292334bf8aa3abb2fd3d52b01439b48f5302",
+      "ltsoups_rerank/test/predictions.csv": "3c447ddbb0e6a6a3578a1940d3d61a3b472383cac8b4cce69dc9ada8f0e28a3d"
+    },
+    "408": {
+      "inference.pt": "31aa20835eea8efdd7ea7d2c2973e6f049bae74979331850552c72fd521fefae",
+      "features/global.npy": "2472be7c0b13b7109950b87253b084ae64e1f6559c387da9f330e021f817be9c",
+      "features/crops.npy": "5235517dbaba88d27da57e3715ebeeb3f825f9d70568821c7ac4c1ac94827d67",
+      "features/paths.json": "f2fe968dca42560164b59a794a8fe96586dfa5db84c414c6a00e40bd4be1498d",
+      "features/complete.json": "67cbc0399810239f378c149ebcd5febdb7db8dad725a6fb2861924851081a083",
+      "features/spec.json": "5c467611cf69744259ca9ce66c1e1e25434dc412d59084838c3be02541c0a95d",
+      "training_complete.json": "850c277f636ee1446f321ecb6d483a4c036023eec7ee32d233a110e33aa3e18e",
+      "ltsoups_rerank/test/metrics.json": "897a5fb1c0aa2c64b48752786cd97a453c37512a85683fecde90d39464e4baf8",
+      "ltsoups_rerank/test/predictions.csv": "e33bfbca348fa597c321f3cf5b56d50b2dd7d4537e204422e5cbd4fe87020bcf"
+    }
+  },
+  "models_root": "/datastore/binhvp/DinhThienPhuc/models/foundation_v3",
+  "study_id": "candidate_study_20261212_154729",
+  "output_root": "/datastore/binhvp/DinhThienPhuc/runs/candidate_study_20261212_154729",
+  "prepared": "/datastore/binhvp/DinhThienPhuc/projects/candidate_study_20261212_154729/artifacts/streetclip_visual_split_20261110",
+  "batch_size": 4,
+  "workers": 4,
+  "epochs": 60,
+  "ranking_alpha": 0.5,
+  "margin": 1.0,
+  "hard_negatives": 2,
+  "authorization": "Explicit user request on 2026-12-12: one candidate-aware ranking-loss job, one adaptive candidate selection job, and one combining both. Adaptive first as requested preference, then ranking, then combined. Exactly three new jobs, after existing CLAHE pair; one project allocation at a time and >=4h GPU-free between jobs. No requeue or extra Slurm jobs.",
+  "protocol": "Base 65.29% plus completed uniform head (65.72% reference). Encoder frozen. Adaptive uses frozen G+lambda*L+beta*D and global Top5/10/20/all or heuristic K. Ranking jointly warm-starts local/dense head copies: LA-CE124 control and LA-CE124+0.5*listwise/pairwise raw-score Top5 loss, only eligible train examples. Combined reuses selected ranking score tables on CPU. Validation-only selections across all three seeds before test.",
+  "references": {
+    "GeoRanker": "https://proceedings.nips.cc/paper_files/paper/2025/hash/19b30d80dbb996efe36fd51a702800b7-Abstract-Conference.html",
+    "relationship": "Inspired country-level ranking experiment, not a reproduction of GeoRanker GPS/VLM distance ranking; adaptive heuristic has no conformal coverage guarantee."
+  }
+}

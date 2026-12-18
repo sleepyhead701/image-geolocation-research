@@ -1,0 +1,26 @@
+{
+  "path": "/datastore/binhvp/DinhThienPhuc/envs/lt_soups_deps_20261201",
+  "versions": {
+    "numpy": "1.26.4",
+    "torch": "2.9.1+cu128",
+    "scipy": "1.16.3",
+    "sklearn": "1.8.0",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "wheel_sha256": {
+    "joblib-1.5.2-py3-none-any.whl": "4e1f0bdbb987e6d843c70cf43714cb276623def372df3c22fe5266b2670bc241",
+    "scikit_learn-1.8.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "a0bcfe4d0d14aec44921545fd2af2338c7471de9cb701f1da4c9d85906ab847a",
+    "scipy-1.16.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": "72d1717fd3b5e6ec747327ce9bda32d5463f472c9dce9f54499e81fbd50245a1",
+    "threadpoolctl-3.6.0-py3-none-any.whl": "43a0b8fd5a2928500110039e43a5eed8480b918967083ea48dc3ab9f13c4a7fb"
+  },
+  "baseline_environment_unchanged": true,
+  "baseline": {
+    "numpy": "1.26.4",
+    "torch": "2.9.1+cu128",
+    "scipy": "1.17.1",
+    "numpy_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/numpy/__init__.py",
+    "torch_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/torch/__init__.py",
+    "scipy_path": "/datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages/scipy/__init__.py"
+  }
+}

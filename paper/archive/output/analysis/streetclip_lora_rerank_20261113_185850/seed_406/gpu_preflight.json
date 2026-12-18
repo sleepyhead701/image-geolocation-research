@@ -1,0 +1,10 @@
+{
+  "validation_images": 16,
+  "predictions_match": true,
+  "crop_shape": [
+    2,
+    4,
+    768
+  ],
+  "gpu": "NVIDIA H200 MIG 2g.35gb"
+}

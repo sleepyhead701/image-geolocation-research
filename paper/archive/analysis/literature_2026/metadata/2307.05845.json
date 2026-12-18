@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2307.05845",
+  "url": "https://arxiv.org/abs/2307.05845",
+  "checked_on": "2026-10-20",
+  "title": "PIGEON: Predicting Image Geolocations",
+  "authors": [
+    "Haas, Lukas",
+    "Skreta, Michal",
+    "Alberti, Silas",
+    "Finn, Chelsea"
+  ],
+  "first_submission": "2023/07/11",
+  "abstract": "Abstract: Planet-scale image geolocalization remains a challenging problem due to the diversity of images originating from anywhere in the world. Although approaches based on vision transformers have made significant progress in geolocalization accuracy, success in prior literature is constrained to narrow distributions of images of landmarks, and performance has not generalized to unseen places. We present a new geolocalization system that combines semantic geocell creation, multi-task contrastive pretraining, and a novel loss function. Additionally, our work is the first to perform retrieval over location clusters for guess refinements. We train two models for evaluations on street-level data and general-purpose image geolocalization; the first model, PIGEON, is trained on data from the game of Geoguessr and is capable of placing over 40% of its guesses within 25 kilometers of the target location globally. We also develop a bot and deploy PIGEON in a blind experiment against humans, ranking in the top 0.01% of players. We further challenge one of the world's foremost professional Geoguessr players to a series of six matches with millions of viewers, winning all six games. Our second model, PIGEOTTO, differs in that it is trained on a dataset of images from Flickr and Wikipedia, achieving state-of-the-art results on a wide range of image geolocalization benchmarks, outperforming the previous SOTA by up to 7.7 percentage points on the city accuracy level and up to 38.8 percentage points on the country level. Our findings suggest that PIGEOTTO is the first image geolocalization model that effectively generalizes to unseen places and that our approach can pave the way for highly accurate, planet-scale image geolocalization systems. Our code is available on GitHub.",
+  "history": "Submission history From: Lukas Haas [ view email ] [v1] Tue, 11 Jul 2023 23:36:49 UTC (8,386 KB) [v2] Thu, 13 Jul 2023 13:22:36 UTC (8,386 KB) [v3] Mon, 11 Dec 2023 20:49:10 UTC (9,812 KB) [v4] Sun, 17 Dec 2023 12:10:16 UTC (9,812 KB) [v5] Sun, 7 Apr 2024 23:27:06 UTC (13,780 KB) [v6] Tue, 28 May 2024 22:00:10 UTC (13,780 KB)",
+  "comments": "Accepted at CVPR 2024",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

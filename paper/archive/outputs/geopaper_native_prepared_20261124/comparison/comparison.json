@@ -1,0 +1,143 @@
+{
+  "tables": {
+    "native": [
+      {
+        "model": "StreetCLIP LoRA672 cosineLA rerank (mean 3 seeds)",
+        "status": "completed",
+        "top1_accuracy_pct": 87.08244491826581,
+        "top5_accuracy_pct": 97.87668798862829,
+        "macro_f1_supported_pct": 64.3275799622609,
+        "macro_f1_1-19_pct": 41.210317460317455,
+        "macro_f1_20-99_pct": 61.32664286384134
+      },
+      {
+        "model": "georeasoner",
+        "status": "not_run_or_incomplete",
+        "top1_accuracy_pct": null,
+        "top5_accuracy_pct": null,
+        "macro_f1_supported_pct": null,
+        "macro_f1_1-19_pct": null,
+        "macro_f1_20-99_pct": null
+      },
+      {
+        "model": "gaea",
+        "status": "not_run_or_incomplete",
+        "top1_accuracy_pct": null,
+        "top5_accuracy_pct": null,
+        "macro_f1_supported_pct": null,
+        "macro_f1_1-19_pct": null,
+        "macro_f1_20-99_pct": null
+      },
+      {
+        "model": "globe",
+        "status": "not_run_or_incomplete",
+        "top1_accuracy_pct": null,
+        "top5_accuracy_pct": null,
+        "macro_f1_supported_pct": null,
+        "macro_f1_1-19_pct": null,
+        "macro_f1_20-99_pct": null
+      }
+    ],
+    "likelihood124": [
+      {
+        "model": "StreetCLIP LoRA672 cosineLA rerank (mean 3 seeds)",
+        "status": "completed",
+        "top1_accuracy_pct": 87.08244491826581,
+        "top5_accuracy_pct": 97.87668798862829,
+        "macro_f1_supported_pct": 64.3275799622609,
+        "macro_f1_1-19_pct": 41.210317460317455,
+        "macro_f1_20-99_pct": 61.32664286384134
+      },
+      {
+        "model": "georeasoner",
+        "status": "not_run_or_incomplete",
+        "top1_accuracy_pct": null,
+        "top5_accuracy_pct": null,
+        "macro_f1_supported_pct": null,
+        "macro_f1_1-19_pct": null,
+        "macro_f1_20-99_pct": null
+      },
+      {
+        "model": "gaea",
+        "status": "not_run_or_incomplete",
+        "top1_accuracy_pct": null,
+        "top5_accuracy_pct": null,
+        "macro_f1_supported_pct": null,
+        "macro_f1_1-19_pct": null,
+        "macro_f1_20-99_pct": null
+      },
+      {
+        "model": "globe",
+        "status": "not_run_or_incomplete",
+        "top1_accuracy_pct": null,
+        "top5_accuracy_pct": null,
+        "macro_f1_supported_pct": null,
+        "macro_f1_1-19_pct": null,
+        "macro_f1_20-99_pct": null
+      }
+    ]
+  },
+  "native_top5": "N/A: original pipeline supplies one country",
+  "likelihood124": "Our separate deterministic candidate-scoring extension; not the original paper pipeline",
+  "baseline_sha256": "d5e3ad917fdc11f31a9a89c83e9cca0b71a6f4339a5c9e8946d46b20829fcdde",
+  "baseline_stats": {
+    "top1_accuracy": {
+      "mean": 0.8708244491826581,
+      "std": 0.0006297728713022746
+    },
+    "top5_accuracy": {
+      "mean": 0.9787668798862829,
+      "std": 0.0004071229295447328
+    },
+    "macro_f1_supported": {
+      "mean": 0.643275799622609,
+      "std": 0.003884116669020988
+    },
+    "macro_f1_1-19": {
+      "mean": 0.4121031746031746,
+      "std": 0.01601744804815387
+    },
+    "macro_f1_20-99": {
+      "mean": 0.6132664286384134,
+      "std": 0.010544557839818803
+    }
+  },
+  "original_dataset_scores_not_reproduced": true,
+  "model_recipes": {
+    "georeasoner": {
+      "recipe": "author_infer_py_two_nested_peft_loads",
+      "checkpoint": {
+        "repo": "ling1996/GeoReasoner_Models",
+        "revision": "78f085c66653b1efd623c2f1810aee35cca76611"
+      },
+      "limits": [
+        "Paper does not pin PEFT/base revision or settle whether location weights already contain stage-one knowledge; preserve literal code and report actual composition",
+        "Flash attention disabled to use the model's native torch attention fallback"
+      ]
+    },
+    "gaea": {
+      "recipe": "author_github_location_inference_py",
+      "checkpoint": {
+        "repo": "ucf-crcv/GAEA-7B",
+        "revision": "09349d6e449ae82dc0a7eec94546eab10d68ab9c"
+      },
+      "limits": [
+        "Author model-card example is a different recipe (128 tokens, other prompt); not mixed with this GitHub recipe",
+        "Adapter release does not pin base commit; explicitly pinned here rather than claiming bitwise training reproduction",
+        "Module-name refactor is bijective, with every released adapter tensor checked after loading"
+      ]
+    },
+    "globe": {
+      "recipe": "author_eval_py_PROMPT_COT_openai_api",
+      "checkpoint": {
+        "repo": "globe-project/GLOBE-Qwen2.5VL-7B",
+        "revision": "a8fa84641d7215d1626721b7d2c5a78c163a42cc"
+      },
+      "limits": [
+        "Author does not publish the exact server version/settings; vLLM version is explicitly pinned here",
+        "Author substring country metric is replaced by the shared exact/alias country-classification metrics",
+        "No 802816-pixel cap is introduced"
+      ]
+    }
+  }
+}

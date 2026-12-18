@@ -1,0 +1,31 @@
+Trang21
+12 Tài liệu tham khảo
+[1]LukasHaas,SilasAlbertivàMichalSkreta.LearningGeneralized Zero-ShotLearnersforOpen-Domain
+ImageGeolocalization.2023.CơsởcủaStreetCLIP.https://arxiv.org/abs/2302.00275
+[2]Aditya KrishnaMenonvàcộngsự.Long-taillearningvialogitadjustment.ICLR2021.
+https://arxiv.org/abs/2007.07314
+[3]Bingyi Kangvàcộngsự.DecouplingRepresentationandClassifierforLong-TailedRecognition.ICLR2020.
+CơsởđốichứngcRT.https://arxiv.org/abs/1910.09217
+[4]EdwardJ.Huvàcộngsự.LoRA Low-RankAdaptationofLargeLanguageModels.ICLR2022.Báocáotái
+sửdụngnguyênlýcậpnhậthạngthấpchoencoder thịgiác.https://arxiv.org/abs/2106.09685
+[5]Jiang-XinShivàcộngsự.Long-Tail LearningwithFoundationModel HeavyFine-TuningHurts.ICML2024.
+Địnhhướngadaptationnhẹcholong-tail.https://proceedings.mlr.press/v235/shi24g.html
+[6]BaifengShivàcộngsự.WhenDoWeNotNeedLargerVisionModels.ECCV 2024.Cơsởnghiêncứutăng
+thangảnhvớiencodercốđịnh;cácjobhiệntạilàđốichứngresizevàcropriêng.
+https://arxiv.org/abs/2403.13043
+[7]EmilieDurrieu,Christophe Hurter,PhilippeMullervàVictor Boutin.Object-LevelExplanationsforImage
+GeolocationModels aGeoGuessruse-case.Preprint2026.https://arxiv.org/abs/2605.00912
+[8]ConvNeXt_tiny_report_revised.pdf.Tàiliệuthựcnghiệmnộibộdothànhviêncungcấp,gồmE1,E1-HR và
+thiếtkếE2,E3.Kếtquảtrongtàiliệulàvalidation;nghiêncứunàychuyểnýtưởngsangStreetCLIP.
+[9]QwenTeam.Qwen3-VL-4B-Instructmodelcard.Checkpoint đượcdùngchođốichứngzero-shot,revision
+đượccốđịnhtrongcấuhìnhjob.https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct
+[10] SiddhantBharadwajvàcộngsự.WhereDoVision-LanguageModels FailWorldScaleAnalysisforImage
+Geolocalization.Preprint2026.TàiliệuthamkhảovềđánhgiáVLMcountry-level.
+https://arxiv.org/abs/2604.16248
+[11] MichaelTschannenvàcộngsự.SigLIP2MultilingualVision-LanguageEncoderswithImprovedSemantic
+UnderstandingLocalization andDenseFeatures.2025.https://arxiv.org/abs/2502.14786
+[12] MaximeOquabvàcộngsự.DINOv2LearningRobustVisual FeatureswithoutSupervision.TMLR2024.
+https://arxiv.org/abs/2304.07193
+CácsốliệuthựcnghiệmriêngcủanhómlấytừcácCSV,JSON,checkpointmetadatavàlogcủacác
+jobnêutrongphụlục.Bàibáothamkhảocungcấpcơsởphươngpháp;điểmcủacácpaperkhông
+đượcthaythếchokếtquảchạycủanhóm.

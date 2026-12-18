@@ -1,0 +1,25 @@
+{
+  "arxiv_id": "2403.19584",
+  "url": "https://arxiv.org/abs/2403.19584",
+  "checked_on": "2026-10-20",
+  "title": "Img2Loc: Revisiting Image Geolocalization using Multi-modality Foundation Models and Image-based Retrieval-Augmented Generation",
+  "authors": [
+    "Zhou, Zhongliang",
+    "Zhang, Jielu",
+    "Guan, Zihan",
+    "Hu, Mengxuan",
+    "Lao, Ni",
+    "Mu, Lan",
+    "Li, Sheng",
+    "Mai, Gengchen"
+  ],
+  "first_submission": "2024/03/28",
+  "abstract": "Abstract: Geolocating precise locations from images presents a challenging problem in computer vision and information this http URL methods typically employ either classification, which dividing the Earth surface into grid cells and classifying images accordingly, or retrieval, which identifying locations by matching images with a database of image-location pairs. However, classification-based approaches are limited by the cell size and cannot yield precise predictions, while retrieval-based systems usually suffer from poor search quality and inadequate coverage of the global landscape at varied scale and aggregation levels. To overcome these drawbacks, we present Img2Loc, a novel system that redefines image geolocalization as a text generation task. This is achieved using cutting-edge large multi-modality models like GPT4V or LLaVA with retrieval augmented generation. Img2Loc first employs CLIP-based representations to generate an image-based coordinate query database. It then uniquely combines query results with images itself, forming elaborate prompts customized for LMMs. When tested on benchmark datasets such as Im2GPS3k and YFCC4k, Img2Loc not only surpasses the performance of previous state-of-the-art models but does so without any model training.",
+  "history": "Submission history From: Zhongliang Zhou [ view email ] [v1] Thu, 28 Mar 2024 17:07:02 UTC (4,192 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

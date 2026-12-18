@@ -1,0 +1,11 @@
+{"stage": "paired_group_bootstrap", "completed": 1000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 2000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 3000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 4000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 5000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 6000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 7000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 8000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 9000, "total": 10000}
+{"stage": "paired_group_bootstrap", "completed": 10000, "total": 10000}
+{"output": "F:\\geoguessr\\outputs\\lt_soups_paired_statistics_20261207_163334", "images": 7504, "groups": 7474, "macro_f1": {"observed_delta_pp": 0.2913198864601433, "conditional_group_bootstrap_95ci_pp": [-0.31595257988092385, 0.9440541817314493], "hierarchical_seed_group_bootstrap_95ci_pp": [-0.7749366224960941, 1.2310286436703988], "conditional_bootstrap_fraction_delta_positive": 0.8264, "hierarchical_bootstrap_fraction_delta_positive": 0.7505, "exact_two_sided_seed_signflip_p": 0.5, "per_seed_delta_pp": [-0.6225285210801901, 0.6470212220476501, 0.8494669584129699]}}

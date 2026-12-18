@@ -1,0 +1,158 @@
+{
+  "df -h /datastore/binhvp/DinhThienPhuc": {
+    "rc": 0,
+    "out": "Filesystem           Size  Used Avail Use% Mounted on\nhpc.example.invalid:/nfs-ai  170T   99T   72T  58% /datastore\n",
+    "err": ""
+  },
+  "df -i /datastore/binhvp/DinhThienPhuc": {
+    "rc": 0,
+    "out": "Filesystem             Inodes     IUsed     IFree IUse% Mounted on\nhpc.example.invalid:/nfs-ai 397482736 237149769 160332967   60% /datastore\n",
+    "err": ""
+  },
+  "quota -s": {
+    "error": "[Errno 2] No such file or directory: 'quota'"
+  },
+  "new_model_files": [
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/chat_template.json",
+      "bytes": 1050
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/preprocessor_config.json",
+      "bytes": 350
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/generation_config.json",
+      "bytes": 216
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/model.safetensors.index.json",
+      "bytes": 57619
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/config.json",
+      "bytes": 1374
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/merges.txt",
+      "bytes": 1671839
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/.gitignore",
+      "bytes": 1
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/model.safetensors.index.json.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/model-00004-of-00005.safetensors.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/chat_template.json.metadata",
+      "bytes": 101
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/ucOYR0sM0bukMpWiwV3qkLpQbMA=.e97b877e47fde53a6c6e77aafb36e58e91ee9d95c4a3eeac6f1b5c0e6a1c986e.incomplete",
+      "bytes": 3288334336
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/preprocessor_config.json.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/ewHVStNi_qTCwOvZyUK4XvcG7h0=.a9a300a43b4724eee2abe7c18ceb26768d0ab011eb0cad19d9bfd2476a24d024.incomplete",
+      "bytes": 1073741824
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/merges.txt.metadata",
+      "bytes": 101
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/generation_config.json.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/chat_template.json.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/model-00005-of-00005.safetensors.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/fNjCg19rjPb4Qv_8lvghvyvUVYM=.ef47f634fa57d46ee134edcc09f34085a47da1e16c12a2abe0d67118be6d72ed.incomplete",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/config.json.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/config.json.metadata",
+      "bytes": 101
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/merges.txt.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/W6LiZUqSlTR2RfaiI-PdlBA4Fcg=.111223d173e00bbee81cba1216fad28668df3476706b7fd26f4d5b50f8b3a507.incomplete",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/model.safetensors.index.json.metadata",
+      "bytes": 101
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/generation_config.json.metadata",
+      "bytes": 100
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/preprocessor_config.json.metadata",
+      "bytes": 100
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/model-00002-of-00005.safetensors.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/model-00001-of-00005.safetensors.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/model-00003-of-00005.safetensors.lock",
+      "bytes": 0
+    },
+    {
+      "path": "models/papers_20261207/qwen25_base_cc594898137f/.cache/huggingface/download/GCeZHAC9fJGsUpPJYkRCM0JipPI=.0c859795ad3a627a9b95bcb762e059d5b768a4a36fdd4affeff269d93fdecc67.incomplete",
+      "bytes": 77740
+    }
+  ],
+  "hf_xet_cache": [
+    {
+      "path": "cache/huggingface/xet/logs/xet_20261207T230349473+0700_2812606.log",
+      "bytes": 279920
+    },
+    {
+      "path": "cache/huggingface/xet/logs/xet_20261207T230320063+0700_2811921.log",
+      "bytes": 23409
+    }
+  ],
+  "preparation": {
+    "started_at_utc": "2026-12-07T16:03:10.169096+00:00",
+    "gpu_used": false,
+    "tasks": {
+      "plonk": {
+        "state": "ready",
+        "elapsed_seconds": 32.878318475035485
+      },
+      "gaea": {
+        "state": "unavailable",
+        "error": "Command '['/datastore/binhvp/DinhThienPhuc/envs/papers_20261207_modern/bin/python', '-m', 'geofusion.paper_native_country', 'download', '--spec', '/datastore/binhvp/DinhThienPhuc/projects/recent_papers_short_20261207_230101/paper_specs/gaea.json', '--models-root', '/datastore/binhvp/DinhThienPhuc/models/papers_20261207']' returned non-zero exit status 1.",
+        "elapsed_seconds": 31.1590004239697
+      }
+    }
+  }
+}

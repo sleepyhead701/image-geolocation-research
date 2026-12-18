@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "seed": 407,
+    "config": {
+      "epochs": 60,
+      "batch_size": 512,
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "eta_min": 1e-05,
+      "train_weight": 0.5,
+      "tau": 0.75,
+      "method": "classwise"
+    },
+    "weights": [
+      0.0,
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.5
+    ],
+    "provenance": {
+      "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+      "source_sha256": {
+        "streetclip_linear_la_rerank.py": "dbea0ef37eae3ef73fbbdbc354607820dd2d8cb3c4cf4b3de9001db15ed5ccd5",
+        "streetclip_lora_rerank.py": "ac9b929d94cc60abfdbe5d52f9a19c27c08db87d25cc883873dd968bff3ab784",
+        "streetclip_rerank.py": "36cf92c7e8263b958447d3d5452e0eba85f9459ad4d786ceeb20c1e16bd5d2e8",
+        "foundation_train.py": "a0f45dab7c5271ed90371d6a2cc80b67ee0d51d0d23c93b37e6ca17dd779b9b7"
+      },
+      "cache": "0addcb0bc5093ef07856133b8a39ec0ab57cc9514f39c0c189e0d7bddf920522",
+      "global_head": "c3ae6199b78b7009c9949209a2975e871bc0d21e47111e842b34a2ce7f255673"
+    },
+    "selection": "validation Macro-F1, Top-1, lower lambda, earlier epoch; epoch0/lambda0 included"
+  },
+  "epoch": 59,
+  "weight": 0.5,
+  "val_macro_f1": 0.6742040893407489,
+  "val_top1": 0.8616410940627085,
+  "checkpoint_sha256": "a1a930bcaa8d0619ec03c55bab5ff5cd77d06edbeecdedb43f2f3c72f5b537d4"
+}

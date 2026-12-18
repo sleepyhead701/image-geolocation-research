@@ -1,0 +1,2 @@
+epoch,train_weighted_loss,val_macro_f1_supported,val_top1,val_top3,val_top5,val_nll,bad_epochs,lr_head,seconds
+1,14.635250091552734,0.0,0.0,0.0,0.0,4.832731246948242,0,0.0005,1.7659999999996217

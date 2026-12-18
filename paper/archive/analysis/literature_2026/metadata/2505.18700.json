@@ -1,0 +1,24 @@
+{
+  "arxiv_id": "2505.18700",
+  "url": "https://arxiv.org/abs/2505.18700",
+  "checked_on": "2026-10-20",
+  "title": "GRE Suite: Geo-localization Inference via Fine-Tuned Vision-Language Models and Enhanced Reasoning Chains",
+  "authors": [
+    "Wang, Chun",
+    "Ye, Xiaojun",
+    "Pan, Xiaoran",
+    "Pan, Zihao",
+    "Wang, Haofan",
+    "Song, Yiren"
+  ],
+  "first_submission": "2025/05/24",
+  "abstract": "Abstract: Recent advances in Visual Language Models (VLMs) have demonstrated exceptional performance in visual reasoning tasks. However, geo-localization presents unique challenges, requiring the extraction of multigranular visual cues from images and their integration with external world knowledge for systematic reasoning. Current approaches to geo-localization tasks often lack robust reasoning mechanisms and explainability, limiting their effectiveness. To address these limitations, we propose the Geo Reason Enhancement (GRE) Suite, a novel framework that augments VLMs with structured reasoning chains for accurate and interpretable location inference. The GRE Suite is systematically developed across three key dimensions: dataset, model, and benchmark. First, we introduce GRE30K, a high-quality geo-localization reasoning dataset designed to facilitate fine-grained visual and contextual analysis. Next, we present the GRE model, which employs a multi-stage reasoning strategy to progressively infer scene attributes, local details, and semantic features, thereby narrowing down potential geographic regions with enhanced precision. Finally, we construct the Geo Reason Evaluation Benchmark (GREval-Bench), a comprehensive evaluation framework that assesses VLMs across diverse urban, natural, and landmark scenes to measure both coarse-grained (e.g., country, continent) and fine-grained (e.g., city, street) localization performance. Experimental results demonstrate that GRE significantly outperforms existing methods across all granularities of geo-localization tasks, underscoring the efficacy of reasoning-augmented VLMs in complex geographic inference. Code and data will be released at this https URL .",
+  "history": "Submission history From: Chun Wang [ view email ] [v1] Sat, 24 May 2025 13:48:57 UTC (4,343 KB) [v2] Mon, 9 Jun 2025 13:46:33 UTC (4,344 KB) [v3] Fri, 19 Sep 2025 06:24:54 UTC (4,346 KB) [v4] Mon, 27 Oct 2025 12:39:19 UTC (4,355 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://github.com/Thorin215/GRE",
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

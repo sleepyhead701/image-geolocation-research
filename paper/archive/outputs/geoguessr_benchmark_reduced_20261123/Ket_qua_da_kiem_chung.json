@@ -1,0 +1,353 @@
+{
+  "as_of_utc": "2026-11-23T08:30:08.122976+00:00",
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "samples_per_run": 7504,
+  "output_labels": 124,
+  "supported_test_labels": 111,
+  "cohorts": {
+    "1-19": {
+      "images": 36,
+      "supported_labels": 24
+    },
+    "20-99": {
+      "images": 269,
+      "supported_labels": 31
+    }
+  },
+  "results": [
+    {
+      "key": "ours",
+      "name": "StreetCLIP LoRA 672 cosine LA và rerank",
+      "regime": "ours",
+      "runs": 3,
+      "stats": {
+        "top1_accuracy": {
+          "mean": 0.8708244491826581,
+          "std": 0.0006297728713022746
+        },
+        "top5_accuracy": {
+          "mean": 0.9787668798862829,
+          "std": 0.0004071229295447328
+        },
+        "macro_f1_supported": {
+          "mean": 0.643275799622609,
+          "std": 0.003884116669020988
+        },
+        "macro_f1_1-19": {
+          "mean": 0.4121031746031746,
+          "std": 0.01601744804815387
+        },
+        "macro_f1_20-99": {
+          "mean": 0.6132664286384134,
+          "std": 0.010544557839818803
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 406,
+          "top1_accuracy": 0.8715351812366737,
+          "top5_accuracy": 0.978411513859275,
+          "macro_f1_supported": 0.6418336125276314,
+          "macro_f1_1-19": 0.41765873015873006,
+          "macro_f1_20-99": 0.601091576216938
+        },
+        {
+          "seed": 407,
+          "top1_accuracy": 0.8706023454157783,
+          "top5_accuracy": 0.9786780383795309,
+          "macro_f1_supported": 0.6476747233165124,
+          "macro_f1_1-19": 0.4246031746031746,
+          "macro_f1_20-99": 0.6192218456685841
+        },
+        {
+          "seed": 408,
+          "top1_accuracy": 0.8703358208955224,
+          "top5_accuracy": 0.9792110874200426,
+          "macro_f1_supported": 0.640319063023683,
+          "macro_f1_1-19": 0.39404761904761904,
+          "macro_f1_20-99": 0.6194858640297183
+        }
+      ]
+    },
+    {
+      "key": "qwen4",
+      "name": "Qwen3-VL-4B",
+      "regime": "zero_shot",
+      "runs": 1,
+      "stats": {
+        "top1_accuracy": {
+          "mean": 0.7613272921108742,
+          "std": null
+        },
+        "top5_accuracy": {
+          "mean": 0.894589552238806,
+          "std": null
+        },
+        "macro_f1_supported": {
+          "mean": 0.3502651537735452,
+          "std": null
+        },
+        "macro_f1_1-19": {
+          "mean": 0.047619047619047616,
+          "std": null
+        },
+        "macro_f1_20-99": {
+          "mean": 0.2190353732289216,
+          "std": null
+        }
+      },
+      "per_seed": [
+        {
+          "seed": null,
+          "top1_accuracy": 0.7613272921108742,
+          "top5_accuracy": 0.894589552238806,
+          "macro_f1_supported": 0.3502651537735452,
+          "macro_f1_1-19": 0.047619047619047616,
+          "macro_f1_20-99": 0.2190353732289216
+        }
+      ],
+      "diagnostics": {
+        "invalid_schema_samples": 0,
+        "invalid_country_names": 497,
+        "duplicate_names": 3,
+        "invalid_top1_samples": 0
+      },
+      "paper_filtered_metrics": {
+        "top1_accuracy": 0.7613272921108742,
+        "top5_accuracy": 0.894589552238806,
+        "macro_f1_supported": 0.3502651537735452,
+        "macro_f1_1-19": 0.047619047619047616,
+        "macro_f1_20-99": 0.2190353732289216
+      },
+      "processor_plan": {
+        "max_pixels": 802816,
+        "max_new_tokens": 128,
+        "dtype": "float16",
+        "qwen_pixel_budget_enforced": true
+      }
+    },
+    {
+      "key": "qwen8",
+      "name": "Qwen3-VL-8B",
+      "regime": "zero_shot",
+      "runs": 1,
+      "stats": {
+        "top1_accuracy": {
+          "mean": 0.7280117270788913,
+          "std": null
+        },
+        "top5_accuracy": {
+          "mean": 0.8817963752665245,
+          "std": null
+        },
+        "macro_f1_supported": {
+          "mean": 0.3477544775066155,
+          "std": null
+        },
+        "macro_f1_1-19": {
+          "mean": 0.09508421464943205,
+          "std": null
+        },
+        "macro_f1_20-99": {
+          "mean": 0.24350290635929644,
+          "std": null
+        }
+      },
+      "per_seed": [
+        {
+          "seed": null,
+          "top1_accuracy": 0.7280117270788913,
+          "top5_accuracy": 0.8817963752665245,
+          "macro_f1_supported": 0.3477544775066155,
+          "macro_f1_1-19": 0.09508421464943205,
+          "macro_f1_20-99": 0.24350290635929644
+        }
+      ],
+      "diagnostics": {
+        "invalid_schema_samples": 1,
+        "invalid_country_names": 929,
+        "duplicate_names": 9,
+        "invalid_top1_samples": 1
+      },
+      "paper_filtered_metrics": {
+        "top1_accuracy": 0.7280117270788913,
+        "top5_accuracy": 0.8817963752665245,
+        "macro_f1_supported": 0.3477544775066155,
+        "macro_f1_1-19": 0.09508421464943205,
+        "macro_f1_20-99": 0.24350290635929644
+      },
+      "processor_plan": {
+        "max_pixels": 802816,
+        "max_new_tokens": 128,
+        "dtype": "float16",
+        "qwen_pixel_budget_enforced": true
+      }
+    },
+    {
+      "key": "llava_mistral",
+      "name": "LLaVA-NeXT Mistral-7B",
+      "regime": "zero_shot",
+      "runs": 1,
+      "stats": {
+        "top1_accuracy": {
+          "mean": 0.28624733475479747,
+          "std": null
+        },
+        "top5_accuracy": {
+          "mean": 0.4756130063965885,
+          "std": null
+        },
+        "macro_f1_supported": {
+          "mean": 0.036743648662302605,
+          "std": null
+        },
+        "macro_f1_1-19": {
+          "mean": 0.0,
+          "std": null
+        },
+        "macro_f1_20-99": {
+          "mean": 0.02150537634408602,
+          "std": null
+        }
+      },
+      "per_seed": [
+        {
+          "seed": null,
+          "top1_accuracy": 0.28624733475479747,
+          "top5_accuracy": 0.4756130063965885,
+          "macro_f1_supported": 0.036743648662302605,
+          "macro_f1_1-19": 0.0,
+          "macro_f1_20-99": 0.02150537634408602
+        }
+      ],
+      "diagnostics": {
+        "invalid_schema_samples": 0,
+        "invalid_country_names": 80,
+        "duplicate_names": 8,
+        "invalid_top1_samples": 0
+      },
+      "paper_filtered_metrics": {
+        "top1_accuracy": 0.28624733475479747,
+        "top5_accuracy": 0.4756130063965885,
+        "macro_f1_supported": 0.036743648662302605,
+        "macro_f1_1-19": 0.0,
+        "macro_f1_20-99": 0.02150537634408602
+      },
+      "processor_plan": {
+        "max_pixels": 802816,
+        "max_new_tokens": 128,
+        "dtype": "float16",
+        "qwen_pixel_budget_enforced": false
+      }
+    }
+  ],
+  "ours_minus_baseline_percentage_points": [
+    {
+      "model": "Qwen3-VL-4B",
+      "top1_accuracy": 10.949715707178386,
+      "top5_accuracy": 8.417732764747687,
+      "macro_f1_supported": 29.30106458490637,
+      "macro_f1_1-19": 36.448412698412696,
+      "macro_f1_20-99": 39.42310554094918
+    },
+    {
+      "model": "Qwen3-VL-8B",
+      "top1_accuracy": 14.281272210376683,
+      "top5_accuracy": 9.69705046197583,
+      "macro_f1_supported": 29.552132211599346,
+      "macro_f1_1-19": 31.70189599537425,
+      "macro_f1_20-99": 36.9763522279117
+    },
+    {
+      "model": "LLaVA-NeXT Mistral-7B",
+      "top1_accuracy": 58.457711442786064,
+      "top5_accuracy": 50.31538734896943,
+      "macro_f1_supported": 60.653215096030635,
+      "macro_f1_1-19": 41.210317460317455,
+      "macro_f1_20-99": 59.17610522943274
+    }
+  ],
+  "prediction_audit": {
+    "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "test_samples": 7504,
+    "audited_results": 6,
+    "policy": "No samples dropped or ranks repaired; ground truth taken only from the protected manifest",
+    "results": [
+      {
+        "model": "ours",
+        "seed": 406,
+        "prediction_path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_406/test/predictions.csv",
+        "prediction_sha256": "702bebedd0f657edda1c986f909c985e9f6a92d4fd9abf6b79cedfb746162967",
+        "images": 7504,
+        "five_metrics_reproduced": true
+      },
+      {
+        "model": "ours",
+        "seed": 407,
+        "prediction_path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_407/test/predictions.csv",
+        "prediction_sha256": "6cf99ef816c2ba1e0301d637f4148fc506a93b321cdb1afdc2e22e517576e778",
+        "images": 7504,
+        "five_metrics_reproduced": true
+      },
+      {
+        "model": "ours",
+        "seed": 408,
+        "prediction_path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_408/test/predictions.csv",
+        "prediction_sha256": "5c35988ccea906b3cde3ca8dbc1d5cda395c764afb97d2385a8e812f2cc50376",
+        "images": 7504,
+        "five_metrics_reproduced": true
+      },
+      {
+        "model": "qwen4",
+        "seed": null,
+        "prediction_path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen4/predictions.jsonl",
+        "prediction_sha256": "a5c754af10b97182868fc4ba2c083acdc1621c97d24d0f86db77d0df49e424d9",
+        "images": 7504,
+        "five_metrics_reproduced": true
+      },
+      {
+        "model": "qwen8",
+        "seed": null,
+        "prediction_path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen8/predictions.jsonl",
+        "prediction_sha256": "c9da744f88cf7eb5bab84d93f760b6938f17936f703bae90d711d6ff2416db60",
+        "images": 7504,
+        "five_metrics_reproduced": true
+      },
+      {
+        "model": "llava_mistral",
+        "seed": null,
+        "prediction_path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/llava_mistral/predictions.jsonl",
+        "prediction_sha256": "d02463d41cdc7a72da20cdded1b09a43f67f47d4f1bbe1ba42866851fa59087c",
+        "images": 7504,
+        "five_metrics_reproduced": true
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_406/test/metrics.json",
+      "sha256": "b49b53bd518fdf44536d63a5edfc896abb30dcda1e1d896a98022ac149641953"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_407/test/metrics.json",
+      "sha256": "9545d72f18ee8b9fa7faf56e560aef0fd483f895c07c66865d82a617e76c1cd3"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_20261121_143145/ours/seed_408/test/metrics.json",
+      "sha256": "8c291d0cb0aae0c56de9d4231baec5808c1ecc45fec08464e596c6de2c3b9074"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen4/metrics.json",
+      "sha256": "737cd1275ac7d0bc9b67236369298d74b30a8b7c7cc45711c9f5d46eb4683fda"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen8/metrics.json",
+      "sha256": "9b07d18dd535595c6e4a3c043e10e688bfa294f75f83d95d2c38d8e92e636342"
+    },
+    {
+      "path": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/llava_mistral/metrics.json",
+      "sha256": "11c319328948ec1c35be536bdcf5212f904df0d6414ff7fbaff451ad67929348"
+    }
+  ],
+  "scope": "Four retained configurations only; 13 postponed baselines were not evaluated"
+}

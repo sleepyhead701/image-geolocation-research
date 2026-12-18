@@ -1,0 +1,21 @@
+{
+  "arxiv_id": "2105.07645",
+  "url": "https://arxiv.org/abs/2105.07645",
+  "checked_on": "2026-10-20",
+  "title": "Leveraging EfficientNet and Contrastive Learning for Accurate Global-scale Location Estimation",
+  "authors": [
+    "Kordopatis-Zilos, Giorgos",
+    "Galopoulos, Panagiotis",
+    "Papadopoulos, Symeon",
+    "Kompatsiaris, Ioannis"
+  ],
+  "first_submission": "2021/05/17",
+  "abstract": "Abstract: In this paper, we address the problem of global-scale image geolocation, proposing a mixed classification-retrieval scheme. Unlike other methods that strictly tackle the problem as a classification or retrieval task, we combine the two practices in a unified solution leveraging the advantages of each approach with two different modules. The first leverages the EfficientNet architecture to assign images to a specific geographic cell in a robust way. The second introduces a new residual architecture that is trained with contrastive learning to map input images to an embedding space that minimizes the pairwise geodesic distance of same-location images. For the final location estimation, the two modules are combined with a search-within-cell scheme, where the locations of most similar images from the predicted geographic cell are aggregated based on a spatial clustering scheme. Our approach demonstrates very competitive performance on four public datasets, achieving new state-of-the-art performance in fine granularity scales, i.e., 15.0% at 1km range on Im2GPS3k.",
+  "history": "Submission history From: Giorgos Kordopatis-Zilos Mr. [ view email ] [v1] Mon, 17 May 2021 07:18:43 UTC (8,736 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

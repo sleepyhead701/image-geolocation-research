@@ -1,0 +1,20 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_v2_pair_20261213_003250",
+  "output_root": "/datastore/binhvp/DinhThienPhuc/runs/fulltrain_clahe_v2_pair_20261213_003250",
+  "minimum_break_seconds": 0,
+  "user_waived_four_hour_break": true,
+  "authorization": "Explicit user request on 2026-12-13: fix the epoch-zero CLAHE component bug, rerun both CLAHE jobs and let validation reselect weights; submit and run immediately with no four-hour break. Exactly two retry jobs, sequential, one MIG 35GB at a time. Prioritize these before the held candidate jobs. The no-break exception applies to this retry pair.",
+  "jobs": {
+    "clahe": {
+      "job_id": "387106",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_v2_pair_20261213_003250/run_clahe.sbatch",
+      "comment": "fulltrain_clahe_v2_pair_20261213_003250_clahe"
+    },
+    "uniform_clahe": {
+      "job_id": "387108",
+      "batch": "/datastore/binhvp/DinhThienPhuc/projects/fulltrain_clahe_v2_pair_20261213_003250/run_uniform_clahe.sbatch",
+      "comment": "fulltrain_clahe_v2_pair_20261213_003250_uniform_clahe"
+    }
+  },
+  "automatic_additional_jobs": false
+}

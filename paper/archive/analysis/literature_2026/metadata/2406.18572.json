@@ -1,0 +1,23 @@
+{
+  "arxiv_id": "2406.18572",
+  "url": "https://arxiv.org/abs/2406.18572",
+  "checked_on": "2026-10-20",
+  "title": "GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model",
+  "authors": [
+    "Li, Ling",
+    "Ye, Yu",
+    "Zhou, Yao",
+    "Jiang, Bingchuan",
+    "Zeng, Wei"
+  ],
+  "first_submission": "2024/06/03",
+  "abstract": "Abstract: This work tackles the problem of geo-localization with a new paradigm using a large vision-language model (LVLM) augmented with human inference knowledge. A primary challenge here is the scarcity of data for training the LVLM - existing street-view datasets often contain numerous low-quality images lacking visual clues, and lack any reasoning inference. To address the data-quality issue, we devise a CLIP-based network to quantify the degree of street-view images being locatable, leading to the creation of a new dataset comprising highly locatable street views. To enhance reasoning inference, we integrate external knowledge obtained from real geo-localization games, tapping into valuable human inference capabilities. The data are utilized to train GeoReasoner, which undergoes fine-tuning through dedicated reasoning and location-tuning stages. Qualitative and quantitative evaluations illustrate that GeoReasoner outperforms counterpart LVLMs by more than 25% at country-level and 38% at city-level geo-localization tasks, and surpasses StreetCLIP performance while requiring fewer training resources. The data and code are available at this https URL .",
+  "history": "Submission history From: Ling Li [ view email ] [v1] Mon, 3 Jun 2024 18:08:56 UTC (32,435 KB) [v2] Thu, 17 Oct 2024 03:25:47 UTC (32,436 KB) [v3] Sun, 19 Oct 2025 16:53:30 UTC (10,077 KB) [v4] Sat, 22 Nov 2025 11:58:41 UTC (10,075 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://github.com/lingli1996/GeoReasoner",
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

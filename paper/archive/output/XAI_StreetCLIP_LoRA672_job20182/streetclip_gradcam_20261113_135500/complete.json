@@ -1,0 +1,34 @@
+{
+  "checkpoint_sha256": "00e4b057688114a0a4f07cd68c6fb698b4da4bfe1765d9573da3270c2892f1a9",
+  "seed": 407,
+  "checkpoint_epoch": 6,
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "canvas_width_height": [
+    672,
+    294
+  ],
+  "patch_grid_height_width": [
+    21,
+    48
+  ],
+  "source_sha256": "3a9ccbbe9347041c322dcb8ca2d95f54df589dc80965303be3a67ef1b82d53ce",
+  "occlusion_complete_sha256": "1665ea10cab777df4d411e5cb56a83a805962c97d8c451e732378940bbb9e276",
+  "selection_sha256": "0a4a6f4e51f6aa1ae4e03b8c44acbe1d183f45a6ac526b5e2ee7fa1e3deefbfe",
+  "target_layer": "vision_model.encoder.layers[-1].layer_norm1",
+  "methods": [
+    "Grad-CAM class logit",
+    "Grad-CAM contrastive margin",
+    "paired occlusion margin"
+  ],
+  "references": [
+    "https://arxiv.org/abs/1610.02391",
+    "https://jacobgil.github.io/pytorch-gradcam-book/vision_transformers.html"
+  ],
+  "cases": 16,
+  "stratified_cases": 12,
+  "checkpoint_unchanged": true,
+  "prediction_reproduction_passed": true,
+  "descriptive_stratified_mean_gradcam_top3_drop": 0.3748934268951416,
+  "descriptive_stratified_mean_random_top3_drop": -0.011985152959823608,
+  "limitations": "Small descriptive subset; independently normalized positive CAMs. The contrastive variant matches occlusion targets; the class-logit map has a different objective. No claim of independent faithfulness validation or semantic object localization."
+}

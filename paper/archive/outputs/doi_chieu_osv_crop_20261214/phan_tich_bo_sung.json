@@ -1,0 +1,559 @@
+{
+  "global": {
+    "macro": 59.32020683724484,
+    "sd": 0.03738428358822771,
+    "macro_per_seed": [
+      59.354972037937934,
+      59.280663003291345,
+      59.32498547050522
+    ],
+    "top1": 59.92333333333333,
+    "top5": 87.74,
+    "macroR5": 87.945694074769
+  },
+  "E0_changes_E9": 1070,
+  "E0_changes_E10": 1032,
+  "E10_switches_among_E9_changes": 96.44859813084112,
+  "per_seed_switches_E9": [
+    118,
+    400,
+    552
+  ],
+  "per_seed_switches_E10": [
+    99,
+    382,
+    551
+  ],
+  "E0_true_rank_from_G": {
+    "1": [
+      17977,
+      16665
+    ],
+    "2": [
+      4304,
+      1837
+    ],
+    "3": [
+      1991,
+      476
+    ],
+    "4": [
+      1218,
+      206
+    ],
+    "5": [
+      832,
+      86
+    ],
+    "6": [
+      3678,
+      133
+    ]
+  },
+  "E0_true_top1_from_rank_6_to_10": 133,
+  "E0_over_global": {
+    "fixed": 2738,
+    "harmed": 1312,
+    "wrong_wrong": 2827,
+    "changed": 6877,
+    "per_seed_fx": [
+      902,
+      913,
+      923
+    ],
+    "per_seed_hm": [
+      432,
+      451,
+      429
+    ],
+    "net_pp": 4.753333333333333,
+    "delta_macro": 5.04973278186258,
+    "delta_macro_per_seed": [
+      5.0035106758889265,
+      4.774659968727926,
+      5.371027700970885
+    ],
+    "unique_images_changed": 2744,
+    "fixed_all3": 707,
+    "harmed_all3": 313,
+    "n_positive_labels": 103,
+    "n_negative_labels": 10,
+    "contribution_le2_test": 0.0,
+    "delta_without_le2_test": 5.049732781862579,
+    "main_contributions": {
+      "Qatar": 0.23908817744721303,
+      "South Sudan": -0.22770110587358874,
+      "Chile": 0.19511596469158185,
+      "Nigeria": 0.1679294353133421,
+      "Tanzania": 0.1474910586433994,
+      "Guatemala": 0.13605604243845487
+    }
+  },
+  "E8_true_rank_from_G": {
+    "1": [
+      17977,
+      16508
+    ],
+    "2": [
+      4304,
+      1905
+    ],
+    "3": [
+      1991,
+      516
+    ],
+    "4": [
+      1218,
+      229
+    ],
+    "5": [
+      832,
+      106
+    ],
+    "6": [
+      3678,
+      167
+    ]
+  },
+  "E8_true_top1_from_rank_6_to_10": 167,
+  "E8_over_global": {
+    "fixed": 2923,
+    "harmed": 1469,
+    "wrong_wrong": 3000,
+    "changed": 7392,
+    "per_seed_fx": [
+      970,
+      949,
+      1004
+    ],
+    "per_seed_hm": [
+      502,
+      464,
+      503
+    ],
+    "net_pp": 4.846666666666667,
+    "delta_macro": 5.1388112894224625,
+    "delta_macro_per_seed": [
+      4.900527685932585,
+      5.10759644715075,
+      5.408309735184053
+    ],
+    "unique_images_changed": 2990,
+    "fixed_all3": 713,
+    "harmed_all3": 338,
+    "n_positive_labels": 101,
+    "n_negative_labels": 12,
+    "contribution_le2_test": 0.0,
+    "delta_without_le2_test": 5.138811289422463,
+    "main_contributions": {
+      "South Sudan": -0.2692232807840998,
+      "Qatar": 0.2507476735237926,
+      "Chile": 0.21148356006766642,
+      "Nigeria": 0.16656145550961587,
+      "Tanzania": 0.1579004772675808,
+      "Isle of Man": 0.13695743784239356
+    }
+  },
+  "by_size": {
+    "682": {
+      "n": 5660,
+      "E0_over_G": 5.547703180212014,
+      "E8_over_E0": {
+        "fixed": 202,
+        "harmed": 186,
+        "wrong_wrong": 295,
+        "changed": 683,
+        "per_seed_fx": [
+          54,
+          58,
+          90
+        ],
+        "per_seed_hm": [
+          45,
+          53,
+          88
+        ],
+        "net_pp": 0.09422850412249706,
+        "delta_macro": 0.14808086580101662,
+        "delta_macro_per_seed": [
+          0.1996343328551041,
+          0.42263973576830677,
+          -0.178031471220361
+        ],
+        "unique_images_changed": 524,
+        "fixed_all3": 4,
+        "harmed_all3": 1,
+        "ci_top1_pp": [
+          -0.15945228247430673,
+          0.35539210950889427
+        ],
+        "n_positive_labels": 55,
+        "n_negative_labels": 51,
+        "contribution_le2_test": 0.04040404040404042,
+        "delta_without_le2_test": 0.10866468618043473,
+        "main_contributions": {
+          "Albania": 0.05758575961430459,
+          "South Sudan": -0.04403138052203895,
+          "Isle of Man": 0.04040404040404042,
+          "Eswatini": -0.03583453583453583,
+          "Romania": 0.031420841305178776,
+          "Myanmar": -0.030335267891440906
+        }
+      }
+    },
+    "910": {
+      "n": 3333,
+      "E0_over_G": 3.180318031803181,
+      "E8_over_E0": {
+        "fixed": 136,
+        "harmed": 122,
+        "wrong_wrong": 148,
+        "changed": 406,
+        "per_seed_fx": [
+          31,
+          44,
+          61
+        ],
+        "per_seed_hm": [
+          39,
+          27,
+          56
+        ],
+        "net_pp": 0.14001400140014,
+        "delta_macro": 0.045158640426501,
+        "delta_macro_per_seed": [
+          -0.4431581305651622,
+          0.6262253274567188,
+          -0.047591275612053584
+        ],
+        "unique_images_changed": 315,
+        "fixed_all3": 3,
+        "harmed_all3": 2,
+        "ci_top1_pp": [
+          -0.23881310720753673,
+          0.5299350280204618
+        ],
+        "n_positive_labels": 49,
+        "n_negative_labels": 49,
+        "contribution_le2_test": 0.00893934856199006,
+        "delta_without_le2_test": 0.03801232611522927,
+        "main_contributions": {
+          "Egypt": 0.0962114405510632,
+          "Svalbard and Jan Mayen": -0.07187780772686435,
+          "Ghana": 0.04787316108070823,
+          "Montenegro": -0.04624491305956344,
+          "Bhutan": -0.044127576804524726,
+          "Belarus": 0.04057721179175345
+        }
+      }
+    },
+    "0": {
+      "n": 1007,
+      "E0_over_G": 5.494869248593181,
+      "E8_over_E0": {
+        "fixed": 24,
+        "harmed": 26,
+        "wrong_wrong": 45,
+        "changed": 95,
+        "per_seed_fx": [
+          4,
+          10,
+          10
+        ],
+        "per_seed_hm": [
+          7,
+          9,
+          10
+        ],
+        "net_pp": -0.066203243958954,
+        "delta_macro": 0.15754928624959752,
+        "delta_macro_per_seed": [
+          -0.4308995145103682,
+          0.5053228326338307,
+          0.39822454062533
+        ],
+        "unique_images_changed": 73,
+        "fixed_all3": 0,
+        "harmed_all3": 0,
+        "ci_top1_pp": [
+          -0.5911621822708728,
+          0.4286504207683734
+        ],
+        "n_positive_labels": 28,
+        "n_negative_labels": 25,
+        "contribution_le2_test": -0.03459923914469363,
+        "delta_without_le2_test": 0.2415581462099661,
+        "main_contributions": {
+          "South Korea": -0.1515151515151515,
+          "Vietnam": 0.07870916961826052,
+          "Czechia": 0.07575757575757575,
+          "Paraguay": -0.06533870170233803,
+          "Italy": 0.05411255411255411,
+          "Pakistan": 0.05050505050505054
+        }
+      }
+    }
+  },
+  "example": [
+    {
+      "split": "test",
+      "seed": "406",
+      "view": "top10",
+      "relative_path": "Thailand/canvas_1629483366.jpg",
+      "true_country": "Thailand",
+      "E1": "Vietnam",
+      "E2": "Thailand",
+      "E2_runner_up": "Vietnam",
+      "candidate_labels": "Vietnam|Thailand|Sri Lanka|India|Singapore|Cambodia|Indonesia|Taiwan|Senegal|Laos",
+      "true_in_pool": "True",
+      "n_removed": "1",
+      "removed": "top_right",
+      "selected_high": "True",
+      "selected_low": "False",
+      "prediction_after_removal": "Thailand",
+      "winner_pooling_mass_top_left": "0.2922094046265155",
+      "winner_pooling_mass_top_right": "0.3739097913252597",
+      "winner_pooling_mass_bottom_left": "0.09535652775261243",
+      "winner_pooling_mass_bottom_right": "0.23852427629561251",
+      "rival_pooling_mass_top_left": "0.28330457047968877",
+      "rival_pooling_mass_top_right": "0.22597233673990008",
+      "rival_pooling_mass_bottom_left": "0.2610416953927028",
+      "rival_pooling_mass_bottom_right": "0.22968139738770835",
+      "winner_prob_E1": "0.20225627098764223",
+      "winner_prob_E2": "0.31286354030295643",
+      "winner_prob_after_removal": "0.3010190102518998",
+      "winner_margin_E1": "-0.7650227546691895",
+      "winner_margin_E2": "0.3171585140251425",
+      "winner_margin_after_removal": "0.21110193924280551",
+      "true_prob_E1": "0.20225627098764223",
+      "true_prob_E2": "0.31286354030295643",
+      "true_prob_after_removal": "0.3010190102518998",
+      "true_margin_E1": "-0.7650227546691895",
+      "true_margin_E2": "0.3171585140251425",
+      "true_margin_after_removal": "0.21110193924280551"
+    },
+    {
+      "split": "test",
+      "seed": "406",
+      "view": "top10",
+      "relative_path": "Thailand/canvas_1630075355.jpg",
+      "true_country": "Thailand",
+      "E1": "Thailand",
+      "E2": "Philippines",
+      "E2_runner_up": "Thailand",
+      "candidate_labels": "Thailand|Philippines|Taiwan|Mexico|Indonesia|Dominican Republic|Vietnam|Sri Lanka|France|Guam",
+      "true_in_pool": "True",
+      "n_removed": "1",
+      "removed": "bottom_right",
+      "selected_high": "True",
+      "selected_low": "False",
+      "prediction_after_removal": "Thailand",
+      "winner_pooling_mass_top_left": "0.009220554724521822",
+      "winner_pooling_mass_top_right": "0.11341053558509481",
+      "winner_pooling_mass_bottom_left": "0.0987352301031044",
+      "winner_pooling_mass_bottom_right": "0.778633679587279",
+      "rival_pooling_mass_top_left": "0.23554998170651276",
+      "rival_pooling_mass_top_right": "0.2143715594686804",
+      "rival_pooling_mass_bottom_left": "0.3879087839428041",
+      "rival_pooling_mass_bottom_right": "0.16216967488200268",
+      "winner_prob_E1": "0.3814250205882275",
+      "winner_prob_E2": "0.42352479085093003",
+      "winner_prob_after_removal": "0.2754162725767694",
+      "winner_margin_E1": "-0.15251970291137695",
+      "winner_margin_E2": "0.38890160001627283",
+      "winner_margin_after_removal": "-0.27659675812155804",
+      "true_prob_E1": "0.44427067092384426",
+      "true_prob_E2": "0.2870655108120489",
+      "true_prob_after_removal": "0.36317340856090774",
+      "true_margin_E1": "0.15251970291137695",
+      "true_margin_E2": "-0.38890160001627283",
+      "true_margin_after_removal": "0.27659675812155804"
+    },
+    {
+      "split": "test",
+      "seed": "407",
+      "view": "top10",
+      "relative_path": "Thailand/canvas_1629483366.jpg",
+      "true_country": "Thailand",
+      "E1": "Vietnam",
+      "E2": "Thailand",
+      "E2_runner_up": "India",
+      "candidate_labels": "Vietnam|Thailand|Sri Lanka|India|Singapore|Cambodia|Indonesia|Laos|Senegal|Taiwan",
+      "true_in_pool": "True",
+      "n_removed": "1",
+      "removed": "top_right",
+      "selected_high": "True",
+      "selected_low": "False",
+      "prediction_after_removal": "Thailand",
+      "winner_pooling_mass_top_left": "0.2434096958267146",
+      "winner_pooling_mass_top_right": "0.3799275858633835",
+      "winner_pooling_mass_bottom_left": "0.10886135333358926",
+      "winner_pooling_mass_bottom_right": "0.26780136497631263",
+      "rival_pooling_mass_top_left": "0.2156622769064474",
+      "rival_pooling_mass_top_right": "0.5628613021257078",
+      "rival_pooling_mass_bottom_left": "0.018690856806776786",
+      "rival_pooling_mass_bottom_right": "0.202785564161068",
+      "winner_prob_E1": "0.193605707782902",
+      "winner_prob_E2": "0.30410540531376584",
+      "winner_prob_after_removal": "0.2848430965525676",
+      "winner_margin_E1": "0.8619217872619629",
+      "winner_margin_E2": "0.35032134779952173",
+      "winner_margin_after_removal": "0.6125106505752056",
+      "true_prob_E1": "0.193605707782902",
+      "true_prob_E2": "0.30410540531376584",
+      "true_prob_after_removal": "0.2848430965525676",
+      "true_margin_E1": "-0.8669862747192383",
+      "true_margin_E2": "0.35032134779952173",
+      "true_margin_after_removal": "0.09664091133375585"
+    },
+    {
+      "split": "test",
+      "seed": "407",
+      "view": "top10",
+      "relative_path": "Thailand/canvas_1630075355.jpg",
+      "true_country": "Thailand",
+      "E1": "Thailand",
+      "E2": "Philippines",
+      "E2_runner_up": "Mexico",
+      "candidate_labels": "Thailand|Philippines|Taiwan|Mexico|Indonesia|Dominican Republic|Vietnam|Sri Lanka|Northern Mariana Islands|Malaysia",
+      "true_in_pool": "True",
+      "n_removed": "1",
+      "removed": "bottom_right",
+      "selected_high": "True",
+      "selected_low": "False",
+      "prediction_after_removal": "Mexico",
+      "winner_pooling_mass_top_left": "0.0063124166315672164",
+      "winner_pooling_mass_top_right": "0.09368487909714734",
+      "winner_pooling_mass_bottom_left": "0.08276869065216641",
+      "winner_pooling_mass_bottom_right": "0.817234013619119",
+      "rival_pooling_mass_top_left": "0.04680669524375931",
+      "rival_pooling_mass_top_right": "0.7596703382312211",
+      "rival_pooling_mass_bottom_left": "0.10159982838617933",
+      "rival_pooling_mass_bottom_right": "0.0919231381388402",
+      "winner_prob_E1": "0.36422119704905703",
+      "winner_prob_E2": "0.43767613841203745",
+      "winner_prob_after_removal": "0.20756080929816853",
+      "winner_margin_E1": "1.6576519012451172",
+      "winner_margin_E2": "0.5187096387362011",
+      "winner_margin_after_removal": "-0.683632201062669",
+      "true_prob_E1": "0.4469446035542535",
+      "true_prob_E2": "0.1819625178416684",
+      "true_prob_after_removal": "0.24305226171025765",
+      "true_margin_E1": "0.20467329025268555",
+      "true_margin_E2": "-0.8776785069177304",
+      "true_margin_after_removal": "-0.5257800656762228"
+    },
+    {
+      "split": "test",
+      "seed": "408",
+      "view": "top10",
+      "relative_path": "Thailand/canvas_1629483366.jpg",
+      "true_country": "Thailand",
+      "E1": "Vietnam",
+      "E2": "Vietnam",
+      "E2_runner_up": "Thailand",
+      "candidate_labels": "Vietnam|Thailand|Sri Lanka|India|Singapore|Cambodia|Indonesia|Senegal|Laos|Taiwan",
+      "true_in_pool": "True",
+      "n_removed": "1",
+      "removed": "bottom_left",
+      "selected_high": "True",
+      "selected_low": "False",
+      "prediction_after_removal": "Thailand",
+      "winner_pooling_mass_top_left": "0.24311781622506737",
+      "winner_pooling_mass_top_right": "0.19686805119410186",
+      "winner_pooling_mass_bottom_left": "0.338037635436595",
+      "winner_pooling_mass_bottom_right": "0.22197649714423587",
+      "rival_pooling_mass_top_left": "0.28386245044854624",
+      "rival_pooling_mass_top_right": "0.3644227784803096",
+      "rival_pooling_mass_bottom_left": "0.11302831719830841",
+      "rival_pooling_mass_bottom_right": "0.23868645387283569",
+      "winner_prob_E1": "0.4907415826358432",
+      "winner_prob_E2": "0.28953364508969703",
+      "winner_prob_after_removal": "0.25705479824723637",
+      "winner_margin_E1": "0.9652471542358398",
+      "winner_margin_E2": "0.06741703054379844",
+      "winner_margin_after_removal": "-0.07888514640803912",
+      "true_prob_E1": "0.186918095089357",
+      "true_prob_E2": "0.27065757949696184",
+      "true_prob_after_removal": "0.2781538648668918",
+      "true_margin_E1": "-0.9652471542358398",
+      "true_margin_E2": "-0.06741703054379844",
+      "true_margin_after_removal": "0.07888514640803912"
+    },
+    {
+      "split": "test",
+      "seed": "408",
+      "view": "top10",
+      "relative_path": "Thailand/canvas_1630075355.jpg",
+      "true_country": "Thailand",
+      "E1": "Thailand",
+      "E2": "Philippines",
+      "E2_runner_up": "Thailand",
+      "candidate_labels": "Thailand|Philippines|Taiwan|Mexico|Indonesia|Dominican Republic|Vietnam|Sri Lanka|Malaysia|France",
+      "true_in_pool": "True",
+      "n_removed": "1",
+      "removed": "bottom_right",
+      "selected_high": "True",
+      "selected_low": "False",
+      "prediction_after_removal": "Thailand",
+      "winner_pooling_mass_top_left": "0.008140477451923044",
+      "winner_pooling_mass_top_right": "0.09280568328480342",
+      "winner_pooling_mass_bottom_left": "0.10485663931219487",
+      "winner_pooling_mass_bottom_right": "0.7941971999510787",
+      "rival_pooling_mass_top_left": "0.16963866199514707",
+      "rival_pooling_mass_top_right": "0.15689251386899655",
+      "rival_pooling_mass_bottom_left": "0.45642920425030586",
+      "rival_pooling_mass_bottom_right": "0.21703961988555046",
+      "winner_prob_E1": "0.3036640950861086",
+      "winner_prob_E2": "0.36538047091216563",
+      "winner_prob_after_removal": "0.226368447683516",
+      "winner_margin_E1": "-0.5520548820495605",
+      "winner_margin_E2": "0.009139551033335636",
+      "winner_margin_after_removal": "-0.6589422817736796",
+      "true_prob_E1": "0.5274093605123477",
+      "true_prob_E2": "0.3620562714366079",
+      "true_prob_after_removal": "0.4375129271072936",
+      "true_margin_E1": "0.5520548820495605",
+      "true_margin_E2": "-0.009139551033335636",
+      "true_margin_after_removal": "0.6589422817736796"
+    }
+  ],
+  "rare": [
+    {
+      "label_id": "40",
+      "label": "Greenland",
+      "osv_train": "18",
+      "osv_val": "17",
+      "osv_test": "100",
+      "original_unique_images": "11",
+      "delta": 0.226072
+    },
+    {
+      "label_id": "104",
+      "label": "South Sudan",
+      "osv_train": "7",
+      "osv_val": "0",
+      "osv_test": "80",
+      "original_unique_images": "1",
+      "delta": -4.692006
+    },
+    {
+      "label_id": "115",
+      "label": "US Virgin Islands",
+      "osv_train": "8",
+      "osv_val": "0",
+      "osv_test": "13",
+      "original_unique_images": "6",
+      "delta": -0.490196
+    },
+    {
+      "label_id": "122",
+      "label": "Venezuela",
+      "osv_train": "10",
+      "osv_val": "1",
+      "osv_test": "100",
+      "original_unique_images": "1",
+      "delta": 0.040203
+    }
+  ]
+}

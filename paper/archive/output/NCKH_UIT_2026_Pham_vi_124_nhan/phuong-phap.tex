@@ -1,0 +1,32 @@
+\subsection{B2. Mục tiêu, nội dung, kế hoạch nghiên cứu}
+\subsection{B2.1. Mục tiêu}
+\tieu{Mục tiêu tổng quát.} Xây dựng và đánh giá hệ thống định vị địa lý từ hình ảnh ở cấp quốc gia. Hệ thống kết hợp đặc trưng toàn cảnh, vùng cắt và lưới ảnh để xếp hạng các quốc gia và vùng lãnh thổ trong điều kiện dữ liệu mất cân bằng.
+
+\tieu{Mục tiêu cụ thể}
+\begin{enumerate}
+\item Đánh giá hệ thống có 124 nhãn đầu ra trên 111 nhãn có ảnh kiểm thử GeoGuessr. Phân tích riêng lỗi chọn ứng viên và lỗi xếp hạng theo số ảnh của từng lớp.
+\item Đo đóng góp của toàn ảnh, vùng cắt và lưới đặc trưng. Kiểm tra độ nhạy của dự đoán với độ chi tiết, ngữ cảnh, phần đệm, vị trí và số ô ảnh được xử lý.
+\item So sánh các cách kết hợp bằng chứng thị giác về Macro-F1, Top-1, Top-5 và thời gian suy luận. Kiểm tra mức độ lặp lại của kết quả trên tập con OSV-5M.
+\end{enumerate}
+
+\subsection{B2.2. Nội dung và phương pháp nghiên cứu}
+\subsubsection{Nội dung 1. Chuẩn hóa dữ liệu và tái lập mô hình đối chứng}
+\pp Nhóm kiểm tra nhãn, mã băm và số ảnh mỗi lớp. Trên GeoGuessr, nhóm giữ các ảnh gần trùng đã phát hiện trong cùng một tập. Do thiếu tọa độ tin cậy, các tập vẫn có thể chứa ảnh cùng địa điểm. Trên OSV-5M, nhóm dùng tọa độ để tách các tập theo không gian, không đưa tọa độ vào mô hình.
+
+Với ảnh GeoGuessr, nhóm che giao diện trước khi cắt ảnh. Nhóm tinh chỉnh StreetCLIP bằng LoRA~\cite{lora}, điều chỉnh điểm theo tần suất lớp~\cite{logit}, lấy trung bình trượt hàm mũ của trọng số LoRA rồi học lại các bộ phân loại. Nhóm cố định mô hình khi khảo sát đầu vào.
+
+\ketqua Danh sách ảnh có mã kiểm tra, cấu hình tiền xử lý và bảng dự đoán có thể đối chiếu với từng lần chạy trong Bảng~\ref{tab:nen}.
+
+\subsubsection{Nội dung 2. Kết hợp đặc trưng đa mức và đo đóng góp của từng vùng}
+\pp Trên GeoGuessr, điểm toàn ảnh \(G\) của 124 nhãn xác định tập \(C\) gồm 10 ứng viên. Từ cùng lượt mã hóa, nhóm lấy trung bình đặc trưng các ô hợp lệ để tính điểm \(D\). Mỗi vùng cắt ở góc ảnh bao phủ 65\% chiều rộng và 65\% chiều cao ảnh gốc. Điểm \(\ell_{r,c}\) thể hiện mức ủng hộ của vùng \(r\) cho nhãn \(c\) (Hình~\ref{fig:mo-hinh}).
+
+\input{so-do}
+
+Với mỗi \(c\in C\), mô hình đối chứng gộp điểm theo lớp và tính điểm xếp hạng
+\[
+ L(c)=\log\!\left(\frac{1}{4}\sum_{r=1}^{4}\exp(\ell_{r,c})\right),
+ \qquad S(c)=G(c)+\lambda L(c)+\beta D(c).
+\]
+Nhóm cố định \(C\) và các hệ số \(\lambda,\beta\) đã chọn trên tập xác thực. Với nhãn đang dẫn đầu, nhóm bỏ một hoặc hai vùng có điểm cao nhất cho nhãn đó, rồi so với bỏ vùng điểm thấp nhất và trung bình mọi cách bỏ cùng số vùng. Mẫu số trong logarit đổi thành số vùng còn lại. Việc chọn vùng để bỏ không dùng nhãn đúng.
+
+\ketqua Bảng thay đổi thứ hạng và số lượt dự đoán chuyển từ sai sang đúng hoặc ngược lại khi bỏ vùng.

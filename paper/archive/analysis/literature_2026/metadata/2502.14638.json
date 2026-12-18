@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2502.14638",
+  "url": "https://arxiv.org/abs/2502.14638",
+  "checked_on": "2026-10-20",
+  "title": "NAVIG: Natural Language-guided Analysis with Vision Language Models for Image Geo-localization",
+  "authors": [
+    "Zhang, Zheyuan",
+    "Li, Runze",
+    "Kabir, Tasnim",
+    "Boyd-Graber, Jordan"
+  ],
+  "first_submission": "2025/02/20",
+  "abstract": "Abstract: Image geo-localization is the task of predicting the specific location of an image and requires complex reasoning across visual, geographical, and cultural contexts. While prior Vision Language Models (VLMs) have the best accuracy at this task, there is a dearth of high-quality datasets and models for analytical reasoning. We first create NaviClues, a high-quality dataset derived from GeoGuessr, a popular geography game, to supply examples of expert reasoning from language. Using this dataset, we present Navig, a comprehensive image geo-localization framework integrating global and fine-grained image information. By reasoning with language, Navig reduces the average distance error by 14% compared to previous state-of-the-art models while requiring fewer than 1000 training samples. Our dataset and code are available at this https URL .",
+  "history": "Submission history From: Zheyuan Zhang [ view email ] [v1] Thu, 20 Feb 2025 15:21:35 UTC (13,612 KB)",
+  "comments": "",
+  "journal_reference": "",
+  "project_links": [
+    "https://github.com/SparrowZheyuan18/Navig/",
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "{\"cpu_only\": true, \"preflight_kind\": \"verified weight hashes plus complete tensor-name/shape compatibility and tokenizer; meta model, no large CPU allocation\", \"checkpoint_tensors\": 408, \"expected_tensors\": 408, \"missing_keys\": [], \"shape_mismatches\": [], \"tokenizer_class\": \"GemmaTokenizerFast\", \"token_ids_shape\": [1, 64], \"full_cpu_forward_completed\": false, \"previous_full_cpu_probe\": \"timed out after 180 seconds; no GPU used\", \"test_images_used\": false}\n",
+  "stderr": ""
+}

@@ -1,0 +1,23 @@
+{
+  "global_only": {
+    "head": "linear_la_tau025",
+    "tau": 0.25,
+    "val_macro_f1_mean": 0.6913050735575099,
+    "val_macro_f1_std": 0.004597083491082186,
+    "val_top1_mean": 0.879475205692684
+  },
+  "with_rerank": {
+    "head": "linear_la_tau025",
+    "tau": 0.25,
+    "val_macro_f1_mean": 0.6983553325143437,
+    "val_macro_f1_std": 0.0015320682429433101,
+    "val_top1_mean": 0.8803202134756504
+  },
+  "test_used_for_selection": false,
+  "tau_grid": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ]
+}

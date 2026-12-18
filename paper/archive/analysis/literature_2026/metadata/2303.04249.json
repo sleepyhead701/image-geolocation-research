@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2303.04249",
+  "url": "https://arxiv.org/abs/2303.04249",
+  "checked_on": "2026-10-20",
+  "title": "Where We Are and What We're Looking At: Query Based Worldwide Image Geo-localization Using Hierarchies and Scenes",
+  "authors": [
+    "Clark, Brandon",
+    "Kerrigan, Alec",
+    "Kulkarni, Parth Parag",
+    "Cepeda, Vicente Vivanco",
+    "Shah, Mubarak"
+  ],
+  "first_submission": "2023/03/07",
+  "abstract": "Abstract: Determining the exact latitude and longitude that a photo was taken is a useful and widely applicable task, yet it remains exceptionally difficult despite the accelerated progress of other computer vision tasks. Most previous approaches have opted to learn a single representation of query images, which are then classified at different levels of geographic granularity. These approaches fail to exploit the different visual cues that give context to different hierarchies, such as the country, state, and city level. To this end, we introduce an end-to-end transformer-based architecture that exploits the relationship between different geographic levels (which we refer to as hierarchies) and the corresponding visual scene information in an image through hierarchical cross-attention. We achieve this by learning a query for each geographic hierarchy and scene type. Furthermore, we learn a separate representation for different environmental scenes, as different scenes in the same location are often defined by completely different visual features. We achieve state of the art street level accuracy on 4 standard geo-localization datasets : Im2GPS, Im2GPS3k, YFCC4k, and YFCC26k, as well as qualitatively demonstrate how our method learns different representations for different visual hierarchies and scenes, which has not been demonstrated in the previous methods. These previous testing datasets mostly consist of iconic landmarks or images taken from social media, which makes them either a memorization task, or biased towards certain places. To address this issue we introduce a much harder testing dataset, Google-World-Streets-15k, comprised of images taken from Google Streetview covering the whole planet and present state of the art results. Our code will be made available in the camera-ready version.",
+  "history": "Submission history From: Brandon Clark [ view email ] [v1] Tue, 7 Mar 2023 21:47:58 UTC (16,618 KB)",
+  "comments": "CVPR 2023",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

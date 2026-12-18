@@ -1,0 +1,373 @@
+label,label_id,train,cap,selected
+Aland,0,7,64,7
+Albania,1,29,64,29
+American Samoa,2,12,64,12
+Andorra,3,9,64,9
+Antarctica,4,1,64,1
+Argentina,5,485,64,64
+Armenia,6,1,64,1
+Australia,7,1193,64,64
+Austria,8,242,64,64
+Bangladesh,9,74,64,64
+Belarus,10,1,64,1
+Belgium,11,153,64,64
+Bermuda,12,1,64,1
+Bhutan,13,14,64,14
+Bolivia,14,82,64,64
+Botswana,15,100,64,64
+Brazil,16,1622,64,64
+Bulgaria,17,151,64,64
+Cambodia,18,82,64,64
+Canada,19,966,64,64
+Chile,20,228,64,64
+China,21,9,64,9
+Colombia,22,175,64,64
+Costa Rica,23,19,64,19
+Croatia,24,91,64,64
+Curacao,25,7,64,7
+Czechia,26,179,64,64
+Denmark,27,138,64,64
+Dominican Republic,28,16,64,16
+Ecuador,29,64,64,64
+Egypt,30,19,64,19
+Estonia,31,69,64,64
+Eswatini,32,44,64,44
+Faroe Islands,33,7,64,7
+Finland,34,734,64,64
+France,35,2503,64,64
+Germany,36,490,64,64
+Ghana,37,74,64,64
+Gibraltar,38,1,64,1
+Greece,39,173,64,64
+Greenland,40,7,64,7
+Guam,41,6,64,6
+Guatemala,42,55,64,55
+Hong Kong,43,46,64,46
+Hungary,44,118,64,64
+Iceland,45,38,64,38
+India,46,111,64,64
+Indonesia,47,202,64,64
+Iraq,48,1,64,1
+Ireland,49,204,64,64
+Isle of Man,50,7,64,7
+Israel,51,229,64,64
+Italy,52,552,64,64
+Japan,53,2691,64,64
+Jersey,54,8,64,8
+Jordan,55,59,64,59
+Kenya,56,90,64,64
+Kyrgyzstan,57,50,64,50
+Laos,58,43,64,43
+Latvia,59,81,64,64
+Lebanon,60,6,64,6
+Lesotho,61,45,64,45
+Lithuania,62,98,64,64
+Luxembourg,63,17,64,17
+Macao,64,9,64,9
+Madagascar,65,9,64,9
+Malaysia,66,297,64,64
+Malta,67,37,64,37
+Martinique,68,1,64,1
+Mexico,69,630,64,64
+Monaco,70,1,64,1
+Mongolia,71,59,64,59
+Montenegro,72,22,64,22
+Mozambique,73,1,64,1
+Myanmar,74,1,64,1
+Nepal,75,1,64,1
+Netherlands,76,405,64,64
+New Zealand,77,391,64,64
+Nigeria,78,87,64,64
+North Macedonia,79,25,64,25
+Northern Mariana Islands,80,6,64,6
+Norway,81,473,64,64
+Pakistan,82,13,64,13
+Palestine,83,32,64,32
+Paraguay,84,1,64,1
+Peru,85,189,64,64
+Philippines,86,155,64,64
+Pitcairn Islands,87,1,64,1
+Poland,88,603,64,64
+Portugal,89,170,64,64
+Puerto Rico,90,32,64,32
+Qatar,91,1,64,1
+Reunion,92,21,64,21
+Romania,93,242,64,64
+Russia,94,1234,64,64
+San Marino,95,2,64,2
+Senegal,96,52,64,52
+Serbia,97,44,64,44
+Singapore,98,496,64,64
+Slovakia,99,76,64,64
+Slovenia,100,46,64,46
+South Africa,101,828,64,64
+South Georgia and South Sandwich Islands,102,1,64,1
+South Korea,103,171,64,64
+South Sudan,104,1,64,1
+Spain,105,753,64,64
+Sri Lanka,106,59,64,59
+Svalbard and Jan Mayen,107,1,64,1
+Sweden,108,508,64,64
+Switzerland,109,121,64,64
+Taiwan,110,384,64,64
+Tanzania,111,1,64,1
+Thailand,112,661,64,64
+Tunisia,113,61,64,61
+Turkey,114,186,64,64
+US Virgin Islands,115,4,64,4
+Uganda,116,37,64,37
+Ukraine,117,80,64,64
+United Arab Emirates,118,48,64,48
+United Kingdom,119,1740,64,64
+United States,120,8407,64,64
+Uruguay,121,39,64,39
+Venezuela,122,1,64,1
+Vietnam,123,11,64,11
+Aland,0,7,256,7
+Albania,1,29,256,29
+American Samoa,2,12,256,12
+Andorra,3,9,256,9
+Antarctica,4,1,256,1
+Argentina,5,485,256,256
+Armenia,6,1,256,1
+Australia,7,1193,256,256
+Austria,8,242,256,242
+Bangladesh,9,74,256,74
+Belarus,10,1,256,1
+Belgium,11,153,256,153
+Bermuda,12,1,256,1
+Bhutan,13,14,256,14
+Bolivia,14,82,256,82
+Botswana,15,100,256,100
+Brazil,16,1622,256,256
+Bulgaria,17,151,256,151
+Cambodia,18,82,256,82
+Canada,19,966,256,256
+Chile,20,228,256,228
+China,21,9,256,9
+Colombia,22,175,256,175
+Costa Rica,23,19,256,19
+Croatia,24,91,256,91
+Curacao,25,7,256,7
+Czechia,26,179,256,179
+Denmark,27,138,256,138
+Dominican Republic,28,16,256,16
+Ecuador,29,64,256,64
+Egypt,30,19,256,19
+Estonia,31,69,256,69
+Eswatini,32,44,256,44
+Faroe Islands,33,7,256,7
+Finland,34,734,256,256
+France,35,2503,256,256
+Germany,36,490,256,256
+Ghana,37,74,256,74
+Gibraltar,38,1,256,1
+Greece,39,173,256,173
+Greenland,40,7,256,7
+Guam,41,6,256,6
+Guatemala,42,55,256,55
+Hong Kong,43,46,256,46
+Hungary,44,118,256,118
+Iceland,45,38,256,38
+India,46,111,256,111
+Indonesia,47,202,256,202
+Iraq,48,1,256,1
+Ireland,49,204,256,204
+Isle of Man,50,7,256,7
+Israel,51,229,256,229
+Italy,52,552,256,256
+Japan,53,2691,256,256
+Jersey,54,8,256,8
+Jordan,55,59,256,59
+Kenya,56,90,256,90
+Kyrgyzstan,57,50,256,50
+Laos,58,43,256,43
+Latvia,59,81,256,81
+Lebanon,60,6,256,6
+Lesotho,61,45,256,45
+Lithuania,62,98,256,98
+Luxembourg,63,17,256,17
+Macao,64,9,256,9
+Madagascar,65,9,256,9
+Malaysia,66,297,256,256
+Malta,67,37,256,37
+Martinique,68,1,256,1
+Mexico,69,630,256,256
+Monaco,70,1,256,1
+Mongolia,71,59,256,59
+Montenegro,72,22,256,22
+Mozambique,73,1,256,1
+Myanmar,74,1,256,1
+Nepal,75,1,256,1
+Netherlands,76,405,256,256
+New Zealand,77,391,256,256
+Nigeria,78,87,256,87
+North Macedonia,79,25,256,25
+Northern Mariana Islands,80,6,256,6
+Norway,81,473,256,256
+Pakistan,82,13,256,13
+Palestine,83,32,256,32
+Paraguay,84,1,256,1
+Peru,85,189,256,189
+Philippines,86,155,256,155
+Pitcairn Islands,87,1,256,1
+Poland,88,603,256,256
+Portugal,89,170,256,170
+Puerto Rico,90,32,256,32
+Qatar,91,1,256,1
+Reunion,92,21,256,21
+Romania,93,242,256,242
+Russia,94,1234,256,256
+San Marino,95,2,256,2
+Senegal,96,52,256,52
+Serbia,97,44,256,44
+Singapore,98,496,256,256
+Slovakia,99,76,256,76
+Slovenia,100,46,256,46
+South Africa,101,828,256,256
+South Georgia and South Sandwich Islands,102,1,256,1
+South Korea,103,171,256,171
+South Sudan,104,1,256,1
+Spain,105,753,256,256
+Sri Lanka,106,59,256,59
+Svalbard and Jan Mayen,107,1,256,1
+Sweden,108,508,256,256
+Switzerland,109,121,256,121
+Taiwan,110,384,256,256
+Tanzania,111,1,256,1
+Thailand,112,661,256,256
+Tunisia,113,61,256,61
+Turkey,114,186,256,186
+US Virgin Islands,115,4,256,4
+Uganda,116,37,256,37
+Ukraine,117,80,256,80
+United Arab Emirates,118,48,256,48
+United Kingdom,119,1740,256,256
+United States,120,8407,256,256
+Uruguay,121,39,256,39
+Venezuela,122,1,256,1
+Vietnam,123,11,256,11
+Aland,0,7,1024,7
+Albania,1,29,1024,29
+American Samoa,2,12,1024,12
+Andorra,3,9,1024,9
+Antarctica,4,1,1024,1
+Argentina,5,485,1024,485
+Armenia,6,1,1024,1
+Australia,7,1193,1024,1024
+Austria,8,242,1024,242
+Bangladesh,9,74,1024,74
+Belarus,10,1,1024,1
+Belgium,11,153,1024,153
+Bermuda,12,1,1024,1
+Bhutan,13,14,1024,14
+Bolivia,14,82,1024,82
+Botswana,15,100,1024,100
+Brazil,16,1622,1024,1024
+Bulgaria,17,151,1024,151
+Cambodia,18,82,1024,82
+Canada,19,966,1024,966
+Chile,20,228,1024,228
+China,21,9,1024,9
+Colombia,22,175,1024,175
+Costa Rica,23,19,1024,19
+Croatia,24,91,1024,91
+Curacao,25,7,1024,7
+Czechia,26,179,1024,179
+Denmark,27,138,1024,138
+Dominican Republic,28,16,1024,16
+Ecuador,29,64,1024,64
+Egypt,30,19,1024,19
+Estonia,31,69,1024,69
+Eswatini,32,44,1024,44
+Faroe Islands,33,7,1024,7
+Finland,34,734,1024,734
+France,35,2503,1024,1024
+Germany,36,490,1024,490
+Ghana,37,74,1024,74
+Gibraltar,38,1,1024,1
+Greece,39,173,1024,173
+Greenland,40,7,1024,7
+Guam,41,6,1024,6
+Guatemala,42,55,1024,55
+Hong Kong,43,46,1024,46
+Hungary,44,118,1024,118
+Iceland,45,38,1024,38
+India,46,111,1024,111
+Indonesia,47,202,1024,202
+Iraq,48,1,1024,1
+Ireland,49,204,1024,204
+Isle of Man,50,7,1024,7
+Israel,51,229,1024,229
+Italy,52,552,1024,552
+Japan,53,2691,1024,1024
+Jersey,54,8,1024,8
+Jordan,55,59,1024,59
+Kenya,56,90,1024,90
+Kyrgyzstan,57,50,1024,50
+Laos,58,43,1024,43
+Latvia,59,81,1024,81
+Lebanon,60,6,1024,6
+Lesotho,61,45,1024,45
+Lithuania,62,98,1024,98
+Luxembourg,63,17,1024,17
+Macao,64,9,1024,9
+Madagascar,65,9,1024,9
+Malaysia,66,297,1024,297
+Malta,67,37,1024,37
+Martinique,68,1,1024,1
+Mexico,69,630,1024,630
+Monaco,70,1,1024,1
+Mongolia,71,59,1024,59
+Montenegro,72,22,1024,22
+Mozambique,73,1,1024,1
+Myanmar,74,1,1024,1
+Nepal,75,1,1024,1
+Netherlands,76,405,1024,405
+New Zealand,77,391,1024,391
+Nigeria,78,87,1024,87
+North Macedonia,79,25,1024,25
+Northern Mariana Islands,80,6,1024,6
+Norway,81,473,1024,473
+Pakistan,82,13,1024,13
+Palestine,83,32,1024,32
+Paraguay,84,1,1024,1
+Peru,85,189,1024,189
+Philippines,86,155,1024,155
+Pitcairn Islands,87,1,1024,1
+Poland,88,603,1024,603
+Portugal,89,170,1024,170
+Puerto Rico,90,32,1024,32
+Qatar,91,1,1024,1
+Reunion,92,21,1024,21
+Romania,93,242,1024,242
+Russia,94,1234,1024,1024
+San Marino,95,2,1024,2
+Senegal,96,52,1024,52
+Serbia,97,44,1024,44
+Singapore,98,496,1024,496
+Slovakia,99,76,1024,76
+Slovenia,100,46,1024,46
+South Africa,101,828,1024,828
+South Georgia and South Sandwich Islands,102,1,1024,1
+South Korea,103,171,1024,171
+South Sudan,104,1,1024,1
+Spain,105,753,1024,753
+Sri Lanka,106,59,1024,59
+Svalbard and Jan Mayen,107,1,1024,1
+Sweden,108,508,1024,508
+Switzerland,109,121,1024,121
+Taiwan,110,384,1024,384
+Tanzania,111,1,1024,1
+Thailand,112,661,1024,661
+Tunisia,113,61,1024,61
+Turkey,114,186,1024,186
+US Virgin Islands,115,4,1024,4
+Uganda,116,37,1024,37
+Ukraine,117,80,1024,80
+United Arab Emirates,118,48,1024,48
+United Kingdom,119,1740,1024,1024
+United States,120,8407,1024,1024
+Uruguay,121,39,1024,39
+Venezuela,122,1,1024,1
+Vietnam,123,11,1024,11

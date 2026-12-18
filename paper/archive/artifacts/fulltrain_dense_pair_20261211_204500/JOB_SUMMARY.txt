@@ -1,0 +1,7 @@
+Hai job ?? n?p ng?y 11/12/2026
+369705: b?n 65,29% + uniform dense; ?? RUNNING l?c 20:32:02 UTC+7.
+369707: b?n 65,29% + XAI dense; ?ang hold c? ch? ??ch, afterok 369705, sau ?? ngh? ?t nh?t 4 gi?.
+M?i job ba seed 406/407/408, 1 MIG 35GB, Slurm 20 gi?, kh?ng requeue.
+Ch? h?c head ph? 60 epoch; encoder/global classifier/reranker n?n ???c gi? nguy?n.
+Cache float32 tr?n th? m?c t?m node, gi? head/d? ?o?n/metric/manifest ki?m ch?ng tr?n datastore.
+Job Random 308698 v?n gi? hold, kh?ng can thi?p.

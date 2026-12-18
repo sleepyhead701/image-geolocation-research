@@ -1,0 +1,50 @@
+{
+  "as_of_utc": "2026-11-23T08:27:04.863843+00:00",
+  "partial": false,
+  "completed_results": [
+    {
+      "model": "ours",
+      "seed": 406,
+      "top1": 0.8715351812366737,
+      "top5": 0.978411513859275,
+      "macro_f1": 0.6418336125276314,
+      "f1_1_19": 0.41765873015873006,
+      "f1_20_99": 0.601091576216938
+    },
+    {
+      "model": "ours",
+      "seed": 407,
+      "top1": 0.8706023454157783,
+      "top5": 0.9786780383795309,
+      "macro_f1": 0.6476747233165124,
+      "f1_1_19": 0.4246031746031746,
+      "f1_20_99": 0.6192218456685841
+    },
+    {
+      "model": "ours",
+      "seed": 408,
+      "top1": 0.8703358208955224,
+      "top5": 0.9792110874200426,
+      "macro_f1": 0.640319063023683,
+      "f1_1_19": 0.39404761904761904,
+      "f1_20_99": 0.6194858640297183
+    },
+    {
+      "model": "qwen4",
+      "complete": true
+    },
+    {
+      "model": "qwen8",
+      "complete": true
+    },
+    {
+      "model": "llava_mistral",
+      "complete": true
+    }
+  ],
+  "slurm": "91668|geo_best_406|COMPLETED|0:0|03:07:53\n91670|geo_best_407|COMPLETED|0:0|03:09:59\n91672|geo_best_408|COMPLETED|0:0|03:03:57\n91730|geo_qwen4_eva|COMPLETED|0:0|1-02:50:01\n91734|geo_qwen8_eva|COMPLETED|0:0|1-06:34:30\n91738|geo_llava_mistral_eva|COMPLETED|0:0|02:01:29\n",
+  "all_results_complete": true,
+  "expected_configurations": 4,
+  "expected_evaluation_jobs": 6,
+  "campaign_path": "F:\\geoguessr\\analysis\\geoguessr_report_20261120\\campaign_reduced_20261122.json"
+}

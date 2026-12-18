@@ -1,0 +1,12 @@
+{
+  "as_of_utc": "2026-11-22T16:05:25.254827+00:00",
+  "job_id": "111559",
+  "state": "PENDING",
+  "reason": "Dependency",
+  "dependency": "afterany:91734(unfulfilled)",
+  "resources": "cpu=4,mem=48G,node=1,billing=2,gres/gpu=1,gres/gpu:2g.35gb=1",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/osv_best_settings_20261122_230248",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/osv_best_settings_20261122_230248",
+  "single_gpu_job_verified": true,
+  "related_job_status": "91730|geo_qwen4_eva|COMPLETED|0:0|1-02:50:01\n91734|geo_qwen8_eva|RUNNING|0:0|1-02:18:04\n111559|phucdt_osv_best|PENDING|0:0|00:00:00\n"
+}

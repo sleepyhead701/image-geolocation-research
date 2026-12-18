@@ -1,0 +1,79 @@
+{
+  "adaptive_threshold": 0.0,
+  "chosen_policy": "B1_top10",
+  "validation_candidates": [
+    {
+      "policy": "B0_top5",
+      "threshold": null,
+      "val_macro_f1_mean": 0.6993006794304416,
+      "val_top1_mean": 0.8784078274405159,
+      "mean_candidate_count": 5.0
+    },
+    {
+      "policy": "B1_top10",
+      "threshold": null,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 10.0
+    },
+    {
+      "policy": "B2_top20",
+      "threshold": null,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 20.0
+    },
+    {
+      "policy": "B3_all124",
+      "threshold": null,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 124.0
+    },
+    {
+      "policy": "B4_adaptive",
+      "threshold": 0.0,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 11.521458943684896
+    },
+    {
+      "policy": "B4_adaptive",
+      "threshold": 0.25,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 14.986924489339193
+    },
+    {
+      "policy": "B4_adaptive",
+      "threshold": 0.5,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 17.828285217285156
+    },
+    {
+      "policy": "B4_adaptive",
+      "threshold": 1.0,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 22.053679784138996
+    },
+    {
+      "policy": "B4_adaptive",
+      "threshold": 2.0,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 28.22535006205241
+    },
+    {
+      "policy": "B4_adaptive",
+      "threshold": 4.0,
+      "val_macro_f1_mean": 0.6993265798074467,
+      "val_top1_mean": 0.8784523015343563,
+      "mean_candidate_count": 35.9689572652181
+    }
+  ],
+  "test_used_for_selection": false,
+  "adaptive_is_heuristic": true,
+  "conformal_coverage_guarantee": false
+}

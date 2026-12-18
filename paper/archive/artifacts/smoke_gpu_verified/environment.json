@@ -1,0 +1,12 @@
+{
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.9.1+cu128",
+  "cuda_runtime": "12.8",
+  "world_size": 1,
+  "gpu_names": [
+    "NVIDIA GeForce RTX 4050 Laptop GPU"
+  ],
+  "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+  "smoke_run": true
+}

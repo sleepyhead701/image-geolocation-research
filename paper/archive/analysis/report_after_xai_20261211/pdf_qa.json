@@ -1,0 +1,151 @@
+{
+  "pages": 29,
+  "layout_flags": [],
+  "page_summaries": [
+    {
+      "page": 1,
+      "chars": 2233,
+      "blocks": 20
+    },
+    {
+      "page": 2,
+      "chars": 2523,
+      "blocks": 16
+    },
+    {
+      "page": 3,
+      "chars": 1882,
+      "blocks": 11
+    },
+    {
+      "page": 4,
+      "chars": 1202,
+      "blocks": 11
+    },
+    {
+      "page": 5,
+      "chars": 2173,
+      "blocks": 28
+    },
+    {
+      "page": 6,
+      "chars": 2382,
+      "blocks": 27
+    },
+    {
+      "page": 7,
+      "chars": 2377,
+      "blocks": 26
+    },
+    {
+      "page": 8,
+      "chars": 2642,
+      "blocks": 20
+    },
+    {
+      "page": 9,
+      "chars": 1636,
+      "blocks": 18
+    },
+    {
+      "page": 10,
+      "chars": 2626,
+      "blocks": 18
+    },
+    {
+      "page": 11,
+      "chars": 2786,
+      "blocks": 17
+    },
+    {
+      "page": 12,
+      "chars": 2843,
+      "blocks": 22
+    },
+    {
+      "page": 13,
+      "chars": 1987,
+      "blocks": 15
+    },
+    {
+      "page": 14,
+      "chars": 1700,
+      "blocks": 16
+    },
+    {
+      "page": 15,
+      "chars": 2675,
+      "blocks": 16
+    },
+    {
+      "page": 16,
+      "chars": 2971,
+      "blocks": 12
+    },
+    {
+      "page": 17,
+      "chars": 1665,
+      "blocks": 5
+    },
+    {
+      "page": 18,
+      "chars": 2035,
+      "blocks": 26
+    },
+    {
+      "page": 19,
+      "chars": 1952,
+      "blocks": 28
+    },
+    {
+      "page": 20,
+      "chars": 1780,
+      "blocks": 27
+    },
+    {
+      "page": 21,
+      "chars": 1949,
+      "blocks": 31
+    },
+    {
+      "page": 22,
+      "chars": 530,
+      "blocks": 10
+    },
+    {
+      "page": 23,
+      "chars": 2597,
+      "blocks": 27
+    },
+    {
+      "page": 24,
+      "chars": 2406,
+      "blocks": 31
+    },
+    {
+      "page": 25,
+      "chars": 2519,
+      "blocks": 35
+    },
+    {
+      "page": 26,
+      "chars": 617,
+      "blocks": 7
+    },
+    {
+      "page": 27,
+      "chars": 3059,
+      "blocks": 28
+    },
+    {
+      "page": 28,
+      "chars": 2317,
+      "blocks": 23
+    },
+    {
+      "page": 29,
+      "chars": 1449,
+      "blocks": 21
+    }
+  ]
+}

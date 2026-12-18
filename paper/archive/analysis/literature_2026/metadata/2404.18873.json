@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.18873",
+  "url": "https://arxiv.org/abs/2404.18873",
+  "checked_on": "2026-10-20",
+  "title": "OpenStreetView-5M: The Many Roads to Global Visual Geolocation",
+  "authors": [
+    "Astruc, Guillaume",
+    "Dufour, Nicolas",
+    "Siglidis, Ioannis",
+    "Aronssohn, Constantin",
+    "Bouia, Nacim",
+    "Fu, Stephanie",
+    "Loiseau, Romain",
+    "Nguyen, Van Nguyen",
+    "Raude, Charles",
+    "Vincent, Elliot",
+    "XU, Lintao",
+    "Zhou, Hongyu",
+    "Landrieu, Loic"
+  ],
+  "first_submission": "2024/04/29",
+  "abstract": "Abstract: Determining the location of an image anywhere on Earth is a complex visual task, which makes it particularly relevant for evaluating computer vision algorithms. Yet, the absence of standard, large-scale, open-access datasets with reliably localizable images has limited its potential. To address this issue, we introduce OpenStreetView-5M, a large-scale, open-access dataset comprising over 5.1 million geo-referenced street view images, covering 225 countries and territories. In contrast to existing benchmarks, we enforce a strict train/test separation, allowing us to evaluate the relevance of learned geographical features beyond mere memorization. To demonstrate the utility of our dataset, we conduct an extensive benchmark of various state-of-the-art image encoders, spatial representations, and training strategies. All associated codes and models can be found at this https URL .",
+  "history": "Submission history From: Guillaume Astruc [ view email ] [v1] Mon, 29 Apr 2024 17:06:44 UTC (43,547 KB)",
+  "comments": "CVPR 2024",
+  "journal_reference": "",
+  "project_links": [
+    "https://github.com/gastruc/osv5m",
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

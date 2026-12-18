@@ -1,0 +1,21 @@
+{
+  "model_files": [
+    {
+      "name": "preprocessor_config.json",
+      "bytes": 380
+    },
+    {
+      "name": "config.json",
+      "bytes": 4947
+    },
+    {
+      "name": "verified_weights.json",
+      "bytes": 503
+    },
+    {
+      "name": "pytorch_model.bin",
+      "bytes": 1711981793
+    }
+  ],
+  "logs": {}
+}

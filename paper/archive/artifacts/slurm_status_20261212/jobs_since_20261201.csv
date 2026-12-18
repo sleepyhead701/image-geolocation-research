@@ -1,0 +1,15 @@
+﻿JobIDRaw,JobName,State,ExitCode,Elapsed,Start,End,Submit,WorkDir,Comment
+234058,phuc_clahe_resume,COMPLETED,0:0,03:09:06,2026-12-02T03:58:56,2026-12-02T07:08:02,2026-12-01T11:24:34,/datastore/binhvp/DinhThienPhuc,streetclip_clahe_recovery_20261201_112323
+237631,phuc_ltsoups,COMPLETED,0:0,22:05:30,2026-12-02T07:08:02,2026-12-03T05:13:32,2026-12-01T17:13:27,/datastore/binhvp/DinhThienPhuc,lt_soups_geolocation_20261201_171212
+254390,phuc_lt_crt_tau05,COMPLETED,0:0,00:02:20,2026-12-03T14:06:00,2026-12-03T14:08:20,2026-12-03T14:05:45,/datastore/binhvp/DinhThienPhuc,lt_soups_classifier_tau05_20261203_140354
+254421,phuc_lt_rr_tau05,COMPLETED,0:0,00:02:08,2026-12-03T15:55:32,2026-12-03T15:57:40,2026-12-03T15:55:15,/datastore/binhvp/DinhThienPhuc,lt_soups_tau05_reranker_20261203_155325
+308696,phuc_lt_full_train,FAILED,1:0,06:29:52,2026-12-07T17:11:50,2026-12-07T23:41:42,2026-12-07T16:51:57,/datastore/binhvp/DinhThienPhuc,lt_soups_matched_ablations_20261207_164003_full_train
+308698,phuc_lt_random,PENDING,0:0,00:00:00,Unknown,Unknown,2026-12-07T16:51:57,/datastore/binhvp/DinhThienPhuc,
+311672,phuc_papers_prepare,CANCELLED by 000000001,0:0,00:00:00,None,2026-12-07T21:53:57,2026-12-07T21:43:57,/datastore/binhvp/DinhThienPhuc,
+311674,phuc_papers_evaluate,CANCELLED by 000000001,0:0,00:00:00,None,2026-12-07T21:53:57,2026-12-07T21:43:57,/datastore/binhvp/DinhThienPhuc,
+311897,phuc_streetclip_zs,COMPLETED,0:0,00:08:45,2026-12-08T17:25:52,2026-12-08T17:34:37,2026-12-07T22:06:00,/datastore/binhvp/DinhThienPhuc/projects/streetclip_zeroshot_short_20261207_220538,streetclip_zeroshot_short_20261207_220538
+322256,phuc_lt_recover,COMPLETED,0:0,04:39:37,2026-12-10T00:30:16,2026-12-10T05:09:53,2026-12-08T14:51:59,/datastore/binhvp/DinhThienPhuc/projects/geoguessr_lt_soups_recovery_20261208_144948,
+322883,phuc_consistency,COMPLETED,0:0,08:39:14,2026-12-09T11:41:31,2026-12-09T20:20:45,2026-12-08T15:54:23,/datastore/binhvp/DinhThienPhuc/projects/consistency_pilot_20261208_155340,
+352287,phuc_geo_cues,COMPLETED,0:0,03:30:35,2026-12-10T16:03:26,2026-12-10T19:34:01,2026-12-10T16:03:12,/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v2,
+369705,phuc_ft_uniform,COMPLETED,0:0,01:17:45,2026-12-11T20:32:02,2026-12-11T21:49:47,2026-12-11T20:31:50,/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500,fulltrain_dense_pair_20261211_204500_uniform_dense
+369707,phuc_ft_xai,COMPLETED,0:0,01:30:22,2026-12-12T01:58:36,2026-12-12T03:28:58,2026-12-11T20:31:50,/datastore/binhvp/DinhThienPhuc/projects/fulltrain_dense_pair_20261211_204500,fulltrain_dense_pair_20261211_204500_xai_dense

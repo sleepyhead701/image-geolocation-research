@@ -1,0 +1,617 @@
+{
+  "as_of_utc": "2026-11-22T05:12:16.857202+00:00",
+  "job_id": "81245",
+  "slurm": "81243|phucdt_osv_fix_prepare|COMPLETED|0:0|07:58:51|h200node02\n81245|phucdt_osv_fix_train|COMPLETED|0:0|1-02:19:48|h200node01\n",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429",
+  "all_seeds_complete": true,
+  "complete": {
+    "initialization": "original-streetclip-pretrained-osv-only",
+    "results": [
+      {
+        "variant": "global",
+        "runs": 3,
+        "test_images": 10000,
+        "top1_accuracy_mean": 0.5992333333333334,
+        "top1_accuracy_std": 0.00030550504633041625,
+        "top5_accuracy_mean": 0.8774000000000001,
+        "top5_accuracy_std": 0.0006082762530298188,
+        "macro_f1_supported_mean": 0.5932020683724484,
+        "macro_f1_supported_std": 0.00037384283588227707,
+        "samples_1-19": 1950,
+        "labels_1-19": 26,
+        "macro_f1_1-19_mean": 0.6159012648396766,
+        "macro_f1_1-19_std": 0.001341423272399353,
+        "samples_20-99": 2590,
+        "labels_20-99": 31,
+        "macro_f1_20-99_mean": 0.6031786583093012,
+        "macro_f1_20-99_std": 0.0008662668187429539,
+        "samples_100-499": 3247,
+        "labels_100-499": 33,
+        "macro_f1_100-499_mean": 0.5537234499851391,
+        "macro_f1_100-499_std": 0.0008534369783907377,
+        "samples_500+": 2213,
+        "labels_500+": 23,
+        "macro_f1_500+_mean": 0.6107386340503109,
+        "macro_f1_500+_std": 0.0014988916266526515
+      },
+      {
+        "variant": "rerank",
+        "runs": 3,
+        "test_images": 10000,
+        "top1_accuracy_mean": 0.6447333333333334,
+        "top1_accuracy_std": 0.001650252505931526,
+        "top5_accuracy_mean": 0.8774000000000001,
+        "top5_accuracy_std": 0.0006082762530298188,
+        "macro_f1_supported_mean": 0.6416598000331274,
+        "macro_f1_supported_std": 0.0033646488434566925,
+        "samples_1-19": 1950,
+        "labels_1-19": 26,
+        "macro_f1_1-19_mean": 0.6746153097983482,
+        "macro_f1_1-19_std": 0.008364789190307155,
+        "samples_20-99": 2590,
+        "labels_20-99": 31,
+        "macro_f1_20-99_mean": 0.6436426597167673,
+        "macro_f1_20-99_std": 0.00694506971480921,
+        "samples_100-499": 3247,
+        "labels_100-499": 33,
+        "macro_f1_100-499_mean": 0.6068417481024061,
+        "macro_f1_100-499_std": 0.0004953379517251996,
+        "samples_500+": 2213,
+        "labels_500+": 23,
+        "macro_f1_500+_mean": 0.651689530886398,
+        "macro_f1_500+_std": 0.001272833193176378
+      }
+    ],
+    "seeds": [
+      406,
+      407,
+      408
+    ],
+    "geoguessr_checkpoints_loaded": false,
+    "split_counts": {
+      "train": 100000,
+      "val": 10000,
+      "test": 10000
+    },
+    "old_train_replay_images": 0,
+    "test_used_for_model_selection": false
+  },
+  "summary_csv": [
+    {
+      "variant": "global",
+      "runs": "3",
+      "test_images": "10000",
+      "top1_accuracy_mean": "0.5992333333333334",
+      "top1_accuracy_std": "0.00030550504633041625",
+      "top5_accuracy_mean": "0.8774000000000001",
+      "top5_accuracy_std": "0.0006082762530298188",
+      "macro_f1_supported_mean": "0.5932020683724484",
+      "macro_f1_supported_std": "0.00037384283588227707",
+      "samples_1-19": "1950",
+      "labels_1-19": "26",
+      "macro_f1_1-19_mean": "0.6159012648396766",
+      "macro_f1_1-19_std": "0.001341423272399353",
+      "samples_20-99": "2590",
+      "labels_20-99": "31",
+      "macro_f1_20-99_mean": "0.6031786583093012",
+      "macro_f1_20-99_std": "0.0008662668187429539",
+      "samples_100-499": "3247",
+      "labels_100-499": "33",
+      "macro_f1_100-499_mean": "0.5537234499851391",
+      "macro_f1_100-499_std": "0.0008534369783907377",
+      "samples_500+": "2213",
+      "labels_500+": "23",
+      "macro_f1_500+_mean": "0.6107386340503109",
+      "macro_f1_500+_std": "0.0014988916266526515"
+    },
+    {
+      "variant": "rerank",
+      "runs": "3",
+      "test_images": "10000",
+      "top1_accuracy_mean": "0.6447333333333334",
+      "top1_accuracy_std": "0.001650252505931526",
+      "top5_accuracy_mean": "0.8774000000000001",
+      "top5_accuracy_std": "0.0006082762530298188",
+      "macro_f1_supported_mean": "0.6416598000331274",
+      "macro_f1_supported_std": "0.0033646488434566925",
+      "samples_1-19": "1950",
+      "labels_1-19": "26",
+      "macro_f1_1-19_mean": "0.6746153097983482",
+      "macro_f1_1-19_std": "0.008364789190307155",
+      "samples_20-99": "2590",
+      "labels_20-99": "31",
+      "macro_f1_20-99_mean": "0.6436426597167673",
+      "macro_f1_20-99_std": "0.00694506971480921",
+      "samples_100-499": "3247",
+      "labels_100-499": "33",
+      "macro_f1_100-499_mean": "0.6068417481024061",
+      "macro_f1_100-499_std": "0.0004953379517251996",
+      "samples_500+": "2213",
+      "labels_500+": "23",
+      "macro_f1_500+_mean": "0.651689530886398",
+      "macro_f1_500+_std": "0.001272833193176378"
+    }
+  ],
+  "seeds": [
+    {
+      "seed": 406,
+      "complete": true,
+      "split_counts": {
+        "train": 100000,
+        "val": 10000,
+        "test": 10000
+      },
+      "initialization": "original-streetclip-pretrained-osv-only",
+      "metrics": {
+        "global": {
+          "samples": 10000,
+          "num_output_labels": 124,
+          "evaluated_labels": 113,
+          "label_coverage": 0.9112903225806451,
+          "unsupported_labels": [
+            "American Samoa",
+            "Andorra",
+            "Antarctica",
+            "Gibraltar",
+            "Guam",
+            "Macao",
+            "Monaco",
+            "Northern Mariana Islands",
+            "Pitcairn Islands",
+            "San Marino",
+            "South Georgia and South Sandwich Islands"
+          ],
+          "macro_f1_supported": 0.5935497203793794,
+          "weighted_f1": 0.5968233967687911,
+          "top1_accuracy": 0.5995,
+          "top3_accuracy": 0.8095,
+          "top5_accuracy": 0.8767,
+          "train_majority_label": "Austria",
+          "majority_baseline_accuracy": 0.01,
+          "cohorts_by_unique_image_count": {
+            "1-19": {
+              "total_labels": 37,
+              "evaluated_labels": 26,
+              "samples": 1950,
+              "macro_f1_supported": 0.6148211956707201,
+              "top1_accuracy": 0.6174358974358974,
+              "top3_accuracy": 0.837948717948718,
+              "top5_accuracy": 0.898974358974359
+            },
+            "20-99": {
+              "total_labels": 31,
+              "evaluated_labels": 31,
+              "samples": 2590,
+              "macro_f1_supported": 0.6041581308721402,
+              "top1_accuracy": 0.6262548262548262,
+              "top3_accuracy": 0.8212355212355212,
+              "top5_accuracy": 0.8857142857142857
+            },
+            "100-499": {
+              "total_labels": 33,
+              "evaluated_labels": 33,
+              "samples": 3247,
+              "macro_f1_supported": 0.5542296365237699,
+              "top1_accuracy": 0.5475823837388358,
+              "top3_accuracy": 0.7671696951031721,
+              "top5_accuracy": 0.8481675392670157
+            },
+            "500+": {
+              "total_labels": 23,
+              "evaluated_labels": 23,
+              "samples": 2213,
+              "macro_f1_supported": 0.6116211849178435,
+              "top1_accuracy": 0.6285585178490737,
+              "top3_accuracy": 0.8328061455038409,
+              "top5_accuracy": 0.8883868052417533
+            }
+          },
+          "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+          "manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f",
+          "seed": 406,
+          "split": "test",
+          "prediction_score_type": "softmax conditional on the fixed global Top-5",
+          "initialization": "original-streetclip-pretrained-osv-only",
+          "variant": "global",
+          "geoguessr_checkpoints_loaded": false,
+          "osv_train_images": 100000,
+          "old_train_replay_images": 0
+        },
+        "rerank": {
+          "samples": 10000,
+          "num_output_labels": 124,
+          "evaluated_labels": 113,
+          "label_coverage": 0.9112903225806451,
+          "unsupported_labels": [
+            "American Samoa",
+            "Andorra",
+            "Antarctica",
+            "Gibraltar",
+            "Guam",
+            "Macao",
+            "Monaco",
+            "Northern Mariana Islands",
+            "Pitcairn Islands",
+            "San Marino",
+            "South Georgia and South Sandwich Islands"
+          ],
+          "macro_f1_supported": 0.6419620304811647,
+          "weighted_f1": 0.6445643928506742,
+          "top1_accuracy": 0.6447,
+          "top3_accuracy": 0.8335,
+          "top5_accuracy": 0.8767,
+          "train_majority_label": "Austria",
+          "majority_baseline_accuracy": 0.01,
+          "cohorts_by_unique_image_count": {
+            "1-19": {
+              "total_labels": 37,
+              "evaluated_labels": 26,
+              "samples": 1950,
+              "macro_f1_supported": 0.6694933584012634,
+              "top1_accuracy": 0.658974358974359,
+              "top3_accuracy": 0.8461538461538461,
+              "top5_accuracy": 0.898974358974359
+            },
+            "20-99": {
+              "total_labels": 31,
+              "evaluated_labels": 31,
+              "samples": 2590,
+              "macro_f1_supported": 0.6492838810352842,
+              "top1_accuracy": 0.6606177606177606,
+              "top3_accuracy": 0.8393822393822394,
+              "top5_accuracy": 0.8857142857142857
+            },
+            "100-499": {
+              "total_labels": 33,
+              "evaluated_labels": 33,
+              "samples": 3247,
+              "macro_f1_supported": 0.6064782634605776,
+              "top1_accuracy": 0.6048660301817061,
+              "top3_accuracy": 0.8078226054819834,
+              "top5_accuracy": 0.8481675392670157
+            },
+            "500+": {
+              "total_labels": 23,
+              "evaluated_labels": 23,
+              "samples": 2213,
+              "macro_f1_supported": 0.6518825704193869,
+              "top1_accuracy": 0.6719385449615906,
+              "top3_accuracy": 0.8531405332128332,
+              "top5_accuracy": 0.8883868052417533
+            }
+          },
+          "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+          "manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f",
+          "seed": 406,
+          "split": "test",
+          "prediction_score_type": "softmax conditional on the fixed global Top-5",
+          "initialization": "original-streetclip-pretrained-osv-only",
+          "variant": "rerank",
+          "geoguessr_checkpoints_loaded": false,
+          "osv_train_images": 100000,
+          "old_train_replay_images": 0
+        }
+      }
+    },
+    {
+      "seed": 407,
+      "complete": true,
+      "split_counts": {
+        "train": 100000,
+        "val": 10000,
+        "test": 10000
+      },
+      "initialization": "original-streetclip-pretrained-osv-only",
+      "metrics": {
+        "global": {
+          "samples": 10000,
+          "num_output_labels": 124,
+          "evaluated_labels": 113,
+          "label_coverage": 0.9112903225806451,
+          "unsupported_labels": [
+            "American Samoa",
+            "Andorra",
+            "Antarctica",
+            "Gibraltar",
+            "Guam",
+            "Macao",
+            "Monaco",
+            "Northern Mariana Islands",
+            "Pitcairn Islands",
+            "San Marino",
+            "South Georgia and South Sandwich Islands"
+          ],
+          "macro_f1_supported": 0.5928066300329135,
+          "weighted_f1": 0.5963564157423972,
+          "top1_accuracy": 0.5993,
+          "top3_accuracy": 0.8077,
+          "top5_accuracy": 0.8778,
+          "train_majority_label": "Austria",
+          "majority_baseline_accuracy": 0.01,
+          "cohorts_by_unique_image_count": {
+            "1-19": {
+              "total_labels": 37,
+              "evaluated_labels": 26,
+              "samples": 1950,
+              "macro_f1_supported": 0.6154797879377768,
+              "top1_accuracy": 0.6194871794871795,
+              "top3_accuracy": 0.8374358974358974,
+              "top5_accuracy": 0.897948717948718
+            },
+            "20-99": {
+              "total_labels": 31,
+              "evaluated_labels": 31,
+              "samples": 2590,
+              "macro_f1_supported": 0.6028646869994752,
+              "top1_accuracy": 0.6266409266409266,
+              "top3_accuracy": 0.8166023166023166,
+              "top5_accuracy": 0.8876447876447876
+            },
+            "100-499": {
+              "total_labels": 33,
+              "evaluated_labels": 33,
+              "samples": 3247,
+              "macro_f1_supported": 0.5542026039876975,
+              "top1_accuracy": 0.5454265475823837,
+              "top3_accuracy": 0.7659377887280566,
+              "top5_accuracy": 0.8497074222359101
+            },
+            "500+": {
+              "total_labels": 23,
+              "evaluated_labels": 23,
+              "samples": 2213,
+              "macro_f1_supported": 0.6090079773373597,
+              "top1_accuracy": 0.6285585178490737,
+              "top3_accuracy": 0.8323542702214188,
+              "top5_accuracy": 0.8897424310890194
+            }
+          },
+          "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+          "manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f",
+          "seed": 407,
+          "split": "test",
+          "prediction_score_type": "softmax conditional on the fixed global Top-5",
+          "initialization": "original-streetclip-pretrained-osv-only",
+          "variant": "global",
+          "geoguessr_checkpoints_loaded": false,
+          "osv_train_images": 100000,
+          "old_train_replay_images": 0
+        },
+        "rerank": {
+          "samples": 10000,
+          "num_output_labels": 124,
+          "evaluated_labels": 113,
+          "label_coverage": 0.9112903225806451,
+          "unsupported_labels": [
+            "American Samoa",
+            "Andorra",
+            "Antarctica",
+            "Gibraltar",
+            "Guam",
+            "Macao",
+            "Monaco",
+            "Northern Mariana Islands",
+            "Pitcairn Islands",
+            "San Marino",
+            "South Georgia and South Sandwich Islands"
+          ],
+          "macro_f1_supported": 0.6381542318869493,
+          "weighted_f1": 0.6419598851509541,
+          "top1_accuracy": 0.6431,
+          "top3_accuracy": 0.8346,
+          "top5_accuracy": 0.8778,
+          "train_majority_label": "Austria",
+          "majority_baseline_accuracy": 0.01,
+          "cohorts_by_unique_image_count": {
+            "1-19": {
+              "total_labels": 37,
+              "evaluated_labels": 26,
+              "samples": 1950,
+              "macro_f1_supported": 0.6700844656590277,
+              "top1_accuracy": 0.6594871794871795,
+              "top3_accuracy": 0.8497435897435898,
+              "top5_accuracy": 0.897948717948718
+            },
+            "20-99": {
+              "total_labels": 31,
+              "evaluated_labels": 31,
+              "samples": 2590,
+              "macro_f1_supported": 0.6358858096113117,
+              "top1_accuracy": 0.6536679536679537,
+              "top3_accuracy": 0.8405405405405405,
+              "top5_accuracy": 0.8876447876447876
+            },
+            "100-499": {
+              "total_labels": 33,
+              "evaluated_labels": 33,
+              "samples": 3247,
+              "macro_f1_supported": 0.6066410392855452,
+              "top1_accuracy": 0.603018170619033,
+              "top3_accuracy": 0.8084385586695411,
+              "top5_accuracy": 0.8497074222359101
+            },
+            "500+": {
+              "total_labels": 23,
+              "evaluated_labels": 23,
+              "samples": 2213,
+              "macro_f1_supported": 0.6503312044224736,
+              "top1_accuracy": 0.675101671938545,
+              "top3_accuracy": 0.8526886579304112,
+              "top5_accuracy": 0.8897424310890194
+            }
+          },
+          "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+          "manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f",
+          "seed": 407,
+          "split": "test",
+          "prediction_score_type": "softmax conditional on the fixed global Top-5",
+          "initialization": "original-streetclip-pretrained-osv-only",
+          "variant": "rerank",
+          "geoguessr_checkpoints_loaded": false,
+          "osv_train_images": 100000,
+          "old_train_replay_images": 0
+        }
+      }
+    },
+    {
+      "seed": 408,
+      "complete": true,
+      "split_counts": {
+        "train": 100000,
+        "val": 10000,
+        "test": 10000
+      },
+      "initialization": "original-streetclip-pretrained-osv-only",
+      "metrics": {
+        "global": {
+          "samples": 10000,
+          "num_output_labels": 124,
+          "evaluated_labels": 113,
+          "label_coverage": 0.9112903225806451,
+          "unsupported_labels": [
+            "American Samoa",
+            "Andorra",
+            "Antarctica",
+            "Gibraltar",
+            "Guam",
+            "Macao",
+            "Monaco",
+            "Northern Mariana Islands",
+            "Pitcairn Islands",
+            "San Marino",
+            "South Georgia and South Sandwich Islands"
+          ],
+          "macro_f1_supported": 0.5932498547050522,
+          "weighted_f1": 0.5958654543870447,
+          "top1_accuracy": 0.5989,
+          "top3_accuracy": 0.81,
+          "top5_accuracy": 0.8777,
+          "train_majority_label": "Austria",
+          "majority_baseline_accuracy": 0.01,
+          "cohorts_by_unique_image_count": {
+            "1-19": {
+              "total_labels": 37,
+              "evaluated_labels": 26,
+              "samples": 1950,
+              "macro_f1_supported": 0.6174028109105328,
+              "top1_accuracy": 0.622051282051282,
+              "top3_accuracy": 0.8394871794871794,
+              "top5_accuracy": 0.8994871794871795
+            },
+            "20-99": {
+              "total_labels": 31,
+              "evaluated_labels": 31,
+              "samples": 2590,
+              "macro_f1_supported": 0.6025131570562883,
+              "top1_accuracy": 0.6254826254826255,
+              "top3_accuracy": 0.8181467181467181,
+              "top5_accuracy": 0.8841698841698842
+            },
+            "100-499": {
+              "total_labels": 33,
+              "evaluated_labels": 33,
+              "samples": 3247,
+              "macro_f1_supported": 0.5527381094439501,
+              "top1_accuracy": 0.5472744071450569,
+              "top3_accuracy": 0.7720973206036341,
+              "top5_accuracy": 0.852171234986141
+            },
+            "500+": {
+              "total_labels": 23,
+              "evaluated_labels": 23,
+              "samples": 2213,
+              "macro_f1_supported": 0.6115867398957295,
+              "top1_accuracy": 0.623136014460009,
+              "top3_accuracy": 0.8300948938093087,
+              "top5_accuracy": 0.8883868052417533
+            }
+          },
+          "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+          "manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f",
+          "seed": 408,
+          "split": "test",
+          "prediction_score_type": "softmax conditional on the fixed global Top-5",
+          "initialization": "original-streetclip-pretrained-osv-only",
+          "variant": "global",
+          "geoguessr_checkpoints_loaded": false,
+          "osv_train_images": 100000,
+          "old_train_replay_images": 0
+        },
+        "rerank": {
+          "samples": 10000,
+          "num_output_labels": 124,
+          "evaluated_labels": 113,
+          "label_coverage": 0.9112903225806451,
+          "unsupported_labels": [
+            "American Samoa",
+            "Andorra",
+            "Antarctica",
+            "Gibraltar",
+            "Guam",
+            "Macao",
+            "Monaco",
+            "Northern Mariana Islands",
+            "Pitcairn Islands",
+            "San Marino",
+            "South Georgia and South Sandwich Islands"
+          ],
+          "macro_f1_supported": 0.6448631377312681,
+          "weighted_f1": 0.6457084434146754,
+          "top1_accuracy": 0.6464,
+          "top3_accuracy": 0.834,
+          "top5_accuracy": 0.8777,
+          "train_majority_label": "Austria",
+          "majority_baseline_accuracy": 0.01,
+          "cohorts_by_unique_image_count": {
+            "1-19": {
+              "total_labels": 37,
+              "evaluated_labels": 26,
+              "samples": 1950,
+              "macro_f1_supported": 0.6842681053347535,
+              "top1_accuracy": 0.6630769230769231,
+              "top3_accuracy": 0.8476923076923077,
+              "top5_accuracy": 0.8994871794871795
+            },
+            "20-99": {
+              "total_labels": 31,
+              "evaluated_labels": 31,
+              "samples": 2590,
+              "macro_f1_supported": 0.645758288503706,
+              "top1_accuracy": 0.6625482625482626,
+              "top3_accuracy": 0.8397683397683398,
+              "top5_accuracy": 0.8841698841698842
+            },
+            "100-499": {
+              "total_labels": 33,
+              "evaluated_labels": 33,
+              "samples": 3247,
+              "macro_f1_supported": 0.6074059415610954,
+              "top1_accuracy": 0.6057899599630429,
+              "top3_accuracy": 0.806282722513089,
+              "top5_accuracy": 0.852171234986141
+            },
+            "500+": {
+              "total_labels": 23,
+              "evaluated_labels": 23,
+              "samples": 2213,
+              "macro_f1_supported": 0.6528548178173336,
+              "top1_accuracy": 0.6723904202440126,
+              "top3_accuracy": 0.8558517849073656,
+              "top5_accuracy": 0.8883868052417533
+            }
+          },
+          "macro_f1_definition": "Mean over labels with ground-truth evaluation support; predictions compete over all output labels. Cohort per-class F1 uses full confusion matrix, including false positives from other cohorts.",
+          "manifest_sha256": "b7db8ddbb2d9db1ebca873b55eae2824a65d12bd22f400fe089b0d0c0e44975f",
+          "seed": 408,
+          "split": "test",
+          "prediction_score_type": "softmax conditional on the fixed global Top-5",
+          "initialization": "original-streetclip-pretrained-osv-only",
+          "variant": "rerank",
+          "geoguessr_checkpoints_loaded": false,
+          "osv_train_images": 100000,
+          "old_train_replay_images": 0
+        }
+      }
+    }
+  ]
+}

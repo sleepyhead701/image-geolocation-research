@@ -1,0 +1,31 @@
+[
+  {
+    "epoch": 1,
+    "train_weighted_ce": 0.006306037656031549,
+    "optimizer_steps": 2,
+    "skipped_amp_steps": 0,
+    "inactive_batches": 0,
+    "grad_scale": 1024.0,
+    "val_macro_f1_supported": 0.16666666666666666,
+    "val_top1": 0.125,
+    "val_top3": 0.375,
+    "val_top5": 0.5,
+    "val_nll": 5.1713467836380005,
+    "bad_epochs": 1,
+    "lr_head": 0.0005,
+    "lr_crop": 1e-05,
+    "seconds": 0.7179999999934807,
+    "gate_statistics": {
+      "sign": {
+        "present": 4,
+        "mean_gate_when_present": 0.18242552876472473,
+        "mean_absolute_logit_correction_when_present": 0.0008325257222168148
+      },
+      "road": {
+        "present": 8,
+        "mean_gate_when_present": 0.18242552876472473,
+        "mean_absolute_logit_correction_when_present": 0.0010591200552880764
+      }
+    }
+  }
+]

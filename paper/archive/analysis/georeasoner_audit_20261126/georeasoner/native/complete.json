@@ -1,0 +1,11 @@
+{
+  "samples": 7504,
+  "metrics": {
+    "top1_accuracy": 0.48267590618336886,
+    "top5_accuracy": null,
+    "macro_f1_supported": 0.2482657649766953,
+    "macro_f1_1-19": 0.0872848200312989,
+    "macro_f1_20-99": 0.12370944467718661
+  },
+  "predictions_sha256": "0b8ee0e07a4b7eaf65f861597920082e087f3d96b300fe333c9b5cbaa1fff474"
+}

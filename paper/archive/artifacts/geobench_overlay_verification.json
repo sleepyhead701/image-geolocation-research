@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "kind": "legacy",
+      "success": true,
+      "stdout_tail": "thon3.12/site-packages, outside environment /datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245\n    Can't uninstall 'transformers'. No files were found to uninstall.\n  Attempting uninstall: tokenizers\n    Found existing installation: tokenizers 0.22.1\n    Not uninstalling tokenizers at /datastore/binhvp/DinhThienPhuc/envs/foundation_v3/lib/python3.12/site-packages, outside environment /datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245\n    Can't uninstall 'tokenizers'. No files were found to uninstall.\n  Attempting uninstall: psutil\n    Found existing installation: psutil 7.2.2\n    Not uninstalling psutil at /datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages, outside environment /datastore/binhvp/DinhThienPhuc/envs/geobench_internvl245\n    Can't uninstall 'psutil'. No files were found to uninstall.\nSuccessfully installed accelerate-1.11.0 einops-0.8.1 psutil-7.1.0 sentencepiece-0.2.1 timm-0.9.16 tokenizers-0.20.3 transformers-4.45.2\n2.9.1+cu128 4.45.2\n",
+      "stderr_tail": "\n[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: python -m pip install --upgrade pip\n"
+    },
+    {
+      "kind": "peft",
+      "success": true,
+      "stdout_tail": "etadata (10 kB)\nCollecting einops==0.8.1\n  Using cached einops-0.8.1-py3-none-any.whl.metadata (13 kB)\nDownloading peft-0.17.1-py3-none-any.whl (504 kB)\nUsing cached accelerate-1.11.0-py3-none-any.whl (375 kB)\nUsing cached psutil-7.1.0-cp36-abi3-manylinux_2_12_x86_64.manylinux2010_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (291 kB)\nUsing cached sentencepiece-0.2.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (1.4 MB)\nUsing cached einops-0.8.1-py3-none-any.whl (64 kB)\nInstalling collected packages: sentencepiece, psutil, peft, einops, accelerate\n  Attempting uninstall: psutil\n    Found existing installation: psutil 7.2.2\n    Not uninstalling psutil at /datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages, outside environment /datastore/binhvp/DinhThienPhuc/envs/geobench_peft\n    Can't uninstall 'psutil'. No files were found to uninstall.\nSuccessfully installed accelerate-1.11.0 einops-0.8.1 peft-0.17.1 psutil-7.1.0 sentencepiece-0.2.1\n0.17.1\n",
+      "stderr_tail": "\n[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: python -m pip install --upgrade pip\n"
+    },
+    {
+      "kind": "gps",
+      "success": true,
+      "stdout_tail": "ent /datastore/binhvp/DinhThienPhuc/envs/geobench_gps\n    Can't uninstall 'tzdata'. No files were found to uninstall.\n  Attempting uninstall: python-dateutil\n    Found existing installation: python-dateutil 4.0.0\n    Not uninstalling python-dateutil at /datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages, outside environment /datastore/binhvp/DinhThienPhuc/envs/geobench_gps\n    Can't uninstall 'python-dateutil'. No files were found to uninstall.\n  Attempting uninstall: psutil\n    Found existing installation: psutil 7.2.2\n    Not uninstalling psutil at /datastore/binhvp/DinhThienPhuc/envs/fusion/lib/python3.12/site-packages, outside environment /datastore/binhvp/DinhThienPhuc/envs/geobench_gps\n    Can't uninstall 'psutil'. No files were found to uninstall.\nSuccessfully installed accelerate-1.11.0 einops-0.8.1 geoopt-0.5.1 pandas-2.3.3 psutil-7.1.0 python-dateutil-2.9.0.post0 pytz-2025.2 shapely-2.1.2 six-1.17.0 timm-0.9.16 torchdiffeq-0.2.5 tzdata-2025.2\n2.9.1+cu128\n",
+      "stderr_tail": "\n[notice] A new release of pip is available: 25.0.1 -> 26.3\n[notice] To update, run: python -m pip install --upgrade pip\n"
+    }
+  ],
+  "GPU_used": false
+}

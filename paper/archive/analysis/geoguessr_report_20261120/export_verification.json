@@ -1,0 +1,28 @@
+{
+  "checked": [
+    {
+      "seed": 406,
+      "adapter_tensors": 8,
+      "global_head_equal": true,
+      "local_head_equal": true,
+      "adapters_equal": true,
+      "lambda_equal": true,
+      "native_weights_equal": true,
+      "inference_sha256": "13694ca225159de8a173ef30f0d80a2d77a091109ae82ed1921bbcb0b3db6700"
+    },
+    {
+      "seed": 407,
+      "adapter_tensors": 8,
+      "global_head_equal": true,
+      "local_head_equal": true,
+      "adapters_equal": true,
+      "lambda_equal": true,
+      "native_weights_equal": true,
+      "inference_sha256": "ec7ea65a00cec7528db1d2df9236a493f52ab109fd1ca7f1be788987cd804e15"
+    }
+  ],
+  "pending": [
+    408
+  ],
+  "policy": "Read-only serialization checks; no image/model forward pass on login node"
+}

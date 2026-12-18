@@ -1,0 +1,74 @@
+{
+  "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+  "split_counts": {
+    "train": 34997,
+    "val": 7495,
+    "test": 7504
+  },
+  "heads": [
+    {
+      "name": "linear_ce",
+      "kind": "linear",
+      "loss": "ce",
+      "tau": 0.0
+    },
+    {
+      "name": "linear_la_tau025",
+      "kind": "linear",
+      "loss": "logit_adjusted",
+      "tau": 0.25
+    },
+    {
+      "name": "linear_la_tau05",
+      "kind": "linear",
+      "loss": "logit_adjusted",
+      "tau": 0.5
+    },
+    {
+      "name": "linear_la_tau075",
+      "kind": "linear",
+      "loss": "logit_adjusted",
+      "tau": 0.75
+    },
+    {
+      "name": "linear_la_tau1",
+      "kind": "linear",
+      "loss": "logit_adjusted",
+      "tau": 1.0
+    }
+  ],
+  "seeds": [
+    406,
+    407,
+    408
+  ],
+  "config": {
+    "epochs": 100,
+    "patience": 101,
+    "batch_size": 512,
+    "image_batch_size": 16,
+    "num_workers": 4,
+    "lr_linear": 0.003,
+    "lr_cosine": 0.001,
+    "weight_decay": 0.0001,
+    "cosine_scale": 25.0,
+    "deterministic": true,
+    "train_sampling": "natural_replacement"
+  },
+  "source_sha256": "e33683bc84c4bf92541331833a50a2c9ee05eb2838fa1b4f7236a77fa9c5a63b",
+  "frozen_cache_fingerprint": "c55bb4cd4e57a0afeb957853c2c57c6b86bfe2b166b90d4ba8de00c6730bb765",
+  "lora_checkpoint_sha256": {
+    "406": "1187580fc75e9c4782711e1ea23affed3bc7a6a949f91730e176f88fe061069c",
+    "407": "00e4b057688114a0a4f07cd68c6fb698b4da4bfe1765d9573da3270c2892f1a9",
+    "408": "0218cbfad1b4ea10da3ab80bc26c15a581fc16aa73ca727280bb5dfafae58ee8"
+  },
+  "families": [
+    "frozen672",
+    "lora672"
+  ],
+  "training": "Linear head only; cached encoders fixed",
+  "selection": "Epoch: first maximum validation Macro-F1. Tau: mean validation Macro-F1, then mean Top-1, then lower tau",
+  "loss": "CE(linear logits + tau * log(train class prior), target)",
+  "inference": "Raw linear logits, without applying the class prior a second time",
+  "comparison": "Linear CE tau=0 versus linear LA; rerank and encoders are unchanged"
+}

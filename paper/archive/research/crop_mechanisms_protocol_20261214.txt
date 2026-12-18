@@ -1,0 +1,140 @@
+VÌ SAO CROP CÓ ÍCH KHI VẬT THỂ HIỂN THỊ NHỎ HƠN?
+Giao thức thí nghiệm với StreetCLIP, ngày 14/12/2026
+
+1. Hai quan sát xuất phát
+
+Pipeline GeoGuessr hiện tại đưa ảnh global lên canvas 672×294, còn bốn crop
+góc (65% chiều rộng và chiều cao ảnh) lên canvas 336×336. Cả hai giữ tỷ lệ
+ảnh. Với ảnh mà cả hai bước đều fit theo chiều rộng, phần hình ảnh còn nằm
+trọn trong crop được hiển thị ở tỷ lệ 336 / (0,65 × 672) ≈ 0,769 so với global.
+
+Tính lại bằng chiều rộng và chiều cao ghi trong manifest GeoGuessr đã đóng
+băng, SHA-256 ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68.
+Trong 7.504 ảnh test, trung vị tỷ lệ scale là 0,76954 theo chiều ngang và
+0,76977 theo chiều dọc. Có 99,893% ảnh mà cả bốn crop có tỷ lệ nằm trong
+[0,75; 0,79] ở cả hai chiều. Đây là phép đo hình học theo ảnh gốc, không phải
+đếm riêng kích thước các vật thể. Nếu vật thể nằm vắt qua biên crop, còn có
+hiệu ứng cắt mất một phần vật thể. CSV Bounding box giúp đo hai hiệu ứng riêng.
+
+Run OSV cũ [/datastore/binhvp/DinhThienPhuc/runs/osv_native_repair_20261120_212429]
+cho Macro-F1 59,3202% (global) và 64,1660% (rerank), chênh 4,8458 điểm phần
+trăm qua seed 406/407/408. Đây là cấu hình OSV riêng trên tập con spatial
+100k/10k/10k, rerank Top-5 theo giao thức cũ. Thí nghiệm cơ chế bên dưới dùng
+Top-10 cố định trong mỗi tập và tính lại đối chứng để so sánh nội bộ.
+
+2. Các đối chứng đã mã hóa
+
+- Kích thước hiển thị: cùng canvas 448×336 và cùng phạm vi nguồn, so tỷ lệ
+  render 0,77 và 1,00 so với fit canvas. Vùng padding đổi kích thước theo
+  hình ảnh, vì vậy dùng điều kiện chặn/bỏ padding để kiểm tra thêm vai trò
+  của các token thừa. Đừng diễn giải phép này là thay đổi duy nhất kích thước
+  vật thể; toàn bộ cảnh quan sát cũng thay tỷ lệ.
+- Chi tiết pixel: downsample rồi upsample core, giữ nguyên vị trí và kích
+  thước vùng trên canvas. Có ở cả hai tỷ lệ render. Nếu có bounding box,
+  thêm downsample chỉ bên trong hộp vật thể và đối chứng vùng nền bằng diện
+  tích, cùng ảnh, cùng crop, tránh mọi hộp đã gán nhãn. Đối chứng vị trí ưu
+  tiên cùng pha patch và gần hộp vật thể; ghi lại khi không cùng pha. Mỗi
+  tile chỉ dùng hộp đầu tiên theo thứ tự ID đủ điều kiện. Phân tích tác động
+  riêng trên ảnh có ít nhất một cặp hộp xử lý hợp lệ.
+- Phạm vi quan sát: cùng core 65%, mở vùng thấy lên 85% hoặc 100%. Pixel core
+  giữ nguyên ở cùng tỷ lệ, cùng canvas và cùng vị trí. Thiết kế 2×3 tính cả
+  tương tác giữa tỷ lệ render và phạm vi. Các phần context mới thay thế
+  pixel nền, nên so sánh này bao gồm thay đổi tỷ lệ cảnh/padding.
+- Ngữ cảnh: ở phạm vi 85% và 100%, giữ nguyên vùng hiện và core, so context
+  thật với context làm mờ. Đây là đối chứng chi tiết ngữ cảnh xung quanh;
+  độ mờ vẫn có thể giữ thông tin màu, bố cục thô. Không trộn ảnh ở quốc gia khác.
+- Padding: trên core 65% giữ nguyên mọi pixel cảnh, so padding màu mean,
+  xám và lặp biên. Lặp biên còn thay texture ngoại biên, được diễn giải riêng.
+- Vị trí: dịch toàn bộ cửa sổ nhìn thấy lên-trái và xuống-phải 2 patch mỗi
+  trục. Giữ pixel, kích thước, không cắt thêm hoặc đổi pha patch. Điều này
+  đo độ nhạy với vị trí trên canvas, không cắt-dán vật thể sang ngữ cảnh mới.
+- Token: giữ canvas, patch grid, CLS và tọa độ tuyệt đối của patch; so
+  attention bình thường, chặn key padding, rồi bỏ token chỉ gồm padding sau
+  khi đã cộng position embedding. Patch chắn ngang ranh giới vẫn giữ. Mask
+  và prune phải tương đương trong FP32; đo sai khác và số dự đoán đổi thêm
+  trên đường inference thường. Nhánh mở rộng canvas giữ pixel cảnh, đồng thời
+  tăng padding token và đổi grid nội suy vị trí; đọc như một đối chứng gộp.
+- Chi phí: đồng bộ CUDA khi đo encoder, xen kẽ thứ tự các nhánh theo batch,
+  loại batch đầu khỏi thống kê nếu có nhiều batch. Ghi ms mỗi view, tổng
+  token thực qua transformer, token khả dụng và tổng bình phương độ dài
+  chuỗi. Chỉ số bình phương là proxy chi phí attention, không phải FLOPs.
+  So mask với prune để đo tác động tính toán khi bằng chứng hiệu dụng giữ
+  nguyên. Ghi thời gian dựng ảnh riêng; encoder timing loại decode ảnh,
+  CLIP image processor, transfer và classifier khỏi phép đo.
+- Attention: ghi phân bổ CLS attention theo layer trên một số ảnh đã chọn
+  bằng hash, so core, context và padding. Báo tỷ lệ attention core trên tỷ
+  lệ diện tích patch vì số patch vùng có thể khác. Attention mô tả cách phân
+  bổ trọng số; các can thiệp input và token mới là phép kiểm tra tác động.
+
+3. Giao thức đánh giá
+
+GeoGuessr dùng checkpoint StreetCLIP LoRA + EMA, head global và head crop
+đã có, list global Top-10 cố định, nhánh dense và hệ số đã chốt theo seed.
+So G, G+βD và G+βD+λL(điều kiện); giữ bốn lượt render một ảnh cho các nhánh
+local. Kiểm tra tái tạo raw logits 4 crop native với cache gốc trước khi
+diễn giải. OSV dùng checkpoint chỉ huấn luyện trên OSV, cùng preprocess
+footer và UI masks legacy của checkpoint, λ OSV đã chốt, β=0 trong mọi nhánh.
+Các crop mô phỏng được đưa qua cùng frozen head. Đây là phép kiểm tra độ
+nhạy của pipeline đã huấn luyện, không đo kết quả tối ưu nếu train lại.
+
+Chạy mặc định là pilot validation 256 ảnh mỗi seed theo hash đường dẫn,
+không chọn theo đúng/sai. Chế độ test mặc định lấy đủ test nếu chạy test.
+Các cấu hình mẫu, code, cohort và hash được lưu trước khi đọc ảnh test.
+Thay cấu hình phải tạo thư mục output khác. Seed là phép lặp mô hình, không
+nhân số ảnh độc lập lên ba. Tính sai→đúng/đúng→sai, Top-1/Top-5, Macro-F1,
+F1 nhóm hiếm, và khoảng tin cậy Top-1 ghép cặp bootstrap theo group_id nếu
+manifest có group, hoặc theo ảnh khi thiếu. Khoảng tin cậy là riêng từng
+phép so sánh; cân nhắc nhiều so sánh khi kết luận. Pilot không chọn biến thể
+dựa vào test và điểm Macro-F1 của pilot chỉ so trên cùng mẫu đã chọn.
+
+4. File và cách chạy
+
+Entry point: python -m geofusion.crop_mechanism_study. Dùng --plan-only để
+xem cấu hình mà không tải mô hình hay đọc ảnh. Trên server chọn --dataset geo
+với study.json của job 391711, hoặc --dataset osv với deployment_request.json
+của job 405100 (hoặc object "osv" trong file). Chọn --out dưới thư mục runs
+mới. --scope val cho pilot, --scope both --val-limit 0 --test-limit 0 cho đầy
+đủ. Pilot mặc định có 256 × 3 × 18 × 4 = 55.296 lượt encode local trước khi
+tính các lượt đo attention. Không ngoại suy chi phí từ số patch hoặc thời
+gian CPU, vì GPU có batch, memory và backend attention khác. Khi thử nhanh
+trên GPU, có thể chạy năm phép cơ bản với --arms native_e2 small_scope_65
+large_scope_65 small_scope_85 small_scope_85_blur_context nếu chỉ cần định
+chi phí trước. Batch đã viết ở hpc/run_crop_mechanism_35gb.sbatch, một MIG
+35GB. Đặt GEO_ROOT, GEO_CODE_DIR, MECHANISM_CONFIG, MECHANISM_OUT và tùy chọn
+MECHANISM_DATASET, MECHANISM_SCOPE. Không nộp tự động.
+
+Bounding box tùy chọn: --object-boxes PATH hoặc MECHANISM_OBJECT_BOXES,
+CSV có cột relative_path,object_id,x0,y0,x1,y1. Tọa độ [0,1] trên ảnh sau
+EXIF orientation, dùng đường dẫn trong đúng manifest (OSV có prefix
+osv_train/ hoặc osv_test/). Chỉ gán vật thể còn nhìn thấy sau UI/footer mask.
+Khi thiếu annotation, chỉ chạy kiểm soát chi tiết của cả core; không tuyên
+bố đã can thiệp riêng biển báo hay vật thể.
+
+Kết quả lưu trong complete.json, test_and_val_summary.csv, và thư mục từng
+seed/split cùng predictions.npz, manifest_order.json, native_geometry.csv,
+native_geometry_summary.json, attention.json và các file object tùy chọn.
+Đọc cơ chế từ nhiều đối chứng khớp nhau. Ví dụ nếu giữ nguyên core pixel mà
+thêm context thật làm giảm điểm so với cùng vùng context mờ, điều đó ủng hộ
+vai trò của chi tiết ngữ cảnh trong cấu hình này. Nếu mask và prune cho cùng
+điểm nhưng prune nhanh hơn, có thể giảm chi phí token padding ở cấu hình đó.
+
+Tham chiếu code API vị trí + attention CLIP:
+https://github.com/huggingface/transformers/blob/v4.57.1/src/transformers/models/clip/modeling_clip.py
+
+5. Kết quả hai job trước, đối chiếu 15/12/2026
+
+405558 hoàn tất. Trên 143 ảnh test (2 Việt Nam, 141 Thái Lan), cộng các lượt
+seed-image của ba seed: global Top-10 sửa 3, gây lỗi 6; chỉ chọn giữa hai nước
+sửa 2, gây lỗi 0; giữ thêm dense sửa 11, gây lỗi 8. Hai ảnh Việt Nam không đổi
+trạng thái đúng/sai; mọi lượt sửa hoặc gây lỗi đều ở ảnh Thái Lan. Với Top-10
+không dense, bỏ một crop trọng số cao thay vì bỏ ngẫu nhiên làm xác suất
+softmax có điều kiện của nhãn thật giảm thêm trung bình 0,866 điểm phần trăm,
+trong khi chênh lệch Top-1 trung bình bằng 0. Số ảnh ít, ba seed lặp trên cùng
+ảnh và nhãn chỉ được ép ở đối chứng nhị phân. Những con số này giúp đặt câu
+hỏi về cơ chế nhưng chưa xác định được context, padding hay độ chi tiết là
+nguyên nhân. Xem artifacts/crop_contribution_20261214_141600/complete.json.
+
+405100 hoàn tất cả GeoGuessr và OSV. Trên OSV Top-10, E8 do validation chọn
+đạt 64,4590% Macro-F1 so với E0 64,3699%. Đây là chênh lệch giữa hai cách
+gộp bằng chứng local trong thí nghiệm khác với mức +4,8458 điểm của lần so
+sánh global và rerank cũ. Xem artifacts/learned_local_20261214_133200/complete_osv.json.

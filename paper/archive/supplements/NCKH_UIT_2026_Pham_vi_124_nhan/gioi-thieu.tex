@@ -1,0 +1,64 @@
+\section{B. MÔ TẢ NGHIÊN CỨU}
+\subsection{B1. Giới thiệu về đề tài}
+
+\subsubsection{Bài toán và phạm vi nghiên cứu}
+Khi một ảnh đường phố không có thông tin vị trí, người xem vẫn có thể suy đoán nơi chụp từ cảnh quan, mạng lưới đường, kiến trúc, ngôn ngữ trên biển hiệu và quy cách tổ chức giao thông. Khả năng suy luận từ những dấu hiệu này có thể hỗ trợ lập chỉ mục, tra cứu và phát hiện ảnh có nhãn địa lý cần kiểm tra lại trong các kho ảnh lớn.
+
+Đề tài nghiên cứu \textbf{định vị địa lý từ một ảnh đường phố ở cấp quốc gia và vùng lãnh thổ}. Với mỗi ảnh, hệ thống chấm điểm toàn bộ 124 nhãn trong bộ dữ liệu GeoGuessr của nhóm, xếp hạng các ứng viên rồi trả về năm nhãn đứng đầu. Nhãn thứ nhất là dự đoán chính. Mô hình chỉ sử dụng nội dung thị giác của ảnh, không dùng tọa độ GPS, siêu dữ liệu hay tên tệp để dự đoán.
+
+\subsubsection{Khó khăn khi nhận diện quốc gia từ ảnh đường phố}
+\tieu{Cảnh quan biến đổi ngay trong một quốc gia.} Khu trung tâm, vùng ngoại ô và đường nông thôn trong cùng một nước có thể khác nhau rõ rệt. Ngược lại, những nơi cách xa nhau có thể có cùng kiểu khí hậu hoặc cùng tiêu chuẩn xây dựng. Một mô hình dựa quá nhiều vào cảnh quan dễ nhầm những quốc gia có môi trường tương tự.
+
+\tieu{Giá trị của một vùng ảnh phụ thuộc vào các ứng viên.} Đường phủ tuyết có thể giúp loại nhiều quốc gia khỏi danh sách ban đầu. Khi những ứng viên còn lại đều có mùa đông lạnh, kiểu cọc tiêu hoặc chữ trên biển chỉ đường có thể hữu ích hơn. Một vùng được mô hình chấm điểm cao cho nhiều nhãn cùng lúc vẫn có thể đóng góp rất ít vào việc phân biệt chúng.
+
+\tieu{Số ảnh giữa các lớp chênh lệch lớn.} Trong tập huấn luyện GeoGuessr, Hoa Kỳ có 8.407 ảnh, trong khi 19 nhãn chỉ có một ảnh cho mỗi nhãn. Tỷ lệ đúng tính trên toàn bộ ảnh vì thế chịu ảnh hưởng lớn của các lớp phổ biến. Nhóm sử dụng thêm Macro-F1 để mỗi lớp có mẫu kiểm thử đóng góp như nhau và báo cáo riêng các nhóm theo số ảnh nguồn.
+
+\subsubsection{Các nghiên cứu liên quan và hướng tiếp cận của nhóm}
+StreetCLIP học mối liên hệ giữa nội dung ảnh và địa danh thông qua chú thích tổng hợp~\cite{streetclip}. GeoReasoner khai thác kinh nghiệm suy luận của người chơi và đánh giá mức độ hữu ích của ảnh cho định vị~\cite{georeasoner}. Bharadwaj và cộng sự phân tích cấu trúc sai số khi các mô hình thị giác--ngôn ngữ dự đoán quốc gia trên nhiều nguồn ảnh~\cite{errors}. Trong đề tài này, nhóm tách hai nguồn sai số. Bộ phân loại toàn ảnh có thể bỏ sót nhãn đúng ngay khi lập danh sách. Bộ xếp hạng cũng có thể nhận được nhãn đúng nhưng đánh giá một ứng viên khác cao hơn.
+
+Nhóm bắt đầu với EfficientNet-B0 trên toàn ảnh, sau đó thử kết hợp đặc trưng vật thể và mặt đường, rồi so sánh các bộ mã hóa DINOv2, SigLIP~2 và StreetCLIP. Trong khảo sát ban đầu với các bộ mã hóa cố định, StreetCLIP đạt Macro-F1 cao nhất trong ba bộ mã hóa khi dùng cùng kiểu bộ phân loại có điều chỉnh điểm theo tần suất lớp~\cite{logit}. Nhóm chọn StreetCLIP để tinh chỉnh bằng LoRA~\cite{lora}. Sau khi rà soát ảnh gần trùng, nhóm chia lại dữ liệu và đánh giá các thành phần trên cùng tập kiểm thử mới.
+
+Nhóm che các thành phần giao diện trò chơi trước khi đưa ảnh vào mô hình. Toàn ảnh cung cấp ngữ cảnh để chọn mười ứng viên. Bốn vùng cắt chồng lấn cho phép mã hóa riêng từng phần của cảnh. Nhánh thứ ba tổng hợp đặc trưng từ các ô hợp lệ trên lưới toàn ảnh. Hệ thống kết hợp ba nguồn điểm để xếp lại mười ứng viên và giữ năm nhãn đứng đầu.
+
+Nhóm cũng thử dùng bản đồ giải thích dự đoán để ưu tiên các vùng ảnh, tăng tương phản cục bộ và học trọng số theo từng cặp ứng viên. Để đánh giá những thay đổi này, nhóm theo dõi cả trường hợp nhãn đúng được đưa lên đầu lẫn trường hợp mô hình đánh mất một dự đoán vốn đã đúng.
+
+\clearpage
+\subsubsection{Kết quả sơ bộ trên toàn bộ tập kiểm thử GeoGuessr}
+Sau khi loại một bản sao trùng hoàn toàn, bộ dữ liệu gồm 49.996 ảnh. Nhóm dùng 34.997 ảnh để huấn luyện, 7.495 ảnh để lựa chọn cấu hình và 7.504 ảnh để kiểm thử. Bảng~\ref{tab:nen} so sánh các cách sử dụng thông tin từ cùng bộ mã hóa trong từng lần chạy.
+
+\refstepcounter{table}\label{tab:nen}
+\textbf{Bảng \thetable.} Ảnh hưởng của từng thành phần đến kết quả phân loại trên GeoGuessr (\%).
+\par\begingroup\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.24}
+\begin{tabularx}{\linewidth}{@{}Ycrrr@{}}
+\toprule
+\tieu{Nguồn thông tin} & \tieu{Số nhãn xếp lại} & \tieu{Top-1} & \tieu{Top-5} & \tieu{Macro-F1}\\
+\midrule
+Chỉ toàn ảnh & Không xếp lại & 87,15 & 98,04 & \(64{,}33\pm0{,}36\)\\
+Toàn ảnh và bốn vùng cắt & 5 & 87,46 & 98,04 & \(65{,}29\pm0{,}15\)\\
+Thêm đặc trưng từ lưới toàn ảnh & 5 & 87,82 & 98,04 & \(65{,}72\pm0{,}27\)\\
+\textbf{Cả ba nguồn thông tin} & \textbf{10} & \textbf{87,82} & \textbf{98,20} & \(\mathbf{65{,}73\pm0{,}29}\)\\
+\bottomrule
+\end{tabularx}
+\par\endgroup
+\ghichu{Nguồn: dự đoán của nhóm qua ba lần chạy với hạt giống ngẫu nhiên 406, 407 và 408. Top-1 và Top-5 là tỷ lệ ảnh có nhãn đúng ở vị trí đầu và trong năm vị trí đầu. Macro-F1 tính trên 111 nhãn có ảnh kiểm thử. Bảng ghi trung bình ba lần chạy và độ lệch chuẩn mẫu của Macro-F1.}
+
+So với chỉ dùng toàn ảnh, thêm bốn vùng cắt làm Macro-F1 tăng 0,96 điểm phần trăm. Qua ba lần chạy, có 342 lượt dự đoán Top-1 chuyển từ sai sang đúng và 274 lượt chuyển từ đúng sang sai. Thêm đặc trưng lưới giúp tăng tiếp 0,43 điểm, sửa 203 lượt và gây thêm 120 lỗi. Xếp lại cùng năm nhãn giữ nguyên Top-5. Khi mở rộng từ 5 lên 10 ứng viên, Top-5 tăng 0,16 điểm, còn ở Top-1 chỉ có một lượt sai chuyển thành đúng và một lượt đúng chuyển thành sai.
+
+Cấu hình 10 ứng viên được chọn trên tập xác thực đạt \textbf{65,7275\% Macro-F1} trên tập kiểm thử. Với 24 nhãn có từ 1 đến 19 ảnh nguồn mỗi nhãn, Macro-F1 đạt 42,60\%, so với 87,47\% của 23 nhãn có ít nhất 500 ảnh nguồn. Hai nhóm lần lượt có 36 và 6.159 ảnh kiểm thử. Chênh lệch về số mẫu khiến điểm của nhóm hiếm dễ dao động.
+
+\subsubsection{Sai sót xuất hiện ở khâu chọn ứng viên hay xếp hạng?}
+Trong 22.512 lượt dự đoán trên cùng 7.504 ảnh qua ba lần chạy, mô hình đối chứng có 2.741 lượt sai ở vị trí đầu. Nhóm phân các lỗi này thành ba trường hợp loại trừ nhau.
+\begin{itemize}[itemsep=1pt]
+\item \tieu{177 lượt} có nhãn đúng nằm ngoài 10 ứng viên do toàn ảnh chọn.
+\item \tieu{229 lượt} có nhãn đúng ở vị trí 6 đến 10 sau khi xếp lại mười ứng viên.
+\item \tieu{2.335 lượt} có nhãn đúng ở vị trí 2 đến 5, sau nhãn mà hệ thống chọn làm dự đoán chính.
+\end{itemize}
+Như vậy, \textbf{2.564 trong 2.741 lượt sai Top-1 (93,54\%) đã có nhãn đúng trong danh sách 10 ứng viên}. Đây là lý do nhóm tập trung nghiên cứu cách so sánh các ứng viên. Tỷ lệ lỗi có thể sửa được trên thực tế còn phụ thuộc vào bằng chứng thị giác trong từng ảnh.
+
+\subsubsection{Khả năng áp dụng trên nguồn ảnh khác và câu hỏi nghiên cứu}
+Nhóm đối chiếu hai thí nghiệm xếp lại 5 ứng viên trên cùng 10.000 ảnh kiểm thử thuộc 113 nhãn của OpenStreetView-5M (OSV-5M)~\cite{osv}. Với mô hình chuyển trực tiếp từ GeoGuessr, thêm vùng cắt làm Macro-F1 giảm từ 30,20\% xuống 29,39\%. Với mô hình huấn luyện riêng trên 100.000 ảnh OSV-5M, điểm tăng từ 59,32\% lên 64,17\% (4,85 điểm phần trăm). Như vậy, lợi ích của vùng cắt chưa lặp lại nhất quán khi thay đổi nguồn dữ liệu huấn luyện.
+
+Trên GeoGuessr, phép đổi kích thước cho thấy ở 7.496 trong 7.504 ảnh kiểm thử, một chi tiết nằm trọn trong vùng cắt chỉ còn khoảng 77\% kích thước mỗi chiều so với trên toàn ảnh. Điều này đặt ra câu hỏi vì sao vùng cắt vẫn có ích khi chi tiết hiển thị nhỏ hơn.
+
+\textbf{Làm thế nào để kết hợp đặc trưng toàn cảnh và cục bộ nhằm phân biệt các quốc gia trên dữ liệu mất cân bằng?} Nhóm sẽ kiểm tra khi nào việc thu hẹp ngữ cảnh giúp nhận diện, vùng nào thực sự làm thay đổi thứ hạng và liệu lợi ích đó có lặp lại ở các lớp ít ảnh cũng như trên nguồn ảnh khác.

@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-13T00:48:13.262333+07:00",
+  "timings": {
+    "uniform": {
+      "406": {
+        "feature_manifests/train.json": "2026-12-11T20:49:47.653892",
+        "feature_manifests/val.json": "2026-12-11T20:53:44.857446",
+        "feature_manifests/test.json": "2026-12-11T21:41:48.276095",
+        "auxiliary/training_complete.json": "2026-12-11T20:53:54.300157",
+        "selection_sealed_before_test.json": "2026-12-11T20:53:54.313797",
+        "head_training_seconds": 9.442711
+      },
+      "407": {
+        "feature_manifests/train.json": "2026-12-11T21:11:53.090340",
+        "feature_manifests/val.json": "2026-12-11T21:15:48.810698",
+        "feature_manifests/test.json": "2026-12-11T21:45:44.781123",
+        "auxiliary/training_complete.json": "2026-12-11T21:15:57.297058",
+        "selection_sealed_before_test.json": "2026-12-11T21:15:57.307605",
+        "head_training_seconds": 8.48636
+      },
+      "408": {
+        "feature_manifests/train.json": "2026-12-11T21:33:53.008508",
+        "feature_manifests/val.json": "2026-12-11T21:37:47.163034",
+        "feature_manifests/test.json": "2026-12-11T21:49:43.693336",
+        "auxiliary/training_complete.json": "2026-12-11T21:37:55.799180",
+        "selection_sealed_before_test.json": "2026-12-11T21:37:55.811445",
+        "head_training_seconds": 8.636146
+      }
+    },
+    "clahe_v1": {
+      "406": {
+        "feature_manifests/train.json": "2026-12-12T15:59:36.015852",
+        "feature_manifests/val.json": "2026-12-12T16:14:20.670610",
+        "feature_manifests/test.json": "2026-12-12T19:13:54.276694",
+        "auxiliary/training_complete.json": "2026-12-12T16:14:38.215662",
+        "selection_sealed_before_test.json": "2026-12-12T16:14:38.352450",
+        "head_training_seconds": 17.545052
+      },
+      "407": {
+        "feature_manifests/train.json": "2026-12-12T17:23:31.844044",
+        "feature_manifests/val.json": "2026-12-12T17:38:15.441621",
+        "feature_manifests/test.json": "2026-12-12T19:28:01.039446",
+        "auxiliary/training_complete.json": "2026-12-12T17:38:25.863384",
+        "selection_sealed_before_test.json": "2026-12-12T17:38:25.894787",
+        "head_training_seconds": 10.421763
+      },
+      "408": {
+        "feature_manifests/train.json": "2026-12-12T18:45:32.047322",
+        "feature_manifests/val.json": "2026-12-12T18:59:39.025811",
+        "feature_manifests/test.json": "2026-12-12T19:42:12.654931",
+        "auxiliary/training_complete.json": "2026-12-12T18:59:51.047094",
+        "selection_sealed_before_test.json": "2026-12-12T18:59:51.142192",
+        "head_training_seconds": 12.021283
+      }
+    }
+  },
+  "latest_log": "{'stage': 'clahe_features', 'seed': 406, 'completed': 6004, 'total': 34997}\n{'stage': 'clahe_features', 'seed': 406, 'completed': 6404, 'total': 34997}",
+  "latest_log_modified": "2026-12-13T00:47:48.042348+07:00"
+}

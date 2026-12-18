@@ -1,0 +1,16 @@
+Trang17
+9 So sánh các phương pháp hoàn chỉnh
+Phươngpháp Top-1 Top-5 Macro-F1±std
+336global cosineLA 77,56 95,20 48,34±0,67
+504chữnhậtcosine LA 84,50 97,09 57,98±1,71
+504rerank theoứngviên 85,51 97,09 61,10±1,01
+672frozencosineLA 86,23 97,66 59,79±0,13
+504LoRA 85,24 97,34 60,50±0,44
+672LoRA 86,48 97,88 62,09±0,26
+Hình7.Macro-F1trêncùngtestsplitmớicủacácnhánhđãhoànthành.Thanhsaisốlàđộlệchchuẩnmẫuquaba
+seed.Cáchànglànhữnghệthốngđốichứngriêng;mứctăngcủatừnghàngkhôngđượccộngdồnthànhhiệuquả
+củamộtmôhìnhđãghéptấtcảthànhphần.
+LoRA672đạtMacro-F1caonhấttrongtậpthửnghiệmđãhoàntất,hơnreranktheoứngviên0,99
+điểmvàhơnglobal336trênsplitmới13,75điểm.Top-1củaLoRA672là86,48%,cònlinearCE672
+cóTop-186,82%vớiMacro-F154,93%.Domụctiêuưutiênchấtlượngcânbằnggiữacácnhãn,
+LoRA672làcấuhìnhchínhphùhợpnhấttheobằngchứnghiệncó.

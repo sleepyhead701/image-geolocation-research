@@ -1,0 +1,10 @@
+{
+  "python": "3.12.13",
+  "torch": "2.9.1+cu128",
+  "device": "cuda:0",
+  "gpu": "NVIDIA H200 MIG 2g.35gb",
+  "manifest_sha256": "9cbd8b70e8522b5aa4a20fba4fa7b2ecea855cf377f98e41ebb162a07f8a8040",
+  "cache_fingerprint": "c20912d04edef671b1ec57a2efb6c57b756d026a92522d069c3edecef797a5b5",
+  "parameters": 5464856,
+  "smoke_run": false
+}

@@ -1,0 +1,33 @@
+{
+  "cpu_only": true,
+  "transformers": "4.57.1",
+  "peft": "0.17.1",
+  "released_full_weights_loaded": false,
+  "gpu_calls": 0,
+  "user_images_used": 0,
+  "qwen25_tiny_random_model": {
+    "cached_scores": [
+      -8.40281629562378,
+      -12.444876670837402,
+      -8.308098316192627
+    ],
+    "reference_scores": [
+      -8.402816772460938,
+      -12.444877624511719,
+      -8.308097839355469
+    ],
+    "max_absolute_error": 9.5367431640625e-07,
+    "passed": true,
+    "text_forward_calls": 3,
+    "candidate_count": 3,
+    "score": "sum_logprob_including_end_of_turn",
+    "vision_prefills": 1
+  },
+  "gaea_meta_model": {
+    "released_tensors": 392,
+    "expected_tensors": 392,
+    "all_keys_and_shapes_match": true,
+    "renamed_modules": 392
+  },
+  "full_checkpoint_gpu_preflight_still_required": true
+}

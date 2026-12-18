@@ -1,0 +1,31 @@
+{
+  "job_id": "92171",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_report_20261121_151350",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_report_20261121_151350",
+  "report": "/datastore/binhvp/DinhThienPhuc/runs/geobench_report_20261121_151350/Bao_cao_GeoGuessr_benchmark.html",
+  "dependencies": [
+    "91668",
+    "91670",
+    "91672",
+    "91726",
+    "91730",
+    "91734",
+    "91738",
+    "91742",
+    "91746",
+    "91750",
+    "91785",
+    "91789",
+    "91793",
+    "91969",
+    "91847",
+    "91851",
+    "91875",
+    "91879",
+    "91883"
+  ],
+  "baseline_configurations": 16,
+  "main_configuration": 1,
+  "seed_runs_main": 3,
+  "report_policy": "Only publish when all 19 GPU jobs succeeded and all 17 model results pass coverage, split and per-class checks"
+}

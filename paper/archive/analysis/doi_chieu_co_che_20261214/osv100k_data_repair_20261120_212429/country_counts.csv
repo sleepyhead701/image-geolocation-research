@@ -1,0 +1,125 @@
+label_id,label,osv_train,osv_val,osv_test,original_unique_images
+0,Aland,545,88,19,9
+1,Albania,988,99,87,41
+2,American Samoa,0,0,0,16
+3,Andorra,123,51,0,13
+4,Antarctica,0,0,0,1
+5,Argentina,988,99,100,689
+6,Armenia,576,99,61,1
+7,Australia,988,100,100,1704
+8,Austria,989,99,100,347
+9,Bangladesh,988,99,100,106
+10,Belarus,988,99,100,1
+11,Belgium,988,99,100,219
+12,Bermuda,45,0,98,3
+13,Bhutan,26,15,83,20
+14,Bolivia,988,99,100,116
+15,Botswana,988,99,100,144
+16,Brazil,988,99,100,2320
+17,Bulgaria,988,99,100,217
+18,Cambodia,310,99,100,118
+19,Canada,989,99,100,1382
+20,Chile,989,99,100,326
+21,China,988,100,100,13
+22,Colombia,988,99,100,251
+23,Costa Rica,988,99,100,27
+24,Croatia,988,99,101,129
+25,Curacao,103,7,100,9
+26,Czechia,988,99,100,257
+27,Denmark,988,99,100,198
+28,Dominican Republic,988,99,100,22
+29,Ecuador,988,99,100,93
+30,Egypt,988,99,100,27
+31,Estonia,988,99,100,99
+32,Eswatini,118,3,34,62
+33,Faroe Islands,988,85,76,9
+34,Finland,988,99,100,1049
+35,France,988,100,100,3573
+36,Germany,988,99,100,698
+37,Ghana,988,99,100,106
+38,Gibraltar,0,96,0,1
+39,Greece,988,99,100,248
+40,Greenland,18,17,100,11
+41,Guam,0,0,0,8
+42,Guatemala,988,99,100,79
+43,Hong Kong,988,76,18,66
+44,Hungary,988,99,100,168
+45,Iceland,988,99,101,54
+46,India,988,99,100,160
+47,Indonesia,988,99,100,288
+48,Iraq,919,99,100,2
+49,Ireland,988,99,100,290
+50,Isle of Man,785,62,6,11
+51,Israel,988,99,100,326
+52,Italy,988,100,100,789
+53,Japan,988,99,100,3840
+54,Jersey,331,1,8,12
+55,Jordan,988,100,100,85
+56,Kenya,988,99,100,130
+57,Kyrgyzstan,988,99,100,72
+58,Laos,988,99,100,61
+59,Latvia,988,100,100,117
+60,Lebanon,988,31,100,8
+61,Lesotho,988,99,100,65
+62,Lithuania,988,99,100,140
+63,Luxembourg,988,99,15,25
+64,Macao,230,0,0,13
+65,Madagascar,988,99,100,13
+66,Malaysia,988,99,100,423
+67,Malta,988,0,23,55
+68,Martinique,858,100,18,2
+69,Mexico,988,99,100,901
+70,Monaco,65,0,0,2
+71,Mongolia,988,87,100,83
+72,Montenegro,988,99,78,32
+73,Mozambique,988,99,100,1
+74,Myanmar,988,99,100,2
+75,Nepal,988,99,100,1
+76,Netherlands,988,99,100,579
+77,New Zealand,988,99,101,557
+78,Nigeria,988,99,100,123
+79,North Macedonia,988,99,59,35
+80,Northern Mariana Islands,0,0,0,10
+81,Norway,988,99,100,675
+82,Pakistan,988,99,101,19
+83,Palestine,988,99,100,46
+84,Paraguay,988,100,100,2
+85,Peru,988,99,100,270
+86,Philippines,988,99,100,219
+87,Pitcairn Islands,0,0,0,1
+88,Poland,988,99,100,863
+89,Portugal,988,99,100,242
+90,Puerto Rico,354,28,86,46
+91,Qatar,988,15,31,1
+92,Reunion,988,99,41,29
+93,Romania,988,99,100,346
+94,Russia,988,100,100,1761
+95,San Marino,0,84,0,4
+96,Senegal,988,99,100,75
+97,Serbia,988,99,100,62
+98,Singapore,988,35,11,707
+99,Slovakia,988,99,100,108
+100,Slovenia,988,99,73,66
+101,South Africa,988,99,100,1183
+102,South Georgia and South Sandwich Islands,0,0,0,1
+103,South Korea,988,99,100,243
+104,South Sudan,7,0,80,1
+105,Spain,988,99,100,1075
+106,Sri Lanka,988,99,100,85
+107,Svalbard and Jan Mayen,134,1,39,1
+108,Sweden,988,99,100,726
+109,Switzerland,988,99,100,173
+110,Taiwan,988,99,100,547
+111,Tanzania,989,99,100,1
+112,Thailand,988,99,100,944
+113,Tunisia,988,99,100,87
+114,Turkey,988,99,100,268
+115,US Virgin Islands,8,0,13,6
+116,Uganda,988,99,101,55
+117,Ukraine,570,99,46,114
+118,United Arab Emirates,988,99,91,70
+119,United Kingdom,988,99,100,2484
+120,United States,988,100,101,12014
+121,Uruguay,989,99,100,57
+122,Venezuela,10,1,100,1
+123,Vietnam,988,99,100,15

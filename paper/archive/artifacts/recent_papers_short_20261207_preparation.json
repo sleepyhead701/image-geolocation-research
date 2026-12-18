@@ -1,0 +1,33 @@
+{
+  "checked_at_utc": "2026-12-07T16:12:29.994513+00:00",
+  "status": "not_submitted_disk_quota",
+  "jobs_submitted": [],
+  "prepared_pipeline": "plonk",
+  "gaea_state": "download_failed_disk_quota",
+  "plonk_cpu_sanity": {
+    "cpu_only": true,
+    "synthetic_embedding_not_test_image": true,
+    "gps_samples": 64,
+    "flow_steps": 80,
+    "finite": true,
+    "seconds": 15.630066548998002,
+    "parameters": 36034563
+  },
+  "gpu_timing_or_full_test_run": false,
+  "local_plan": "F:\\geoguessr\\outputs\\paper_pipeline_survey_20261207\\recent_short_job.json",
+  "local_source_archive": "F:\\geoguessr\\tmp\\recent_papers_short_20261207_230846\\source.tar.gz",
+  "archive_sha256": "62e4b9c37054c85521642e0d4e384c35b63574419dc3e8b7706daa8e01c351d3",
+  "failed_remote_snapshots_removed": true,
+  "model_and_preparation_logs_preserved": true,
+  "no_automatic_retry": true,
+  "next_attempt_requires_user_request_and_verified_write_quota": true,
+  "evidence": [
+    "outputs/paper_pipeline_survey_20261207/recent_preparation_failure.json",
+    "outputs/paper_pipeline_survey_20261207/gaea_partial_download_cleanup.json",
+    "outputs/paper_pipeline_survey_20261207/failed_snapshots_cleanup.json"
+  ],
+  "final_queue_verification": {
+    "queue": "311897|phuc_streetclip_zs|PENDING|(BeginTime)\n305704_0|gpu.sbatch|PENDING|(AssocGrpJobsLimit)\n308698|phuc_lt_random|PENDING|(JobHeldUser)\n292108_2|gpu.sbatch|RUNNING|h200node02\n308696|phuc_lt_full_train|RUNNING|h200node01\n291834|btt|RUNNING|h200node02\n",
+    "recent_papers_submission_record_exists": false
+  }
+}

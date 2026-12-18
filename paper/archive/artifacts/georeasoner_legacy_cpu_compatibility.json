@@ -1,0 +1,34 @@
+{
+  "returncode": 0,
+  "report": {
+    "cpu_only": true,
+    "uses_real_georeasoner_weights": false,
+    "torch": "2.6.0+cu124",
+    "transformers": "4.33.0",
+    "peft": "0.6.2",
+    "reasoning_lora_tensors_before": 2,
+    "reasoning_tensors_unchanged_after_second_load": 0,
+    "total_lora_tensors_after": 2,
+    "reasoning_checkpoint_verified_before_second_load": {
+      "tensor_count": 2,
+      "all_values_verified_after_loading": true,
+      "normalization": "strip_only_repeated_base_model_model_wrapper_prefix",
+      "wrapper_prefix_compatibility_mapping": {}
+    },
+    "location_checkpoint_verified_after_second_load": {
+      "tensor_count": 2,
+      "all_values_verified_after_loading": true,
+      "normalization": "strip_only_repeated_base_model_model_wrapper_prefix",
+      "wrapper_prefix_compatibility_mapping": {
+        "base_model.model.transformer.h.0.attn.c_attn.lora_A.weight": "base_model.model.base_model.model.transformer.h.0.attn.c_attn.lora_A.weight",
+        "base_model.model.transformer.h.0.attn.c_attn.lora_B.weight": "base_model.model.base_model.model.transformer.h.0.attn.c_attn.lora_B.weight"
+      }
+    },
+    "unmodified_nested_location_load_passed": false,
+    "author_pattern": "PeftModel.from_pretrained(base, reason); PeftModel.from_pretrained(model, location)",
+    "limitation": "A tiny model isolates PEFT composition semantics; this is not inference with the released GeoReasoner checkpoint",
+    "full_model_preflight_still_required": true,
+    "composition_preserved_both": false
+  },
+  "stderr_tail": "/datastore/binhvp/DinhThienPhuc/envs/geopaper_legacy/lib/python3.11/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.\n  torch.utils._pytree._register_pytree_node(\n/datastore/binhvp/DinhThienPhuc/envs/geopaper_legacy/lib/python3.11/site-packages/peft/tuners/lora/model.py:311: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.\n  warnings.warn(\n"
+}

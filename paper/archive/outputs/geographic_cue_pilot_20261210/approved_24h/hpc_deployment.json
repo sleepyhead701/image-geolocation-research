@@ -1,0 +1,9 @@
+{
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geographic_cue_pilot_20261210_review_v1",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geographic_cue_pilot_20261210_review_v1",
+  "verified_files": 124,
+  "source_archive_sha256": "0dbc113b54d5fd349ae434c84eaf4f14b75fbe3407f47375a518caa316c17795",
+  "baseline_retraining": false,
+  "walltime_hours": 24,
+  "submitted": false
+}

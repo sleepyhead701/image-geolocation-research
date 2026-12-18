@@ -1,0 +1,101 @@
+{
+  "name": "geobench_vlm_20261121_143652",
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geobench_vlm_20261121_143652",
+  "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652",
+  "models": [
+    {
+      "key": "qwen2",
+      "repo": "Qwen/Qwen3-VL-2B-Instruct",
+      "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+      "max_new_tokens": 128,
+      "paper": "2604.16248"
+    },
+    {
+      "key": "qwen4",
+      "repo": "Qwen/Qwen3-VL-4B-Instruct",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "max_new_tokens": 128,
+      "paper": "2604.16248"
+    },
+    {
+      "key": "qwen8",
+      "repo": "Qwen/Qwen3-VL-8B-Instruct",
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "max_new_tokens": 128,
+      "paper": "2604.16248"
+    },
+    {
+      "key": "llava_mistral",
+      "repo": "llava-hf/llava-v1.6-mistral-7b-hf",
+      "revision": "2424fdd47412fccc66d91719126b420e9fbd7065",
+      "max_new_tokens": 128,
+      "paper": "2604.16248"
+    },
+    {
+      "key": "llava_vicuna",
+      "repo": "llava-hf/llava-v1.6-vicuna-7b-hf",
+      "revision": "c916e6cdcd760b4cecd1dd4907f84ac649f93b23",
+      "max_new_tokens": 128,
+      "paper": "2604.16248"
+    },
+    {
+      "key": "globe",
+      "repo": "globe-project/GLOBE-Qwen2.5VL-7B",
+      "revision": "a8fa84641d7215d1626721b7d2c5a78c163a42cc",
+      "max_new_tokens": 128,
+      "paper": "2506.14674"
+    },
+    {
+      "key": "llava_llama3",
+      "repo": "llava-hf/llama3-llava-next-8b-hf",
+      "revision": "b041c0d0ea0dd0196d147206c210c8d1752fc2da",
+      "max_new_tokens": 128,
+      "paper": "2604.16248"
+    }
+  ],
+  "jobs": [
+    {
+      "model": "qwen2",
+      "download_job": "91724",
+      "evaluate_job": "94874",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen2_pixels802816_v2",
+      "supersedes_job_id": "91726"
+    },
+    {
+      "model": "qwen4",
+      "download_job": "91728",
+      "evaluate_job": "91730",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen4"
+    },
+    {
+      "model": "qwen8",
+      "download_job": "91732",
+      "evaluate_job": "91734",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/qwen8"
+    },
+    {
+      "model": "llava_mistral",
+      "download_job": "91736",
+      "evaluate_job": "91738",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/llava_mistral"
+    },
+    {
+      "model": "llava_vicuna",
+      "download_job": "91740",
+      "evaluate_job": "91742",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/llava_vicuna"
+    },
+    {
+      "model": "globe",
+      "download_job": "91744",
+      "evaluate_job": "91746",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/globe"
+    },
+    {
+      "model": "llava_llama3",
+      "download_job": "91748",
+      "evaluate_job": "91750",
+      "output": "/datastore/binhvp/DinhThienPhuc/runs/geobench_vlm_20261121_143652/llava_llama3"
+    }
+  ]
+}

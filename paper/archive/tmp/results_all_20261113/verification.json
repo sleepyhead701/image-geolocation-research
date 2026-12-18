@@ -1,0 +1,44 @@
+{
+  "file": "F:/geoguessr/outputs/tong_hop_ket_qua_20261113/Tong_hop_tat_ca_ket_qua_20261113.xlsx",
+  "configurations": 67,
+  "individualRecords": 187,
+  "sourceCrossChecks": 322,
+  "formulaSourceChangeTest": true,
+  "newWinners": [
+    {
+      "metric": "Top-1",
+      "model": "StreetCLIP 672 × 294 + linear CE tự nhiên (refit 100 epoch)",
+      "value": 0.8682480454868515,
+      "std": 0.0006838488058964386,
+      "job": "13165"
+    },
+    {
+      "metric": "Top-5",
+      "model": "StreetCLIP 672 × 294 + cosine LA τ=0,25 (refit 100 epoch)",
+      "value": 0.9806325515280739,
+      "std": 0.00007693900175765323,
+      "job": "13165"
+    },
+    {
+      "metric": "Macro-F1",
+      "model": "StreetCLIP 672 × 294 + cosine LA τ=0,5 + LoRA Q/V 2 block cuối",
+      "value": 0.620921307505529,
+      "std": 0.0025676987273296433,
+      "job": "13167"
+    },
+    {
+      "metric": "Macro-F1 nhóm 1–19",
+      "model": "StreetCLIP 672 × 294 + cosine LA τ=0,5 + LoRA Q/V 2 block cuối",
+      "value": 0.3763227513227513,
+      "std": 0.005067622421822872,
+      "job": "13167"
+    },
+    {
+      "metric": "Macro-F1 nhóm 20–99",
+      "model": "StreetCLIP 504 × 224 + cosine LA τ=0,5 + LoRA Q/V 2 block cuối",
+      "value": 0.5839341112613032,
+      "std": 0.0035278568150630754,
+      "job": "13166"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "arxiv_id": "2511.01082",
+  "url": "https://arxiv.org/abs/2511.01082",
+  "checked_on": "2026-10-20",
+  "title": "GeoToken: Hierarchical Geolocalization of Images via Next Token Prediction",
+  "authors": [
+    "Ghasemi, Narges",
+    "Ziashahabi, Amir",
+    "Avestimehr, Salman",
+    "Shahabi, Cyrus"
+  ],
+  "first_submission": "2025/11/02",
+  "abstract": "Abstract: Image geolocalization, the task of determining an image's geographic origin, poses significant challenges, largely due to visual similarities across disparate locations and the large search space. To address these issues, we propose a hierarchical sequence prediction approach inspired by how humans narrow down locations from broad regions to specific addresses. Analogously, our model predicts geographic tokens hierarchically, first identifying a general region and then sequentially refining predictions to increasingly precise locations. Rather than relying on explicit semantic partitions, our method uses S2 cells, a nested, multiresolution global grid, and sequentially predicts finer-level cells conditioned on visual inputs and previous predictions. This procedure mirrors autoregressive text generation in large language models. Much like in language modeling, final performance depends not only on training but also on inference-time strategy. We investigate multiple top-down traversal methods for autoregressive sampling, incorporating techniques from test-time compute scaling used in language models. Specifically, we integrate beam search and multi-sample inference while exploring various selection strategies to determine the final output. This enables the model to manage uncertainty by exploring multiple plausible paths through the hierarchy. We evaluate our method on the Im2GPS3k and YFCC4k datasets against two distinct sets of baselines: those that operate without a Multimodal Large Language Model (MLLM) and those that leverage one. In the MLLM-free setting, our model surpasses other comparable baselines on nearly all metrics, achieving state-of-the-art performance with accuracy gains of up to 13.9%. When augmented with an MLLM, our model outperforms all baselines, setting a new state-of-the-art across all metrics. The source code is available at this https URL .",
+  "history": "Submission history From: Narges Ghasemi [ view email ] [v1] Sun, 2 Nov 2025 21:30:06 UTC (7,874 KB)",
+  "comments": "Accepted to IEEE International Conference on Data Mining (ICDM) 2025",
+  "journal_reference": "",
+  "project_links": [
+    "https://github.com/NNargesNN/GeoToken",
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}

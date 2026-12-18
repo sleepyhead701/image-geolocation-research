@@ -1,0 +1,14 @@
+{
+  "frozen672": {
+    "head": "linear_la_tau05",
+    "tau": 0.5,
+    "val_macro_f1_mean": 0.6560458540458257,
+    "val_top1_mean": 0.8594173893706916
+  },
+  "lora672": {
+    "head": "linear_la_tau025",
+    "tau": 0.25,
+    "val_macro_f1_mean": 0.6913050735575099,
+    "val_top1_mean": 0.879475205692684
+  }
+}

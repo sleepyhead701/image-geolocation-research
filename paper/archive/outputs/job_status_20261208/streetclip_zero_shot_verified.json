@@ -1,0 +1,56 @@
+{
+  "samples": 7504,
+  "image_order_and_hashes_match_manifest": true,
+  "metrics_recomputed_match": true,
+  "predictions_csv_sha256": "2181b9dee7090f9575091682d5d1a72a4d25d5d97810137b9963576531ba3bb1",
+  "metrics": {
+    "samples": 7504,
+    "num_output_labels": 124,
+    "evaluated_labels": 111,
+    "top1_accuracy": 0.7248134328358209,
+    "top5_accuracy": 0.9371002132196162,
+    "macro_f1_supported": 0.4799578318795057,
+    "invalid_top1_samples": 0,
+    "cohorts_by_unique_image_count": {
+      "1-19": {
+        "samples": 36,
+        "total_labels": 37,
+        "evaluated_labels": 24,
+        "macro_f1_supported": 0.22554725311014176,
+        "top1_accuracy": 0.6388888888888888
+      },
+      "20-99": {
+        "samples": 269,
+        "total_labels": 31,
+        "evaluated_labels": 31,
+        "macro_f1_supported": 0.4395937367493764,
+        "top1_accuracy": 0.587360594795539
+      },
+      "100-499": {
+        "samples": 1040,
+        "total_labels": 33,
+        "evaluated_labels": 33,
+        "macro_f1_supported": 0.5238253095699452,
+        "top1_accuracy": 0.6105769230769231
+      },
+      "500+": {
+        "samples": 6159,
+        "total_labels": 23,
+        "evaluated_labels": 23,
+        "macro_f1_supported": 0.7368932264757772,
+        "top1_accuracy": 0.7506088650754993
+      }
+    },
+    "manifest_sha256": "ec450201953174f9139410aae6b0f78cc332329b88dfdd51632f738b6d30ff68",
+    "model": {
+      "repo": "geolocal/StreetCLIP",
+      "revision": "e3561ba2ad9bf14c9efd6b0092607b8497efbfea",
+      "weights": "pytorch_model.bin",
+      "pooling": "image_embeds",
+      "canvas_size": 336
+    },
+    "zero_shot": true,
+    "prompt_template": "A Street View photo in {label}.",
+    "native_center_crop": true
+  }
+}

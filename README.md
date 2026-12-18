@@ -6,6 +6,8 @@ Mô hình dự đoán quốc gia hoặc vùng lãnh thổ từ một ảnh đư�
 
 [Phương pháp](docs/METHOD.md) · [Cấu hình](configs/full_train.json) · [Huấn luyện](geofusion/full_train.py) · [Xếp hạng](geofusion/top10.py) · [Kết quả](results/reference_metrics.json)
 
+**[Hồ sơ viết paper](paper/README.md)** · [Benchmark](paper/tables/benchmark.csv) · [Thí nghiệm sau báo cáo](paper/tables/after_report.csv) · [Lịch sử Slurm](paper/tables/slurm.csv) · [Slide](paper/archive/output/GeoGuessr_StreetCLIP_XAI_20261211/GeoGuessr_StreetCLIP.pdf)
+
 ## Kết quả trên GeoGuessr
 
 | Chỉ số (%) | Seed 406 | Seed 407 | Seed 408 | Trung bình ± độ lệch chuẩn mẫu |
@@ -84,7 +86,7 @@ python -m geofusion.full_eval predict --seed 406 --image example.jpg
 
 Nếu lưu cặp trọng số ở nơi khác, thêm `--run /path/to/seed_406`. Lệnh `verify` kiểm tra seed, thứ tự nhãn và liên kết SHA-256 giữa hai tệp. Chỉ thêm `--reference` khi cần đối chiếu đúng từng byte với [sáu checkpoint của thí nghiệm gốc](results/full_train_checkpoints.json).
 
-**Trọng số và phiên bản.** Repo cung cấp mã nguồn, cấu hình, số đếm và mã kiểm tra của bản 65,73%. Sáu tệp trọng số này chưa được phát hành trên GitHub. [Release v1](https://github.com/sleepyhead701/image-geolocation-research/releases/tag/streetclip-lora672-rerank-v1) dành cho [baseline cũ 64,33%](results/v1/reference_metrics.json), chỉ xếp lại năm ứng viên. Checkpoint v1 không tương thích với lệnh `full_eval`. Xem [mã nguồn và hướng dẫn v1](https://github.com/sleepyhead701/image-geolocation-research/tree/b1d55f448c1f18e9efdbf35a8d0e7b2670330ca0) để sử dụng bản đó.
+**Trọng số và phiên bản.** Repo cung cấp mã nguồn, cấu hình, số đếm và mã kiểm tra của bản 65,73%. Sáu tệp gốc đã được lưu trong [hồ sơ nghiên cứu](paper/checkpoints). Ví dụ, thêm `--run paper/checkpoints/seed_406 --reference` vào lệnh dự đoán seed 406 để dùng đúng cặp đã kiểm tra. [Release v1](https://github.com/sleepyhead701/image-geolocation-research/releases/tag/streetclip-lora672-rerank-v1) dành cho [baseline cũ 64,33%](results/v1/reference_metrics.json), chỉ xếp lại năm ứng viên. Checkpoint v1 không tương thích với lệnh `full_eval`. Xem [mã nguồn và hướng dẫn v1](https://github.com/sleepyhead701/image-geolocation-research/tree/b1d55f448c1f18e9efdbf35a8d0e7b2670330ca0) để sử dụng bản đó.
 
 ## Mô hình gốc
 

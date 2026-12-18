@@ -1,0 +1,77 @@
+{
+  "repo_id": "osv5m/osv5m",
+  "revision": "cff33609b56b54d8743b7ee7a416eb8433e9a681",
+  "license": "cc-by-sa-4.0",
+  "files": [
+    {
+      "rfilename": "README.md",
+      "blobId": "f1ec4ec9ae699a7355d19366a30bff377279c841",
+      "size": 3130
+    },
+    {
+      "rfilename": "images/test/00.zip",
+      "blobId": "df1a76d1d39c4eab0f512651384a6842f96b3f11",
+      "size": 2251257459,
+      "lfs": {
+        "sha256": "a04c58c2b79efe74b44b8e4d452cee863794607628c87c44fae26eb4e72bab2a",
+        "size": 2251257459,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "images/test/01.zip",
+      "blobId": "4f4d708eae8f1dfa0850d872a55531b1bbf3d6af",
+      "size": 2239571110,
+      "lfs": {
+        "sha256": "543465a6317dbef143083db750de76d16921a13a0654a6580dda4d62e60e73ab",
+        "size": 2239571110,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "images/test/02.zip",
+      "blobId": "32937774d6f103481055e8fbbd048ea254c13f49",
+      "size": 2236820013,
+      "lfs": {
+        "sha256": "0759a3acc6ac61de7dd1f025c54200fcb9aa72cb68a71d76d5002fe16d2bd183",
+        "size": 2236820013,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "images/test/03.zip",
+      "blobId": "85129b5a06a6a6f0ef819e4e0187ed2524f01d75",
+      "size": 2246080815,
+      "lfs": {
+        "sha256": "54d4d3ba176a6cbc8fe822df37060bf5a82387806e1ae7c2ce3e7ec999ab3dbc",
+        "size": 2246080815,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "images/test/04.zip",
+      "blobId": "38d3f1faf3133012c98c164a92e5b6bd63d9aac4",
+      "size": 453288134,
+      "lfs": {
+        "sha256": "d02a400185f093369480905abb0fa040bac4ce0240c20d7e294faa4b95bb01c1",
+        "size": 453288134,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "osv5m.py",
+      "blobId": "4b1b2597a542d0909a29fee1c0f84a8730015569",
+      "size": 6532
+    },
+    {
+      "rfilename": "test.csv",
+      "blobId": "fda4c65154e59f849491b8484baf05aca567fb53",
+      "size": 116469997,
+      "lfs": {
+        "sha256": "50c1226ece0cf2dd22f1047b495c18fdae61fba5626345967e6afce3390fadfc",
+        "size": 116469997,
+        "pointerSize": 134
+      }
+    }
+  ]
+}

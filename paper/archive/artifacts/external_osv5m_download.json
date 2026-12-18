@@ -1,0 +1,7 @@
+{
+  "pid": 1372909,
+  "source": "/datastore/binhvp/DinhThienPhuc/projects/geoguessr_external_osv5m_20261119",
+  "data": "/datastore/binhvp/DinhThienPhuc/data/external_osv5m_cff33609b56b",
+  "log": "/datastore/binhvp/DinhThienPhuc/data/external_osv5m_cff33609b56b/download.log",
+  "stage": "download-only; no GPU/inference"
+}

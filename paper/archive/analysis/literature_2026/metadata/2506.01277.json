@@ -1,0 +1,19 @@
+{
+  "arxiv_id": "2506.01277",
+  "url": "https://arxiv.org/abs/2506.01277",
+  "checked_on": "2026-10-20",
+  "title": "GeoLocSFT: Efficient Visual Geolocation via Supervised Fine-Tuning of Multimodal Foundation Models",
+  "authors": [
+    "Yi, Qiang",
+    "Shan, Lianlei"
+  ],
+  "first_submission": "2025/06/02",
+  "abstract": "Abstract: Accurately determining the geographic location where a single image was taken, visual geolocation, remains a formidable challenge due to the planet's vastness and the deceptive similarity among distant locations. We introduce GeoLocSFT, a framework that demonstrates how targeted supervised fine-tuning (SFT) of a large multimodal foundation model (Gemma 3) using a small, high-quality dataset can yield highly competitive geolocation performance. GeoLocSFT is trained with only 2700 carefully selected image-GPS pairs from our geographically diverse MR600k dataset. Despite this limited data, our SFT-centric approach substantially improves over baseline models and achieves robust results on standard benchmarks such as Im2GPS-3k and YFCC-4k, as well as on our newly proposed and challenging MR40k benchmark, aimed specifically at sparsely populated regions. Further, we explore multi-candidate inference and aggregation strategies but find that the core gains are already realized at the SFT stage. Our findings highlight the power of high-quality supervision and efficient SFT for planet-scale image geolocation, especially when compared to prior methods that require massive databases or complex pipelines. To foster further research, we publicly release the MR40k benchmark dataset.",
+  "history": "Submission history From: Lianlei Shan [ view email ] [v1] Mon, 2 Jun 2025 03:16:19 UTC (7,857 KB)",
+  "comments": "29 pages, 14 figures",
+  "journal_reference": "",
+  "project_links": [
+    "https://huggingface.co/docs/hub/spaces",
+    "https://huggingface.co/huggingface"
+  ]
+}
