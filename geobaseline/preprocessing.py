@@ -38,6 +38,13 @@ def mask_interface(image):
     return image
 
 
+def overlapping_tiles(image):
+    """Four deterministic 65% views with 30% overlap in each axis."""
+    w, h = image.size
+    return [image.crop((round(x * w), round(y * h), round((x + .65) * w), round((y + .65) * h)))
+            for y in (0., .35) for x in (0., .35)]
+
+
 def prepare_image(image, width=512, height=256, mask_ui=True):
     if width < 32 or height < 32:
         raise ValueError("Input width and height must be at least 32.")

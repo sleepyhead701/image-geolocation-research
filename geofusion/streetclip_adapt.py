@@ -42,9 +42,9 @@ def restore_adapters(model, state):
         parameters[name].copy_(value)
 
 
-def encode_train(images, model, processor, device, size):
+def encode_train(images, model, processor, device, size, mask_ui=True):
     fill = tuple(round(255 * value) for value in processor.image_mean)
-    canvases = [image_canvas(mask_interface(im), *size, fill) for im in images]
+    canvases = [image_canvas(mask_interface(im) if mask_ui else im, *size, fill) for im in images]
     pixels = processor(images=canvases, return_tensors='pt', do_resize=False,
                        do_center_crop=False)['pixel_values'].to(device)
     with torch.autocast(device.type, dtype=torch.float16, enabled=device.type == 'cuda'):

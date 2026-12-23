@@ -88,6 +88,20 @@ Nếu lưu cặp trọng số ở nơi khác, thêm `--run /path/to/seed_406`. L
 
 **Trọng số và phiên bản.** Repo cung cấp mã nguồn, cấu hình, số đếm và mã kiểm tra của bản 65,73%. Sáu tệp gốc đã được lưu trong [hồ sơ nghiên cứu](paper/checkpoints). Ví dụ, thêm `--run paper/checkpoints/seed_406 --reference` vào lệnh dự đoán seed 406 để dùng đúng cặp đã kiểm tra. [Release v1](https://github.com/sleepyhead701/image-geolocation-research/releases/tag/streetclip-lora672-rerank-v1) dành cho [baseline cũ 64,33%](results/v1/reference_metrics.json), chỉ xếp lại năm ứng viên. Checkpoint v1 không tương thích với lệnh `full_eval`. Xem [mã nguồn và hướng dẫn v1](https://github.com/sleepyhead701/image-geolocation-research/tree/b1d55f448c1f18e9efdbf35a8d0e7b2670330ca0) để sử dụng bản đó.
 
+## Web demo cục bộ (baseline v1)
+
+Web demo trong nhánh này chạy **checkpoint LoRA672 v1**, chọn năm ứng viên từ toàn ảnh rồi xếp lại bằng bốn crop. Các chỉ số 65,73% và pipeline Top-10 ở đầu README thuộc mô hình v2; web demo không dùng checkpoint v2.
+
+Tải `streetclip_lora672_seed_406.pt` từ [release v1](https://github.com/sleepyhead701/image-geolocation-research/releases/tag/streetclip-lora672-rerank-v1) vào `checkpoints/`. Đặt ảnh GeoGuessr 50K tại `data/compressed_dataset/` như phần dữ liệu ở trên để dùng ba ca mẫu. Tải backbone StreetCLIP đã ghim revision vào `models/`:
+
+```bash
+python -c "from pathlib import Path; from geofusion.foundation_backbones import download_model; download_model('streetclip', Path('models'))"
+python -m geofusion.demo_app --checkpoint checkpoints/streetclip_lora672_seed_406.pt --models-root models --data-root data/compressed_dataset --prepare
+python -m geofusion.demo_app --checkpoint checkpoints/streetclip_lora672_seed_406.pt --models-root models --data-root data/compressed_dataset
+```
+
+`--prepare` tính sẵn kết quả cho ba ảnh test trong `demo/cases.json`; mỗi ảnh được đối chiếu SHA-256 với manifest. Mở `http://127.0.0.1:8765/` nếu trình duyệt không tự mở. Nút **Chạy mô hình** suy luận lại ca đang chọn từ checkpoint. Mục **Ảnh của bạn** nhận JPEG, PNG hoặc WebP (tối đa 12 MB, 20 triệu pixel), hiện ảnh để kiểm tra rồi mới chạy. Ảnh tải lên không bị che vùng GeoGuessr, không có nhãn đúng để đối chiếu, và không được lưu vào manifest hay cache ca mẫu. Trên CPU, một lần suy luận có thể mất khoảng một phút.
+
 ## Mô hình gốc
 
 [StreetCLIP](https://huggingface.co/geolocal/StreetCLIP) · revision `e3561ba2ad9bf14c9efd6b0092607b8497efbfea` · [Learning Generalized Zero-Shot Learners for Open-Domain Image Geolocalization](https://arxiv.org/abs/2302.00275).

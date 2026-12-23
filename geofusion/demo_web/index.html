@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StreetCLIP · Geo Demo</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">G</div>
+      <div class="brand-copy"><strong>GeoFusion</strong><small>Image geolocation demo</small></div>
+      <div class="topbar-right">
+        <button id="fullscreen" class="icon-button" type="button" aria-label="Toàn màn hình" title="Toàn màn hình">⛶</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <aside class="sidebar">
+        <h1>Đoán quốc gia<br>từ ảnh đường phố</h1>
+        <p class="sidebar-intro">Chọn một ảnh, tự đưa ra dự đoán, rồi xem kết quả của mô hình.</p>
+        <div class="case-list-heading"><span>Ca mẫu</span><span id="case-count">03</span></div>
+        <div id="case-list" class="case-list"></div>
+        <div class="upload-section">
+          <button id="upload-button" class="upload-button" type="button">Ảnh của bạn <span>＋</span></button>
+          <input id="upload-input" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+        </div>
+        <p class="sidebar-bottom">124 quốc gia &amp; vùng lãnh thổ<br>StreetCLIP + reranking</p>
+      </aside>
+
+      <section class="main-stage">
+        <div class="stage-topline"><div id="stage-counter" class="stage-counter">Ca 01 / 03</div></div>
+        <div class="photo-frame">
+          <img id="main-image" alt="Ảnh đường phố đã che giao diện GeoGuessr">
+        </div>
+        <div class="stage-content">
+          <div class="stage-title-row">
+            <div>
+              <div id="step-label" class="section-eyebrow">BƯỚC 01 · QUAN SÁT</div>
+              <h2 id="step-title">Bạn đoán đây là đâu?</h2>
+              <p id="step-description">Nhìn đường, cây cối, nhà cửa và địa hình. Nhãn đúng sẽ xuất hiện ở cuối ca.</p>
+            </div>
+            <div class="stage-actions">
+              <button id="change-image-button" class="secondary-button hidden" type="button">Chọn ảnh khác</button>
+              <button id="run-button" class="run-button" type="button">Chạy mô hình</button>
+            </div>
+          </div>
+          <div id="crop-grid" class="crop-grid hidden" aria-label="Bốn vùng crop cố định">
+            <div class="crop"><img alt="Crop 1"><span>01 · TRÊN TRÁI</span></div>
+            <div class="crop"><img alt="Crop 2"><span>02 · TRÊN PHẢI</span></div>
+            <div class="crop"><img alt="Crop 3"><span>03 · DƯỚI TRÁI</span></div>
+            <div class="crop"><img alt="Crop 4"><span>04 · DƯỚI PHẢI</span></div>
+          </div>
+          <div id="results" class="results hidden" aria-live="polite">
+            <div id="global-card" class="result-card hidden">
+              <div class="result-heading"><span>01</span><div><h3>Ảnh toàn cảnh</h3><p>Top 5 từ ảnh gốc</p></div></div>
+              <div id="global-results" class="rank-list"></div>
+            </div>
+            <div id="final-card" class="result-card hidden">
+              <div class="result-heading"><span>02</span><div><h3>Sau reranking</h3><p>Top 5 sau khi xem các crop</p></div></div>
+              <div id="final-results" class="rank-list"></div>
+            </div>
+            <div id="answer-card" class="answer-card hidden"><span>Quốc gia thực tế</span><strong></strong><small></small></div>
+          </div>
+          <div id="feedback" class="feedback hidden" role="status"></div>
+        </div>
+        <div class="controls">
+          <div class="progress"><span id="progress-fill"></span></div>
+          <div class="control-row">
+            <div id="step-dots" class="step-dots"><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="control-actions">
+              <button id="back-button" class="secondary-button" type="button">← Quay lại</button>
+              <button id="next-button" class="primary-button" type="button">Tiếp theo <span>→</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    <footer><span>GeoFusion</span><span id="footer-note">Dữ liệu: GeoGuessr Images (50K) · Điểm xếp hạng là logit, không phải xác suất</span></footer>
+  </div>
+</body>
+</html>

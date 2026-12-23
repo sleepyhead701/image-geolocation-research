@@ -1,7 +1,7 @@
 from PIL import Image
 import torch
 from torch.nn import functional as F
-from geobaseline.preprocessing import mask_interface
+from geobaseline.preprocessing import mask_interface, overlapping_tiles
 
 NATIVE_SIZE = 336
 
@@ -12,13 +12,6 @@ def image_canvas(image, width, height, fill):
     canvas = Image.new('RGB', (width, height), fill)
     canvas.paste(resized, ((width - resized.width) // 2, (height - resized.height) // 2))
     return canvas
-
-
-def overlapping_tiles(image):
-    """Four deterministic quadrants with a 30% overlap in each axis."""
-    w, h = image.size
-    return [image.crop((round(x * w), round(y * h), round((x + .65) * w), round((y + .65) * h)))
-            for y in (0., .35) for x in (0., .35)]
 
 
 def clip_views(images, model, processor, device, size):
@@ -35,9 +28,9 @@ def clip_views(images, model, processor, device, size):
     return features
 
 
-def encode_e2_tiles(images, model, processor, device):
-    # Mask UI in the original frame before cropping, without masking the local views again.
-    tiles = [tile for image in images for tile in overlapping_tiles(mask_interface(image))]
+def encode_e2_tiles(images, model, processor, device, mask_ui=True):
+    # Dataset screenshots are masked before cropping; ordinary uploads keep the full image.
+    tiles = [tile for image in images for tile in overlapping_tiles(mask_interface(image) if mask_ui else image)]
     local_features = torch.cat([clip_views(tiles[i:i + 16], model, processor, device, NATIVE_SIZE)
                                 for i in range(0, len(tiles), 16)])
     return local_features.reshape(len(images), 4, -1)
