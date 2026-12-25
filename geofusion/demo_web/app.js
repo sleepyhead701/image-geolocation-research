@@ -120,6 +120,7 @@ function render() {
     "Chưa có kết quả. Bấm “Chạy mô hình”." : "Cần khởi động ứng dụng với checkpoint để tính kết quả."; }
   else feedback.classList.add("hidden");
 
+  $("run-button").classList.toggle("hidden", !uploadMode && !!prediction);
   $("run-button").disabled = !appState.model_ready || busy || (uploadMode && !uploaded.file);
   $("run-button").textContent = busy ? "Đang suy luận…" : "Chạy mô hình";
   $("change-image-button").classList.toggle("hidden", !uploadMode);
